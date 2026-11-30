@@ -1,0 +1,2516 @@
+{
+  "jurisdictionId": "us-co",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 100,
+  "legislators": {
+    "ocd-person_a033ad21-bdb7-4af2-be2e-e21c3e4cfa24": {
+      "displayName": "Adrienne Benavidez",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMmlFQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--23746f2c8382ad88801fb500a0e47384becef5d8/Benavidez,%20Adrienne.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a033ad21-bdb7-4af2-be2e-e21c3e4cfa24",
+      "email": "adrienne.benavidez.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a033ad21-bdb7-4af2-be2e-e21c3e4cfa24"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a033ad21-bdb7-4af2-be2e-e21c3e4cfa24",
+      "profileUrls": []
+    },
+    "ocd-person_45c957a4-0017-4c0c-8650-393d656fc5a0": {
+      "displayName": "Alex Valdez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMU5UQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d081dee839aa2f1b43bce42882d1b5e679141a05/Valdez,%20Alex.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/45c957a4-0017-4c0c-8650-393d656fc5a0",
+      "email": "alex.valdez.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45c957a4-0017-4c0c-8650-393d656fc5a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/45c957a4-0017-4c0c-8650-393d656fc5a0",
+      "profileUrls": []
+    },
+    "ocd-person_34dbb5f1-239b-4924-911e-27ff91bde5cd": {
+      "displayName": "Amy Paschal",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/34dbb5f1-239b-4924-911e-27ff91bde5cd",
+      "email": "amy.paschal.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34dbb5f1-239b-4924-911e-27ff91bde5cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/34dbb5f1-239b-4924-911e-27ff91bde5cd",
+      "profileUrls": []
+    },
+    "ocd-person_278f042b-4fe3-4325-ad59-bc240e4fda0c": {
+      "displayName": "Andy Boesenecker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMGhUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--cfaae02348bca597a92a30ada0c08d3e68ecc93f/Boesenecker,%20Andrew.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/278f042b-4fe3-4325-ad59-bc240e4fda0c",
+      "email": "andrew.boesenecker.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/278f042b-4fe3-4325-ad59-bc240e4fda0c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/278f042b-4fe3-4325-ad59-bc240e4fda0c",
+      "profileUrls": []
+    },
+    "ocd-person_561892b1-c618-43cb-9767-9237514f0a92": {
+      "displayName": "Tony Hartsook",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeVpUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--500af1f4202491ae4bd34d7f8e8196708b8f0019/Hartsook,Anthony.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/561892b1-c618-43cb-9767-9237514f0a92",
+      "email": "anthony.hartsook.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/561892b1-c618-43cb-9767-9237514f0a92"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/561892b1-c618-43cb-9767-9237514f0a92",
+      "profileUrls": []
+    },
+    "ocd-person_af9e96aa-fb8b-49bb-96d8-e6c2c1ceb2b5": {
+      "displayName": "Ava Flanell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEJUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--5304bfc622fea842363e0fa2e5cbcb23d63aa5cf/Rep%20Flanell.jpeg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af9e96aa-fb8b-49bb-96d8-e6c2c1ceb2b5",
+      "email": "ava.flanell.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af9e96aa-fb8b-49bb-96d8-e6c2c1ceb2b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af9e96aa-fb8b-49bb-96d8-e6c2c1ceb2b5",
+      "profileUrls": []
+    },
+    "ocd-person_6d1fcaf0-ed3d-4772-876f-09dc5e931556": {
+      "displayName": "Barbara Kirkmeyer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBKzlTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b75364af53ed9e801f5b0adfea3ca5cd1bbb3cf9/Kirkmeyer,%20Barbara.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d1fcaf0-ed3d-4772-876f-09dc5e931556",
+      "email": "barbara.kirkmeyer.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d1fcaf0-ed3d-4772-876f-09dc5e931556"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d1fcaf0-ed3d-4772-876f-09dc5e931556",
+      "profileUrls": []
+    },
+    "ocd-person_ade56d2d-41d7-436d-b76b-85051f036c7a": {
+      "displayName": "Bob Marshall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBM1pUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--18c815634a34450ae6caf0855eeb0406ea4582cc/Marshall,%20Bob.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ade56d2d-41d7-436d-b76b-85051f036c7a",
+      "email": "bob.marshall.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ade56d2d-41d7-436d-b76b-85051f036c7a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ade56d2d-41d7-436d-b76b-85051f036c7a",
+      "profileUrls": []
+    },
+    "ocd-person_5a396024-8dcf-438c-beca-a730e972d9d8": {
+      "displayName": "Brandi Bradley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMnhUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f00bc156e1af4f5ddf1b991b5f96817a5221767c/Bradley,%20Brandi.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a396024-8dcf-438c-beca-a730e972d9d8",
+      "email": "brandi.bradley.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a396024-8dcf-438c-beca-a730e972d9d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a396024-8dcf-438c-beca-a730e972d9d8",
+      "profileUrls": []
+    },
+    "ocd-person_fa9b604d-5981-4de1-97bc-9400e03909c9": {
+      "displayName": "Brianna Titone",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeUZUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--ee1a1cad1906ee93f20ffecfca5d9444e525ac05/Titone,%20Brianna.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa9b604d-5981-4de1-97bc-9400e03909c9",
+      "email": "brianna.titone.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa9b604d-5981-4de1-97bc-9400e03909c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa9b604d-5981-4de1-97bc-9400e03909c9",
+      "profileUrls": []
+    },
+    "ocd-person_2d0d060c-6d5f-45da-a069-fe2be14547eb": {
+      "displayName": "Byron Pelton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdzk5QXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--7602b8809ffd638d639b8a39132341d13e764130/Pelton,%20Byron.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d0d060c-6d5f-45da-a069-fe2be14547eb",
+      "email": "byron.pelton.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d0d060c-6d5f-45da-a069-fe2be14547eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2d0d060c-6d5f-45da-a069-fe2be14547eb",
+      "profileUrls": []
+    },
+    "ocd-person_5f8d1bd0-329b-4a87-8d2f-cb62b8f2e921": {
+      "displayName": "Carlos Barron",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f8d1bd0-329b-4a87-8d2f-cb62b8f2e921",
+      "email": "carlos.barron.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f8d1bd0-329b-4a87-8d2f-cb62b8f2e921"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5f8d1bd0-329b-4a87-8d2f-cb62b8f2e921",
+      "profileUrls": []
+    },
+    "ocd-person_0ddf3b75-c450-419e-8235-553157770e49": {
+      "displayName": "Cathy Kipp",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBLzFTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--0c9240ecbd4ae088cff97b227aa60c5b2bf6ac83/Kipp,%20Cathy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ddf3b75-c450-419e-8235-553157770e49",
+      "email": "cathy.kipp.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ddf3b75-c450-419e-8235-553157770e49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ddf3b75-c450-419e-8235-553157770e49",
+      "profileUrls": []
+    },
+    "ocd-person_a34a6b10-12d9-4109-86d1-76c311463333": {
+      "displayName": "Cecelia Espenoza",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a34a6b10-12d9-4109-86d1-76c311463333",
+      "email": "cecelia.espenoza.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a34a6b10-12d9-4109-86d1-76c311463333"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a34a6b10-12d9-4109-86d1-76c311463333",
+      "profileUrls": []
+    },
+    "ocd-person_faaae748-7c57-47df-bdf7-1811e0a61458": {
+      "displayName": "Chad Clifford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMmxUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--440e192273c07cd1802c3f80053294b1fc1466f0/Clifford,%20Chad.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/faaae748-7c57-47df-bdf7-1811e0a61458",
+      "email": "chad.clifford.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/faaae748-7c57-47df-bdf7-1811e0a61458"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/faaae748-7c57-47df-bdf7-1811e0a61458",
+      "profileUrls": []
+    },
+    "ocd-person_f72691ec-a5a0-413b-a344-e452009551a2": {
+      "displayName": "Chris Kolker",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL2xTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--56397ac18c5c7504955ce6730cdb98acc6f36205/Kolker,%20Chris.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f72691ec-a5a0-413b-a344-e452009551a2",
+      "email": "chris.kolker.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f72691ec-a5a0-413b-a344-e452009551a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f72691ec-a5a0-413b-a344-e452009551a2",
+      "profileUrls": []
+    },
+    "ocd-person_0c428ee3-a327-4906-96c9-c46da7dfd7f1": {
+      "displayName": "Chris Richardson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c428ee3-a327-4906-96c9-c46da7dfd7f1",
+      "email": "chris.richardson.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c428ee3-a327-4906-96c9-c46da7dfd7f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0c428ee3-a327-4906-96c9-c46da7dfd7f1",
+      "profileUrls": []
+    },
+    "ocd-person_715df6f2-cef6-4b88-b745-0207c8ffb4ff": {
+      "displayName": "Cleave Simpson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/715df6f2-cef6-4b88-b745-0207c8ffb4ff",
+      "email": "cleave.simpson.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/715df6f2-cef6-4b88-b745-0207c8ffb4ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/715df6f2-cef6-4b88-b745-0207c8ffb4ff",
+      "profileUrls": []
+    },
+    "ocd-person_df050043-0b4f-4b51-8df0-ffd6cd6cd5b2": {
+      "displayName": "Dan Woog",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEZUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6bf3d084b17e200e01f2ade18431e32df8e43a60/Rep%20Woog%202026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df050043-0b4f-4b51-8df0-ffd6cd6cd5b2",
+      "email": "dan.woog.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df050043-0b4f-4b51-8df0-ffd6cd6cd5b2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df050043-0b4f-4b51-8df0-ffd6cd6cd5b2",
+      "profileUrls": []
+    },
+    "ocd-person_f38f9f4b-9d3a-4e79-a96f-fab94d553d89": {
+      "displayName": "Dusty Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f38f9f4b-9d3a-4e79-a96f-fab94d553d89",
+      "email": "dustyforcolorado@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f38f9f4b-9d3a-4e79-a96f-fab94d553d89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f38f9f4b-9d3a-4e79-a96f-fab94d553d89",
+      "profileUrls": []
+    },
+    "ocd-person_4be512fb-5ebc-422c-a858-d250cb5568ad": {
+      "displayName": "Dylan Roberts",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOXhTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8f1c6929289275427225aba6c766440b456c3b1a/Roberts,%20Dylan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4be512fb-5ebc-422c-a858-d250cb5568ad",
+      "email": "dylan.roberts.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4be512fb-5ebc-422c-a858-d250cb5568ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4be512fb-5ebc-422c-a858-d250cb5568ad",
+      "profileUrls": []
+    },
+    "ocd-person_c02b7bf5-a583-43c0-b6d6-2e757c7d42b7": {
+      "displayName": "Eliza Hamrick",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd3RUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--291f32764a20e23b89e6ea44560dea6151853b61/Hamrick,Eliza-.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c02b7bf5-a583-43c0-b6d6-2e757c7d42b7",
+      "email": "eliza.hamrick.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c02b7bf5-a583-43c0-b6d6-2e757c7d42b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c02b7bf5-a583-43c0-b6d6-2e757c7d42b7",
+      "profileUrls": []
+    },
+    "ocd-person_bd50bf12-cf63-4a3d-a887-93008333e694": {
+      "displayName": "Elizabeth Velasco",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNTltQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1fae82b072c31f28dbf73e893d992426893562a5/Velasco,%20Elizabeth.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd50bf12-cf63-4a3d-a887-93008333e694",
+      "email": "elizabeth.velasco.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd50bf12-cf63-4a3d-a887-93008333e694"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd50bf12-cf63-4a3d-a887-93008333e694",
+      "profileUrls": []
+    },
+    "ocd-person_c8c1a9c5-c7c2-4894-8829-fc83251bcaf2": {
+      "displayName": "Emily Sirota",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTVUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--14b86aa8d8dc84d49199d71d5ad732b0abe8eb38/Sirota,%20Emily.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8c1a9c5-c7c2-4894-8829-fc83251bcaf2",
+      "email": "emily.sirota.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8c1a9c5-c7c2-4894-8829-fc83251bcaf2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8c1a9c5-c7c2-4894-8829-fc83251bcaf2",
+      "profileUrls": []
+    },
+    "ocd-person_e0edd86c-a50d-4e78-96ac-f3e8217de4a8": {
+      "displayName": "Gretchen Rydin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0edd86c-a50d-4e78-96ac-f3e8217de4a8",
+      "email": "gretchen.rydin.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0edd86c-a50d-4e78-96ac-f3e8217de4a8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0edd86c-a50d-4e78-96ac-f3e8217de4a8",
+      "profileUrls": []
+    },
+    "ocd-person_506f18ea-3611-408b-aa0e-73adf9681efe": {
+      "displayName": "Iman Jodeh",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOXRTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--29b2053d4c36e8d2d5d661dd8e279ff5a4fa30e5/Iman_Jodeh.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/506f18ea-3611-408b-aa0e-73adf9681efe",
+      "email": "iman.jodeh.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/506f18ea-3611-408b-aa0e-73adf9681efe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/506f18ea-3611-408b-aa0e-73adf9681efe",
+      "profileUrls": []
+    },
+    "ocd-person_48d0af72-b21b-44a5-afc2-325b80f1c551": {
+      "displayName": "Jacque Phillips",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/48d0af72-b21b-44a5-afc2-325b80f1c551",
+      "email": "jacqueline.phillips.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/48d0af72-b21b-44a5-afc2-325b80f1c551"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/48d0af72-b21b-44a5-afc2-325b80f1c551",
+      "profileUrls": []
+    },
+    "ocd-person_e4e1f1a9-7134-4d90-9fed-2aa7a0e3a307": {
+      "displayName": "James Coleman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBKzVTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--7a5daba3d83289b2d6431d3200c1731a422d6091/Coleman,%20James%20.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4e1f1a9-7134-4d90-9fed-2aa7a0e3a307",
+      "email": "james.coleman.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4e1f1a9-7134-4d90-9fed-2aa7a0e3a307"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4e1f1a9-7134-4d90-9fed-2aa7a0e3a307",
+      "profileUrls": []
+    },
+    "ocd-person_09ef4f5a-7c9d-463a-8ab6-52c861f97a74": {
+      "displayName": "Jamie Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/09ef4f5a-7c9d-463a-8ab6-52c861f97a74",
+      "email": "jamie.jackson.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/09ef4f5a-7c9d-463a-8ab6-52c861f97a74"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/09ef4f5a-7c9d-463a-8ab6-52c861f97a74",
+      "profileUrls": []
+    },
+    "ocd-person_2718c918-a38c-49c2-a120-5503164f959f": {
+      "displayName": "Janice Marchman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL0ZTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--fcb333a05c84defed2c15ce0bdf8723c605199f3/Marchman,%20Janice.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2718c918-a38c-49c2-a120-5503164f959f",
+      "email": "janice.marchman.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2718c918-a38c-49c2-a120-5503164f959f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2718c918-a38c-49c2-a120-5503164f959f",
+      "profileUrls": []
+    },
+    "ocd-person_2372415a-2aea-4423-8a3a-bed2d40493a6": {
+      "displayName": "Janice Rich",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2372415a-2aea-4423-8a3a-bed2d40493a6",
+      "email": "janice.rich.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2372415a-2aea-4423-8a3a-bed2d40493a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2372415a-2aea-4423-8a3a-bed2d40493a6",
+      "profileUrls": []
+    },
+    "ocd-person_544a4247-320e-456a-b5dd-f0373bdad788": {
+      "displayName": "Jarvis Caldwell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/544a4247-320e-456a-b5dd-f0373bdad788",
+      "email": "jarvis.caldwell.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/544a4247-320e-456a-b5dd-f0373bdad788"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/544a4247-320e-456a-b5dd-f0373bdad788",
+      "profileUrls": []
+    },
+    "ocd-person_d2b25169-0772-4e97-aa9e-49f82f0f5d08": {
+      "displayName": "Javier Mabrey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeGhUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d5786817bd26f7bddab7f2d1085068af877cdf48/Mabrey,%20Javier.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2b25169-0772-4e97-aa9e-49f82f0f5d08",
+      "email": "javier.mabrey.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2b25169-0772-4e97-aa9e-49f82f0f5d08"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d2b25169-0772-4e97-aa9e-49f82f0f5d08",
+      "profileUrls": []
+    },
+    "ocd-person_c2cade07-9c95-4439-938c-77ac4ed44fab": {
+      "displayName": "Jeff Bridges",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeWhwQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1f18e804077a78214975ed08168ecc3aa4c6f896/Bridges,Jeff.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2cade07-9c95-4439-938c-77ac4ed44fab",
+      "email": "jeff.bridges.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2cade07-9c95-4439-938c-77ac4ed44fab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c2cade07-9c95-4439-938c-77ac4ed44fab",
+      "profileUrls": []
+    },
+    "ocd-person_4aba3e11-9554-405d-b926-5435eb77fa26": {
+      "displayName": "Jennifer Bacon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeXhUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--9cf98fe8dc3d759fedb356430b801c66ad2b1edd/Bacon,%20Jennifer.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4aba3e11-9554-405d-b926-5435eb77fa26",
+      "email": "jennifer.bacon.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4aba3e11-9554-405d-b926-5435eb77fa26"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4aba3e11-9554-405d-b926-5435eb77fa26",
+      "profileUrls": []
+    },
+    "ocd-person_655c629d-72f6-45d1-bd8f-a241e200d089": {
+      "displayName": "Jenny Willford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBM0pUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1d5d85081063604c97df120526af629e099e84e1/Willford,%20Jenny.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/655c629d-72f6-45d1-bd8f-a241e200d089",
+      "email": "jenny.willford.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/655c629d-72f6-45d1-bd8f-a241e200d089"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/655c629d-72f6-45d1-bd8f-a241e200d089",
+      "profileUrls": []
+    },
+    "ocd-person_c06af980-c553-4f79-a39d-295b7226f029": {
+      "displayName": "Jessie Danielson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK1JTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--444190d18434e86fd51db8d0f3656887bb45824b/Danielson,%20Jessie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c06af980-c553-4f79-a39d-295b7226f029",
+      "email": "jessie.danielson.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c06af980-c553-4f79-a39d-295b7226f029"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c06af980-c553-4f79-a39d-295b7226f029",
+      "profileUrls": []
+    },
+    "ocd-person_8e95ac06-ddbb-4f6c-ba7e-854a92860be4": {
+      "displayName": "John Carson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8e95ac06-ddbb-4f6c-ba7e-854a92860be4",
+      "email": "john.carson.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8e95ac06-ddbb-4f6c-ba7e-854a92860be4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8e95ac06-ddbb-4f6c-ba7e-854a92860be4",
+      "profileUrls": []
+    },
+    "ocd-person_829879ea-a9a3-42b6-8f5f-d209b1cc961d": {
+      "displayName": "Judy Amabile",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOUZTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b064f9311bf3386a06c699ba6aeee37a07444669/Judy%20Amabile.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/829879ea-a9a3-42b6-8f5f-d209b1cc961d",
+      "email": "judy.amabile.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/829879ea-a9a3-42b6-8f5f-d209b1cc961d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/829879ea-a9a3-42b6-8f5f-d209b1cc961d",
+      "profileUrls": []
+    },
+    "ocd-person_8dae5ba5-6741-4aca-8c1e-24f014fda187": {
+      "displayName": "Julie Gonzales",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOXBTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f26a08c473c6f23699613abea473f8b3120e976c/Gonzales,%20Julie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8dae5ba5-6741-4aca-8c1e-24f014fda187",
+      "email": "julie.gonzales.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8dae5ba5-6741-4aca-8c1e-24f014fda187"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8dae5ba5-6741-4aca-8c1e-24f014fda187",
+      "profileUrls": []
+    },
+    "ocd-person_53facaaf-5673-4c76-b15a-6b5061965ae1": {
+      "displayName": "Julie McCluskie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeEpUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--876516c8bc7b672caf43f253b83440d18b6eba1a/McCluskie,%20Julie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53facaaf-5673-4c76-b15a-6b5061965ae1",
+      "email": "julie.mccluskie.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53facaaf-5673-4c76-b15a-6b5061965ae1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/53facaaf-5673-4c76-b15a-6b5061965ae1",
+      "profileUrls": []
+    },
+    "ocd-person_0c2271df-5808-42ff-9550-700f454b8b3a": {
+      "displayName": "Junie Joseph",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeWRUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c05fd8101f2bb8458f9e92fcaac1e5d867b1b662/Joseph,Junie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c2271df-5808-42ff-9550-700f454b8b3a",
+      "email": "junie.joseph.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c2271df-5808-42ff-9550-700f454b8b3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0c2271df-5808-42ff-9550-700f454b8b3a",
+      "profileUrls": []
+    },
+    "ocd-person_7631027c-2467-4112-8f03-abad6c6ed8f2": {
+      "displayName": "Karen McCormick",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMkJUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e6c90c7865f8557c6411c91a27f58280cf938f05/McCormick,%20Karen.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7631027c-2467-4112-8f03-abad6c6ed8f2",
+      "email": "karen.mccormick.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7631027c-2467-4112-8f03-abad6c6ed8f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7631027c-2467-4112-8f03-abad6c6ed8f2",
+      "profileUrls": []
+    },
+    "ocd-person_fa06bf42-5305-4b04-95d0-a63f94ae8913": {
+      "displayName": "Katie Stewart",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa06bf42-5305-4b04-95d0-a63f94ae8913",
+      "email": "katie.stewart.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa06bf42-5305-4b04-95d0-a63f94ae8913"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa06bf42-5305-4b04-95d0-a63f94ae8913",
+      "profileUrls": []
+    },
+    "ocd-person_f0fa561d-39cf-48f3-ae8c-84b4d30d2662": {
+      "displayName": "Katie Wallace",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOVpTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--ccec530ad3acc81ebd2174a2e748819018094813/wallace%20katie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0fa561d-39cf-48f3-ae8c-84b4d30d2662",
+      "email": "katie.wallace.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0fa561d-39cf-48f3-ae8c-84b4d30d2662"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f0fa561d-39cf-48f3-ae8c-84b4d30d2662",
+      "profileUrls": []
+    },
+    "ocd-person_767c8676-7cf0-45bf-9e20-e615d4d13c5e": {
+      "displayName": "Ken DeGraaf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeUJUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--375071f2707656fb29aac1700948de56433dd649/deGraaf,%20Ken.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/767c8676-7cf0-45bf-9e20-e615d4d13c5e",
+      "email": "ken.degraaf.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/767c8676-7cf0-45bf-9e20-e615d4d13c5e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/767c8676-7cf0-45bf-9e20-e615d4d13c5e",
+      "profileUrls": []
+    },
+    "ocd-person_f84befdc-bf1b-4b0b-92df-27155caf403f": {
+      "displayName": "Kenny Nguyen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd2hWQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f9b1ecc716972f212d3b5fa44d7984f6a797f367/Nguyen,-Kenny.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f84befdc-bf1b-4b0b-92df-27155caf403f",
+      "email": "kenny.nguyen.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f84befdc-bf1b-4b0b-92df-27155caf403f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f84befdc-bf1b-4b0b-92df-27155caf403f",
+      "profileUrls": []
+    },
+    "ocd-person_f376a75e-e0b0-4bf7-95b1-0931ade3bdb8": {
+      "displayName": "Kyle Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMEZUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--4dbbcef24e21979fc4a8cd74bea005733c789d61/Brown,%20Kyle.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f376a75e-e0b0-4bf7-95b1-0931ade3bdb8",
+      "email": "kyle.brown.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f376a75e-e0b0-4bf7-95b1-0931ade3bdb8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f376a75e-e0b0-4bf7-95b1-0931ade3bdb8",
+      "profileUrls": []
+    },
+    "ocd-person_ebf0c3de-2f58-436f-af67-12863f9cb552": {
+      "displayName": "Kyle Mullica",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK05TQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c8a05176c5f582700250b8669d5df16c090a5d05/Mullica,%20Kyle.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ebf0c3de-2f58-436f-af67-12863f9cb552",
+      "email": "kyle.mullica.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ebf0c3de-2f58-436f-af67-12863f9cb552"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ebf0c3de-2f58-436f-af67-12863f9cb552",
+      "profileUrls": []
+    },
+    "ocd-person_c9fd6b10-91a3-44ec-ac6a-48f73eee3ed1": {
+      "displayName": "Larry Liston",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9fd6b10-91a3-44ec-ac6a-48f73eee3ed1",
+      "email": "larry.liston.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9fd6b10-91a3-44ec-ac6a-48f73eee3ed1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c9fd6b10-91a3-44ec-ac6a-48f73eee3ed1",
+      "profileUrls": []
+    },
+    "ocd-person_a2745e24-bcf2-40f8-aa77-fad08d873ab1": {
+      "displayName": "Larry Suckla",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMUpUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--4b9d44adbd15e44548363ced61b10a873a3a90db/Suckla,%20Larry%20Don.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a2745e24-bcf2-40f8-aa77-fad08d873ab1",
+      "email": "larry.suckla.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a2745e24-bcf2-40f8-aa77-fad08d873ab1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a2745e24-bcf2-40f8-aa77-fad08d873ab1",
+      "profileUrls": []
+    },
+    "ocd-person_475639af-fb56-4fde-9a78-213593db91d0": {
+      "displayName": "Lesley Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/475639af-fb56-4fde-9a78-213593db91d0",
+      "email": "lesley.smith.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/475639af-fb56-4fde-9a78-213593db91d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/475639af-fb56-4fde-9a78-213593db91d0",
+      "profileUrls": []
+    },
+    "ocd-person_d5ec869e-db7a-480f-b270-428805b90cee": {
+      "displayName": "Lindsay Gilchrist",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d5ec869e-db7a-480f-b270-428805b90cee",
+      "email": "lindsay.gilchrist.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d5ec869e-db7a-480f-b270-428805b90cee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d5ec869e-db7a-480f-b270-428805b90cee",
+      "profileUrls": []
+    },
+    "ocd-person_2de0a3a1-a1e3-477f-88b9-3212fa52fb9c": {
+      "displayName": "Lindsey Daugherty",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL0pTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--4a370bf5b571c75e61965486b4074d0d108d80b8/Daugherty,%20Lindsey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2de0a3a1-a1e3-477f-88b9-3212fa52fb9c",
+      "email": "lindsey.daugherty.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2de0a3a1-a1e3-477f-88b9-3212fa52fb9c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2de0a3a1-a1e3-477f-88b9-3212fa52fb9c",
+      "profileUrls": []
+    },
+    "ocd-person_5226ebdd-0710-49da-b446-61fac19765ce": {
+      "displayName": "Lisa Cutter",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL3BTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f08a5431fd4e493fd52194b1418976fd5a250df8/Cutter,%20Lisa.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5226ebdd-0710-49da-b446-61fac19765ce",
+      "email": "lisa.cutter.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5226ebdd-0710-49da-b446-61fac19765ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5226ebdd-0710-49da-b446-61fac19765ce",
+      "profileUrls": []
+    },
+    "ocd-person_e1a861fa-2163-4ef5-a891-fc9d36c2504b": {
+      "displayName": "Lisa Feret",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1a861fa-2163-4ef5-a891-fc9d36c2504b",
+      "email": "lisa.feret.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1a861fa-2163-4ef5-a891-fc9d36c2504b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e1a861fa-2163-4ef5-a891-fc9d36c2504b",
+      "profileUrls": []
+    },
+    "ocd-person_fce5c955-f43d-4f80-bad5-8369223bc0ea": {
+      "displayName": "Lisa Frizell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBODVTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2ea2d7fd307e8f1e762f9099be3a5b09bcb15f0a/Frizell,%20Lisa.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fce5c955-f43d-4f80-bad5-8369223bc0ea",
+      "email": "lisa.frizell.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fce5c955-f43d-4f80-bad5-8369223bc0ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fce5c955-f43d-4f80-bad5-8369223bc0ea",
+      "profileUrls": []
+    },
+    "ocd-person_d7569723-ddde-4706-a857-422804198fa8": {
+      "displayName": "Lorena García",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMVZUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--000f403a3a00241cbcadbe814acab9558e10dde4/Garcia,%20Lorena.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7569723-ddde-4706-a857-422804198fa8",
+      "email": "lorena.garcia.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7569723-ddde-4706-a857-422804198fa8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7569723-ddde-4706-a857-422804198fa8",
+      "profileUrls": []
+    },
+    "ocd-person_8de5b6ec-a488-4f1f-b96d-d78b90cb7fe7": {
+      "displayName": "Lori Goldstein",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOHhTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c9f2d149165dbada9f3390e8d08ed879dc90f881/Goldstein,-Lori.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8de5b6ec-a488-4f1f-b96d-d78b90cb7fe7",
+      "email": "lori.goldstein.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8de5b6ec-a488-4f1f-b96d-d78b90cb7fe7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8de5b6ec-a488-4f1f-b96d-d78b90cb7fe7",
+      "profileUrls": []
+    },
+    "ocd-person_d450c0d3-b829-4855-ad0d-1228c5284a4f": {
+      "displayName": "Lori Garcia Sander",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d450c0d3-b829-4855-ad0d-1228c5284a4f",
+      "email": "lori.garciasander.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d450c0d3-b829-4855-ad0d-1228c5284a4f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d450c0d3-b829-4855-ad0d-1228c5284a4f",
+      "profileUrls": []
+    },
+    "ocd-person_e5055578-02cb-435c-9fe0-b877318e3b1b": {
+      "displayName": "Lynda Zamora Wilson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBL2hTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d9f490eb4c61fa8d40c93bf6264c05d3e4471de6/Zamora%20Wilson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e5055578-02cb-435c-9fe0-b877318e3b1b",
+      "email": "lynda.zamorawilson.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e5055578-02cb-435c-9fe0-b877318e3b1b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e5055578-02cb-435c-9fe0-b877318e3b1b",
+      "profileUrls": []
+    },
+    "ocd-person_2582d3dd-20c0-4d15-83a0-3b6dab1e98d2": {
+      "displayName": "Mandy Lindsay",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2582d3dd-20c0-4d15-83a0-3b6dab1e98d2",
+      "email": "mandy.lindsay.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2582d3dd-20c0-4d15-83a0-3b6dab1e98d2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2582d3dd-20c0-4d15-83a0-3b6dab1e98d2",
+      "profileUrls": []
+    },
+    "ocd-person_135499ed-a471-4567-afcc-53c16112f0d6": {
+      "displayName": "María González",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/135499ed-a471-4567-afcc-53c16112f0d6",
+      "email": "maria.gonzalez.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/135499ed-a471-4567-afcc-53c16112f0d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/135499ed-a471-4567-afcc-53c16112f0d6",
+      "profileUrls": []
+    },
+    "ocd-person_c0cfa7d3-2c5e-4b68-8692-2e1b6f1b3372": {
+      "displayName": "Marc Catlin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdzlUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--a385166cb7a79caaf96ebfd19a9e619a73014264/Catlin,%20Marc.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0cfa7d3-2c5e-4b68-8692-2e1b6f1b3372",
+      "email": "marc.catlin.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0cfa7d3-2c5e-4b68-8692-2e1b6f1b3372"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0cfa7d3-2c5e-4b68-8692-2e1b6f1b3372",
+      "profileUrls": []
+    },
+    "ocd-person_5dbb7ac2-a4c8-42b8-bfb1-1b012737fa74": {
+      "displayName": "Marc Snyder",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeWxwQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--af6fe2d0b4cf102c536ab81e2462d61d44783d1a/Snyder,%20Marc.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5dbb7ac2-a4c8-42b8-bfb1-1b012737fa74",
+      "email": "marc.snyder.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5dbb7ac2-a4c8-42b8-bfb1-1b012737fa74"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5dbb7ac2-a4c8-42b8-bfb1-1b012737fa74",
+      "profileUrls": []
+    },
+    "ocd-person_b4002b84-79a0-481a-94a8-00136c2dabb6": {
+      "displayName": "Mark Baisley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK2hTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--7e5bc18c718b71be8507a78ac7fd5c9f047b70ae/Baisley,%20Mark.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b4002b84-79a0-481a-94a8-00136c2dabb6",
+      "email": "mark.baisley@senate.co.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b4002b84-79a0-481a-94a8-00136c2dabb6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b4002b84-79a0-481a-94a8-00136c2dabb6",
+      "profileUrls": []
+    },
+    "ocd-person_9e1ed481-cc42-4186-a8fe-891abba60162": {
+      "displayName": "Mary Bradfield",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMXRUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e23010a39e960f0ad905ba4df19c5be9cf9ea5b9/Bradfield,Mary.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9e1ed481-cc42-4186-a8fe-891abba60162",
+      "email": "mary.bradfield.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9e1ed481-cc42-4186-a8fe-891abba60162"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9e1ed481-cc42-4186-a8fe-891abba60162",
+      "profileUrls": []
+    },
+    "ocd-person_4a72c7ee-c3e5-4c61-8e79-3301cb70a599": {
+      "displayName": "Matt Ball",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a72c7ee-c3e5-4c61-8e79-3301cb70a599",
+      "email": "matt.ball.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a72c7ee-c3e5-4c61-8e79-3301cb70a599"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a72c7ee-c3e5-4c61-8e79-3301cb70a599",
+      "profileUrls": []
+    },
+    "ocd-person_9e529237-916b-407c-a60e-abd8e0708329": {
+      "displayName": "Matt Soper",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9e529237-916b-407c-a60e-abd8e0708329",
+      "email": "matthew.soper.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9e529237-916b-407c-a60e-abd8e0708329"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9e529237-916b-407c-a60e-abd8e0708329",
+      "profileUrls": []
+    },
+    "ocd-person_27716b46-14de-4097-a29c-1a882ae3cd3a": {
+      "displayName": "Matt Martinez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeEJUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--4743a8832adf9daea6fe22f97942afef67ab8d1a/Martinez,%20Matthew.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27716b46-14de-4097-a29c-1a882ae3cd3a",
+      "email": "matthew.martinez.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27716b46-14de-4097-a29c-1a882ae3cd3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/27716b46-14de-4097-a29c-1a882ae3cd3a",
+      "profileUrls": []
+    },
+    "ocd-person_fe11081d-5ca9-4f88-a143-04aed94e45f9": {
+      "displayName": "Max Brooks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe11081d-5ca9-4f88-a143-04aed94e45f9",
+      "email": "max.brooks.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe11081d-5ca9-4f88-a143-04aed94e45f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe11081d-5ca9-4f88-a143-04aed94e45f9",
+      "profileUrls": []
+    },
+    "ocd-person_8e6bc6cb-fe7e-4640-a938-eb32536e95c5": {
+      "displayName": "Meg Froelich",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeUpUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2f6a935d21bc9d78189accacc0743c3071e567a1/Froelich,%20Meg.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8e6bc6cb-fe7e-4640-a938-eb32536e95c5",
+      "email": "meg.froelich.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8e6bc6cb-fe7e-4640-a938-eb32536e95c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8e6bc6cb-fe7e-4640-a938-eb32536e95c5",
+      "profileUrls": []
+    },
+    "ocd-person_c1a18202-08ad-487f-99bb-b1a606c15a22": {
+      "displayName": "Meghan Lukens",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBM05UQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--16c3fe74431c9197b51b11e7bd64eb387369e758/Lukens,%20Meghan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1a18202-08ad-487f-99bb-b1a606c15a22",
+      "email": "meghan.lukens.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1a18202-08ad-487f-99bb-b1a606c15a22"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1a18202-08ad-487f-99bb-b1a606c15a22",
+      "profileUrls": []
+    },
+    "ocd-person_9c2accab-1bbf-495c-8036-137e48ba684d": {
+      "displayName": "Michael Carter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c2accab-1bbf-495c-8036-137e48ba684d",
+      "email": "michael.carter.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c2accab-1bbf-495c-8036-137e48ba684d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c2accab-1bbf-495c-8036-137e48ba684d",
+      "profileUrls": []
+    },
+    "ocd-person_b680cb39-442c-4dd2-81bd-88696cfe9df2": {
+      "displayName": "Mike Weissman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOUJTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8f5c3253e6bdff26fefd8864913fd683300d7176/Weissman,Mike.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b680cb39-442c-4dd2-81bd-88696cfe9df2",
+      "email": "mike.weissman.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b680cb39-442c-4dd2-81bd-88696cfe9df2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b680cb39-442c-4dd2-81bd-88696cfe9df2",
+      "profileUrls": []
+    },
+    "ocd-person_d8b6809c-61d9-4ea3-b21b-c846051468c2": {
+      "displayName": "Monica Duran",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeDVUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--807d51d68890b754bbaed0298372904fcf4a75d5/Duran,%20Monica.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d8b6809c-61d9-4ea3-b21b-c846051468c2",
+      "email": "monica.duran.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d8b6809c-61d9-4ea3-b21b-c846051468c2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d8b6809c-61d9-4ea3-b21b-c846051468c2",
+      "profileUrls": []
+    },
+    "ocd-person_64f01ef4-238f-4e48-9657-e221e0d030c0": {
+      "displayName": "Naquetta Ricks",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMjlUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6ad9235336da0cb9a035f6bb879b11838db6749e/Ricks,%20Naquetta.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64f01ef4-238f-4e48-9657-e221e0d030c0",
+      "email": "naquetta.ricks.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64f01ef4-238f-4e48-9657-e221e0d030c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64f01ef4-238f-4e48-9657-e221e0d030c0",
+      "profileUrls": []
+    },
+    "ocd-person_4d753f6e-b7e3-420d-a684-e9a27f7ab27b": {
+      "displayName": "Nick Hinrichsen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMmhUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--4b49d3c681dec554da650bb248660b5dca8c032a/Hinrichsen,%20Nick.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d753f6e-b7e3-420d-a684-e9a27f7ab27b",
+      "email": "nick.hinrichsen.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d753f6e-b7e3-420d-a684-e9a27f7ab27b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4d753f6e-b7e3-420d-a684-e9a27f7ab27b",
+      "profileUrls": []
+    },
+    "ocd-person_04df7ed2-3683-4e00-ae08-9660cd6d878b": {
+      "displayName": "Rebecca Keltie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/04df7ed2-3683-4e00-ae08-9660cd6d878b",
+      "email": "rebecca.keltie.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04df7ed2-3683-4e00-ae08-9660cd6d878b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04df7ed2-3683-4e00-ae08-9660cd6d878b",
+      "profileUrls": []
+    },
+    "ocd-person_ef2507af-95ba-4a2f-84d5-84771785bfc2": {
+      "displayName": "Rebekah Stewart",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef2507af-95ba-4a2f-84d5-84771785bfc2",
+      "email": "rebekah.stewart.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef2507af-95ba-4a2f-84d5-84771785bfc2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef2507af-95ba-4a2f-84d5-84771785bfc2",
+      "profileUrls": []
+    },
+    "ocd-person_d5be5146-f7a9-46eb-86f9-b0d1cebc4e9c": {
+      "displayName": "Regina English",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBejFUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--854752db6d6188b1f926eb9e309d7791738093e5/English,%20Regina.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d5be5146-f7a9-46eb-86f9-b0d1cebc4e9c",
+      "email": "regina.english.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d5be5146-f7a9-46eb-86f9-b0d1cebc4e9c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d5be5146-f7a9-46eb-86f9-b0d1cebc4e9c",
+      "profileUrls": []
+    },
+    "ocd-person_5dae0c7f-430e-42a2-906d-9e177782f91b": {
+      "displayName": "Rick Taggart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd3BUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6b1fb5526e7780f89f9b2fb79535d4e7c39fc37b/TaggartRick.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5dae0c7f-430e-42a2-906d-9e177782f91b",
+      "email": "rick.taggart.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5dae0c7f-430e-42a2-906d-9e177782f91b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5dae0c7f-430e-42a2-906d-9e177782f91b",
+      "profileUrls": []
+    },
+    "ocd-person_ab377224-ab70-4c20-a535-baa429520e7c": {
+      "displayName": "Robert Rodriguez",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab377224-ab70-4c20-a535-baa429520e7c",
+      "email": "robert.rodriguez.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab377224-ab70-4c20-a535-baa429520e7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab377224-ab70-4c20-a535-baa429520e7c",
+      "profileUrls": []
+    },
+    "ocd-person_45cd06eb-9967-4468-9e4e-677549e7638d": {
+      "displayName": "Rod Pelton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOU5TQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--08b2017b389fcad9ad2c05f5ffc23692931b3216/Pelton,%20Rod.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/45cd06eb-9967-4468-9e4e-677549e7638d",
+      "email": "rod.pelton.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45cd06eb-9967-4468-9e4e-677549e7638d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/45cd06eb-9967-4468-9e4e-677549e7638d",
+      "profileUrls": []
+    },
+    "ocd-person_9b1256a4-11c6-4c9e-81e6-2e0a3c5871be": {
+      "displayName": "Ron Weinberg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBekpUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--ff0c3a27e8b7c137cbdb5c5fde02af093a8db4b4/Rep%20Ron%20Weinberg.JPG",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b1256a4-11c6-4c9e-81e6-2e0a3c5871be",
+      "email": "ron.weinberg.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b1256a4-11c6-4c9e-81e6-2e0a3c5871be"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b1256a4-11c6-4c9e-81e6-2e0a3c5871be",
+      "profileUrls": []
+    },
+    "ocd-person_e7b1210b-3400-4ad4-a461-a55023e54042": {
+      "displayName": "Ryan Gonzalez",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7b1210b-3400-4ad4-a461-a55023e54042",
+      "email": "ryan.gonzalez.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7b1210b-3400-4ad4-a461-a55023e54042"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e7b1210b-3400-4ad4-a461-a55023e54042",
+      "profileUrls": []
+    },
+    "ocd-person_66254480-6178-4312-8a18-268ec84153cc": {
+      "displayName": "Scott Bottoms",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMCtIQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2fb56df7ac0ddd22f63e0eb99a03b0d30e48bff5/Rep%20Bottoms%202026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/66254480-6178-4312-8a18-268ec84153cc",
+      "email": "scott.bottoms.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/66254480-6178-4312-8a18-268ec84153cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/66254480-6178-4312-8a18-268ec84153cc",
+      "profileUrls": []
+    },
+    "ocd-person_fb530f21-a08e-473c-b215-9a4de6a86ee9": {
+      "displayName": "Scott Bright",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb530f21-a08e-473c-b215-9a4de6a86ee9",
+      "email": "scott.bright.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb530f21-a08e-473c-b215-9a4de6a86ee9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb530f21-a08e-473c-b215-9a4de6a86ee9",
+      "profileUrls": []
+    },
+    "ocd-person_cba33581-a61a-41c5-9773-c949f2b06d0a": {
+      "displayName": "Scott Slaugh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMzVUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--0e6191fb1cd75d1bcd0669b7105c3d347e0d598d/Slaugh,-Scott.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cba33581-a61a-41c5-9773-c949f2b06d0a",
+      "email": "scott.slaugh.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cba33581-a61a-41c5-9773-c949f2b06d0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cba33581-a61a-41c5-9773-c949f2b06d0a",
+      "profileUrls": []
+    },
+    "ocd-person_56e058a4-2a75-4864-8d5e-18c1c98f6960": {
+      "displayName": "Sean Camacho",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/56e058a4-2a75-4864-8d5e-18c1c98f6960",
+      "email": "sean.camacho.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56e058a4-2a75-4864-8d5e-18c1c98f6960"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/56e058a4-2a75-4864-8d5e-18c1c98f6960",
+      "profileUrls": []
+    },
+    "ocd-person_b44045eb-e2fb-4723-9e91-d68fb55c0bf7": {
+      "displayName": "Sheila Lieder",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeE5UQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--bbb6f4456c06c54b1c8fffade0441c9a63ccf12e/Lieder,%20Sheila.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b44045eb-e2fb-4723-9e91-d68fb55c0bf7",
+      "email": "sheila.lieder.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b44045eb-e2fb-4723-9e91-d68fb55c0bf7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b44045eb-e2fb-4723-9e91-d68fb55c0bf7",
+      "profileUrls": []
+    },
+    "ocd-person_3e7145a3-8729-497c-a168-db98d22cf015": {
+      "displayName": "Stephanie Luck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdzVUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--30a0b950ff1755b8691052388ed9b70f8fe688cc/Luck,%20Stephanie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e7145a3-8729-497c-a168-db98d22cf015",
+      "email": "stephanie.luck.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e7145a3-8729-497c-a168-db98d22cf015"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e7145a3-8729-497c-a168-db98d22cf015",
+      "profileUrls": []
+    },
+    "ocd-person_09af4a19-c07e-49b2-b320-104f3784705b": {
+      "displayName": "Steven Woodrow",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMXhUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b28a2d8e234c37d646a99efd0b7aea44a198fe9d/Woodrow,Steven-.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/09af4a19-c07e-49b2-b320-104f3784705b",
+      "email": "steven.woodrow.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/09af4a19-c07e-49b2-b320-104f3784705b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/09af4a19-c07e-49b2-b320-104f3784705b",
+      "profileUrls": []
+    },
+    "ocd-person_489b3afa-1e08-40f4-918a-f01c186b6f73": {
+      "displayName": "Tammy Story",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBelJUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6eaeb97b2bd0b0a9f0bf46040f34663cd0c37112/Story,%20Tammy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/489b3afa-1e08-40f4-918a-f01c186b6f73",
+      "email": "tammy.story.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/489b3afa-1e08-40f4-918a-f01c186b6f73"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/489b3afa-1e08-40f4-918a-f01c186b6f73",
+      "profileUrls": []
+    },
+    "ocd-person_851b5f31-0694-4674-a3b8-468b6eb1f0a8": {
+      "displayName": "Tisha Mauro",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMlJUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c083d9d0c61aec511c97d0802cd5873416f901d9/Mauro,%20Tisha.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/851b5f31-0694-4674-a3b8-468b6eb1f0a8",
+      "email": "tisha.mauro.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/851b5f31-0694-4674-a3b8-468b6eb1f0a8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/851b5f31-0694-4674-a3b8-468b6eb1f0a8",
+      "profileUrls": []
+    },
+    "ocd-person_dc9056b8-fb9c-4a66-99b8-210acce64bff": {
+      "displayName": "Tom Sullivan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOWxTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--85d8c976f450d3f48b1dbe66ac712d2be0f5e86b/Sullivan,Tom.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc9056b8-fb9c-4a66-99b8-210acce64bff",
+      "email": "tom.sullivan.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc9056b8-fb9c-4a66-99b8-210acce64bff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dc9056b8-fb9c-4a66-99b8-210acce64bff",
+      "profileUrls": []
+    },
+    "ocd-person_473bd095-778d-4418-8e61-96a2b8005c8e": {
+      "displayName": "Tony Exum",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBKzFTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d4163d37a59db187d2e91b1e4af903d1385df345/Exum,%20Tony%20SR.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/473bd095-778d-4418-8e61-96a2b8005c8e",
+      "email": "tony.exum.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/473bd095-778d-4418-8e61-96a2b8005c8e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/473bd095-778d-4418-8e61-96a2b8005c8e",
+      "profileUrls": []
+    },
+    "ocd-person_f3cd2006-7729-41b0-a009-0c5cf64e95e0": {
+      "displayName": "Ty Winter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMmRUQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--7e3263a1638a76c8a5732293d1ea8f844d2e9d25/Winter,Ty.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f3cd2006-7729-41b0-a009-0c5cf64e95e0",
+      "email": "ty.winter.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f3cd2006-7729-41b0-a009-0c5cf64e95e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f3cd2006-7729-41b0-a009-0c5cf64e95e0",
+      "profileUrls": []
+    },
+    "ocd-person_dbe86f29-2ecb-449e-aaf6-3fc91baf2e0e": {
+      "displayName": "William Lindstedt",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-co",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK1ZTQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--5f021c807d11e6b00e9c2e987dd101e88185bee0/Lindstedt,%20William.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dbe86f29-2ecb-449e-aaf6-3fc91baf2e0e",
+      "email": "william.lindstedt.senate@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dbe86f29-2ecb-449e-aaf6-3fc91baf2e0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dbe86f29-2ecb-449e-aaf6-3fc91baf2e0e",
+      "profileUrls": []
+    },
+    "ocd-person_e8a7d2a2-1907-450d-8c61-8c328839e922": {
+      "displayName": "Yara Zokaie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-co",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8a7d2a2-1907-450d-8c61-8c328839e922",
+      "email": "yara.zokaie.house@coleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8a7d2a2-1907-450d-8c61-8c328839e922"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/co.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e8a7d2a2-1907-450d-8c61-8c328839e922",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 100,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-co",
+      "enabled": false
+    }
+  }
+}

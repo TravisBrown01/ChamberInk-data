@@ -1,0 +1,4441 @@
+{
+  "jurisdictionId": "us-il",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 177,
+  "legislators": {
+    "ocd-person_a76e0c0e-81d3-4f3b-8cc8-b8360d3cecb4": {
+      "displayName": "Aarón Ortíz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D96B0DF9-0E06-487B-825C-AB0BE8C3CA1E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a76e0c0e-81d3-4f3b-8cc8-b8360d3cecb4",
+      "email": "district@repaaronortiz.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a76e0c0e-81d3-4f3b-8cc8-b8360d3cecb4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a76e0c0e-81d3-4f3b-8cc8-b8360d3cecb4",
+      "profileUrls": []
+    },
+    "ocd-person_4101db1f-a913-4d16-88fb-001f120bb092": {
+      "displayName": "Abdelnasser Rashid",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{48E00B1D-C5BE-4210-A9A8-F68739D935D6}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4101db1f-a913-4d16-88fb-001f120bb092",
+      "email": "office@reprashid.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4101db1f-a913-4d16-88fb-001f120bb092"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4101db1f-a913-4d16-88fb-001f120bb092",
+      "profileUrls": []
+    },
+    "ocd-person_9729745e-386d-4f4b-8d04-0e762dcd87b2": {
+      "displayName": "Adam Niemerg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{EDDABDD8-51A3-413F-B2A0-FA5953D29598}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9729745e-386d-4f4b-8d04-0e762dcd87b2",
+      "email": "niemerg@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9729745e-386d-4f4b-8d04-0e762dcd87b2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9729745e-386d-4f4b-8d04-0e762dcd87b2",
+      "profileUrls": []
+    },
+    "ocd-person_e4e9607b-dd1b-4c3d-b3a3-f09927800864": {
+      "displayName": "Adriane Johnson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{991EBDF6-BC13-4260-A2B8-E10751629780}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4e9607b-dd1b-4c3d-b3a3-f09927800864",
+      "email": "info@senatoradrianejohnson.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4e9607b-dd1b-4c3d-b3a3-f09927800864"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4e9607b-dd1b-4c3d-b3a3-f09927800864",
+      "profileUrls": []
+    },
+    "ocd-person_b13c7ff5-806e-426d-afd5-181f53e9fed1": {
+      "displayName": "Amy Elik",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D070CEE6-55DF-4D51-961B-CCA4A0E49A8C}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b13c7ff5-806e-426d-afd5-181f53e9fed1",
+      "email": "elik@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b13c7ff5-806e-426d-afd5-181f53e9fed1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b13c7ff5-806e-426d-afd5-181f53e9fed1",
+      "profileUrls": []
+    },
+    "ocd-person_f8dc94db-66cf-4d5e-b1af-0b6307140524": {
+      "displayName": "Amy Grant",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{41DCC207-977E-45DC-BD10-A8AFDCEB673E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8dc94db-66cf-4d5e-b1af-0b6307140524",
+      "email": "grant@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8dc94db-66cf-4d5e-b1af-0b6307140524"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f8dc94db-66cf-4d5e-b1af-0b6307140524",
+      "profileUrls": []
+    },
+    "ocd-person_9def23d3-81e9-4baf-b0c8-eeb4e5587778": {
+      "displayName": "Andrew Chesney",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D79AFB6D-F47C-47F7-988D-A3E99A0100E5}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9def23d3-81e9-4baf-b0c8-eeb4e5587778",
+      "email": "chesney@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9def23d3-81e9-4baf-b0c8-eeb4e5587778"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9def23d3-81e9-4baf-b0c8-eeb4e5587778",
+      "profileUrls": []
+    },
+    "ocd-person_8b2bc102-d62b-47b2-91d8-5f9b3a172cea": {
+      "displayName": "Angie Guerrero-Cuellar",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{22FBB36E-8A65-4E83-81F1-A20247A6B8F2}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b2bc102-d62b-47b2-91d8-5f9b3a172cea",
+      "email": "angieguerrerocuellar22@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b2bc102-d62b-47b2-91d8-5f9b3a172cea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b2bc102-d62b-47b2-91d8-5f9b3a172cea",
+      "profileUrls": []
+    },
+    "ocd-person_02f2799d-4633-48e9-b5ab-379d48e70b40": {
+      "displayName": "Ann Williams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C45B418C-4848-4467-ADC2-739B2D1E4418}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/02f2799d-4633-48e9-b5ab-379d48e70b40",
+      "email": "ann@repannwilliams.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/02f2799d-4633-48e9-b5ab-379d48e70b40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/02f2799d-4633-48e9-b5ab-379d48e70b40",
+      "profileUrls": []
+    },
+    "ocd-person_f38a2b8a-b0e4-4e7d-92cf-7855d42e9c2d": {
+      "displayName": "Anna Moeller",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{DCE9D682-0582-49BD-AD67-98C2502D89C2}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f38a2b8a-b0e4-4e7d-92cf-7855d42e9c2d",
+      "email": "staterepmoeller@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f38a2b8a-b0e4-4e7d-92cf-7855d42e9c2d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f38a2b8a-b0e4-4e7d-92cf-7855d42e9c2d",
+      "profileUrls": []
+    },
+    "ocd-person_8dfe2e37-8a40-4be0-b44d-0bf65861f4e0": {
+      "displayName": "Anne Stava",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{0322F94E-013C-4237-9808-4462138AC595}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8dfe2e37-8a40-4be0-b44d-0bf65861f4e0",
+      "email": "office@repstavamurray.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8dfe2e37-8a40-4be0-b44d-0bf65861f4e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8dfe2e37-8a40-4be0-b44d-0bf65861f4e0",
+      "profileUrls": []
+    },
+    "ocd-person_aecf9fb4-3e54-4963-941f-8dc6b4658584": {
+      "displayName": "Anthony DeLuca",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{64399002-8B14-4D8E-80A4-54A77F25421C}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aecf9fb4-3e54-4963-941f-8dc6b4658584",
+      "email": "repdeluca@sbcglobal.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aecf9fb4-3e54-4963-941f-8dc6b4658584"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aecf9fb4-3e54-4963-941f-8dc6b4658584",
+      "profileUrls": []
+    },
+    "ocd-person_fb481641-3999-4fe4-9bac-878becdde97d": {
+      "displayName": "Barbara Hernandez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E3518E4F-7AAF-4D93-8985-336197D96094}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb481641-3999-4fe4-9bac-878becdde97d",
+      "email": "repbarbarahernandez@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb481641-3999-4fe4-9bac-878becdde97d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb481641-3999-4fe4-9bac-878becdde97d",
+      "profileUrls": []
+    },
+    "ocd-person_500ffee4-de06-4a0b-b4df-f8e6f52c4e96": {
+      "displayName": "Blaine Wilhour",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{66C5580C-A414-41BB-B3AC-638925AC34CD}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/500ffee4-de06-4a0b-b4df-f8e6f52c4e96",
+      "email": "wilhour@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/500ffee4-de06-4a0b-b4df-f8e6f52c4e96"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/500ffee4-de06-4a0b-b4df-f8e6f52c4e96",
+      "profileUrls": []
+    },
+    "ocd-person_55a824f4-04c7-4834-8a5d-d204ca3bece5": {
+      "displayName": "Bob Morgan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{A3460802-617C-4097-B043-6D63A11278AC}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/55a824f4-04c7-4834-8a5d-d204ca3bece5",
+      "email": "info@repbobmorgan.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55a824f4-04c7-4834-8a5d-d204ca3bece5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55a824f4-04c7-4834-8a5d-d204ca3bece5",
+      "profileUrls": []
+    },
+    "ocd-person_e05f1a87-b75d-450e-9cd1-3b7a66cb703e": {
+      "displayName": "Brad Halbrook",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{3F3C3739-E087-440D-B006-33043A8F5083}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e05f1a87-b75d-450e-9cd1-3b7a66cb703e",
+      "email": "halbrook@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e05f1a87-b75d-450e-9cd1-3b7a66cb703e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e05f1a87-b75d-450e-9cd1-3b7a66cb703e",
+      "profileUrls": []
+    },
+    "ocd-person_be767c3e-58d9-41c0-b930-79c0f47b9960": {
+      "displayName": "Brad Fritts",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{3A924147-7119-4921-BDF6-14B5D5BA4B8D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be767c3e-58d9-41c0-b930-79c0f47b9960",
+      "email": "fritts@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be767c3e-58d9-41c0-b930-79c0f47b9960"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be767c3e-58d9-41c0-b930-79c0f47b9960",
+      "profileUrls": []
+    },
+    "ocd-person_49c0fac1-8cf0-48d2-8166-811afe9ac5c5": {
+      "displayName": "Brad Stephens",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{BD3836AC-CD0C-4E20-AD4C-1F2AEA56A8A2}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/49c0fac1-8cf0-48d2-8166-811afe9ac5c5",
+      "email": "stephens@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/49c0fac1-8cf0-48d2-8166-811afe9ac5c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/49c0fac1-8cf0-48d2-8166-811afe9ac5c5",
+      "profileUrls": []
+    },
+    "ocd-person_8c6f0ed1-f28f-408a-9b59-156fa7a7f1e0": {
+      "displayName": "Brandun Schweizer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{7520D666-0725-4963-B643-C1106551E922}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c6f0ed1-f28f-408a-9b59-156fa7a7f1e0",
+      "email": "repschweizer@district104.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c6f0ed1-f28f-408a-9b59-156fa7a7f1e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c6f0ed1-f28f-408a-9b59-156fa7a7f1e0",
+      "profileUrls": []
+    },
+    "ocd-person_384c08f3-49fd-45a7-bb7b-5689bdeae7a7": {
+      "displayName": "C.D. Davidsmeyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E54250D5-EB1C-4CB6-9CF9-CA95CAA2F269}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/384c08f3-49fd-45a7-bb7b-5689bdeae7a7",
+      "email": "davidsmeyer@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/384c08f3-49fd-45a7-bb7b-5689bdeae7a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/384c08f3-49fd-45a7-bb7b-5689bdeae7a7",
+      "profileUrls": []
+    },
+    "ocd-person_a51455ff-b0ae-47f6-b3ee-2722adbe38c2": {
+      "displayName": "Camille Lilly",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{84D8FB64-9F82-405A-9376-A69ADFB46E53}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a51455ff-b0ae-47f6-b3ee-2722adbe38c2",
+      "email": "staterepcamilleylilly@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a51455ff-b0ae-47f6-b3ee-2722adbe38c2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a51455ff-b0ae-47f6-b3ee-2722adbe38c2",
+      "profileUrls": []
+    },
+    "ocd-person_bc409660-f360-4624-914f-ba785bbf9b7b": {
+      "displayName": "Carol Ammons",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{BD4B7A5C-6D24-4E82-9C18-D5A0F3C42F6C}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc409660-f360-4624-914f-ba785bbf9b7b",
+      "email": "assistance@staterepcarolammons.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc409660-f360-4624-914f-ba785bbf9b7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bc409660-f360-4624-914f-ba785bbf9b7b",
+      "profileUrls": []
+    },
+    "ocd-person_013d012f-a50e-43c8-af40-f12aa852a0da": {
+      "displayName": "Celina Villanueva",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F8A21A81-5453-4E94-AC51-E644E1B0C00B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/013d012f-a50e-43c8-af40-f12aa852a0da",
+      "email": "district@senatorvillanueva.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/013d012f-a50e-43c8-af40-f12aa852a0da"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/013d012f-a50e-43c8-af40-f12aa852a0da",
+      "profileUrls": []
+    },
+    "ocd-person_b748f1e8-6cfd-47d6-9398-5817aa879f39": {
+      "displayName": "Chapin Rose",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "51",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{BA95E1D1-0570-4492-B739-D1F593F183FD}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b748f1e8-6cfd-47d6-9398-5817aa879f39",
+      "email": "senatorchapinrose@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b748f1e8-6cfd-47d6-9398-5817aa879f39"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b748f1e8-6cfd-47d6-9398-5817aa879f39",
+      "profileUrls": []
+    },
+    "ocd-person_c425f2ef-cad0-4dad-93c4-be11b80af613": {
+      "displayName": "Charlie Meier",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{9D43D019-A58A-47EC-B769-A7050C4B49DB}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c425f2ef-cad0-4dad-93c4-be11b80af613",
+      "email": "repcmeier@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c425f2ef-cad0-4dad-93c4-be11b80af613"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c425f2ef-cad0-4dad-93c4-be11b80af613",
+      "profileUrls": []
+    },
+    "ocd-person_fe9dc27f-4e47-4cb0-a008-df80642f6be0": {
+      "displayName": "Chris Balkema",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "53",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{29C38AB6-DBAB-4E53-A4B1-9DA8D64AD699}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe9dc27f-4e47-4cb0-a008-df80642f6be0",
+      "email": "balkema@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe9dc27f-4e47-4cb0-a008-df80642f6be0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe9dc27f-4e47-4cb0-a008-df80642f6be0",
+      "profileUrls": []
+    },
+    "ocd-person_f5a10a95-3160-4cac-9f4e-ba31e5362e7b": {
+      "displayName": "Chris Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{2A519012-9070-494B-9FFC-C2646374202E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f5a10a95-3160-4cac-9f4e-ba31e5362e7b",
+      "email": "miller@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f5a10a95-3160-4cac-9f4e-ba31e5362e7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f5a10a95-3160-4cac-9f4e-ba31e5362e7b",
+      "profileUrls": []
+    },
+    "ocd-person_ce79408a-9923-4ab4-9c3a-805a2b4162d5": {
+      "displayName": "Christopher Belt",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "57",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{EFE7513C-260C-46DE-BAB3-A12F250B2937}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce79408a-9923-4ab4-9c3a-805a2b4162d5",
+      "email": "christophbeltforilsenate@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce79408a-9923-4ab4-9c3a-805a2b4162d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ce79408a-9923-4ab4-9c3a-805a2b4162d5",
+      "profileUrls": []
+    },
+    "ocd-person_07e2527a-ae7d-4c58-b20b-ea2266a03a9e": {
+      "displayName": "Craig Wilcox",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E397F861-68AA-4CC2-9A23-50B9A8E13031}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07e2527a-ae7d-4c58-b20b-ea2266a03a9e",
+      "email": "senatorwilcox@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07e2527a-ae7d-4c58-b20b-ea2266a03a9e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07e2527a-ae7d-4c58-b20b-ea2266a03a9e",
+      "profileUrls": []
+    },
+    "ocd-person_f5add4b7-0c7e-4909-8e31-3042698f5b49": {
+      "displayName": "Cristina Castro",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F09EB558-EB8D-48B1-91F0-EF47A07632F5}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f5add4b7-0c7e-4909-8e31-3042698f5b49",
+      "email": "senatorcastro@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f5add4b7-0c7e-4909-8e31-3042698f5b49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f5add4b7-0c7e-4909-8e31-3042698f5b49",
+      "profileUrls": []
+    },
+    "ocd-person_7a4c9172-6836-453c-94a8-1254b76fa08f": {
+      "displayName": "Curtis Tarver",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E9404756-F108-41DB-A7A8-87C36BBF763D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a4c9172-6836-453c-94a8-1254b76fa08f",
+      "email": "office@repcurtisjtarverii.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a4c9172-6836-453c-94a8-1254b76fa08f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7a4c9172-6836-453c-94a8-1254b76fa08f",
+      "profileUrls": []
+    },
+    "ocd-person_4c05af2c-7756-4002-a45d-cc9f2f5acbfd": {
+      "displayName": "Dee Avelar",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{EFDA6EE7-57E6-4ACA-BE60-02A042FF5D5D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4c05af2c-7756-4002-a45d-cc9f2f5acbfd",
+      "email": "info@repdagmara.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4c05af2c-7756-4002-a45d-cc9f2f5acbfd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4c05af2c-7756-4002-a45d-cc9f2f5acbfd",
+      "profileUrls": []
+    },
+    "ocd-person_ab6db17a-e7dc-43c8-9770-32c1da1d7f40": {
+      "displayName": "Dan Ugaste",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{2552FBE4-D977-4283-B00C-78FC085BD955}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab6db17a-e7dc-43c8-9770-32c1da1d7f40",
+      "email": "ugaste@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab6db17a-e7dc-43c8-9770-32c1da1d7f40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab6db17a-e7dc-43c8-9770-32c1da1d7f40",
+      "profileUrls": []
+    },
+    "ocd-person_c5786e99-12fd-41eb-b40e-372187dde261": {
+      "displayName": "Dan Didech",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{1EA869A9-B93D-4E72-824B-E14992452581}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5786e99-12fd-41eb-b40e-372187dde261",
+      "email": "info@repdidech.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5786e99-12fd-41eb-b40e-372187dde261"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c5786e99-12fd-41eb-b40e-372187dde261",
+      "profileUrls": []
+    },
+    "ocd-person_6e9ee3b5-fb44-49f3-81f6-5a470bfaf009": {
+      "displayName": "Dan Swanson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F7512D74-4694-4272-9A1E-6935F4AD4F1D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e9ee3b5-fb44-49f3-81f6-5a470bfaf009",
+      "email": "swanson@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e9ee3b5-fb44-49f3-81f6-5a470bfaf009"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e9ee3b5-fb44-49f3-81f6-5a470bfaf009",
+      "profileUrls": []
+    },
+    "ocd-person_3249a901-9d57-4623-a9a0-4cbb1240f2a1": {
+      "displayName": "Darby Hills",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{16AC56CC-B697-41D8-8E62-F9DEE3CE75C1}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3249a901-9d57-4623-a9a0-4cbb1240f2a1",
+      "email": null,
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3249a901-9d57-4623-a9a0-4cbb1240f2a1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3249a901-9d57-4623-a9a0-4cbb1240f2a1",
+      "profileUrls": []
+    },
+    "ocd-person_cbbd1430-7c0b-4be0-9d45-deabdb0c3d0f": {
+      "displayName": "Dave Severin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "116",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{FC792043-4CE1-4796-BA38-E68B39A9847A}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbbd1430-7c0b-4be0-9d45-deabdb0c3d0f",
+      "email": "severin@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbbd1430-7c0b-4be0-9d45-deabdb0c3d0f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cbbd1430-7c0b-4be0-9d45-deabdb0c3d0f",
+      "profileUrls": []
+    },
+    "ocd-person_d02beb7e-1f30-48f2-8418-4c9287452562": {
+      "displayName": "Dave Syverson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{6FD168B8-C34B-4399-8E39-7373F7600882}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d02beb7e-1f30-48f2-8418-4c9287452562",
+      "email": "info@senatordavesyverson.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d02beb7e-1f30-48f2-8418-4c9287452562"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d02beb7e-1f30-48f2-8418-4c9287452562",
+      "profileUrls": []
+    },
+    "ocd-person_5da7b2ff-c086-49cd-80bc-9802e426cc00": {
+      "displayName": "Dave Vella",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E0F72B4C-2737-483E-84FE-E596DB8F2DCF}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5da7b2ff-c086-49cd-80bc-9802e426cc00",
+      "email": "repdavevella@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5da7b2ff-c086-49cd-80bc-9802e426cc00"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5da7b2ff-c086-49cd-80bc-9802e426cc00",
+      "profileUrls": []
+    },
+    "ocd-person_abda0ae5-9ecb-4363-9a6a-487f1cf8899e": {
+      "displayName": "David Friess",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C1F3982E-6DA7-4AE6-96B9-77E9FBC87A2A}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/abda0ae5-9ecb-4363-9a6a-487f1cf8899e",
+      "email": "friess@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/abda0ae5-9ecb-4363-9a6a-487f1cf8899e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/abda0ae5-9ecb-4363-9a6a-487f1cf8899e",
+      "profileUrls": []
+    },
+    "ocd-person_997e8947-dadd-4c8d-9538-0b58c077a812": {
+      "displayName": "Dave Koehler",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{2C57E551-D82A-4C7D-8746-3F83913F0D7D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/997e8947-dadd-4c8d-9538-0b58c077a812",
+      "email": "46illinois@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/997e8947-dadd-4c8d-9538-0b58c077a812"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/997e8947-dadd-4c8d-9538-0b58c077a812",
+      "profileUrls": []
+    },
+    "ocd-person_e1d4b5b4-34b8-4d91-ab9f-08c8a361e12a": {
+      "displayName": "Debbie Meyers-Martin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E3E2099C-AB6A-442B-B191-3A83D6D3A1E2}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1d4b5b4-34b8-4d91-ab9f-08c8a361e12a",
+      "email": "staterepdebbiemm@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1d4b5b4-34b8-4d91-ab9f-08c8a361e12a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e1d4b5b4-34b8-4d91-ab9f-08c8a361e12a",
+      "profileUrls": []
+    },
+    "ocd-person_13dc4688-95d1-4a5d-abc7-fb9a46a432c8": {
+      "displayName": "Dennis Tipsword",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D8E9F62C-6A73-4CCD-8148-332CD9806264}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/13dc4688-95d1-4a5d-abc7-fb9a46a432c8",
+      "email": "tipsword@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/13dc4688-95d1-4a5d-abc7-fb9a46a432c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/13dc4688-95d1-4a5d-abc7-fb9a46a432c8",
+      "profileUrls": []
+    },
+    "ocd-person_d5c22b1c-8057-40bf-aea6-0298070ad67b": {
+      "displayName": "Diane Blair-Sherlock",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C9D7B27E-2484-4917-A5CA-F85BA458950A}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d5c22b1c-8057-40bf-aea6-0298070ad67b",
+      "email": "staterep46@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d5c22b1c-8057-40bf-aea6-0298070ad67b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d5c22b1c-8057-40bf-aea6-0298070ad67b",
+      "profileUrls": []
+    },
+    "ocd-person_15c56180-21e1-492d-874f-25d511f804ee": {
+      "displayName": "Don Harmon",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{CF3F6473-4E6D-4E84-A0A4-4FF7335132E2}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15c56180-21e1-492d-874f-25d511f804ee",
+      "email": "dharmon@senatedem.ilga.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15c56180-21e1-492d-874f-25d511f804ee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15c56180-21e1-492d-874f-25d511f804ee",
+      "profileUrls": []
+    },
+    "ocd-person_c4a1e37c-3c81-448c-9349-199a8fa5c2d3": {
+      "displayName": "Don DeWitte",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{21A3B029-3423-410E-818A-84512CD0D231}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c4a1e37c-3c81-448c-9349-199a8fa5c2d3",
+      "email": "dewitte@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c4a1e37c-3c81-448c-9349-199a8fa5c2d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c4a1e37c-3c81-448c-9349-199a8fa5c2d3",
+      "profileUrls": []
+    },
+    "ocd-person_5db8d260-f850-406c-8e26-d618762c10cd": {
+      "displayName": "Doris Turner",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "48",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D114C73A-2295-431C-8250-38AC3353A20E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5db8d260-f850-406c-8e26-d618762c10cd",
+      "email": "senatorturnermac@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5db8d260-f850-406c-8e26-d618762c10cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5db8d260-f850-406c-8e26-d618762c10cd",
+      "profileUrls": []
+    },
+    "ocd-person_e8bba8fb-50a8-4ddd-9bed-785c5f1bb70d": {
+      "displayName": "Edgar González",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{370B1494-7F8F-48BC-BD66-4756E15442E1}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8bba8fb-50a8-4ddd-9bed-785c5f1bb70d",
+      "email": "office@repedgargonzalez.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8bba8fb-50a8-4ddd-9bed-785c5f1bb70d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e8bba8fb-50a8-4ddd-9bed-785c5f1bb70d",
+      "profileUrls": []
+    },
+    "ocd-person_50ad4838-140d-4cb7-80cb-46da37a8827f": {
+      "displayName": "Elgie Sims",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{1EAF7721-A189-4CD1-B31D-CD39F79DBD04}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50ad4838-140d-4cb7-80cb-46da37a8827f",
+      "email": "info@senatorelgiesims.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50ad4838-140d-4cb7-80cb-46da37a8827f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50ad4838-140d-4cb7-80cb-46da37a8827f",
+      "profileUrls": []
+    },
+    "ocd-person_b6ebf45f-ac97-423b-b5c3-eba0a5766a8d": {
+      "displayName": "Lisa Hernandez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{4E4C2A21-FDC2-48CA-9BA8-462A62E7A33B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6ebf45f-ac97-423b-b5c3-eba0a5766a8d",
+      "email": "office@repehernandez.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6ebf45f-ac97-423b-b5c3-eba0a5766a8d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6ebf45f-ac97-423b-b5c3-eba0a5766a8d",
+      "profileUrls": []
+    },
+    "ocd-person_00cc6415-b2a7-45ab-8f69-be5c3ca6752a": {
+      "displayName": "Chris Welch",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{5D419B94-66B4-4F3B-86F1-BFF37B3FA55C}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/00cc6415-b2a7-45ab-8f69-be5c3ca6752a",
+      "email": "repwelch@emanuelchriswelch.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/00cc6415-b2a7-45ab-8f69-be5c3ca6752a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/00cc6415-b2a7-45ab-8f69-be5c3ca6752a",
+      "profileUrls": []
+    },
+    "ocd-person_05030c23-9600-4d1c-ab77-46c17aec2059": {
+      "displayName": "Emil Jones",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{2C0EE719-E9D8-4625-990D-69FCE146BC0F}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/05030c23-9600-4d1c-ab77-46c17aec2059",
+      "email": "ejones3@senatedem.ilga.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/05030c23-9600-4d1c-ab77-46c17aec2059"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/05030c23-9600-4d1c-ab77-46c17aec2059",
+      "profileUrls": []
+    },
+    "ocd-person_4dadb374-d534-4ba0-8323-6e41a19933f5": {
+      "displayName": "Erica Harriss",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "56",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{7762DCAD-269B-472B-BDD4-5F5A28D47817}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4dadb374-d534-4ba0-8323-6e41a19933f5",
+      "email": "harriss@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4dadb374-d534-4ba0-8323-6e41a19933f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4dadb374-d534-4ba0-8323-6e41a19933f5",
+      "profileUrls": []
+    },
+    "ocd-person_01201203-526d-4d02-b6fc-cbe5a749b6ab": {
+      "displayName": "Eva-Dina Delgado",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D02A93E7-7D84-4429-92AB-60B61084EBA1}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/01201203-526d-4d02-b6fc-cbe5a749b6ab",
+      "email": "staterepdelgado@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01201203-526d-4d02-b6fc-cbe5a749b6ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/01201203-526d-4d02-b6fc-cbe5a749b6ab",
+      "profileUrls": []
+    },
+    "ocd-person_3806ac4f-5290-4eb7-ba30-aa406036dd7a": {
+      "displayName": "Fred Crespo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{B92F7A2F-6517-4A3F-87B3-56FAA240285F}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3806ac4f-5290-4eb7-ba30-aa406036dd7a",
+      "email": "fred@fredcrespo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3806ac4f-5290-4eb7-ba30-aa406036dd7a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3806ac4f-5290-4eb7-ba30-aa406036dd7a",
+      "profileUrls": []
+    },
+    "ocd-person_95d8f5ae-4cc9-483b-913f-ccd07aa73e13": {
+      "displayName": "Graciela Guzmán",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{5790FB4D-5540-4784-A354-6172684368C9}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95d8f5ae-4cc9-483b-913f-ccd07aa73e13",
+      "email": "info@senatorguzman.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95d8f5ae-4cc9-483b-913f-ccd07aa73e13"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95d8f5ae-4cc9-483b-913f-ccd07aa73e13",
+      "profileUrls": []
+    },
+    "ocd-person_26a0642d-d0b6-450f-9438-018a36b04cbf": {
+      "displayName": "Gregg Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{8746A238-F14D-428E-A0AD-E3D3F28F80F5}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26a0642d-d0b6-450f-9438-018a36b04cbf",
+      "email": "support@repgreggjohnson.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26a0642d-d0b6-450f-9438-018a36b04cbf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/26a0642d-d0b6-450f-9438-018a36b04cbf",
+      "profileUrls": []
+    },
+    "ocd-person_c7156dc3-31a6-4582-bf3a-b325c9dc868f": {
+      "displayName": "Hoan Huynh",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{A6CE6A23-9F62-4C37-B297-4E48D79A3CE1}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c7156dc3-31a6-4582-bf3a-b325c9dc868f",
+      "email": "hello@rephoanhuynh.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c7156dc3-31a6-4582-bf3a-b325c9dc868f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c7156dc3-31a6-4582-bf3a-b325c9dc868f",
+      "profileUrls": []
+    },
+    "ocd-person_5da74880-f9e4-4c20-bc17-74d88526a7a4": {
+      "displayName": "Jackie Haas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{9E211C98-BCB9-43CF-8A78-57D295FB9D78}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5da74880-f9e4-4c20-bc17-74d88526a7a4",
+      "email": "haas@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5da74880-f9e4-4c20-bc17-74d88526a7a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5da74880-f9e4-4c20-bc17-74d88526a7a4",
+      "profileUrls": []
+    },
+    "ocd-person_c0d481c5-9d31-4780-b2b0-bc5327291d6b": {
+      "displayName": "Jaime Andrade",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{34A19039-7BF5-44A7-9A06-4EC121E52514}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0d481c5-9d31-4780-b2b0-bc5327291d6b",
+      "email": "info@staterep40.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0d481c5-9d31-4780-b2b0-bc5327291d6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0d481c5-9d31-4780-b2b0-bc5327291d6b",
+      "profileUrls": []
+    },
+    "ocd-person_dc08395b-8a74-4795-b104-d7b11c1e42ca": {
+      "displayName": "Janet Yang Rohr",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{4B315A2D-F104-4613-BD17-77ECA3955B30}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc08395b-8a74-4795-b104-d7b11c1e42ca",
+      "email": "info@repyangrohr.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc08395b-8a74-4795-b104-d7b11c1e42ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dc08395b-8a74-4795-b104-d7b11c1e42ca",
+      "profileUrls": []
+    },
+    "ocd-person_4a588ccf-b32f-4b66-978a-3415f71d2774": {
+      "displayName": "Jason Bunting",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{5F0F6F55-F573-4F05-B495-878685C2C00A}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a588ccf-b32f-4b66-978a-3415f71d2774",
+      "email": "bunting@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a588ccf-b32f-4b66-978a-3415f71d2774"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a588ccf-b32f-4b66-978a-3415f71d2774",
+      "profileUrls": []
+    },
+    "ocd-person_d868bc8f-f51c-4f5b-a9a3-3608b8b44b29": {
+      "displayName": "Jason Plummer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "55",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{CE75DC7E-2CD4-4D01-B697-C2866F828E25}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d868bc8f-f51c-4f5b-a9a3-3608b8b44b29",
+      "email": "senator@senatorjasonplummer.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d868bc8f-f51c-4f5b-a9a3-3608b8b44b29"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d868bc8f-f51c-4f5b-a9a3-3608b8b44b29",
+      "profileUrls": []
+    },
+    "ocd-person_caf27c44-2fec-4e26-a102-e6a30ca56be0": {
+      "displayName": "Javier Cervantes",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C05FD6B2-E0A9-4446-AAE5-D67396FCE7D5}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/caf27c44-2fec-4e26-a102-e6a30ca56be0",
+      "email": "senator.jcervantes@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/caf27c44-2fec-4e26-a102-e6a30ca56be0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/caf27c44-2fec-4e26-a102-e6a30ca56be0",
+      "profileUrls": []
+    },
+    "ocd-person_b79ed17d-30a6-4d03-af90-ad3b34610395": {
+      "displayName": "Omar Williams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{32750D93-496F-42CA-9CCE-93C3451713A1}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b79ed17d-30a6-4d03-af90-ad3b34610395",
+      "email": "repwilliamsoffice@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b79ed17d-30a6-4d03-af90-ad3b34610395"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b79ed17d-30a6-4d03-af90-ad3b34610395",
+      "profileUrls": []
+    },
+    "ocd-person_21e2f7d1-8073-4ee1-a5b5-b32ccdd321d5": {
+      "displayName": "Jay Hoffman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "113",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{FCD7EF06-36D9-46A7-8085-4B5A5ED81A80}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/21e2f7d1-8073-4ee1-a5b5-b32ccdd321d5",
+      "email": "repjayhoffman@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/21e2f7d1-8073-4ee1-a5b5-b32ccdd321d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/21e2f7d1-8073-4ee1-a5b5-b32ccdd321d5",
+      "profileUrls": []
+    },
+    "ocd-person_a9c919a3-8fba-4bad-8589-315491cd9b0e": {
+      "displayName": "Jed Davis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{AFBDE3F1-DE4D-419A-A7AB-D27678B015BE}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9c919a3-8fba-4bad-8589-315491cd9b0e",
+      "email": "davisstaff@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9c919a3-8fba-4bad-8589-315491cd9b0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a9c919a3-8fba-4bad-8589-315491cd9b0e",
+      "profileUrls": []
+    },
+    "ocd-person_1055f952-0000-4628-9584-c2a3fc9e991c": {
+      "displayName": "Jeff Keicher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{FD009EA6-624D-45C7-A093-BC66B8B3C090}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1055f952-0000-4628-9584-c2a3fc9e991c",
+      "email": "keicher@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1055f952-0000-4628-9584-c2a3fc9e991c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1055f952-0000-4628-9584-c2a3fc9e991c",
+      "profileUrls": []
+    },
+    "ocd-person_968d7e1e-e0e8-47f0-a258-586eb6cfbac9": {
+      "displayName": "Jehan Gordon-Booth",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{A81D0C01-0A50-446D-B796-3A5A6D046EB1}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/968d7e1e-e0e8-47f0-a258-586eb6cfbac9",
+      "email": "repjgordon@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/968d7e1e-e0e8-47f0-a258-586eb6cfbac9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/968d7e1e-e0e8-47f0-a258-586eb6cfbac9",
+      "profileUrls": []
+    },
+    "ocd-person_cf97f459-e1cd-474b-8306-3c55d7c009b0": {
+      "displayName": "Jen Gong-Gershowitz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{395E8140-10ED-4C70-81B9-2673676BF467}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf97f459-e1cd-474b-8306-3c55d7c009b0",
+      "email": "info@gonggershowitz.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf97f459-e1cd-474b-8306-3c55d7c009b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cf97f459-e1cd-474b-8306-3c55d7c009b0",
+      "profileUrls": []
+    },
+    "ocd-person_0069021e-b341-44fd-9d02-d876839c5c23": {
+      "displayName": "Jennifer Sanalitro",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{07C35999-DEF2-49BA-8A46-7D9D8204BCEA}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0069021e-b341-44fd-9d02-d876839c5c23",
+      "email": "sanalitro@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0069021e-b341-44fd-9d02-d876839c5c23"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0069021e-b341-44fd-9d02-d876839c5c23",
+      "profileUrls": []
+    },
+    "ocd-person_5ea8a157-c31c-407b-8378-6d80aa7280f9": {
+      "displayName": "Jessica Dixon Heitman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ea8a157-c31c-407b-8378-6d80aa7280f9",
+      "email": "repdixonheitman@repjdh.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ea8a157-c31c-407b-8378-6d80aa7280f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5ea8a157-c31c-407b-8378-6d80aa7280f9",
+      "profileUrls": []
+    },
+    "ocd-person_be85f354-7f46-48aa-afc7-850502fda3cb": {
+      "displayName": "Jil Tracy",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "50",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{21C0F860-E9DD-4215-A3AA-703E275C8526}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be85f354-7f46-48aa-afc7-850502fda3cb",
+      "email": "tracy@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be85f354-7f46-48aa-afc7-850502fda3cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be85f354-7f46-48aa-afc7-850502fda3cb",
+      "profileUrls": []
+    },
+    "ocd-person_6471a51f-0707-4966-b122-9597554d3c19": {
+      "displayName": "Joe Sosnowski",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{7DEBF89C-D2BA-4952-94A2-40F564A00144}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6471a51f-0707-4966-b122-9597554d3c19",
+      "email": "sosnowski@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6471a51f-0707-4966-b122-9597554d3c19"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6471a51f-0707-4966-b122-9597554d3c19",
+      "profileUrls": []
+    },
+    "ocd-person_cb63cb04-f84b-4fc9-91cf-05c4e1f93345": {
+      "displayName": "John Curran",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{7FC724D0-C297-4D20-AC25-3D879DE286B8}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb63cb04-f84b-4fc9-91cf-05c4e1f93345",
+      "email": "senatorcurran@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb63cb04-f84b-4fc9-91cf-05c4e1f93345"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cb63cb04-f84b-4fc9-91cf-05c4e1f93345",
+      "profileUrls": []
+    },
+    "ocd-person_b442db35-fab4-4318-a07b-0e88c314fbaa": {
+      "displayName": "John Cabello",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{9E64DAD4-4264-42B1-AFDA-AB8F652472A3}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b442db35-fab4-4318-a07b-0e88c314fbaa",
+      "email": "cabello@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b442db35-fab4-4318-a07b-0e88c314fbaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b442db35-fab4-4318-a07b-0e88c314fbaa",
+      "profileUrls": []
+    },
+    "ocd-person_96f00b4c-0a56-4fe0-bd59-7d49eb93531c": {
+      "displayName": "Joyce Mason",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{26C52E17-9395-4BF8-B6E6-3E1CE6234032}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96f00b4c-0a56-4fe0-bd59-7d49eb93531c",
+      "email": "info@repjoycemason.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96f00b4c-0a56-4fe0-bd59-7d49eb93531c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/96f00b4c-0a56-4fe0-bd59-7d49eb93531c",
+      "profileUrls": []
+    },
+    "ocd-person_1e106d7c-5aba-40d1-932b-760b599c70ae": {
+      "displayName": "Julie Morrison",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{0E6BF8A6-C5C8-4F54-977B-D5FD11707FA5}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e106d7c-5aba-40d1-932b-760b599c70ae",
+      "email": "morrison@senatedem.illinois.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e106d7c-5aba-40d1-932b-760b599c70ae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e106d7c-5aba-40d1-932b-760b599c70ae",
+      "profileUrls": []
+    },
+    "ocd-person_afff2974-37d0-428c-be7a-0240395544f6": {
+      "displayName": "Justin Cochran",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{54FFB767-E6F6-4F20-951A-2CBCD1B06211}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afff2974-37d0-428c-be7a-0240395544f6",
+      "email": "contact@repjustincochran.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afff2974-37d0-428c-be7a-0240395544f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afff2974-37d0-428c-be7a-0240395544f6",
+      "profileUrls": []
+    },
+    "ocd-person_c296134a-f9b3-4c65-9ed5-3ecccde59386": {
+      "displayName": "Justin Slaughter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{170C17F3-38A1-42E5-B222-020B43077D53}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c296134a-f9b3-4c65-9ed5-3ecccde59386",
+      "email": "justin@repslaughter.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c296134a-f9b3-4c65-9ed5-3ecccde59386"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c296134a-f9b3-4c65-9ed5-3ecccde59386",
+      "profileUrls": []
+    },
+    "ocd-person_8b7174cd-4081-4717-8ba9-184518f7b31e": {
+      "displayName": "Kam Buckner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{37E72FD2-6318-45FD-9FF1-C750EB26137D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b7174cd-4081-4717-8ba9-184518f7b31e",
+      "email": "buckner@illinois26.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b7174cd-4081-4717-8ba9-184518f7b31e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b7174cd-4081-4717-8ba9-184518f7b31e",
+      "profileUrls": []
+    },
+    "ocd-person_ca80672a-9d02-4287-9cd2-d2a7d08f604a": {
+      "displayName": "Karina Villa",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C8126F4D-472E-4738-85B5-87A229F8174A}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca80672a-9d02-4287-9cd2-d2a7d08f604a",
+      "email": "info@senatorvilla.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca80672a-9d02-4287-9cd2-d2a7d08f604a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ca80672a-9d02-4287-9cd2-d2a7d08f604a",
+      "profileUrls": []
+    },
+    "ocd-person_ceb7f558-3a2c-4041-bf3b-f5a9a511e8b3": {
+      "displayName": "Katie Stuart",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D6DC8152-9760-4BEA-ACF5-C41785E6F6C4}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ceb7f558-3a2c-4041-bf3b-f5a9a511e8b3",
+      "email": "repkatiestuart@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ceb7f558-3a2c-4041-bf3b-f5a9a511e8b3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ceb7f558-3a2c-4041-bf3b-f5a9a511e8b3",
+      "profileUrls": []
+    },
+    "ocd-person_e1652f78-fa2e-46de-8630-f3e1e69040a3": {
+      "displayName": "Kelly Cassidy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{3EFBDD50-41FF-4677-AA47-FB35B70C4667}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1652f78-fa2e-46de-8630-f3e1e69040a3",
+      "email": "info@repcassidy.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1652f78-fa2e-46de-8630-f3e1e69040a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e1652f78-fa2e-46de-8630-f3e1e69040a3",
+      "profileUrls": []
+    },
+    "ocd-person_c2c8c6a1-ef1b-4a38-92fa-bde7563b7f23": {
+      "displayName": "Kevin Olickal",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{23C3BBA7-3179-41B5-A3EF-A372F88DD9C9}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2c8c6a1-ef1b-4a38-92fa-bde7563b7f23",
+      "email": "info@repkevinolickal.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2c8c6a1-ef1b-4a38-92fa-bde7563b7f23"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c2c8c6a1-ef1b-4a38-92fa-bde7563b7f23",
+      "profileUrls": []
+    },
+    "ocd-person_266780c2-6b08-469e-9d78-10d618e16f4e": {
+      "displayName": "Kevin Schmidt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{385A4AC4-BA7A-42A3-987F-85EA620B1F2B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/266780c2-6b08-469e-9d78-10d618e16f4e",
+      "email": "schmidt@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/266780c2-6b08-469e-9d78-10d618e16f4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/266780c2-6b08-469e-9d78-10d618e16f4e",
+      "profileUrls": []
+    },
+    "ocd-person_595f7bf4-5bd7-4238-94a3-e14d8b6d4545": {
+      "displayName": "Kimberly Lightford",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{7FBA8DB0-281E-406F-BF9F-ABEB75B7B38E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/595f7bf4-5bd7-4238-94a3-e14d8b6d4545",
+      "email": "majorityleader@senatorlightford.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/595f7bf4-5bd7-4238-94a3-e14d8b6d4545"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/595f7bf4-5bd7-4238-94a3-e14d8b6d4545",
+      "profileUrls": []
+    },
+    "ocd-person_3b2af944-b2b7-4b13-87db-1c8cdd45de3c": {
+      "displayName": "Kimberly Du Buclet",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{4858CB21-EEE1-409B-9A4C-FA760BB6905E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b2af944-b2b7-4b13-87db-1c8cdd45de3c",
+      "email": "rep5information@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b2af944-b2b7-4b13-87db-1c8cdd45de3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b2af944-b2b7-4b13-87db-1c8cdd45de3c",
+      "profileUrls": []
+    },
+    "ocd-person_6f9e28df-bdf5-4493-aac1-68f1b7be39cb": {
+      "displayName": "Kyle Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/%7BBB70A39A-DE8F-4EF5-A923-0EE51834A45F%7D.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f9e28df-bdf5-4493-aac1-68f1b7be39cb",
+      "email": "moore@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f9e28df-bdf5-4493-aac1-68f1b7be39cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6f9e28df-bdf5-4493-aac1-68f1b7be39cb",
+      "profileUrls": []
+    },
+    "ocd-person_91164a3d-fc17-4252-a31f-a8d0d113b74b": {
+      "displayName": "La Shawn Ford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{BCC3C8D6-5728-4A69-8A3B-F203314DD563}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/91164a3d-fc17-4252-a31f-a8d0d113b74b",
+      "email": "repford@lashawnford.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91164a3d-fc17-4252-a31f-a8d0d113b74b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/91164a3d-fc17-4252-a31f-a8d0d113b74b",
+      "profileUrls": []
+    },
+    "ocd-person_37f0e4e6-fd0c-4bae-8def-f0ab80f722ff": {
+      "displayName": "Lakesia Collins",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{07674912-6AF6-4045-B60C-094B530D9FDB}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37f0e4e6-fd0c-4bae-8def-f0ab80f722ff",
+      "email": "office@lakesiacollins.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37f0e4e6-fd0c-4bae-8def-f0ab80f722ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37f0e4e6-fd0c-4bae-8def-f0ab80f722ff",
+      "profileUrls": []
+    },
+    "ocd-person_9bc8c9e8-ed36-42a1-ae80-4b2dfe591839": {
+      "displayName": "Laura Ellman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{423E6DDE-1AFB-4F10-A767-C869B0E51483}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9bc8c9e8-ed36-42a1-ae80-4b2dfe591839",
+      "email": "info@senatorlauraellman.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9bc8c9e8-ed36-42a1-ae80-4b2dfe591839"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9bc8c9e8-ed36-42a1-ae80-4b2dfe591839",
+      "profileUrls": []
+    },
+    "ocd-person_f0ab36db-6498-4d90-9b11-0191637421d2": {
+      "displayName": "Laura Faver Dias",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{B0DFD215-F36D-47A7-B7BE-909CDF14DC07}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0ab36db-6498-4d90-9b11-0191637421d2",
+      "email": "info@repfaverdias.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0ab36db-6498-4d90-9b11-0191637421d2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f0ab36db-6498-4d90-9b11-0191637421d2",
+      "profileUrls": []
+    },
+    "ocd-person_0ce44c13-37aa-4560-8489-67c309da913a": {
+      "displayName": "Laura Fine",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{A4F70929-881C-4003-B10A-D1A775D3D94B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ce44c13-37aa-4560-8489-67c309da913a",
+      "email": "info@senatorfine.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ce44c13-37aa-4560-8489-67c309da913a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ce44c13-37aa-4560-8489-67c309da913a",
+      "profileUrls": []
+    },
+    "ocd-person_55be467f-1dd9-4cb7-96b8-050c113f5975": {
+      "displayName": "Laura Murphy",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E8C6FBF1-611C-4DD5-A81D-F0FF8917556D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/55be467f-1dd9-4cb7-96b8-050c113f5975",
+      "email": "lmurphy@senatedem.ilga.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55be467f-1dd9-4cb7-96b8-050c113f5975"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55be467f-1dd9-4cb7-96b8-050c113f5975",
+      "profileUrls": []
+    },
+    "ocd-person_9eda7be9-b2c6-45e6-bea6-098bd7f47595": {
+      "displayName": "Larry Walsh",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F11DA3BE-D8FF-48F0-8450-43231B4DD28F}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9eda7be9-b2c6-45e6-bea6-098bd7f47595",
+      "email": "statereplarrywalshjr@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9eda7be9-b2c6-45e6-bea6-098bd7f47595"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9eda7be9-b2c6-45e6-bea6-098bd7f47595",
+      "profileUrls": []
+    },
+    "ocd-person_8f61ddbc-3976-49b0-8c80-1d24cca80dc0": {
+      "displayName": "Li Arellano",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{90648554-4D16-4FEE-AC7E-4A8A7872B885}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f61ddbc-3976-49b0-8c80-1d24cca80dc0",
+      "email": "liandroarellano@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f61ddbc-3976-49b0-8c80-1d24cca80dc0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8f61ddbc-3976-49b0-8c80-1d24cca80dc0",
+      "profileUrls": []
+    },
+    "ocd-person_256a1090-5fef-4f0c-b016-263735573c77": {
+      "displayName": "Lilian Jiménez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{6C475229-0B41-4F93-A2C7-5B1396A1D1FA}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/256a1090-5fef-4f0c-b016-263735573c77",
+      "email": "info@replilianjimenez.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/256a1090-5fef-4f0c-b016-263735573c77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/256a1090-5fef-4f0c-b016-263735573c77",
+      "profileUrls": []
+    },
+    "ocd-person_8d0beff8-000c-470a-a6c8-a05e1b6816cb": {
+      "displayName": "Linda Holmes",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{9A39C8B9-4B06-4BF7-85CE-4C6F4FD07769}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8d0beff8-000c-470a-a6c8-a05e1b6816cb",
+      "email": "holmes42@senatedem.illinois.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8d0beff8-000c-470a-a6c8-a05e1b6816cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8d0beff8-000c-470a-a6c8-a05e1b6816cb",
+      "profileUrls": []
+    },
+    "ocd-person_ea4595af-64f9-4d91-9c12-48accdc04ff8": {
+      "displayName": "Lindsey LaPointe",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{7447C9D9-48D0-457E-BDC9-847FB8D35DB5}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea4595af-64f9-4d91-9c12-48accdc04ff8",
+      "email": "info@replapointe.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea4595af-64f9-4d91-9c12-48accdc04ff8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea4595af-64f9-4d91-9c12-48accdc04ff8",
+      "profileUrls": []
+    },
+    "ocd-person_607e0b8f-4f4a-46ae-bfac-24b179d67542": {
+      "displayName": "Lisa Davis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{A61D2D11-9A19-483B-9C3E-C99CCC4CF5F4}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/607e0b8f-4f4a-46ae-bfac-24b179d67542",
+      "email": "districtdirector32@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/607e0b8f-4f4a-46ae-bfac-24b179d67542"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/607e0b8f-4f4a-46ae-bfac-24b179d67542",
+      "profileUrls": []
+    },
+    "ocd-person_4e02286b-b560-4837-8b9c-efa2c679e437": {
+      "displayName": "Marcus Evans",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{BFD8B13A-CD65-452C-8F20-9D32C3A013BF}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4e02286b-b560-4837-8b9c-efa2c679e437",
+      "email": "marcus@repevans.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4e02286b-b560-4837-8b9c-efa2c679e437"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4e02286b-b560-4837-8b9c-efa2c679e437",
+      "profileUrls": []
+    },
+    "ocd-person_adf823d2-7e3e-4a4d-898c-2dd404679012": {
+      "displayName": "Margaret Croke",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{1719759C-D601-4575-A753-1244D0FE550A}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/adf823d2-7e3e-4a4d-898c-2dd404679012",
+      "email": "info@repcroke.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/adf823d2-7e3e-4a4d-898c-2dd404679012"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/adf823d2-7e3e-4a4d-898c-2dd404679012",
+      "profileUrls": []
+    },
+    "ocd-person_9e3e61af-e205-47a0-8d7c-d50475941ba8": {
+      "displayName": "Margaret DeLaRosa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{9E520EC6-A7D1-4749-BCBC-D178535ACB04}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9e3e61af-e205-47a0-8d7c-d50475941ba8",
+      "email": "ilhouse42@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9e3e61af-e205-47a0-8d7c-d50475941ba8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9e3e61af-e205-47a0-8d7c-d50475941ba8",
+      "profileUrls": []
+    },
+    "ocd-person_d1c2870a-8fee-47bf-a48e-4320311f06fd": {
+      "displayName": "Mark Walker",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{BC2AF76D-FAE4-44C4-8632-AA4E629A9678}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1c2870a-8fee-47bf-a48e-4320311f06fd",
+      "email": "contact@staterepwalker53.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1c2870a-8fee-47bf-a48e-4320311f06fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1c2870a-8fee-47bf-a48e-4320311f06fd",
+      "profileUrls": []
+    },
+    "ocd-person_035b25c2-e97c-413e-8d84-d5c618f6a2fa": {
+      "displayName": "Marti Deuter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{345BE0B5-CE9C-4A36-B292-6190B845C34B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/035b25c2-e97c-413e-8d84-d5c618f6a2fa",
+      "email": "office@repmartideuter.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/035b25c2-e97c-413e-8d84-d5c618f6a2fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/035b25c2-e97c-413e-8d84-d5c618f6a2fa",
+      "profileUrls": []
+    },
+    "ocd-person_eb9a9c6e-1173-4c03-848e-167eb2762673": {
+      "displayName": "Marty McLaughlin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F90CD638-AB1B-4A73-A003-02D9A911B599}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb9a9c6e-1173-4c03-848e-167eb2762673",
+      "email": "mclaughlin@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb9a9c6e-1173-4c03-848e-167eb2762673"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eb9a9c6e-1173-4c03-848e-167eb2762673",
+      "profileUrls": []
+    },
+    "ocd-person_48d73b90-0109-4fb2-8689-57e803c8294a": {
+      "displayName": "Mary Beth Canty",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{1A73F23E-9C8D-4392-B6BD-154AB570C66E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/48d73b90-0109-4fb2-8689-57e803c8294a",
+      "email": "info@repmbc.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/48d73b90-0109-4fb2-8689-57e803c8294a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/48d73b90-0109-4fb2-8689-57e803c8294a",
+      "profileUrls": []
+    },
+    "ocd-person_1a1cd310-b42c-4da3-b9ac-6278b1e95a02": {
+      "displayName": "Mary Edly-Allen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{5E1DAFA0-4C11-43FF-9231-8D4EB3A1CFFE}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a1cd310-b42c-4da3-b9ac-6278b1e95a02",
+      "email": "info@senatoredlyallen.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a1cd310-b42c-4da3-b9ac-6278b1e95a02"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a1cd310-b42c-4da3-b9ac-6278b1e95a02",
+      "profileUrls": []
+    },
+    "ocd-person_f2231f6c-1ed7-4106-8909-1d87557b2f04": {
+      "displayName": "Mary Gill",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{28C54907-9CC9-428D-BD6B-361B91A10441}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2231f6c-1ed7-4106-8909-1d87557b2f04",
+      "email": "repmarygill@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2231f6c-1ed7-4106-8909-1d87557b2f04"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2231f6c-1ed7-4106-8909-1d87557b2f04",
+      "profileUrls": []
+    },
+    "ocd-person_14b940c9-8843-4709-97a9-9faee25bb201": {
+      "displayName": "Matt Hanson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{457B8F0B-1DF6-4107-A5FC-9B2BFAAE1008}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/14b940c9-8843-4709-97a9-9faee25bb201",
+      "email": "info@repmatthanson.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/14b940c9-8843-4709-97a9-9faee25bb201"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/14b940c9-8843-4709-97a9-9faee25bb201",
+      "profileUrls": []
+    },
+    "ocd-person_879afbe3-9394-4a84-b57f-af36ca92cb14": {
+      "displayName": "Mattie Hunter",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F4630DDB-11F0-417E-8C0A-B4ED6426116F}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/879afbe3-9394-4a84-b57f-af36ca92cb14",
+      "email": "senator03district@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/879afbe3-9394-4a84-b57f-af36ca92cb14"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/879afbe3-9394-4a84-b57f-af36ca92cb14",
+      "profileUrls": []
+    },
+    "ocd-person_ef519ea9-e143-44e0-95b2-49d37c4ea3c8": {
+      "displayName": "Maura Hirschauer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F62525B8-2C23-49B7-AAB8-EFA6AE575F68}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef519ea9-e143-44e0-95b2-49d37c4ea3c8",
+      "email": "office@repmaura49.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef519ea9-e143-44e0-95b2-49d37c4ea3c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef519ea9-e143-44e0-95b2-49d37c4ea3c8",
+      "profileUrls": []
+    },
+    "ocd-person_77906cdf-58a8-4329-bb24-c65e6e38342f": {
+      "displayName": "Maurice West",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{AFB160BE-629B-4C70-8541-877D6FCDE529}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77906cdf-58a8-4329-bb24-c65e6e38342f",
+      "email": "assistance@staterepwest.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77906cdf-58a8-4329-bb24-c65e6e38342f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77906cdf-58a8-4329-bb24-c65e6e38342f",
+      "profileUrls": []
+    },
+    "ocd-person_d218f82f-ce03-4277-9408-119857d1e61f": {
+      "displayName": "Meg Loughran Cappel",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "49",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{344F07C5-9853-49B6-902A-89D5F81637BF}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d218f82f-ce03-4277-9408-119857d1e61f",
+      "email": "info@senatorloughrancappel.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d218f82f-ce03-4277-9408-119857d1e61f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d218f82f-ce03-4277-9408-119857d1e61f",
+      "profileUrls": []
+    },
+    "ocd-person_fb433923-65ca-475a-b106-7293c3483c57": {
+      "displayName": "Mike Hastings",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C6E534EB-7243-4687-8A65-04BD4DA5DF72}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb433923-65ca-475a-b106-7293c3483c57",
+      "email": "mhastings@senatedem.ilga.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb433923-65ca-475a-b106-7293c3483c57"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb433923-65ca-475a-b106-7293c3483c57",
+      "profileUrls": []
+    },
+    "ocd-person_8021b51f-4acc-459e-a038-786ebaca8666": {
+      "displayName": "Mike Halpin",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{35F1D456-C798-4A8B-9180-4608CB0FDB78}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8021b51f-4acc-459e-a038-786ebaca8666",
+      "email": "senatormikehalpin@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8021b51f-4acc-459e-a038-786ebaca8666"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8021b51f-4acc-459e-a038-786ebaca8666",
+      "profileUrls": []
+    },
+    "ocd-person_868db7f8-5f9e-48a4-83ba-a5404b87276a": {
+      "displayName": "Mike Coffey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{EA682659-0B02-4A60-8244-1D5D2ABCD620}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/868db7f8-5f9e-48a4-83ba-a5404b87276a",
+      "email": "coffey@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/868db7f8-5f9e-48a4-83ba-a5404b87276a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/868db7f8-5f9e-48a4-83ba-a5404b87276a",
+      "profileUrls": []
+    },
+    "ocd-person_c98bae02-b0dd-40ea-96a8-8a5fa994d211": {
+      "displayName": "Michael Kelly",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{90B28E06-84A0-47EB-A80B-403DF4CDA607}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c98bae02-b0dd-40ea-96a8-8a5fa994d211",
+      "email": "district@repkelly.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c98bae02-b0dd-40ea-96a8-8a5fa994d211"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c98bae02-b0dd-40ea-96a8-8a5fa994d211",
+      "profileUrls": []
+    },
+    "ocd-person_394eec6a-ad20-447e-b72c-f09d76e66fa2": {
+      "displayName": "Michelle Mussman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{63BBD5DE-333E-4015-8658-4F7B2D45E1B7}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/394eec6a-ad20-447e-b72c-f09d76e66fa2",
+      "email": "staterepmussman@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/394eec6a-ad20-447e-b72c-f09d76e66fa2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/394eec6a-ad20-447e-b72c-f09d76e66fa2",
+      "profileUrls": []
+    },
+    "ocd-person_08699f92-8a4f-4dfa-8e8c-8bf129fb08d0": {
+      "displayName": "Mike Crawford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C79CCD19-74A9-494F-BE14-E0D1E0A9D326}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08699f92-8a4f-4dfa-8e8c-8bf129fb08d0",
+      "email": "districtdirector31@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08699f92-8a4f-4dfa-8e8c-8bf129fb08d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08699f92-8a4f-4dfa-8e8c-8bf129fb08d0",
+      "profileUrls": []
+    },
+    "ocd-person_4666ba31-e78b-48f5-9d88-f4823527df6b": {
+      "displayName": "Mike Porfirio",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{0824C110-5C93-4CBA-92E2-C330BBD6FE02}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4666ba31-e78b-48f5-9d88-f4823527df6b",
+      "email": "info@senatorporfirio.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4666ba31-e78b-48f5-9d88-f4823527df6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4666ba31-e78b-48f5-9d88-f4823527df6b",
+      "profileUrls": []
+    },
+    "ocd-person_0125b0ac-65ba-443e-b418-53cdf42b9f85": {
+      "displayName": "Mike Simmons-Gessesse",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{6EDEB1E8-2566-4659-ABF5-A9107C2912F0}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0125b0ac-65ba-443e-b418-53cdf42b9f85",
+      "email": "senatormikesimmons@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0125b0ac-65ba-443e-b418-53cdf42b9f85"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0125b0ac-65ba-443e-b418-53cdf42b9f85",
+      "profileUrls": []
+    },
+    "ocd-person_d717abc0-a4ec-4ce9-bd24-cbda0a48c361": {
+      "displayName": "Murri Briel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E820664D-DF76-4A22-88DC-736A218A001E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d717abc0-a4ec-4ce9-bd24-cbda0a48c361",
+      "email": "contact@staterepbriel.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d717abc0-a4ec-4ce9-bd24-cbda0a48c361"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d717abc0-a4ec-4ce9-bd24-cbda0a48c361",
+      "profileUrls": []
+    },
+    "ocd-person_3115335b-b84e-49e5-b0ed-8ee2ab139784": {
+      "displayName": "Nabeela Syed",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{1B81D1C2-BEE3-408C-B52D-8B269BC5DA24}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3115335b-b84e-49e5-b0ed-8ee2ab139784",
+      "email": "info@repsyed.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3115335b-b84e-49e5-b0ed-8ee2ab139784"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3115335b-b84e-49e5-b0ed-8ee2ab139784",
+      "profileUrls": []
+    },
+    "ocd-person_f8e78760-4ec7-44f4-a00f-54f42fb834d5": {
+      "displayName": "Napoleon Harris",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{87402198-6E85-4CFE-BDD2-B9DC58948869}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8e78760-4ec7-44f4-a00f-54f42fb834d5",
+      "email": "nharris@senatedem.ilga.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8e78760-4ec7-44f4-a00f-54f42fb834d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f8e78760-4ec7-44f4-a00f-54f42fb834d5",
+      "profileUrls": []
+    },
+    "ocd-person_d7b735a6-3b70-4a3d-ae53-948fde86e4e7": {
+      "displayName": "Natalie Manley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F3781CCA-4285-44C3-8E60-811B9229EA1B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7b735a6-3b70-4a3d-ae53-948fde86e4e7",
+      "email": "repmanley@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7b735a6-3b70-4a3d-ae53-948fde86e4e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7b735a6-3b70-4a3d-ae53-948fde86e4e7",
+      "profileUrls": []
+    },
+    "ocd-person_b676c70e-0bc2-45d2-bd4c-9f3fa70bf60e": {
+      "displayName": "Neil Anderson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{90CDA259-1DEA-4D18-AE97-30051E03D154}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b676c70e-0bc2-45d2-bd4c-9f3fa70bf60e",
+      "email": "senatorneilanderson@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b676c70e-0bc2-45d2-bd4c-9f3fa70bf60e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b676c70e-0bc2-45d2-bd4c-9f3fa70bf60e",
+      "profileUrls": []
+    },
+    "ocd-person_a5e32db2-c1a9-4b4a-b42e-d2d541bd5825": {
+      "displayName": "Nick Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{4D7D283C-73C8-40F8-A3F0-7FA9301456F5}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5e32db2-c1a9-4b4a-b42e-d2d541bd5825",
+      "email": "repsmith34@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5e32db2-c1a9-4b4a-b42e-d2d541bd5825"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5e32db2-c1a9-4b4a-b42e-d2d541bd5825",
+      "profileUrls": []
+    },
+    "ocd-person_3846d812-409f-4726-8e46-3624bfe92812": {
+      "displayName": "Nicole La Ha",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{08891F3D-4342-4F2E-A5E5-6CCBCD415423}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3846d812-409f-4726-8e46-3624bfe92812",
+      "email": "repnicolelaha@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3846d812-409f-4726-8e46-3624bfe92812"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3846d812-409f-4726-8e46-3624bfe92812",
+      "profileUrls": []
+    },
+    "ocd-person_0394df12-4d09-4844-80aa-269ccc9c1d54": {
+      "displayName": "Nicolle Grasse",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D2D7C6E1-5147-4488-90CD-D4FC0982A738}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0394df12-4d09-4844-80aa-269ccc9c1d54",
+      "email": "contact@staterepgrasse.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0394df12-4d09-4844-80aa-269ccc9c1d54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0394df12-4d09-4844-80aa-269ccc9c1d54",
+      "profileUrls": []
+    },
+    "ocd-person_cce820c8-7ce2-4b30-8ebd-4734eab16a94": {
+      "displayName": "Norine Hammond",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{07D3914D-440A-4891-99AE-256F657BBFFF}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cce820c8-7ce2-4b30-8ebd-4734eab16a94",
+      "email": "rephammond@macomb.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cce820c8-7ce2-4b30-8ebd-4734eab16a94"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cce820c8-7ce2-4b30-8ebd-4734eab16a94",
+      "profileUrls": []
+    },
+    "ocd-person_c0d6eed8-422f-4e17-a4df-5e546b704e91": {
+      "displayName": "Norma Hernandez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{3E520E2E-5D7A-491B-9744-0F0137816162}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0d6eed8-422f-4e17-a4df-5e546b704e91",
+      "email": "district@repnormahernandez.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0d6eed8-422f-4e17-a4df-5e546b704e91"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0d6eed8-422f-4e17-a4df-5e546b704e91",
+      "profileUrls": []
+    },
+    "ocd-person_436c1e53-1203-4ce3-9931-d22f9e3c406a": {
+      "displayName": "Omar Aquino",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{79A5CDE2-DD9F-423E-83F0-4643FDB13ABB}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/436c1e53-1203-4ce3-9931-d22f9e3c406a",
+      "email": "aquino.senate2il@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/436c1e53-1203-4ce3-9931-d22f9e3c406a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/436c1e53-1203-4ce3-9931-d22f9e3c406a",
+      "profileUrls": []
+    },
+    "ocd-person_1ae7c123-b1a4-4c6e-b4d3-dc22db461e44": {
+      "displayName": "Patrick Joyce",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{39D6F100-DAEC-4C4B-A4F5-F20299B79152}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ae7c123-b1a4-4c6e-b4d3-dc22db461e44",
+      "email": "pjoyce2133@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ae7c123-b1a4-4c6e-b4d3-dc22db461e44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ae7c123-b1a4-4c6e-b4d3-dc22db461e44",
+      "profileUrls": []
+    },
+    "ocd-person_075c5ab4-12bf-4573-8091-1539a081256e": {
+      "displayName": "Patrick Sheehan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{4F33CDD4-F7DD-40AC-B11E-DA5066173803}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/075c5ab4-12bf-4573-8091-1539a081256e",
+      "email": "sheehan@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/075c5ab4-12bf-4573-8091-1539a081256e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/075c5ab4-12bf-4573-8091-1539a081256e",
+      "profileUrls": []
+    },
+    "ocd-person_6cb9bc2c-97b3-4dd1-b5ba-36a644360057": {
+      "displayName": "Patrick Windhorst",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{547F9C92-7368-4390-B625-5BB795568D50}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6cb9bc2c-97b3-4dd1-b5ba-36a644360057",
+      "email": "windhorst@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6cb9bc2c-97b3-4dd1-b5ba-36a644360057"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6cb9bc2c-97b3-4dd1-b5ba-36a644360057",
+      "profileUrls": []
+    },
+    "ocd-person_8392abef-edd4-4e47-b649-ce4ac82ebb21": {
+      "displayName": "Paul Faraci",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "52",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{1A24C379-4D87-4EA7-B9DA-BA65568F1408}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8392abef-edd4-4e47-b649-ce4ac82ebb21",
+      "email": null,
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8392abef-edd4-4e47-b649-ce4ac82ebb21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8392abef-edd4-4e47-b649-ce4ac82ebb21",
+      "profileUrls": []
+    },
+    "ocd-person_2febe0de-8b57-43c9-b8cd-a5363af4eae3": {
+      "displayName": "Paul Jacobs",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "59",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{0E151A06-57C8-4261-9577-278F5DD4B717}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3",
+      "email": "jacobs@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3",
+      "profileUrls": []
+    },
+    "ocd-person_ed666567-961a-43f1-8ca3-ddd29e07f8af": {
+      "displayName": "Rachel Ventura",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{F4164483-CA9E-423B-ADF4-FA52EE9A3F08}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed666567-961a-43f1-8ca3-ddd29e07f8af",
+      "email": "info@senatorventura.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed666567-961a-43f1-8ca3-ddd29e07f8af"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed666567-961a-43f1-8ca3-ddd29e07f8af",
+      "profileUrls": []
+    },
+    "ocd-person_d01a10b0-e391-4c65-ba1f-304ee6130f5c": {
+      "displayName": "Ram Villivalam",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{DBF0BBF0-0E16-4C5F-894A-16C4A14CAF51}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d01a10b0-e391-4c65-ba1f-304ee6130f5c",
+      "email": "info@senatorram.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d01a10b0-e391-4c65-ba1f-304ee6130f5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d01a10b0-e391-4c65-ba1f-304ee6130f5c",
+      "profileUrls": []
+    },
+    "ocd-person_8d81a4e9-f895-4a60-8064-2ddd2bd785c8": {
+      "displayName": "Regan Deering",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{57C9E73B-E152-4B7D-B42B-6EA67289504E}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8d81a4e9-f895-4a60-8064-2ddd2bd785c8",
+      "email": "deering@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8d81a4e9-f895-4a60-8064-2ddd2bd785c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8d81a4e9-f895-4a60-8064-2ddd2bd785c8",
+      "profileUrls": []
+    },
+    "ocd-person_749cc87c-81a8-48ba-9cee-a6be77e1d333": {
+      "displayName": "Rick Ryan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D636B7BF-6A7A-4F82-8429-018FF5E1CE36}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/749cc87c-81a8-48ba-9cee-a6be77e1d333",
+      "email": "ryanrep36@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/749cc87c-81a8-48ba-9cee-a6be77e1d333"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/749cc87c-81a8-48ba-9cee-a6be77e1d333",
+      "profileUrls": []
+    },
+    "ocd-person_cb9d1283-1029-46cf-8507-1e7ed6937606": {
+      "displayName": "Rita Mayfield",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{3A2DAB8B-B5F8-48EE-85D3-05894ED42A5D}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb9d1283-1029-46cf-8507-1e7ed6937606",
+      "email": "60thdistrict@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb9d1283-1029-46cf-8507-1e7ed6937606"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cb9d1283-1029-46cf-8507-1e7ed6937606",
+      "profileUrls": []
+    },
+    "ocd-person_4a3645fe-2a56-400f-ae2a-18e50f2b0bea": {
+      "displayName": "Rob Martwick",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{8FA2A22C-6775-4098-905C-0C7D8BBD7AEE}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a3645fe-2a56-400f-ae2a-18e50f2b0bea",
+      "email": "info@senatormartwick.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a3645fe-2a56-400f-ae2a-18e50f2b0bea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a3645fe-2a56-400f-ae2a-18e50f2b0bea",
+      "profileUrls": []
+    },
+    "ocd-person_86ee52dd-dc32-4895-bf16-746eb76df012": {
+      "displayName": "Robert Peters",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{05AD9CBA-EA20-489D-9C33-3F39DC1F9B0C}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86ee52dd-dc32-4895-bf16-746eb76df012",
+      "email": "info@senatorrobertpeters.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86ee52dd-dc32-4895-bf16-746eb76df012"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86ee52dd-dc32-4895-bf16-746eb76df012",
+      "profileUrls": []
+    },
+    "ocd-person_3ce631a4-7a4f-4905-a959-574f1f0d3d6d": {
+      "displayName": "Bob Rita",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{AC16F1E8-0988-4A08-A2E5-EF4D06371A24}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ce631a4-7a4f-4905-a959-574f1f0d3d6d",
+      "email": "robertbobrita@aol.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ce631a4-7a4f-4905-a959-574f1f0d3d6d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ce631a4-7a4f-4905-a959-574f1f0d3d6d",
+      "profileUrls": []
+    },
+    "ocd-person_7d68f174-3504-4479-80c5-e3fbe69fd354": {
+      "displayName": "Robyn Gabel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{739CC8F9-E9E4-40A1-AB86-883EF9A5E313}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d68f174-3504-4479-80c5-e3fbe69fd354",
+      "email": "contact@robyngabel.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d68f174-3504-4479-80c5-e3fbe69fd354"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d68f174-3504-4479-80c5-e3fbe69fd354",
+      "profileUrls": []
+    },
+    "ocd-person_139cce29-08b9-4731-a7e9-bdeec8129eaa": {
+      "displayName": "Ryan Spain",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{4C25C70B-0E39-406B-9318-A899C2A6D1B0}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/139cce29-08b9-4731-a7e9-bdeec8129eaa",
+      "email": "repryanspain@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/139cce29-08b9-4731-a7e9-bdeec8129eaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/139cce29-08b9-4731-a7e9-bdeec8129eaa",
+      "profileUrls": []
+    },
+    "ocd-person_cb406eb3-673a-4715-8d87-d5963220ad6b": {
+      "displayName": "Sally Turner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C47C199A-2C77-4A73-BAE5-AB139ED85CAC}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb406eb3-673a-4715-8d87-d5963220ad6b",
+      "email": "turner@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb406eb3-673a-4715-8d87-d5963220ad6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cb406eb3-673a-4715-8d87-d5963220ad6b",
+      "profileUrls": []
+    },
+    "ocd-person_6c0069de-c064-412e-ae45-9e87d6ee3dae": {
+      "displayName": "Sara Feigenholtz",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E77394AE-D896-4FEB-A325-B33A553554EB}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c0069de-c064-412e-ae45-9e87d6ee3dae",
+      "email": "sara@senatorsara.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c0069de-c064-412e-ae45-9e87d6ee3dae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c0069de-c064-412e-ae45-9e87d6ee3dae",
+      "profileUrls": []
+    },
+    "ocd-person_4f34a22a-48e9-4439-8cab-cf5360cd8433": {
+      "displayName": "Scott Doody",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{781888B6-A82C-4735-AA93-B3A0B03E3047}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f34a22a-48e9-4439-8cab-cf5360cd8433",
+      "email": "doody@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f34a22a-48e9-4439-8cab-cf5360cd8433"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f34a22a-48e9-4439-8cab-cf5360cd8433",
+      "profileUrls": []
+    },
+    "ocd-person_0b9e2838-eeb0-4d10-8292-64a9e9f54dc1": {
+      "displayName": "Seth Lewis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{E714499E-C9C6-4A01-AE84-6CB703AFB9B7}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b9e2838-eeb0-4d10-8292-64a9e9f54dc1",
+      "email": "lewis@ilsenategop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b9e2838-eeb0-4d10-8292-64a9e9f54dc1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0b9e2838-eeb0-4d10-8292-64a9e9f54dc1",
+      "profileUrls": []
+    },
+    "ocd-person_95032a7e-18c4-40be-b89f-1f61b132533a": {
+      "displayName": "Sharon Chung",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{0555ECBC-C0A4-4E09-ABA2-F8D6E8E03246}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95032a7e-18c4-40be-b89f-1f61b132533a",
+      "email": "info@repchung.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95032a7e-18c4-40be-b89f-1f61b132533a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95032a7e-18c4-40be-b89f-1f61b132533a",
+      "profileUrls": []
+    },
+    "ocd-person_8a39d16f-edbf-454b-8a77-33030fa9a8c2": {
+      "displayName": "Sonya Harper",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{04C99384-69F8-4ACE-9E43-11E21CC5F820}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a39d16f-edbf-454b-8a77-33030fa9a8c2",
+      "email": "repsonyaharper@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8a39d16f-edbf-454b-8a77-33030fa9a8c2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8a39d16f-edbf-454b-8a77-33030fa9a8c2",
+      "profileUrls": []
+    },
+    "ocd-person_0ecdbb3f-7593-4959-8b27-4a03a925d927": {
+      "displayName": "Stephanie Kifowit",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{96E18070-8D3D-4EEC-8432-8A30FEC19E5C}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ecdbb3f-7593-4959-8b27-4a03a925d927",
+      "email": "stephanie.kifowit@att.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ecdbb3f-7593-4959-8b27-4a03a925d927"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ecdbb3f-7593-4959-8b27-4a03a925d927",
+      "profileUrls": []
+    },
+    "ocd-person_d3450848-4552-4b8f-97dc-fb3c26c2566c": {
+      "displayName": "Steve McClure",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "54",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{EB86B3C4-3F25-4D5C-8944-7B4CBCA7CACE}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3450848-4552-4b8f-97dc-fb3c26c2566c",
+      "email": "senatormcclure@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3450848-4552-4b8f-97dc-fb3c26c2566c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d3450848-4552-4b8f-97dc-fb3c26c2566c",
+      "profileUrls": []
+    },
+    "ocd-person_ba9c4927-bf9b-4bd5-879f-c515a12a046c": {
+      "displayName": "Steve Stadelman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{47906765-AB0A-48BF-8C14-B5443B8F27C4}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba9c4927-bf9b-4bd5-879f-c515a12a046c",
+      "email": "stadelman@senatedem.ilga.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba9c4927-bf9b-4bd5-879f-c515a12a046c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba9c4927-bf9b-4bd5-879f-c515a12a046c",
+      "profileUrls": []
+    },
+    "ocd-person_56914fff-eda2-403a-869a-895764908cd9": {
+      "displayName": "Steve Reick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{D4845B6E-9A2E-4F0E-9F70-503B2E5891CA}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/56914fff-eda2-403a-869a-895764908cd9",
+      "email": "reick@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56914fff-eda2-403a-869a-895764908cd9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/56914fff-eda2-403a-869a-895764908cd9",
+      "profileUrls": []
+    },
+    "ocd-person_a1ac69ba-49db-4529-926f-999e73ef9654": {
+      "displayName": "Sue Rezin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{45666230-B77D-4162-A45E-6AC5587C4E56}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1ac69ba-49db-4529-926f-999e73ef9654",
+      "email": "senatorrezin@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1ac69ba-49db-4529-926f-999e73ef9654"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1ac69ba-49db-4529-926f-999e73ef9654",
+      "profileUrls": []
+    },
+    "ocd-person_e9bf3918-daaa-4fa4-b58d-538c147335dd": {
+      "displayName": "Sue Scherer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{A0B92E66-B4F7-4B85-A7F2-14C0153B426F}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9bf3918-daaa-4fa4-b58d-538c147335dd",
+      "email": "staterepsue@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9bf3918-daaa-4fa4-b58d-538c147335dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e9bf3918-daaa-4fa4-b58d-538c147335dd",
+      "profileUrls": []
+    },
+    "ocd-person_68505842-e93c-42ce-adc8-9354f4a0db7a": {
+      "displayName": "Suzanne Ness",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{735B1C5A-1929-4EC8-92B4-72E58D74E743}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/68505842-e93c-42ce-adc8-9354f4a0db7a",
+      "email": "info@repsnessil66.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/68505842-e93c-42ce-adc8-9354f4a0db7a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/68505842-e93c-42ce-adc8-9354f4a0db7a",
+      "profileUrls": []
+    },
+    "ocd-person_16483678-e06e-4551-8cec-266335b56fff": {
+      "displayName": "Suzy Glowiak Hilton",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{8DE2D7E5-9F3D-43FD-B0EC-0010BDA8849A}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/16483678-e06e-4551-8cec-266335b56fff",
+      "email": "suzy@suzyforsenate.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16483678-e06e-4551-8cec-266335b56fff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/16483678-e06e-4551-8cec-266335b56fff",
+      "profileUrls": []
+    },
+    "ocd-person_372be8dc-8177-47e7-b128-1e6a81621f3a": {
+      "displayName": "Terri Bryant",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "58",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{58FBFE5F-39EE-4F3C-853A-0DB98E83E893}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/372be8dc-8177-47e7-b128-1e6a81621f3a",
+      "email": "senterribryant58@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/372be8dc-8177-47e7-b128-1e6a81621f3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/372be8dc-8177-47e7-b128-1e6a81621f3a",
+      "profileUrls": []
+    },
+    "ocd-person_a38c9ab5-48b6-417c-baf1-bae5e8f3b7c0": {
+      "displayName": "Thaddeus Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{6EE82A11-2CC6-48E9-9DE6-61D83EBCAB6B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a38c9ab5-48b6-417c-baf1-bae5e8f3b7c0",
+      "email": "repjones.jones@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a38c9ab5-48b6-417c-baf1-bae5e8f3b7c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a38c9ab5-48b6-417c-baf1-bae5e8f3b7c0",
+      "profileUrls": []
+    },
+    "ocd-person_c1ebba3c-4fc2-4b66-9ecc-e20aa4f793a9": {
+      "displayName": "Theresa Mah",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{808BAA30-BB82-437A-9A76-386F9A65A073}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1ebba3c-4fc2-4b66-9ecc-e20aa4f793a9",
+      "email": "office@reptheresamah.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1ebba3c-4fc2-4b66-9ecc-e20aa4f793a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1ebba3c-4fc2-4b66-9ecc-e20aa4f793a9",
+      "profileUrls": []
+    },
+    "ocd-person_ba3dd226-a1c6-47af-917a-e12696d5aae5": {
+      "displayName": "Tom Weber",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{4C80DF49-91D2-4C24-981E-BBE946A671D2}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba3dd226-a1c6-47af-917a-e12696d5aae5",
+      "email": "weber@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba3dd226-a1c6-47af-917a-e12696d5aae5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba3dd226-a1c6-47af-917a-e12696d5aae5",
+      "profileUrls": []
+    },
+    "ocd-person_d6d5becd-7733-4849-b2a2-b543bbfea1ec": {
+      "displayName": "Tony McCombie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{0766A6E9-981F-491B-B3A1-12DF91F1DBDA}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6d5becd-7733-4849-b2a2-b543bbfea1ec",
+      "email": "mccombie@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6d5becd-7733-4849-b2a2-b543bbfea1ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6d5becd-7733-4849-b2a2-b543bbfea1ec",
+      "profileUrls": []
+    },
+    "ocd-person_4b7dfbae-dc1a-4226-9b42-00c8bbc46b06": {
+      "displayName": "Tracy Katz Muhl",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{31ED8E80-A147-47D1-A4B9-70A51C651C48}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b7dfbae-dc1a-4226-9b42-00c8bbc46b06",
+      "email": "info@staterepkatzmuhl.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b7dfbae-dc1a-4226-9b42-00c8bbc46b06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b7dfbae-dc1a-4226-9b42-00c8bbc46b06",
+      "profileUrls": []
+    },
+    "ocd-person_63883963-04b0-454c-8d18-81dcca230b55": {
+      "displayName": "Travis Weaver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{0A077509-6D57-4C96-8525-0480C8338827}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63883963-04b0-454c-8d18-81dcca230b55",
+      "email": "weaver@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63883963-04b0-454c-8d18-81dcca230b55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63883963-04b0-454c-8d18-81dcca230b55",
+      "profileUrls": []
+    },
+    "ocd-person_5a23473f-1af0-4f7d-8b08-cb287d93db6f": {
+      "displayName": "Wayne Rosenthal",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{43DB5751-834C-4CA0-B8A4-6D1016E3CB28}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a23473f-1af0-4f7d-8b08-cb287d93db6f",
+      "email": "rosenthal@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a23473f-1af0-4f7d-8b08-cb287d93db6f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a23473f-1af0-4f7d-8b08-cb287d93db6f",
+      "profileUrls": []
+    },
+    "ocd-person_df11068d-eb77-4eb8-90c8-95056891e633": {
+      "displayName": "Will Guzzardi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{C127AF36-0EAE-48B6-8C31-86AAE3935790}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df11068d-eb77-4eb8-90c8-95056891e633",
+      "email": "will@repguzzardi.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df11068d-eb77-4eb8-90c8-95056891e633"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df11068d-eb77-4eb8-90c8-95056891e633",
+      "profileUrls": []
+    },
+    "ocd-person_5fe6a4a5-da36-4fa0-8c36-739648b9ce0c": {
+      "displayName": "Bill Cunningham",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{402F0454-4EAF-4721-993D-53C7459BA35B}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5fe6a4a5-da36-4fa0-8c36-739648b9ce0c",
+      "email": "cunningham@senatedem.illinois.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5fe6a4a5-da36-4fa0-8c36-739648b9ce0c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5fe6a4a5-da36-4fa0-8c36-739648b9ce0c",
+      "profileUrls": []
+    },
+    "ocd-person_fcc072f5-5cbc-4c8e-bc3d-e70b0e102878": {
+      "displayName": "Will Davis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{6012DCA8-7486-49F9-A387-8703A2CF469C}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fcc072f5-5cbc-4c8e-bc3d-e70b0e102878",
+      "email": "williamd@ilga.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fcc072f5-5cbc-4c8e-bc3d-e70b0e102878"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fcc072f5-5cbc-4c8e-bc3d-e70b0e102878",
+      "profileUrls": []
+    },
+    "ocd-person_fb6cc95a-0c98-41e3-a481-8d5dc51d6c54": {
+      "displayName": "Bill Hauter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{999C86E0-F35D-4F02-81BE-F4FEBF930114}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb6cc95a-0c98-41e3-a481-8d5dc51d6c54",
+      "email": "hauter@ilhousegop.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb6cc95a-0c98-41e3-a481-8d5dc51d6c54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb6cc95a-0c98-41e3-a481-8d5dc51d6c54",
+      "profileUrls": []
+    },
+    "ocd-person_34274113-7ea1-4e6e-aa7a-da2c9d1037b4": {
+      "displayName": "Willie Preston",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-il",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{CFF4C1DD-FC97-428B-9D19-A520A543F4AC}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/34274113-7ea1-4e6e-aa7a-da2c9d1037b4",
+      "email": null,
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34274113-7ea1-4e6e-aa7a-da2c9d1037b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/34274113-7ea1-4e6e-aa7a-da2c9d1037b4",
+      "profileUrls": []
+    },
+    "ocd-person_753dc145-9162-4e02-9b76-836be48498cb": {
+      "displayName": "Yolonda Morris",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-il",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cdn.ilga.gov/assets/img/members/{2EDE65F3-F463-4E44-B703-6B06D2ECB787}.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/753dc145-9162-4e02-9b76-836be48498cb",
+      "email": "9thdistrictinfo@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/753dc145-9162-4e02-9b76-836be48498cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/il.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/753dc145-9162-4e02-9b76-836be48498cb",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 177,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-il",
+      "enabled": false
+    }
+  }
+}

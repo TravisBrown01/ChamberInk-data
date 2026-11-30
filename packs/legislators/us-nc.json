@@ -1,0 +1,4266 @@
+{
+  "jurisdictionId": "us-nc",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 170,
+  "legislators": {
+    "ocd-person_837ec59b-a7db-41dc-9e9f-a7a83b462213": {
+      "displayName": "Reece Pyrtle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/787/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/837ec59b-a7db-41dc-9e9f-a7a83b462213",
+      "email": "reece.pyrtle@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/837ec59b-a7db-41dc-9e9f-a7a83b462213"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/837ec59b-a7db-41dc-9e9f-a7a83b462213",
+      "profileUrls": []
+    },
+    "ocd-person_559521af-e5f9-43c3-a75e-de9b242d364f": {
+      "displayName": "Abe Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/780/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/559521af-e5f9-43c3-a75e-de9b242d364f",
+      "email": "abe.jones@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/559521af-e5f9-43c3-a75e-de9b242d364f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/559521af-e5f9-43c3-a75e-de9b242d364f",
+      "profileUrls": []
+    },
+    "ocd-person_9f9d7fb9-9981-412d-b3e2-45c7f67d189a": {
+      "displayName": "Aisha Dew",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f9d7fb9-9981-412d-b3e2-45c7f67d189a",
+      "email": "aisha.dew@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f9d7fb9-9981-412d-b3e2-45c7f67d189a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9f9d7fb9-9981-412d-b3e2-45c7f67d189a",
+      "profileUrls": []
+    },
+    "ocd-person_6ca8b8ee-96ed-4b21-94cf-d67e49f9c1c8": {
+      "displayName": "Alan Branson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ca8b8ee-96ed-4b21-94cf-d67e49f9c1c8",
+      "email": "alan.branson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ca8b8ee-96ed-4b21-94cf-d67e49f9c1c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6ca8b8ee-96ed-4b21-94cf-d67e49f9c1c8",
+      "profileUrls": []
+    },
+    "ocd-person_95a533af-7933-4992-aea6-dfdc626b7ca6": {
+      "displayName": "Allen Buansi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/790/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95a533af-7933-4992-aea6-dfdc626b7ca6",
+      "email": "allen.buansi@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95a533af-7933-4992-aea6-dfdc626b7ca6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95a533af-7933-4992-aea6-dfdc626b7ca6",
+      "profileUrls": []
+    },
+    "ocd-person_fc3772c1-d98a-4325-a6c8-96b9da492ed6": {
+      "displayName": "Allen Chesser",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/799/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc3772c1-d98a-4325-a6c8-96b9da492ed6",
+      "email": "allen.chesser@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc3772c1-d98a-4325-a6c8-96b9da492ed6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc3772c1-d98a-4325-a6c8-96b9da492ed6",
+      "profileUrls": []
+    },
+    "ocd-person_785927b3-34ca-4a2d-bc1c-df4cc8e16c47": {
+      "displayName": "Allison Dahle",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/740/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/785927b3-34ca-4a2d-bc1c-df4cc8e16c47",
+      "email": "allison.dahle@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/785927b3-34ca-4a2d-bc1c-df4cc8e16c47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/785927b3-34ca-4a2d-bc1c-df4cc8e16c47",
+      "profileUrls": []
+    },
+    "ocd-person_5f309927-de7a-4fd4-930b-a369dd10fec8": {
+      "displayName": "Amanda Cook",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/1002/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f309927-de7a-4fd4-930b-a369dd10fec8",
+      "email": "amanda.cook@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f309927-de7a-4fd4-930b-a369dd10fec8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5f309927-de7a-4fd4-930b-a369dd10fec8",
+      "profileUrls": []
+    },
+    "ocd-person_628fc48c-a48b-4128-87f1-2391ab795e0a": {
+      "displayName": "Amber Baker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/782/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/628fc48c-a48b-4128-87f1-2391ab795e0a",
+      "email": "amber.baker@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/628fc48c-a48b-4128-87f1-2391ab795e0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/628fc48c-a48b-4128-87f1-2391ab795e0a",
+      "profileUrls": []
+    },
+    "ocd-person_46275779-8191-48be-8b0b-8373376fa23d": {
+      "displayName": "Amos Quick",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/725/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/46275779-8191-48be-8b0b-8373376fa23d",
+      "email": "amos.quick@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/46275779-8191-48be-8b0b-8373376fa23d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/46275779-8191-48be-8b0b-8373376fa23d",
+      "profileUrls": []
+    },
+    "ocd-person_8be9deca-bbd6-404f-8726-0aecaeb19ca7": {
+      "displayName": "Amy Galey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/429/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8be9deca-bbd6-404f-8726-0aecaeb19ca7",
+      "email": "amy.galey@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8be9deca-bbd6-404f-8726-0aecaeb19ca7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8be9deca-bbd6-404f-8726-0aecaeb19ca7",
+      "profileUrls": []
+    },
+    "ocd-person_5ca31513-814c-44b9-9206-aae55c05d056": {
+      "displayName": "Anna Ferguson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "119",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/1003/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ca31513-814c-44b9-9206-aae55c05d056",
+      "email": "anna.ferguson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ca31513-814c-44b9-9206-aae55c05d056"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5ca31513-814c-44b9-9206-aae55c05d056",
+      "profileUrls": []
+    },
+    "ocd-person_064a56b9-d616-43a1-a3f2-ffd4938740d3": {
+      "displayName": "Ray Jeffers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/805/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/064a56b9-d616-43a1-a3f2-ffd4938740d3",
+      "email": "ray.jeffers@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/064a56b9-d616-43a1-a3f2-ffd4938740d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/064a56b9-d616-43a1-a3f2-ffd4938740d3",
+      "profileUrls": []
+    },
+    "ocd-person_367ad234-14bc-4d86-95ee-ab1176890d6e": {
+      "displayName": "Becky Carney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/322/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/367ad234-14bc-4d86-95ee-ab1176890d6e",
+      "email": "becky.carney@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/367ad234-14bc-4d86-95ee-ab1176890d6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/367ad234-14bc-4d86-95ee-ab1176890d6e",
+      "profileUrls": []
+    },
+    "ocd-person_fdc7d25a-085c-4100-b5f4-a8ae51979292": {
+      "displayName": "Ben Moss",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/784/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fdc7d25a-085c-4100-b5f4-a8ae51979292",
+      "email": "ben.moss@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fdc7d25a-085c-4100-b5f4-a8ae51979292"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fdc7d25a-085c-4100-b5f4-a8ae51979292",
+      "profileUrls": []
+    },
+    "ocd-person_0c960acb-381f-4ce9-b9d3-313fd882b6e1": {
+      "displayName": "Benton Sawrey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/445/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c960acb-381f-4ce9-b9d3-313fd882b6e1",
+      "email": "benton.sawrey@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c960acb-381f-4ce9-b9d3-313fd882b6e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0c960acb-381f-4ce9-b9d3-313fd882b6e1",
+      "profileUrls": []
+    },
+    "ocd-person_cf469ccf-d24e-4ccd-a2fb-041806933b93": {
+      "displayName": "Beth Gardner Helfrich",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf469ccf-d24e-4ccd-a2fb-041806933b93",
+      "email": "beth.helfrich@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf469ccf-d24e-4ccd-a2fb-041806933b93"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cf469ccf-d24e-4ccd-a2fb-041806933b93",
+      "profileUrls": []
+    },
+    "ocd-person_ac7e8e60-b5cb-41c2-92f9-1bdf9204f79a": {
+      "displayName": "Bill Rabon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/303/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ac7e8e60-b5cb-41c2-92f9-1bdf9204f79a",
+      "email": "bill.rabon@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ac7e8e60-b5cb-41c2-92f9-1bdf9204f79a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ac7e8e60-b5cb-41c2-92f9-1bdf9204f79a",
+      "profileUrls": []
+    },
+    "ocd-person_f1d726fb-535d-456b-9712-b689afcb7763": {
+      "displayName": "Bill Ward",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/816/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1d726fb-535d-456b-9712-b689afcb7763",
+      "email": "bill.ward@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1d726fb-535d-456b-9712-b689afcb7763"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1d726fb-535d-456b-9712-b689afcb7763",
+      "profileUrls": []
+    },
+    "ocd-person_b558be80-96b1-4df6-8714-fcba387f8abc": {
+      "displayName": "Blair Eddins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b558be80-96b1-4df6-8714-fcba387f8abc",
+      "email": "blair.eddins@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b558be80-96b1-4df6-8714-fcba387f8abc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b558be80-96b1-4df6-8714-fcba387f8abc",
+      "profileUrls": []
+    },
+    "ocd-person_0104c116-78b6-4a91-af98-464fdbf12904": {
+      "displayName": "Bob Brinson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0104c116-78b6-4a91-af98-464fdbf12904",
+      "email": "bob.brinson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0104c116-78b6-4a91-af98-464fdbf12904"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0104c116-78b6-4a91-af98-464fdbf12904",
+      "profileUrls": []
+    },
+    "ocd-person_dfacde1f-3324-4ebe-bc96-ae473548e951": {
+      "displayName": "Brad Overcash",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/444/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dfacde1f-3324-4ebe-bc96-ae473548e951",
+      "email": "brad.overcash@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dfacde1f-3324-4ebe-bc96-ae473548e951"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dfacde1f-3324-4ebe-bc96-ae473548e951",
+      "profileUrls": []
+    },
+    "ocd-person_4142addf-2eb1-4557-b3d3-bcea559cbbd3": {
+      "displayName": "Brandon Lofton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/751/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4142addf-2eb1-4557-b3d3-bcea559cbbd3",
+      "email": "brandon.lofton@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4142addf-2eb1-4557-b3d3-bcea559cbbd3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4142addf-2eb1-4557-b3d3-bcea559cbbd3",
+      "profileUrls": []
+    },
+    "ocd-person_1e419504-9efe-4b1f-b1e0-6e8d7d8c74a9": {
+      "displayName": "Brenden Jones",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/723/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e419504-9efe-4b1f-b1e0-6e8d7d8c74a9",
+      "email": "brenden.jones@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e419504-9efe-4b1f-b1e0-6e8d7d8c74a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e419504-9efe-4b1f-b1e0-6e8d7d8c74a9",
+      "profileUrls": []
+    },
+    "ocd-person_23f1da0b-34b2-4347-adb4-f5fc26e0475d": {
+      "displayName": "Brent Jackson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/281/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/23f1da0b-34b2-4347-adb4-f5fc26e0475d",
+      "email": "brent.jackson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23f1da0b-34b2-4347-adb4-f5fc26e0475d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/23f1da0b-34b2-4347-adb4-f5fc26e0475d",
+      "profileUrls": []
+    },
+    "ocd-person_c476ab83-c1f7-44a7-b7c9-4cfa4679bed8": {
+      "displayName": "Brian Biggs",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/793/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c476ab83-c1f7-44a7-b7c9-4cfa4679bed8",
+      "email": "brian.biggs@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c476ab83-c1f7-44a7-b7c9-4cfa4679bed8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c476ab83-c1f7-44a7-b7c9-4cfa4679bed8",
+      "profileUrls": []
+    },
+    "ocd-person_19c32795-3313-4f2f-a1d2-b79ff1dd81fb": {
+      "displayName": "Brian Echevarria",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/19c32795-3313-4f2f-a1d2-b79ff1dd81fb",
+      "email": "brian.echevarria@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/19c32795-3313-4f2f-a1d2-b79ff1dd81fb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/19c32795-3313-4f2f-a1d2-b79ff1dd81fb",
+      "profileUrls": []
+    },
+    "ocd-person_0229944f-1584-4c3c-9a7b-5c97b6785a6f": {
+      "displayName": "Brian Turner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "116",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/696/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0229944f-1584-4c3c-9a7b-5c97b6785a6f",
+      "email": "brian.turner@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0229944f-1584-4c3c-9a7b-5c97b6785a6f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0229944f-1584-4c3c-9a7b-5c97b6785a6f",
+      "profileUrls": []
+    },
+    "ocd-person_e596d2ce-a208-475c-a9c1-15e25ccb3404": {
+      "displayName": "Bryan Cohn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e596d2ce-a208-475c-a9c1-15e25ccb3404",
+      "email": "bryan.cohn@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e596d2ce-a208-475c-a9c1-15e25ccb3404"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e596d2ce-a208-475c-a9c1-15e25ccb3404",
+      "profileUrls": []
+    },
+    "ocd-person_a2013778-1144-4936-a0fa-895ad190649f": {
+      "displayName": "Caleb Theodros",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a2013778-1144-4936-a0fa-895ad190649f",
+      "email": "caleb.theodros@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a2013778-1144-4936-a0fa-895ad190649f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a2013778-1144-4936-a0fa-895ad190649f",
+      "profileUrls": []
+    },
+    "ocd-person_91615553-5509-4625-ab20-7a81896438e0": {
+      "displayName": "Carl Ford",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/410/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/91615553-5509-4625-ab20-7a81896438e0",
+      "email": "carl.ford@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91615553-5509-4625-ab20-7a81896438e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/91615553-5509-4625-ab20-7a81896438e0",
+      "profileUrls": []
+    },
+    "ocd-person_f1ba290a-c2a5-453a-884c-6d03a2c8e83a": {
+      "displayName": "Carla Cunningham",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/642/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1ba290a-c2a5-453a-884c-6d03a2c8e83a",
+      "email": "carla.cunningham@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1ba290a-c2a5-453a-884c-6d03a2c8e83a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1ba290a-c2a5-453a-884c-6d03a2c8e83a",
+      "profileUrls": []
+    },
+    "ocd-person_80495071-4aea-43ff-9548-09860c77cc90": {
+      "displayName": "Carolyn Logan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/750/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80495071-4aea-43ff-9548-09860c77cc90",
+      "email": "carolyn.logan@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80495071-4aea-43ff-9548-09860c77cc90"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80495071-4aea-43ff-9548-09860c77cc90",
+      "profileUrls": []
+    },
+    "ocd-person_6f78b8a8-f77c-4aef-bfa4-b3dac3312e33": {
+      "displayName": "Carson Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/755/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f78b8a8-f77c-4aef-bfa4-b3dac3312e33",
+      "email": "carson.smith@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f78b8a8-f77c-4aef-bfa4-b3dac3312e33"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6f78b8a8-f77c-4aef-bfa4-b3dac3312e33",
+      "profileUrls": []
+    },
+    "ocd-person_51b17197-aa93-4c8f-821d-81a32b41e2ae": {
+      "displayName": "Celeste Cairns",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/797/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51b17197-aa93-4c8f-821d-81a32b41e2ae",
+      "email": "celeste.cairns@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51b17197-aa93-4c8f-821d-81a32b41e2ae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51b17197-aa93-4c8f-821d-81a32b41e2ae",
+      "profileUrls": []
+    },
+    "ocd-person_2736ade6-4cc1-4833-ab0d-cf1953227726": {
+      "displayName": "Charles Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/813/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2736ade6-4cc1-4833-ab0d-cf1953227726",
+      "email": "charles.smith@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2736ade6-4cc1-4833-ab0d-cf1953227726"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2736ade6-4cc1-4833-ab0d-cf1953227726",
+      "profileUrls": []
+    },
+    "ocd-person_311f0605-29d2-4608-a964-323768582198": {
+      "displayName": "Charlie Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/778/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/311f0605-29d2-4608-a964-323768582198",
+      "email": "charles.miller@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/311f0605-29d2-4608-a964-323768582198"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/311f0605-29d2-4608-a964-323768582198",
+      "profileUrls": []
+    },
+    "ocd-person_fdf6de7b-aad3-403b-96c3-a6a007b11ccd": {
+      "displayName": "Chris Humphrey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/747/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fdf6de7b-aad3-403b-96c3-a6a007b11ccd",
+      "email": "chris.humphrey@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fdf6de7b-aad3-403b-96c3-a6a007b11ccd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fdf6de7b-aad3-403b-96c3-a6a007b11ccd",
+      "profileUrls": []
+    },
+    "ocd-person_9dfc9308-ec16-4da8-b5c7-8a9cc55df534": {
+      "displayName": "Chris Measmer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/455/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9dfc9308-ec16-4da8-b5c7-8a9cc55df534",
+      "email": "chris.measmer@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9dfc9308-ec16-4da8-b5c7-8a9cc55df534"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9dfc9308-ec16-4da8-b5c7-8a9cc55df534",
+      "profileUrls": []
+    },
+    "ocd-person_702adc2f-f401-4ab4-ac8e-8fcf1a14376b": {
+      "displayName": "Cody Huneycutt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/702adc2f-f401-4ab4-ac8e-8fcf1a14376b",
+      "email": "cody.huneycutt@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/702adc2f-f401-4ab4-ac8e-8fcf1a14376b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/702adc2f-f401-4ab4-ac8e-8fcf1a14376b",
+      "profileUrls": []
+    },
+    "ocd-person_a5d3d142-3601-429e-954c-fdb98b0e628a": {
+      "displayName": "Cynthia Ball",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/711/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5d3d142-3601-429e-954c-fdb98b0e628a",
+      "email": "cynthia.ball@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5d3d142-3601-429e-954c-fdb98b0e628a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5d3d142-3601-429e-954c-fdb98b0e628a",
+      "profileUrls": []
+    },
+    "ocd-person_06dca4de-5217-45fc-b78a-fc7870ae7faf": {
+      "displayName": "Dan Blue",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/268/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/06dca4de-5217-45fc-b78a-fc7870ae7faf",
+      "email": "dan.blue@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/06dca4de-5217-45fc-b78a-fc7870ae7faf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/06dca4de-5217-45fc-b78a-fc7870ae7faf",
+      "profileUrls": []
+    },
+    "ocd-person_443b38b0-1881-443c-ba43-70ffb1d7a9ea": {
+      "displayName": "Dan Kiger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/1004/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/443b38b0-1881-443c-ba43-70ffb1d7a9ea",
+      "email": "dan.kiger@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/443b38b0-1881-443c-ba43-70ffb1d7a9ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/443b38b0-1881-443c-ba43-70ffb1d7a9ea",
+      "profileUrls": []
+    },
+    "ocd-person_93fbb331-6fe5-427f-802d-09881d4913d3": {
+      "displayName": "Dana Jones",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/93fbb331-6fe5-427f-802d-09881d4913d3",
+      "email": "dana.jones@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/93fbb331-6fe5-427f-802d-09881d4913d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/93fbb331-6fe5-427f-802d-09881d4913d3",
+      "profileUrls": []
+    },
+    "ocd-person_91f238a6-29fd-4b65-bc48-1464da11786b": {
+      "displayName": "Danny Britt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/399/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/91f238a6-29fd-4b65-bc48-1464da11786b",
+      "email": "danny.britt@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91f238a6-29fd-4b65-bc48-1464da11786b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/91f238a6-29fd-4b65-bc48-1464da11786b",
+      "profileUrls": []
+    },
+    "ocd-person_d0cbde92-5f2b-4177-822a-f100613a9b30": {
+      "displayName": "Dante Pittman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0cbde92-5f2b-4177-822a-f100613a9b30",
+      "email": "dante.pittman@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0cbde92-5f2b-4177-822a-f100613a9b30"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d0cbde92-5f2b-4177-822a-f100613a9b30",
+      "profileUrls": []
+    },
+    "ocd-person_7074c9f6-6a8e-4c63-b0b3-ae43b9cfba0d": {
+      "displayName": "Dave Craven",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/423/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7074c9f6-6a8e-4c63-b0b3-ae43b9cfba0d",
+      "email": "david.craven@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7074c9f6-6a8e-4c63-b0b3-ae43b9cfba0d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7074c9f6-6a8e-4c63-b0b3-ae43b9cfba0d",
+      "profileUrls": []
+    },
+    "ocd-person_6b06a564-763d-421d-bc9b-4779f4dbc1a4": {
+      "displayName": "David Willis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/779/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6b06a564-763d-421d-bc9b-4779f4dbc1a4",
+      "email": "david.willis@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6b06a564-763d-421d-bc9b-4779f4dbc1a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6b06a564-763d-421d-bc9b-4779f4dbc1a4",
+      "profileUrls": []
+    },
+    "ocd-person_1c0d5d12-7bc0-4296-a148-423e4faa7dae": {
+      "displayName": "DeAndrea Salvador",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/431/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c0d5d12-7bc0-4296-a148-423e4faa7dae",
+      "email": "deandrea.salvador@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c0d5d12-7bc0-4296-a148-423e4faa7dae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c0d5d12-7bc0-4296-a148-423e4faa7dae",
+      "profileUrls": []
+    },
+    "ocd-person_ffdbb3fa-0445-460a-9501-18b5028fbe50": {
+      "displayName": "Dean Arp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/640/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ffdbb3fa-0445-460a-9501-18b5028fbe50",
+      "email": "dean.arp@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ffdbb3fa-0445-460a-9501-18b5028fbe50"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ffdbb3fa-0445-460a-9501-18b5028fbe50",
+      "profileUrls": []
+    },
+    "ocd-person_cab978f1-1c91-41e4-9f2e-69af3c89bbf8": {
+      "displayName": "Deb Butler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/730/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cab978f1-1c91-41e4-9f2e-69af3c89bbf8",
+      "email": "deb.butler@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cab978f1-1c91-41e4-9f2e-69af3c89bbf8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cab978f1-1c91-41e4-9f2e-69af3c89bbf8",
+      "profileUrls": []
+    },
+    "ocd-person_fcff21e8-b2a0-4fe5-8fb9-1b1c084a26e1": {
+      "displayName": "Dennis Riddell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/665/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fcff21e8-b2a0-4fe5-8fb9-1b1c084a26e1",
+      "email": "dennis.riddell@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fcff21e8-b2a0-4fe5-8fb9-1b1c084a26e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fcff21e8-b2a0-4fe5-8fb9-1b1c084a26e1",
+      "profileUrls": []
+    },
+    "ocd-person_636555c9-b55c-47f8-9fcc-c9cb93b27f50": {
+      "displayName": "Destin Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/719/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/636555c9-b55c-47f8-9fcc-c9cb93b27f50",
+      "email": "destin.hall@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/636555c9-b55c-47f8-9fcc-c9cb93b27f50"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/636555c9-b55c-47f8-9fcc-c9cb93b27f50",
+      "profileUrls": []
+    },
+    "ocd-person_034ed56d-8058-4489-be3e-3d4b9977ac4b": {
+      "displayName": "Diane Wheatley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/785/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/034ed56d-8058-4489-be3e-3d4b9977ac4b",
+      "email": "diane.wheatley@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/034ed56d-8058-4489-be3e-3d4b9977ac4b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/034ed56d-8058-4489-be3e-3d4b9977ac4b",
+      "profileUrls": []
+    },
+    "ocd-person_7e1cb220-ff5e-4543-bc51-f44ba7ee0a2b": {
+      "displayName": "Donna White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/728/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e1cb220-ff5e-4543-bc51-f44ba7ee0a2b",
+      "email": "donna.white@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e1cb220-ff5e-4543-bc51-f44ba7ee0a2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e1cb220-ff5e-4543-bc51-f44ba7ee0a2b",
+      "profileUrls": []
+    },
+    "ocd-person_d7308aed-454d-4091-b32c-606f516e9421": {
+      "displayName": "Donnie Loftis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/788/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7308aed-454d-4091-b32c-606f516e9421",
+      "email": "donnie.loftis@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7308aed-454d-4091-b32c-606f516e9421"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7308aed-454d-4091-b32c-606f516e9421",
+      "profileUrls": []
+    },
+    "ocd-person_dd2200c1-2bdb-4afc-a557-ebcbb5f1eee8": {
+      "displayName": "Donny Lambeth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/646/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd2200c1-2bdb-4afc-a557-ebcbb5f1eee8",
+      "email": "donny.lambeth@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd2200c1-2bdb-4afc-a557-ebcbb5f1eee8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dd2200c1-2bdb-4afc-a557-ebcbb5f1eee8",
+      "profileUrls": []
+    },
+    "ocd-person_0573192d-0557-449a-9c3e-8462844a79ab": {
+      "displayName": "Dudley Greene",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/777/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0573192d-0557-449a-9c3e-8462844a79ab",
+      "email": "dudley.greene@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0573192d-0557-449a-9c3e-8462844a79ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0573192d-0557-449a-9c3e-8462844a79ab",
+      "profileUrls": []
+    },
+    "ocd-person_b560f232-dfa2-49f7-81c8-42000cc9027b": {
+      "displayName": "Buck Newton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/443/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b560f232-dfa2-49f7-81c8-42000cc9027b",
+      "email": "buck.newton@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b560f232-dfa2-49f7-81c8-42000cc9027b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b560f232-dfa2-49f7-81c8-42000cc9027b",
+      "profileUrls": []
+    },
+    "ocd-person_b4b6f0a7-baca-4062-947a-989cb9f98356": {
+      "displayName": "Eddie Settle",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/446/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b4b6f0a7-baca-4062-947a-989cb9f98356",
+      "email": "eddie.settle@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b4b6f0a7-baca-4062-947a-989cb9f98356"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b4b6f0a7-baca-4062-947a-989cb9f98356",
+      "profileUrls": []
+    },
+    "ocd-person_10d93679-f5f4-496f-8b7c-89f923038ac0": {
+      "displayName": "Ed Goodwin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/744/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10d93679-f5f4-496f-8b7c-89f923038ac0",
+      "email": "edward.goodwin@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10d93679-f5f4-496f-8b7c-89f923038ac0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/10d93679-f5f4-496f-8b7c-89f923038ac0",
+      "profileUrls": []
+    },
+    "ocd-person_8c10abe1-4b81-404a-9164-9823e023cd2b": {
+      "displayName": "Eric Ager",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/819/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c10abe1-4b81-404a-9164-9823e023cd2b",
+      "email": "eric.ager@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c10abe1-4b81-404a-9164-9823e023cd2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c10abe1-4b81-404a-9164-9823e023cd2b",
+      "profileUrls": []
+    },
+    "ocd-person_ea801bb0-b3bd-4dbc-9164-25e7f4e63f84": {
+      "displayName": "Erin Paré",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/770/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea801bb0-b3bd-4dbc-9164-25e7f4e63f84",
+      "email": "erin.pare@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea801bb0-b3bd-4dbc-9164-25e7f4e63f84"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea801bb0-b3bd-4dbc-9164-25e7f4e63f84",
+      "profileUrls": []
+    },
+    "ocd-person_1a32e77b-9880-467c-88c8-6aeb738f6525": {
+      "displayName": "Frances Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/803/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a32e77b-9880-467c-88c8-6aeb738f6525",
+      "email": "frances.jackson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a32e77b-9880-467c-88c8-6aeb738f6525"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a32e77b-9880-467c-88c8-6aeb738f6525",
+      "profileUrls": []
+    },
+    "ocd-person_f75593f8-b178-47f1-8e72-e403f04dfb5d": {
+      "displayName": "Frank Iler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/598/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f75593f8-b178-47f1-8e72-e403f04dfb5d",
+      "email": "frank.iler@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f75593f8-b178-47f1-8e72-e403f04dfb5d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f75593f8-b178-47f1-8e72-e403f04dfb5d",
+      "profileUrls": []
+    },
+    "ocd-person_1ba9c7a6-3a28-47ec-9704-6f3437463845": {
+      "displayName": "Gale Adcock",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/436/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ba9c7a6-3a28-47ec-9704-6f3437463845",
+      "email": "gale.adcock@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ba9c7a6-3a28-47ec-9704-6f3437463845"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ba9c7a6-3a28-47ec-9704-6f3437463845",
+      "profileUrls": []
+    },
+    "ocd-person_32edee21-40a5-491f-b28e-316ba7262360": {
+      "displayName": "Garland Pierce",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/497/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32edee21-40a5-491f-b28e-316ba7262360",
+      "email": "garland.pierce@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32edee21-40a5-491f-b28e-316ba7262360"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32edee21-40a5-491f-b28e-316ba7262360",
+      "profileUrls": []
+    },
+    "ocd-person_af3f63da-d39a-4542-b0f2-41f118d96f55": {
+      "displayName": "Gladys Robinson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/364/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af3f63da-d39a-4542-b0f2-41f118d96f55",
+      "email": "gladys.robinson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af3f63da-d39a-4542-b0f2-41f118d96f55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af3f63da-d39a-4542-b0f2-41f118d96f55",
+      "profileUrls": []
+    },
+    "ocd-person_d2ab7bb8-d0d6-4824-a42e-d180c2644f9e": {
+      "displayName": "Gloristine Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/794/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2ab7bb8-d0d6-4824-a42e-d180c2644f9e",
+      "email": "gloristine.brown@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2ab7bb8-d0d6-4824-a42e-d180c2644f9e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d2ab7bb8-d0d6-4824-a42e-d180c2644f9e",
+      "profileUrls": []
+    },
+    "ocd-person_aca7632d-5a2a-470c-bb83-6cf374c68172": {
+      "displayName": "Grant Campbell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aca7632d-5a2a-470c-bb83-6cf374c68172",
+      "email": "grant.campbell@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aca7632d-5a2a-470c-bb83-6cf374c68172"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aca7632d-5a2a-470c-bb83-6cf374c68172",
+      "profileUrls": []
+    },
+    "ocd-person_940d4a15-ee12-4a3b-a7b5-70b9dea38379": {
+      "displayName": "Harry Warren",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/630/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/940d4a15-ee12-4a3b-a7b5-70b9dea38379",
+      "email": "harry.warren@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/940d4a15-ee12-4a3b-a7b5-70b9dea38379"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/940d4a15-ee12-4a3b-a7b5-70b9dea38379",
+      "profileUrls": []
+    },
+    "ocd-person_e94fc39b-d33c-4d24-81c7-2cd2cc5aa997": {
+      "displayName": "Haseeb Fatmi",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e94fc39b-d33c-4d24-81c7-2cd2cc5aa997",
+      "email": "haseeb.fatmi@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e94fc39b-d33c-4d24-81c7-2cd2cc5aa997"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e94fc39b-d33c-4d24-81c7-2cd2cc5aa997",
+      "profileUrls": []
+    },
+    "ocd-person_d01232af-826f-441e-85c0-efaedd1ba422": {
+      "displayName": "Heather Rhyne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d01232af-826f-441e-85c0-efaedd1ba422",
+      "email": "heather.rhyne@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d01232af-826f-441e-85c0-efaedd1ba422"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d01232af-826f-441e-85c0-efaedd1ba422",
+      "profileUrls": []
+    },
+    "ocd-person_9b6a3a48-9827-421f-9925-4717340110ab": {
+      "displayName": "Howard Penny",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/768/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b6a3a48-9827-421f-9925-4717340110ab",
+      "email": "howard.penny@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b6a3a48-9827-421f-9925-4717340110ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b6a3a48-9827-421f-9925-4717340110ab",
+      "profileUrls": []
+    },
+    "ocd-person_f7ffa24f-4c1f-416f-bf1d-30d762d9c6c3": {
+      "displayName": "Hugh Blackwell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/580/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f7ffa24f-4c1f-416f-bf1d-30d762d9c6c3",
+      "email": "hugh.blackwell@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f7ffa24f-4c1f-416f-bf1d-30d762d9c6c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f7ffa24f-4c1f-416f-bf1d-30d762d9c6c3",
+      "profileUrls": []
+    },
+    "ocd-person_11c5404c-5cb6-4f99-84a5-711a23e6295f": {
+      "displayName": "Jake Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "113",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/762/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/11c5404c-5cb6-4f99-84a5-711a23e6295f",
+      "email": "jake.johnson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/11c5404c-5cb6-4f99-84a5-711a23e6295f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/11c5404c-5cb6-4f99-84a5-711a23e6295f",
+      "profileUrls": []
+    },
+    "ocd-person_4547831d-14b9-4d9d-9e3c-15b66c389054": {
+      "displayName": "James Roberson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/786/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4547831d-14b9-4d9d-9e3c-15b66c389054",
+      "email": "james.roberson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4547831d-14b9-4d9d-9e3c-15b66c389054"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4547831d-14b9-4d9d-9e3c-15b66c389054",
+      "profileUrls": []
+    },
+    "ocd-person_1a75f967-8f35-40aa-8b0a-990a135e70cb": {
+      "displayName": "Jay Adams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/697/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a75f967-8f35-40aa-8b0a-990a135e70cb",
+      "email": "jay.adams@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a75f967-8f35-40aa-8b0a-990a135e70cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a75f967-8f35-40aa-8b0a-990a135e70cb",
+      "profileUrls": []
+    },
+    "ocd-person_75860d99-3e31-4c38-b511-734f76477c9b": {
+      "displayName": "Jay Chaudhuri",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/395/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/75860d99-3e31-4c38-b511-734f76477c9b",
+      "email": "jay.chaudhuri@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75860d99-3e31-4c38-b511-734f76477c9b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/75860d99-3e31-4c38-b511-734f76477c9b",
+      "profileUrls": []
+    },
+    "ocd-person_f3f10d50-4117-41f8-b2af-c9273d3c425e": {
+      "displayName": "Jeff Zenger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/775/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f3f10d50-4117-41f8-b2af-c9273d3c425e",
+      "email": "jeff.zenger@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f3f10d50-4117-41f8-b2af-c9273d3c425e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f3f10d50-4117-41f8-b2af-c9273d3c425e",
+      "profileUrls": []
+    },
+    "ocd-person_09d4ccb5-4456-4f33-aea7-36f3e2ef9e43": {
+      "displayName": "Jeff McNeely",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/761/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/09d4ccb5-4456-4f33-aea7-36f3e2ef9e43",
+      "email": "jeffrey.mcneely@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/09d4ccb5-4456-4f33-aea7-36f3e2ef9e43"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/09d4ccb5-4456-4f33-aea7-36f3e2ef9e43",
+      "profileUrls": []
+    },
+    "ocd-person_1c0b287a-2695-47e3-8c7a-1868db5c8d5c": {
+      "displayName": "Jennifer Balkcom",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/820/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c0b287a-2695-47e3-8c7a-1868db5c8d5c",
+      "email": "jennifer.balkcom@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c0b287a-2695-47e3-8c7a-1868db5c8d5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c0b287a-2695-47e3-8c7a-1868db5c8d5c",
+      "profileUrls": []
+    },
+    "ocd-person_de679003-a07a-4f53-bb87-fd9bab0af532": {
+      "displayName": "Jerry Tillett",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://tillettforsenate.com/wp-content/uploads/2025/11/1-scaled-450x450.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de679003-a07a-4f53-bb87-fd9bab0af532",
+      "email": "jerry.tillett@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de679003-a07a-4f53-bb87-fd9bab0af532"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de679003-a07a-4f53-bb87-fd9bab0af532",
+      "profileUrls": []
+    },
+    "ocd-person_9793e1e4-641c-4a5c-b1bc-7f6d0a65a655": {
+      "displayName": "Jim Burgin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/412/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9793e1e4-641c-4a5c-b1bc-7f6d0a65a655",
+      "email": "jim.burgin@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9793e1e4-641c-4a5c-b1bc-7f6d0a65a655"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9793e1e4-641c-4a5c-b1bc-7f6d0a65a655",
+      "profileUrls": []
+    },
+    "ocd-person_2fdb425d-47c9-4683-943e-15a566f3552b": {
+      "displayName": "Jimmy Dixon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/613/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2fdb425d-47c9-4683-943e-15a566f3552b",
+      "email": "jimmy.dixon@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2fdb425d-47c9-4683-943e-15a566f3552b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2fdb425d-47c9-4683-943e-15a566f3552b",
+      "profileUrls": []
+    },
+    "ocd-person_cb059250-c895-4a14-bfa2-997aed42155e": {
+      "displayName": "John Torbett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/606/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb059250-c895-4a14-bfa2-997aed42155e",
+      "email": "john.torbett@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb059250-c895-4a14-bfa2-997aed42155e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cb059250-c895-4a14-bfa2-997aed42155e",
+      "profileUrls": []
+    },
+    "ocd-person_3a96a66b-58e9-4ce5-bc6c-803b19c2746d": {
+      "displayName": "John Blust",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a96a66b-58e9-4ce5-bc6c-803b19c2746d",
+      "email": "john.blust@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a96a66b-58e9-4ce5-bc6c-803b19c2746d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3a96a66b-58e9-4ce5-bc6c-803b19c2746d",
+      "profileUrls": []
+    },
+    "ocd-person_7d07a14d-a5dc-46a9-8277-85fee42921a1": {
+      "displayName": "John Lowery",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/1001/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d07a14d-a5dc-46a9-8277-85fee42921a1",
+      "email": "john.lowery@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d07a14d-a5dc-46a9-8277-85fee42921a1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d07a14d-a5dc-46a9-8277-85fee42921a1",
+      "profileUrls": []
+    },
+    "ocd-person_cc410819-75a4-46dd-a3d5-edbd80d9f861": {
+      "displayName": "John Bell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/661/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc410819-75a4-46dd-a3d5-edbd80d9f861",
+      "email": "john.bell@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc410819-75a4-46dd-a3d5-edbd80d9f861"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc410819-75a4-46dd-a3d5-edbd80d9f861",
+      "profileUrls": []
+    },
+    "ocd-person_bde014bb-27c1-42a3-909f-c5d96cca5c3f": {
+      "displayName": "John Sauls",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/393/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bde014bb-27c1-42a3-909f-c5d96cca5c3f",
+      "email": "john.sauls@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bde014bb-27c1-42a3-909f-c5d96cca5c3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bde014bb-27c1-42a3-909f-c5d96cca5c3f",
+      "profileUrls": []
+    },
+    "ocd-person_3622ded7-77d3-46f8-a62b-dad1c8f3e589": {
+      "displayName": "Jonah Garson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3622ded7-77d3-46f8-a62b-dad1c8f3e589",
+      "email": "jonah.garson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3622ded7-77d3-46f8-a62b-dad1c8f3e589"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3622ded7-77d3-46f8-a62b-dad1c8f3e589",
+      "profileUrls": []
+    },
+    "ocd-person_a8fb7327-cfc3-4951-a15f-5a60ba05dcba": {
+      "displayName": "Jonathan Almond",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8fb7327-cfc3-4951-a15f-5a60ba05dcba",
+      "email": "jonathan.almond@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8fb7327-cfc3-4951-a15f-5a60ba05dcba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8fb7327-cfc3-4951-a15f-5a60ba05dcba",
+      "profileUrls": []
+    },
+    "ocd-person_196e72cf-7987-4847-8e2f-03b540064e86": {
+      "displayName": "Jordan Lopez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/196e72cf-7987-4847-8e2f-03b540064e86",
+      "email": "jordan.lopez@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/196e72cf-7987-4847-8e2f-03b540064e86"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/196e72cf-7987-4847-8e2f-03b540064e86",
+      "profileUrls": []
+    },
+    "ocd-person_50435516-ccee-4b72-9075-e27a0bfe0a72": {
+      "displayName": "Joe Pike",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/808/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50435516-ccee-4b72-9075-e27a0bfe0a72",
+      "email": "joe.pike@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50435516-ccee-4b72-9075-e27a0bfe0a72"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50435516-ccee-4b72-9075-e27a0bfe0a72",
+      "profileUrls": []
+    },
+    "ocd-person_3e8067e6-6232-4ebb-979c-d077ab968446": {
+      "displayName": "Joyce Waddell",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/393/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e8067e6-6232-4ebb-979c-d077ab968446",
+      "email": "joyce.waddell@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e8067e6-6232-4ebb-979c-d077ab968446"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e8067e6-6232-4ebb-979c-d077ab968446",
+      "profileUrls": []
+    },
+    "ocd-person_5318144e-d466-40ea-8e35-f0f09bf57760": {
+      "displayName": "Julia Howard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/53/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5318144e-d466-40ea-8e35-f0f09bf57760",
+      "email": "julia.howard@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5318144e-d466-40ea-8e35-f0f09bf57760"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5318144e-d466-40ea-8e35-f0f09bf57760",
+      "profileUrls": []
+    },
+    "ocd-person_e9c35f8c-48f0-46e3-bd47-2e9481abc971": {
+      "displayName": "Julia Greenfield",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9c35f8c-48f0-46e3-bd47-2e9481abc971",
+      "email": "julia.greenfield@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9c35f8c-48f0-46e3-bd47-2e9481abc971"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e9c35f8c-48f0-46e3-bd47-2e9481abc971",
+      "profileUrls": []
+    },
+    "ocd-person_c8ac71ee-e3dc-450f-83f7-efeb363e88bc": {
+      "displayName": "Julie Mayfield",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "49",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/432/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8ac71ee-e3dc-450f-83f7-efeb363e88bc",
+      "email": "julie.mayfield@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8ac71ee-e3dc-450f-83f7-efeb363e88bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8ac71ee-e3dc-450f-83f7-efeb363e88bc",
+      "profileUrls": []
+    },
+    "ocd-person_7b4481a0-466b-44be-8b39-def9e1bc04f8": {
+      "displayName": "Julie von Haefen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/758/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7b4481a0-466b-44be-8b39-def9e1bc04f8",
+      "email": "julie.vonhaefen@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7b4481a0-466b-44be-8b39-def9e1bc04f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7b4481a0-466b-44be-8b39-def9e1bc04f8",
+      "profileUrls": []
+    },
+    "ocd-person_5afbb4dc-a121-414a-b600-53af0936beb8": {
+      "displayName": "Kandie Smith",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/447/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5afbb4dc-a121-414a-b600-53af0936beb8",
+      "email": "kandie.smith@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5afbb4dc-a121-414a-b600-53af0936beb8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5afbb4dc-a121-414a-b600-53af0936beb8",
+      "profileUrls": []
+    },
+    "ocd-person_91f28923-c52e-4a47-aed2-944672902823": {
+      "displayName": "Kanika Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/795/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/91f28923-c52e-4a47-aed2-944672902823",
+      "email": "kanika.brown@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91f28923-c52e-4a47-aed2-944672902823"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/91f28923-c52e-4a47-aed2-944672902823",
+      "profileUrls": []
+    },
+    "ocd-person_c0ca675d-4bd2-462f-9bcb-b7ac8226dbdf": {
+      "displayName": "Karl Gillespie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "120",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/771/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0ca675d-4bd2-462f-9bcb-b7ac8226dbdf",
+      "email": "karl.gillespie@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0ca675d-4bd2-462f-9bcb-b7ac8226dbdf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0ca675d-4bd2-462f-9bcb-b7ac8226dbdf",
+      "profileUrls": []
+    },
+    "ocd-person_a39903f1-cf67-494a-8c6a-4ae15c334fc9": {
+      "displayName": "Keith Kidwell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/749/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a39903f1-cf67-494a-8c6a-4ae15c334fc9",
+      "email": "keith.kidwell@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a39903f1-cf67-494a-8c6a-4ae15c334fc9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a39903f1-cf67-494a-8c6a-4ae15c334fc9",
+      "profileUrls": []
+    },
+    "ocd-person_4edb53d2-f5a1-447d-ac37-36da75a7a4ed": {
+      "displayName": "Kelly Hastings",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/618/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4edb53d2-f5a1-447d-ac37-36da75a7a4ed",
+      "email": "kelly.hastings@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4edb53d2-f5a1-447d-ac37-36da75a7a4ed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4edb53d2-f5a1-447d-ac37-36da75a7a4ed",
+      "profileUrls": []
+    },
+    "ocd-person_410836ee-4f48-4934-8f95-fca6b2d2f051": {
+      "displayName": "Kevin Corbin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "50",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/433/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/410836ee-4f48-4934-8f95-fca6b2d2f051",
+      "email": "kevin.corbin@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/410836ee-4f48-4934-8f95-fca6b2d2f051"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/410836ee-4f48-4934-8f95-fca6b2d2f051",
+      "profileUrls": []
+    },
+    "ocd-person_6d8e0e56-939e-45c4-a9db-2fc370fbbdef": {
+      "displayName": "Kyle Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/704/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d8e0e56-939e-45c4-a9db-2fc370fbbdef",
+      "email": "kyle.hall@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d8e0e56-939e-45c4-a9db-2fc370fbbdef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d8e0e56-939e-45c4-a9db-2fc370fbbdef",
+      "profileUrls": []
+    },
+    "ocd-person_3ed64eae-ecec-4cbf-a436-e7c1471a4cef": {
+      "displayName": "Larry Strickland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/727/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ed64eae-ecec-4cbf-a436-e7c1471a4cef",
+      "email": "larry.strickland@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ed64eae-ecec-4cbf-a436-e7c1471a4cef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ed64eae-ecec-4cbf-a436-e7c1471a4cef",
+      "profileUrls": []
+    },
+    "ocd-person_11c903f8-ce25-4463-8a24-a49394c21955": {
+      "displayName": "Larry Potts",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/724/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/11c903f8-ce25-4463-8a24-a49394c21955",
+      "email": "larry.potts@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/11c903f8-ce25-4463-8a24-a49394c21955"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/11c903f8-ce25-4463-8a24-a49394c21955",
+      "profileUrls": []
+    },
+    "ocd-person_283007b1-e7a2-486b-b19b-5a8126bc4128": {
+      "displayName": "Laura Budd",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/796/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/283007b1-e7a2-486b-b19b-5a8126bc4128",
+      "email": "laura.budd@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/283007b1-e7a2-486b-b19b-5a8126bc4128"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/283007b1-e7a2-486b-b19b-5a8126bc4128",
+      "profileUrls": []
+    },
+    "ocd-person_16a0c907-4efa-45a7-83d2-1c79cc541535": {
+      "displayName": "Lindsey Prather",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/809/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/16a0c907-4efa-45a7-83d2-1c79cc541535",
+      "email": "lindsey.prather@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16a0c907-4efa-45a7-83d2-1c79cc541535"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/16a0c907-4efa-45a7-83d2-1c79cc541535",
+      "profileUrls": []
+    },
+    "ocd-person_a370c6f1-338d-49c3-a0b4-41e885dc0d80": {
+      "displayName": "Lisa Grafstein",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/439/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a370c6f1-338d-49c3-a0b4-41e885dc0d80",
+      "email": "lisa.grafstein@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a370c6f1-338d-49c3-a0b4-41e885dc0d80"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a370c6f1-338d-49c3-a0b4-41e885dc0d80",
+      "profileUrls": []
+    },
+    "ocd-person_21577fbd-e06f-4bc3-8717-e050ff165a74": {
+      "displayName": "Lisa Barnes",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/427/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/21577fbd-e06f-4bc3-8717-e050ff165a74",
+      "email": "lisa.barnes@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/21577fbd-e06f-4bc3-8717-e050ff165a74"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/21577fbd-e06f-4bc3-8717-e050ff165a74",
+      "profileUrls": []
+    },
+    "ocd-person_be5acee4-3874-4414-9aff-77043943c1c1": {
+      "displayName": "Marcia Morey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/732/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be5acee4-3874-4414-9aff-77043943c1c1",
+      "email": "marcia.morey@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be5acee4-3874-4414-9aff-77043943c1c1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be5acee4-3874-4414-9aff-77043943c1c1",
+      "profileUrls": []
+    },
+    "ocd-person_7a50ad08-1f2a-4f5f-9463-b1672d3a60a3": {
+      "displayName": "Maria Cervania",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/798/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a50ad08-1f2a-4f5f-9463-b1672d3a60a3",
+      "email": "maria.cervania@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a50ad08-1f2a-4f5f-9463-b1672d3a60a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7a50ad08-1f2a-4f5f-9463-b1672d3a60a3",
+      "profileUrls": []
+    },
+    "ocd-person_cc238a7c-3222-4ac2-8d4d-3884dd342a5f": {
+      "displayName": "Mark Brody",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/663/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc238a7c-3222-4ac2-8d4d-3884dd342a5f",
+      "email": "mark.brody@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc238a7c-3222-4ac2-8d4d-3884dd342a5f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc238a7c-3222-4ac2-8d4d-3884dd342a5f",
+      "profileUrls": []
+    },
+    "ocd-person_601cab9a-8b58-42fa-a62e-4170ec23b955": {
+      "displayName": "Mark Pless",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/773/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/601cab9a-8b58-42fa-a62e-4170ec23b955",
+      "email": "mark.pless@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/601cab9a-8b58-42fa-a62e-4170ec23b955"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/601cab9a-8b58-42fa-a62e-4170ec23b955",
+      "profileUrls": []
+    },
+    "ocd-person_1afc84ab-30e5-413a-8975-2a552e050aee": {
+      "displayName": "Mark Hollo",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1afc84ab-30e5-413a-8975-2a552e050aee",
+      "email": "mark.hollo@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1afc84ab-30e5-413a-8975-2a552e050aee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1afc84ab-30e5-413a-8975-2a552e050aee",
+      "profileUrls": []
+    },
+    "ocd-person_819581b6-a44a-4d4a-8a08-14c2dccd86f5": {
+      "displayName": "Mary Belk",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/713/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/819581b6-a44a-4d4a-8a08-14c2dccd86f5",
+      "email": "mary.belk@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/819581b6-a44a-4d4a-8a08-14c2dccd86f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/819581b6-a44a-4d4a-8a08-14c2dccd86f5",
+      "profileUrls": []
+    },
+    "ocd-person_1dfa7f10-249d-43aa-930b-a5be9e4fce9f": {
+      "displayName": "Matthew Winslow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/776/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1dfa7f10-249d-43aa-930b-a5be9e4fce9f",
+      "email": "matthew.winslow@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1dfa7f10-249d-43aa-930b-a5be9e4fce9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1dfa7f10-249d-43aa-930b-a5be9e4fce9f",
+      "profileUrls": []
+    },
+    "ocd-person_f0121b49-81cc-45f5-98e1-1fbeee882c81": {
+      "displayName": "Michael Lazzara",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/426/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0121b49-81cc-45f5-98e1-1fbeee882c81",
+      "email": "michael.lazzara@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0121b49-81cc-45f5-98e1-1fbeee882c81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f0121b49-81cc-45f5-98e1-1fbeee882c81",
+      "profileUrls": []
+    },
+    "ocd-person_f40a7222-92eb-4d8e-ad4d-7008b859aae7": {
+      "displayName": "Michael Garrett",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/414/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f40a7222-92eb-4d8e-ad4d-7008b859aae7",
+      "email": "michael.garrett@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f40a7222-92eb-4d8e-ad4d-7008b859aae7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f40a7222-92eb-4d8e-ad4d-7008b859aae7",
+      "profileUrls": []
+    },
+    "ocd-person_082079ab-53d2-43e5-be5f-cb7c6054edd3": {
+      "displayName": "Michael Lee",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/387/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/082079ab-53d2-43e5-be5f-cb7c6054edd3",
+      "email": "michael.lee@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/082079ab-53d2-43e5-be5f-cb7c6054edd3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/082079ab-53d2-43e5-be5f-cb7c6054edd3",
+      "profileUrls": []
+    },
+    "ocd-person_b3b24f9e-5eb4-475e-8b06-7040cfb39fb5": {
+      "displayName": "Mike Colvin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b3b24f9e-5eb4-475e-8b06-7040cfb39fb5",
+      "email": "mike.colvin@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b3b24f9e-5eb4-475e-8b06-7040cfb39fb5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b3b24f9e-5eb4-475e-8b06-7040cfb39fb5",
+      "profileUrls": []
+    },
+    "ocd-person_f6d0fc41-fbfa-4829-aa33-f5977edf1082": {
+      "displayName": "Mike Schietzelt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6d0fc41-fbfa-4829-aa33-f5977edf1082",
+      "email": "mike.schietzelt@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6d0fc41-fbfa-4829-aa33-f5977edf1082"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f6d0fc41-fbfa-4829-aa33-f5977edf1082",
+      "profileUrls": []
+    },
+    "ocd-person_d4713ec5-e36b-49bb-bfc8-6b7fe9c0e9a7": {
+      "displayName": "Mitchell Setzer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/149/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4713ec5-e36b-49bb-bfc8-6b7fe9c0e9a7",
+      "email": "mitchell.setzer@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4713ec5-e36b-49bb-bfc8-6b7fe9c0e9a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4713ec5-e36b-49bb-bfc8-6b7fe9c0e9a7",
+      "profileUrls": []
+    },
+    "ocd-person_018cd1c9-5b84-4f8e-8a1d-6f0326ce1f2f": {
+      "displayName": "Monika Johnson-Hostler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/018cd1c9-5b84-4f8e-8a1d-6f0326ce1f2f",
+      "email": "monika.johnson-hostler@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/018cd1c9-5b84-4f8e-8a1d-6f0326ce1f2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/018cd1c9-5b84-4f8e-8a1d-6f0326ce1f2f",
+      "profileUrls": []
+    },
+    "ocd-person_c733e47e-af6a-4f31-a350-010043b5164b": {
+      "displayName": "Mujtaba Mohammed",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/417/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c733e47e-af6a-4f31-a350-010043b5164b",
+      "email": "mujtaba.mohammed@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c733e47e-af6a-4f31-a350-010043b5164b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c733e47e-af6a-4f31-a350-010043b5164b",
+      "profileUrls": []
+    },
+    "ocd-person_6acc3963-2724-4d88-8762-f78df333be94": {
+      "displayName": "Nasif Majeed",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/752/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6acc3963-2724-4d88-8762-f78df333be94",
+      "email": "nasif.majeed@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6acc3963-2724-4d88-8762-f78df333be94"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6acc3963-2724-4d88-8762-f78df333be94",
+      "profileUrls": []
+    },
+    "ocd-person_121cec2b-d03f-45bc-a835-1ae5f4eb18d3": {
+      "displayName": "Natalie Murdock",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/422/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/121cec2b-d03f-45bc-a835-1ae5f4eb18d3",
+      "email": "natalie.murdock@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/121cec2b-d03f-45bc-a835-1ae5f4eb18d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/121cec2b-d03f-45bc-a835-1ae5f4eb18d3",
+      "profileUrls": []
+    },
+    "ocd-person_1e2d0ef7-d021-4427-af07-14fae1ad5aa0": {
+      "displayName": "Neal Jackson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/804/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e2d0ef7-d021-4427-af07-14fae1ad5aa0",
+      "email": "neal.jackson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e2d0ef7-d021-4427-af07-14fae1ad5aa0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e2d0ef7-d021-4427-af07-14fae1ad5aa0",
+      "profileUrls": []
+    },
+    "ocd-person_7493bee0-b1ed-4d45-b772-b7fce91be4ff": {
+      "displayName": "Norman Sanderson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/375/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7493bee0-b1ed-4d45-b772-b7fce91be4ff",
+      "email": "norman.sanderson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7493bee0-b1ed-4d45-b772-b7fce91be4ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7493bee0-b1ed-4d45-b772-b7fce91be4ff",
+      "profileUrls": []
+    },
+    "ocd-person_a73e339a-9724-45a5-9ebd-f1ca506374a0": {
+      "displayName": "Paul Lowe",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/394/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a73e339a-9724-45a5-9ebd-f1ca506374a0",
+      "email": "paul.lowe@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a73e339a-9724-45a5-9ebd-f1ca506374a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a73e339a-9724-45a5-9ebd-f1ca506374a0",
+      "profileUrls": []
+    },
+    "ocd-person_8f02ce28-e826-48f7-adc1-11f8e5c2ed26": {
+      "displayName": "Paul Scott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f02ce28-e826-48f7-adc1-11f8e5c2ed26",
+      "email": "paul.scott@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f02ce28-e826-48f7-adc1-11f8e5c2ed26"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8f02ce28-e826-48f7-adc1-11f8e5c2ed26",
+      "profileUrls": []
+    },
+    "ocd-person_f276e61a-c569-4924-b302-caeda17a306a": {
+      "displayName": "Phil Berger",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/64/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f276e61a-c569-4924-b302-caeda17a306a",
+      "email": "phil.berger@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f276e61a-c569-4924-b302-caeda17a306a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f276e61a-c569-4924-b302-caeda17a306a",
+      "profileUrls": []
+    },
+    "ocd-person_efae51b3-e547-46c0-87df-4ac35c0c60de": {
+      "displayName": "Phil Rubin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/844/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/efae51b3-e547-46c0-87df-4ac35c0c60de",
+      "email": "phillip.rubin@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/efae51b3-e547-46c0-87df-4ac35c0c60de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/efae51b3-e547-46c0-87df-4ac35c0c60de",
+      "profileUrls": []
+    },
+    "ocd-person_eab6e9df-d2e4-4476-b09d-cda1de0cf654": {
+      "displayName": "Phil Shepard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/628/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eab6e9df-d2e4-4476-b09d-cda1de0cf654",
+      "email": "phil.shepard@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eab6e9df-d2e4-4476-b09d-cda1de0cf654"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eab6e9df-d2e4-4476-b09d-cda1de0cf654",
+      "profileUrls": []
+    },
+    "ocd-person_4c2e2654-2647-4394-8efe-f09532225ff6": {
+      "displayName": "Pricey Harrison",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/504/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4c2e2654-2647-4394-8efe-f09532225ff6",
+      "email": "pricey.harrison@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4c2e2654-2647-4394-8efe-f09532225ff6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4c2e2654-2647-4394-8efe-f09532225ff6",
+      "profileUrls": []
+    },
+    "ocd-person_25828c07-8295-45af-bd01-b044b59d530a": {
+      "displayName": "Ralph Hise",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/298/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25828c07-8295-45af-bd01-b044b59d530a",
+      "email": "ralph.hise@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25828c07-8295-45af-bd01-b044b59d530a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25828c07-8295-45af-bd01-b044b59d530a",
+      "profileUrls": []
+    },
+    "ocd-person_27cea850-e6f2-4fe8-a02e-26f9867d00f1": {
+      "displayName": "Ray Pickett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/772/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27cea850-e6f2-4fe8-a02e-26f9867d00f1",
+      "email": "ray.pickett@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27cea850-e6f2-4fe8-a02e-26f9867d00f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/27cea850-e6f2-4fe8-a02e-26f9867d00f1",
+      "profileUrls": []
+    },
+    "ocd-person_7ee23b19-064e-4531-a9e8-2e928f8f2203": {
+      "displayName": "Renée Price",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/810/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ee23b19-064e-4531-a9e8-2e928f8f2203",
+      "email": "renee.price@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ee23b19-064e-4531-a9e8-2e928f8f2203"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7ee23b19-064e-4531-a9e8-2e928f8f2203",
+      "profileUrls": []
+    },
+    "ocd-person_3aa6f3c5-cd15-42e1-907e-92e6f5362c8f": {
+      "displayName": "Robert Reives",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/684/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3aa6f3c5-cd15-42e1-907e-92e6f5362c8f",
+      "email": "robert.reives@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3aa6f3c5-cd15-42e1-907e-92e6f5362c8f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3aa6f3c5-cd15-42e1-907e-92e6f5362c8f",
+      "profileUrls": []
+    },
+    "ocd-person_230ed41f-56c1-459d-a66d-7ab0a3a8342b": {
+      "displayName": "Rodney Pierce",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/230ed41f-56c1-459d-a66d-7ab0a3a8342b",
+      "email": "rodney.pierce@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/230ed41f-56c1-459d-a66d-7ab0a3a8342b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/230ed41f-56c1-459d-a66d-7ab0a3a8342b",
+      "profileUrls": []
+    },
+    "ocd-person_4f490403-b729-4f33-b3ba-5417db20cb0b": {
+      "displayName": "Sam Watford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/687/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f490403-b729-4f33-b3ba-5417db20cb0b",
+      "email": "sam.watford@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f490403-b729-4f33-b3ba-5417db20cb0b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f490403-b729-4f33-b3ba-5417db20cb0b",
+      "profileUrls": []
+    },
+    "ocd-person_4eb017f8-318e-43ba-b0c5-9fecbc3d0530": {
+      "displayName": "Sarah Crawford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/800/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4eb017f8-318e-43ba-b0c5-9fecbc3d0530",
+      "email": "sarah.crawford@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4eb017f8-318e-43ba-b0c5-9fecbc3d0530"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4eb017f8-318e-43ba-b0c5-9fecbc3d0530",
+      "profileUrls": []
+    },
+    "ocd-person_f0d9b7f4-abb7-4111-b640-766a1f81d653": {
+      "displayName": "Shelly Willingham",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/700/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0d9b7f4-abb7-4111-b640-766a1f81d653",
+      "email": "shelly.willingham@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0d9b7f4-abb7-4111-b640-766a1f81d653"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f0d9b7f4-abb7-4111-b640-766a1f81d653",
+      "profileUrls": []
+    },
+    "ocd-person_c8c4c09a-5b3a-4521-82d4-2e2ded1b6b0a": {
+      "displayName": "Sophia Chitlik",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8c4c09a-5b3a-4521-82d4-2e2ded1b6b0a",
+      "email": "sophia.chitlik@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8c4c09a-5b3a-4521-82d4-2e2ded1b6b0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8c4c09a-5b3a-4521-82d4-2e2ded1b6b0a",
+      "profileUrls": []
+    },
+    "ocd-person_6b6dc936-a880-4bdb-9fba-11e0a2ff9f01": {
+      "displayName": "Stephen Ross",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/812/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6b6dc936-a880-4bdb-9fba-11e0a2ff9f01",
+      "email": "stephen.ross@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6b6dc936-a880-4bdb-9fba-11e0a2ff9f01"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6b6dc936-a880-4bdb-9fba-11e0a2ff9f01",
+      "profileUrls": []
+    },
+    "ocd-person_d0af18d6-b4e1-4a9a-92f3-a6950961e953": {
+      "displayName": "Steve Jarvis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/430/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0af18d6-b4e1-4a9a-92f3-a6950961e953",
+      "email": "steve.jarvis@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0af18d6-b4e1-4a9a-92f3-a6950961e953"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d0af18d6-b4e1-4a9a-92f3-a6950961e953",
+      "profileUrls": []
+    },
+    "ocd-person_e4c62004-8706-4984-acb1-0140967173f0": {
+      "displayName": "Steve Tyson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/774/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4c62004-8706-4984-acb1-0140967173f0",
+      "email": "steve.tyson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4c62004-8706-4984-acb1-0140967173f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4c62004-8706-4984-acb1-0140967173f0",
+      "profileUrls": []
+    },
+    "ocd-person_f29f268e-5a29-4f49-8c5e-3fa19688f4a2": {
+      "displayName": "Sydney Batch",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/434/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f29f268e-5a29-4f49-8c5e-3fa19688f4a2",
+      "email": "sydney.batch@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f29f268e-5a29-4f49-8c5e-3fa19688f4a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f29f268e-5a29-4f49-8c5e-3fa19688f4a2",
+      "profileUrls": []
+    },
+    "ocd-person_b654a887-2eca-41f7-83ba-60044df0fc1c": {
+      "displayName": "Ted Davis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/637/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b654a887-2eca-41f7-83ba-60044df0fc1c",
+      "email": "ted.davis@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b654a887-2eca-41f7-83ba-60044df0fc1c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b654a887-2eca-41f7-83ba-60044df0fc1c",
+      "profileUrls": []
+    },
+    "ocd-person_1ac38d5f-d089-4589-bcc4-bef1f1675956": {
+      "displayName": "Terry Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/783/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ac38d5f-d089-4589-bcc4-bef1f1675956",
+      "email": "terry.brown@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ac38d5f-d089-4589-bcc4-bef1f1675956"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ac38d5f-d089-4589-bcc4-bef1f1675956",
+      "profileUrls": []
+    },
+    "ocd-person_20f45197-ec0c-4031-a889-2825bffb008a": {
+      "displayName": "Tim Moffitt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "48",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/438/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20f45197-ec0c-4031-a889-2825bffb008a",
+      "email": "tim.moffitt@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20f45197-ec0c-4031-a889-2825bffb008a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20f45197-ec0c-4031-a889-2825bffb008a",
+      "profileUrls": []
+    },
+    "ocd-person_1bc1818f-49fd-478a-affa-1f167adcfb51": {
+      "displayName": "Tim Longest",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/818/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1bc1818f-49fd-478a-affa-1f167adcfb51",
+      "email": "tim.longest@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1bc1818f-49fd-478a-affa-1f167adcfb51"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1bc1818f-49fd-478a-affa-1f167adcfb51",
+      "profileUrls": []
+    },
+    "ocd-person_f836e608-2d16-4792-bec5-0993fa2db3aa": {
+      "displayName": "Tim Reeder",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/811/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f836e608-2d16-4792-bec5-0993fa2db3aa",
+      "email": "timothy.reeder@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f836e608-2d16-4792-bec5-0993fa2db3aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f836e608-2d16-4792-bec5-0993fa2db3aa",
+      "profileUrls": []
+    },
+    "ocd-person_1a7c3ce0-97be-4601-895d-8300458a7e42": {
+      "displayName": "Todd Carver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a7c3ce0-97be-4601-895d-8300458a7e42",
+      "email": "todd.carver@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a7c3ce0-97be-4601-895d-8300458a7e42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a7c3ce0-97be-4601-895d-8300458a7e42",
+      "profileUrls": []
+    },
+    "ocd-person_37e615d5-0c02-488c-83e2-e6e6df5b8184": {
+      "displayName": "Todd Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/406/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37e615d5-0c02-488c-83e2-e6e6df5b8184",
+      "email": "todd.johnson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37e615d5-0c02-488c-83e2-e6e6df5b8184"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37e615d5-0c02-488c-83e2-e6e6df5b8184",
+      "profileUrls": []
+    },
+    "ocd-person_81a19cd2-9493-4b85-b92b-44df8777530e": {
+      "displayName": "Tom McInnis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/389/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/81a19cd2-9493-4b85-b92b-44df8777530e",
+      "email": "tom.mcinnis@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/81a19cd2-9493-4b85-b92b-44df8777530e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/81a19cd2-9493-4b85-b92b-44df8777530e",
+      "profileUrls": []
+    },
+    "ocd-person_47d80aae-1c7b-4330-96bd-76db7fe8b060": {
+      "displayName": "Tracy Clark",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/47d80aae-1c7b-4330-96bd-76db7fe8b060",
+      "email": "tracy.clark@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/47d80aae-1c7b-4330-96bd-76db7fe8b060"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/47d80aae-1c7b-4330-96bd-76db7fe8b060",
+      "profileUrls": []
+    },
+    "ocd-person_6045737f-cc7a-4cf5-b7e6-12419deed77b": {
+      "displayName": "Tricia Cotham",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/817/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6045737f-cc7a-4cf5-b7e6-12419deed77b",
+      "email": "tricia.cotham@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6045737f-cc7a-4cf5-b7e6-12419deed77b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6045737f-cc7a-4cf5-b7e6-12419deed77b",
+      "profileUrls": []
+    },
+    "ocd-person_1ba98521-ee10-414a-9cf0-8b389ad02ffe": {
+      "displayName": "Val Applewhite",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/440/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ba98521-ee10-414a-9cf0-8b389ad02ffe",
+      "email": "val.applewhite@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ba98521-ee10-414a-9cf0-8b389ad02ffe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ba98521-ee10-414a-9cf0-8b389ad02ffe",
+      "profileUrls": []
+    },
+    "ocd-person_baca6c05-f6c5-4239-bf9b-c4f57001273d": {
+      "displayName": "Vernetta Alston",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/765/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/baca6c05-f6c5-4239-bf9b-c4f57001273d",
+      "email": "vernetta.alston@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/baca6c05-f6c5-4239-bf9b-c4f57001273d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/baca6c05-f6c5-4239-bf9b-c4f57001273d",
+      "profileUrls": []
+    },
+    "ocd-person_ece1f23b-841d-4145-9719-3807bf29f861": {
+      "displayName": "Vickie Sawyer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/405/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ece1f23b-841d-4145-9719-3807bf29f861",
+      "email": "vickie.sawyer@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ece1f23b-841d-4145-9719-3807bf29f861"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ece1f23b-841d-4145-9719-3807bf29f861",
+      "profileUrls": []
+    },
+    "ocd-person_fe39f817-2024-401d-a0a8-3818ca22bdb1": {
+      "displayName": "Ted Alexander",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/416/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe39f817-2024-401d-a0a8-3818ca22bdb1",
+      "email": "ted.alexander@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe39f817-2024-401d-a0a8-3818ca22bdb1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe39f817-2024-401d-a0a8-3818ca22bdb1",
+      "profileUrls": []
+    },
+    "ocd-person_5397305f-16ba-460d-aa16-3bee6185299b": {
+      "displayName": "Warren Daniel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/S/295/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5397305f-16ba-460d-aa16-3bee6185299b",
+      "email": "warren.daniel@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5397305f-16ba-460d-aa16-3bee6185299b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5397305f-16ba-460d-aa16-3bee6185299b",
+      "profileUrls": []
+    },
+    "ocd-person_5eadd1cd-7d46-448d-9608-2901b596b24f": {
+      "displayName": "William Brisson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/558/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5eadd1cd-7d46-448d-9608-2901b596b24f",
+      "email": "william.brisson@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5eadd1cd-7d46-448d-9608-2901b596b24f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5eadd1cd-7d46-448d-9608-2901b596b24f",
+      "profileUrls": []
+    },
+    "ocd-person_da2ebbae-4f50-4a95-927d-359ed2a9a42b": {
+      "displayName": "Woodson Bradley",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nc",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/da2ebbae-4f50-4a95-927d-359ed2a9a42b",
+      "email": "woodson.bradley@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da2ebbae-4f50-4a95-927d-359ed2a9a42b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/da2ebbae-4f50-4a95-927d-359ed2a9a42b",
+      "profileUrls": []
+    },
+    "ocd-person_89065b80-ca15-43b3-bbe5-c7bb5e3a3843": {
+      "displayName": "Wyatt Gable",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/89065b80-ca15-43b3-bbe5-c7bb5e3a3843",
+      "email": "wyatt.gable@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89065b80-ca15-43b3-bbe5-c7bb5e3a3843"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/89065b80-ca15-43b3-bbe5-c7bb5e3a3843",
+      "profileUrls": []
+    },
+    "ocd-person_d48b59a1-cf27-438e-8a25-2f8f179992f2": {
+      "displayName": "Ya Liu",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/806/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d48b59a1-cf27-438e-8a25-2f8f179992f2",
+      "email": "ya.liu@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d48b59a1-cf27-438e-8a25-2f8f179992f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d48b59a1-cf27-438e-8a25-2f8f179992f2",
+      "profileUrls": []
+    },
+    "ocd-person_6dea5a89-20c8-4370-94c2-0dac7fe29d77": {
+      "displayName": "Zack Hawkins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nc",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ncleg.gov/Members/MemberImage/H/742/Low",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6dea5a89-20c8-4370-94c2-0dac7fe29d77",
+      "email": "zack.hawkins@ncleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6dea5a89-20c8-4370-94c2-0dac7fe29d77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6dea5a89-20c8-4370-94c2-0dac7fe29d77",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 170,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-nc",
+      "enabled": false
+    }
+  }
+}

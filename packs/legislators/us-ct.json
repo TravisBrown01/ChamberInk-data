@@ -1,0 +1,4691 @@
+{
+  "jurisdictionId": "us-ct",
+  "generatedAt": "2026-11-30T04:08:18Z",
+  "count": 187,
+  "legislators": {
+    "ocd-person_b43c741a-89b2-4e46-abfc-1d75f26189fe": {
+      "displayName": "Aimee Berger-Girvalo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Berger-Girvalo/images/Berger-Girvalo_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b43c741a-89b2-4e46-abfc-1d75f26189fe",
+      "email": "aimee.berger-girvalo@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b43c741a-89b2-4e46-abfc-1d75f26189fe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b43c741a-89b2-4e46-abfc-1d75f26189fe",
+      "profileUrls": []
+    },
+    "ocd-person_3e0a00e8-0ec8-418d-a2e3-a7eef0a5d186": {
+      "displayName": "Al Paolillo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Paolillo/images/Paolillo_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e0a00e8-0ec8-418d-a2e3-a7eef0a5d186",
+      "email": "alphonse.paolillo@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e0a00e8-0ec8-418d-a2e3-a7eef0a5d186"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3e0a00e8-0ec8-418d-a2e3-a7eef0a5d186",
+      "profileUrls": []
+    },
+    "ocd-person_ff1c4d90-5cc3-4ff9-8f31-454d03803816": {
+      "displayName": "Amy Morrin Bello",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/MorrinBello/images/MorrinBello_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff1c4d90-5cc3-4ff9-8f31-454d03803816",
+      "email": "amy.morrinbello@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff1c4d90-5cc3-4ff9-8f31-454d03803816"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ff1c4d90-5cc3-4ff9-8f31-454d03803816",
+      "profileUrls": []
+    },
+    "ocd-person_9b751b3f-3f56-43dd-8eab-1cfdb81d7b34": {
+      "displayName": "Amy Romano",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "113",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b751b3f-3f56-43dd-8eab-1cfdb81d7b34",
+      "email": "amy.romano@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b751b3f-3f56-43dd-8eab-1cfdb81d7b34"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9b751b3f-3f56-43dd-8eab-1cfdb81d7b34",
+      "profileUrls": []
+    },
+    "ocd-person_e823b0bf-1132-4ed8-b860-e0febf9a275a": {
+      "displayName": "Andre Baker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "124",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Baker/images/Baker_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e823b0bf-1132-4ed8-b860-e0febf9a275a",
+      "email": "andre.baker@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e823b0bf-1132-4ed8-b860-e0febf9a275a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e823b0bf-1132-4ed8-b860-e0febf9a275a",
+      "profileUrls": []
+    },
+    "ocd-person_087a813d-b14a-4205-a08f-cec795647318": {
+      "displayName": "Anne Dauphinais",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/044.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/087a813d-b14a-4205-a08f-cec795647318",
+      "email": "anne.dauphinais@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/087a813d-b14a-4205-a08f-cec795647318"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/087a813d-b14a-4205-a08f-cec795647318",
+      "profileUrls": []
+    },
+    "ocd-person_ce2070f7-9487-4856-976b-9bbd6a2f1617": {
+      "displayName": "Anne Hughes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "135",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Hughes/images/Hughes_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce2070f7-9487-4856-976b-9bbd6a2f1617",
+      "email": "anne.hughes@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce2070f7-9487-4856-976b-9bbd6a2f1617"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ce2070f7-9487-4856-976b-9bbd6a2f1617",
+      "profileUrls": []
+    },
+    "ocd-person_c7160abf-d376-484d-b87e-600a398ab503": {
+      "displayName": "Anthony Nolan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Nolan/images/Nolan_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c7160abf-d376-484d-b87e-600a398ab503",
+      "email": "anthony.nolan@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c7160abf-d376-484d-b87e-600a398ab503"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c7160abf-d376-484d-b87e-600a398ab503",
+      "profileUrls": []
+    },
+    "ocd-person_caaba025-7a5a-401d-8714-73f627651196": {
+      "displayName": "Tone Felipe",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "130",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Felipe/images/Felipe_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/caaba025-7a5a-401d-8714-73f627651196",
+      "email": "antonio.felipe@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/caaba025-7a5a-401d-8714-73f627651196"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/caaba025-7a5a-401d-8714-73f627651196",
+      "profileUrls": []
+    },
+    "ocd-person_5e12bcd3-8cc0-4a0f-9c7c-4ecec6442948": {
+      "displayName": "Arnie Jensen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "131",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e12bcd3-8cc0-4a0f-9c7c-4ecec6442948",
+      "email": "arnold.jensen@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e12bcd3-8cc0-4a0f-9c7c-4ecec6442948"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5e12bcd3-8cc0-4a0f-9c7c-4ecec6442948",
+      "profileUrls": []
+    },
+    "ocd-person_32ad6577-b1ee-411f-9dca-e40e06226703": {
+      "displayName": "Aundré Bumgardner",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/041.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32ad6577-b1ee-411f-9dca-e40e06226703",
+      "email": "aundre.bumgardner@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32ad6577-b1ee-411f-9dca-e40e06226703"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/32ad6577-b1ee-411f-9dca-e40e06226703",
+      "profileUrls": []
+    },
+    "ocd-person_240d52a3-33df-495c-b1a0-142cc43f3fce": {
+      "displayName": "Ben McGorty",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "122",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/122.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/240d52a3-33df-495c-b1a0-142cc43f3fce",
+      "email": "ben.mcgorty@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/240d52a3-33df-495c-b1a0-142cc43f3fce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/240d52a3-33df-495c-b1a0-142cc43f3fce",
+      "profileUrls": []
+    },
+    "ocd-person_1c270bf3-7cc6-4e11-93fb-e35f5d9a1774": {
+      "displayName": "Billy Buckbee",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/067.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c270bf3-7cc6-4e11-93fb-e35f5d9a1774",
+      "email": "bill.buckbee@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c270bf3-7cc6-4e11-93fb-e35f5d9a1774"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1c270bf3-7cc6-4e11-93fb-e35f5d9a1774",
+      "profileUrls": []
+    },
+    "ocd-person_e4ee574a-8df3-46b3-93cb-3ec24cb49144": {
+      "displayName": "Bill Heffernan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/115.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4ee574a-8df3-46b3-93cb-3ec24cb49144",
+      "email": "bill.heffernan@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4ee574a-8df3-46b3-93cb-3ec24cb49144"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e4ee574a-8df3-46b3-93cb-3ec24cb49144",
+      "profileUrls": []
+    },
+    "ocd-person_7836916c-08a2-430a-99eb-580f7cf50e81": {
+      "displayName": "Bob Duff",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7836916c-08a2-430a-99eb-580f7cf50e81",
+      "email": "duff@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7836916c-08a2-430a-99eb-580f7cf50e81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7836916c-08a2-430a-99eb-580f7cf50e81",
+      "profileUrls": []
+    },
+    "ocd-person_97e1ed70-218e-41d6-abad-73cf8c717c5b": {
+      "displayName": "Bob Godfrey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Godfrey/images/Godfrey_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/97e1ed70-218e-41d6-abad-73cf8c717c5b",
+      "email": "bob.godfrey@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97e1ed70-218e-41d6-abad-73cf8c717c5b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/97e1ed70-218e-41d6-abad-73cf8c717c5b",
+      "profileUrls": []
+    },
+    "ocd-person_6e4977fe-2ed9-4e1c-93ce-c837766d2896": {
+      "displayName": "Bobby Gibson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Gibson/images/Gibson_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e4977fe-2ed9-4e1c-93ce-c837766d2896",
+      "email": "bobby.gibson@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e4977fe-2ed9-4e1c-93ce-c837766d2896"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6e4977fe-2ed9-4e1c-93ce-c837766d2896",
+      "profileUrls": []
+    },
+    "ocd-person_e8ce793e-671a-41fa-818a-42b534fa9c6b": {
+      "displayName": "Brandon Chafee",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Chafee/images/Chafee_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8ce793e-671a-41fa-818a-42b534fa9c6b",
+      "email": "brandon.chafee@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8ce793e-671a-41fa-818a-42b534fa9c6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e8ce793e-671a-41fa-818a-42b534fa9c6b",
+      "profileUrls": []
+    },
+    "ocd-person_fc3ba144-870e-4603-b2a4-26d3e80b5c70": {
+      "displayName": "Brian Lanoue",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/045.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc3ba144-870e-4603-b2a4-26d3e80b5c70",
+      "email": "brian.lanoue@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc3ba144-870e-4603-b2a4-26d3e80b5c70"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fc3ba144-870e-4603-b2a4-26d3e80b5c70",
+      "profileUrls": []
+    },
+    "ocd-person_e9c9ef28-807a-4efe-983f-d194c54ed41a": {
+      "displayName": "Cara Pavalock-D'Amato",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/077.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9c9ef28-807a-4efe-983f-d194c54ed41a",
+      "email": "cara.pavalock@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9c9ef28-807a-4efe-983f-d194c54ed41a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e9c9ef28-807a-4efe-983f-d194c54ed41a",
+      "profileUrls": []
+    },
+    "ocd-person_5e47f657-ab56-4673-bebb-5a7c1a0410db": {
+      "displayName": "Carol Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e47f657-ab56-4673-bebb-5a7c1a0410db",
+      "email": "carol.hall@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e47f657-ab56-4673-bebb-5a7c1a0410db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5e47f657-ab56-4673-bebb-5a7c1a0410db",
+      "profileUrls": []
+    },
+    "ocd-person_aec1fe1b-02ac-4802-be69-8714ec0b848e": {
+      "displayName": "Cathy Osten",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aec1fe1b-02ac-4802-be69-8714ec0b848e",
+      "email": "osten@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aec1fe1b-02ac-4802-be69-8714ec0b848e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aec1fe1b-02ac-4802-be69-8714ec0b848e",
+      "profileUrls": []
+    },
+    "ocd-person_5310d199-fa92-40aa-8d0b-efad6d3027b2": {
+      "displayName": "Ceci Maher",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/S26.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5310d199-fa92-40aa-8d0b-efad6d3027b2",
+      "email": "ceci.maher@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5310d199-fa92-40aa-8d0b-efad6d3027b2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5310d199-fa92-40aa-8d0b-efad6d3027b2",
+      "profileUrls": []
+    },
+    "ocd-person_3dac820b-e022-4ee6-a5d5-4b194f8988ec": {
+      "displayName": "Chris Aniskovich",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/035.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3dac820b-e022-4ee6-a5d5-4b194f8988ec",
+      "email": "chris.aniskovich@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3dac820b-e022-4ee6-a5d5-4b194f8988ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3dac820b-e022-4ee6-a5d5-4b194f8988ec",
+      "profileUrls": []
+    },
+    "ocd-person_fdce734b-2080-4a62-bf9c-baec09572938": {
+      "displayName": "Chris Stewart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fdce734b-2080-4a62-bf9c-baec09572938",
+      "email": "chris.stewart@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fdce734b-2080-4a62-bf9c-baec09572938"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fdce734b-2080-4a62-bf9c-baec09572938",
+      "profileUrls": []
+    },
+    "ocd-person_88d052d8-3d97-4e23-8abd-53311294acfd": {
+      "displayName": "Christie Carpino",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/032.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/88d052d8-3d97-4e23-8abd-53311294acfd",
+      "email": "christie.carpino@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/88d052d8-3d97-4e23-8abd-53311294acfd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/88d052d8-3d97-4e23-8abd-53311294acfd",
+      "profileUrls": []
+    },
+    "ocd-person_5e2acad1-d976-4a7d-997b-52b5b400a654": {
+      "displayName": "Christine Cohen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e2acad1-d976-4a7d-997b-52b5b400a654",
+      "email": "christine.cohen@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e2acad1-d976-4a7d-997b-52b5b400a654"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5e2acad1-d976-4a7d-997b-52b5b400a654",
+      "profileUrls": []
+    },
+    "ocd-person_7fda8e36-f73d-43e2-bf43-8365c617d94e": {
+      "displayName": "Chris Poulos",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/081.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7fda8e36-f73d-43e2-bf43-8365c617d94e",
+      "email": "chris.poulos@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7fda8e36-f73d-43e2-bf43-8365c617d94e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7fda8e36-f73d-43e2-bf43-8365c617d94e",
+      "profileUrls": []
+    },
+    "ocd-person_ea0027a9-6952-4b74-a771-a14ced4e647e": {
+      "displayName": "Christopher Rosario",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "128",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Rosario/images/Rosario_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea0027a9-6952-4b74-a771-a14ced4e647e",
+      "email": "christopher.rosario@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea0027a9-6952-4b74-a771-a14ced4e647e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ea0027a9-6952-4b74-a771-a14ced4e647e",
+      "profileUrls": []
+    },
+    "ocd-person_fcc3d3fa-4b4d-4d3c-b512-003a58657a85": {
+      "displayName": "Corey Paris",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "145",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Paris/images/Paris_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fcc3d3fa-4b4d-4d3c-b512-003a58657a85",
+      "email": "corey.paris@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fcc3d3fa-4b4d-4d3c-b512-003a58657a85"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fcc3d3fa-4b4d-4d3c-b512-003a58657a85",
+      "profileUrls": []
+    },
+    "ocd-person_02ce0fa3-ac25-42dd-9f5e-ee44b7e9d542": {
+      "displayName": "Craig Fishbein",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/02ce0fa3-ac25-42dd-9f5e-ee44b7e9d542",
+      "email": "craig.fishbein@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/02ce0fa3-ac25-42dd-9f5e-ee44b7e9d542"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/02ce0fa3-ac25-42dd-9f5e-ee44b7e9d542",
+      "profileUrls": []
+    },
+    "ocd-person_dfc1bead-50cd-4c34-9dc6-5d80c7a09589": {
+      "displayName": "Cristin McCarthy Vahey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "133",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/McCarthyVahey/images/McCarthyVahey_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dfc1bead-50cd-4c34-9dc6-5d80c7a09589",
+      "email": "cristin.mccarthyvahey@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dfc1bead-50cd-4c34-9dc6-5d80c7a09589"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/dfc1bead-50cd-4c34-9dc6-5d80c7a09589",
+      "profileUrls": []
+    },
+    "ocd-person_cb28efe4-6e12-4488-bf75-491066cec97f": {
+      "displayName": "Dan Gaiewski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/040.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb28efe4-6e12-4488-bf75-491066cec97f",
+      "email": "daniel.gaiewski@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb28efe4-6e12-4488-bf75-491066cec97f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cb28efe4-6e12-4488-bf75-491066cec97f",
+      "profileUrls": []
+    },
+    "ocd-person_9c30cf12-f07a-4c35-be3f-97bd3a778767": {
+      "displayName": "Dave DeFronzo",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c30cf12-f07a-4c35-be3f-97bd3a778767",
+      "email": "dave.defronzo@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c30cf12-f07a-4c35-be3f-97bd3a778767"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9c30cf12-f07a-4c35-be3f-97bd3a778767",
+      "profileUrls": []
+    },
+    "ocd-person_12835342-bb95-428a-ace3-78c51c3e8443": {
+      "displayName": "Dave Yaccarino",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/12835342-bb95-428a-ace3-78c51c3e8443",
+      "email": "dave.yaccarino@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/12835342-bb95-428a-ace3-78c51c3e8443"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/12835342-bb95-428a-ace3-78c51c3e8443",
+      "profileUrls": []
+    },
+    "ocd-person_01bfbaf3-d536-45f0-8478-96cd8fbd4518": {
+      "displayName": "Dave Rutigliano",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "123",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/123.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/01bfbaf3-d536-45f0-8478-96cd8fbd4518",
+      "email": "dave.rutigliano@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01bfbaf3-d536-45f0-8478-96cd8fbd4518"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/01bfbaf3-d536-45f0-8478-96cd8fbd4518",
+      "profileUrls": []
+    },
+    "ocd-person_a33a2113-e60b-4000-9dc7-eb58a775d986": {
+      "displayName": "Derek Slap",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a33a2113-e60b-4000-9dc7-eb58a775d986",
+      "email": "derek.slap@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a33a2113-e60b-4000-9dc7-eb58a775d986"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a33a2113-e60b-4000-9dc7-eb58a775d986",
+      "profileUrls": []
+    },
+    "ocd-person_56582153-80dd-4de6-9b79-2427316eeb6c": {
+      "displayName": "Derell Wilson",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/046.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/56582153-80dd-4de6-9b79-2427316eeb6c",
+      "email": "derell.wilson@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56582153-80dd-4de6-9b79-2427316eeb6c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/56582153-80dd-4de6-9b79-2427316eeb6c",
+      "profileUrls": []
+    },
+    "ocd-person_79d4059c-5faa-443f-a842-7b494ea2d57e": {
+      "displayName": "Devin Carney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/79d4059c-5faa-443f-a842-7b494ea2d57e",
+      "email": "devin.carney@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79d4059c-5faa-443f-a842-7b494ea2d57e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/79d4059c-5faa-443f-a842-7b494ea2d57e",
+      "profileUrls": []
+    },
+    "ocd-person_d4c20e08-7210-40b8-8a4c-7aac8b59af7b": {
+      "displayName": "Dominique Johnson",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "143",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/143.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4c20e08-7210-40b8-8a4c-7aac8b59af7b",
+      "email": "dominique.johnson@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4c20e08-7210-40b8-8a4c-7aac8b59af7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d4c20e08-7210-40b8-8a4c-7aac8b59af7b",
+      "profileUrls": []
+    },
+    "ocd-person_63461ed0-da6d-4423-82bc-5b83c2a811cf": {
+      "displayName": "Donna Veach",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/030.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63461ed0-da6d-4423-82bc-5b83c2a811cf",
+      "email": "donna.veach@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63461ed0-da6d-4423-82bc-5b83c2a811cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/63461ed0-da6d-4423-82bc-5b83c2a811cf",
+      "profileUrls": []
+    },
+    "ocd-person_2342cde8-078f-4dd8-8879-f9fdaa036a94": {
+      "displayName": "Doug Dubitsky",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2342cde8-078f-4dd8-8879-f9fdaa036a94",
+      "email": "doug.dubitsky@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2342cde8-078f-4dd8-8879-f9fdaa036a94"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2342cde8-078f-4dd8-8879-f9fdaa036a94",
+      "profileUrls": []
+    },
+    "ocd-person_83a4e876-4df7-48ef-8a84-7d7940585af9": {
+      "displayName": "Doug McCrory",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/83a4e876-4df7-48ef-8a84-7d7940585af9",
+      "email": "douglas.mccrory@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/83a4e876-4df7-48ef-8a84-7d7940585af9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/83a4e876-4df7-48ef-8a84-7d7940585af9",
+      "profileUrls": []
+    },
+    "ocd-person_46ffabcf-724a-453e-89c4-797662a75e40": {
+      "displayName": "Eilish Collins Main",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "146",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/46ffabcf-724a-453e-89c4-797662a75e40",
+      "email": "eilish.collinsmain@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/46ffabcf-724a-453e-89c4-797662a75e40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/46ffabcf-724a-453e-89c4-797662a75e40",
+      "profileUrls": []
+    },
+    "ocd-person_2a3c062a-ac41-4295-9c26-195f78369242": {
+      "displayName": "Eleni DeGraw",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/KavrosDeGraw/images/KavrosDeGraw_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a3c062a-ac41-4295-9c26-195f78369242",
+      "email": "elenikavros.degraw@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a3c062a-ac41-4295-9c26-195f78369242"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2a3c062a-ac41-4295-9c26-195f78369242",
+      "profileUrls": []
+    },
+    "ocd-person_140d2d97-aae9-433a-b012-ce3775aa81a8": {
+      "displayName": "Manny Sanchez",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/SanchezM/images/SanchezM_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/140d2d97-aae9-433a-b012-ce3775aa81a8",
+      "email": "emmanuel.sanchez@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/140d2d97-aae9-433a-b012-ce3775aa81a8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/140d2d97-aae9-433a-b012-ce3775aa81a8",
+      "profileUrls": []
+    },
+    "ocd-person_58a9b2fa-cd93-420c-a9bc-6326a75a218a": {
+      "displayName": "Eric Berthel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/58a9b2fa-cd93-420c-a9bc-6326a75a218a",
+      "email": "eric.berthel@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58a9b2fa-cd93-420c-a9bc-6326a75a218a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/58a9b2fa-cd93-420c-a9bc-6326a75a218a",
+      "profileUrls": []
+    },
+    "ocd-person_b9f6e7c0-0413-4490-a3a4-3fb63620b4cc": {
+      "displayName": "Farley Santos",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/109.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b9f6e7c0-0413-4490-a3a4-3fb63620b4cc",
+      "email": "farley.santos@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b9f6e7c0-0413-4490-a3a4-3fb63620b4cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b9f6e7c0-0413-4490-a3a4-3fb63620b4cc",
+      "profileUrls": []
+    },
+    "ocd-person_c09f368c-d954-48e1-b94b-18728ab9b6bd": {
+      "displayName": "Frank Smith",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/SmithF/images/SmithF_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c09f368c-d954-48e1-b94b-18728ab9b6bd",
+      "email": "frank.smith@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c09f368c-d954-48e1-b94b-18728ab9b6bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c09f368c-d954-48e1-b94b-18728ab9b6bd",
+      "profileUrls": []
+    },
+    "ocd-person_2d97c881-725d-47a8-9bea-8d3a5f14fbd0": {
+      "displayName": "Fred Gee",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "126",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/126.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d97c881-725d-47a8-9bea-8d3a5f14fbd0",
+      "email": "fred.gee@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d97c881-725d-47a8-9bea-8d3a5f14fbd0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2d97c881-725d-47a8-9bea-8d3a5f14fbd0",
+      "profileUrls": []
+    },
+    "ocd-person_c60ec8d2-fcc3-414e-a122-cca6aeef901d": {
+      "displayName": "Gale Mastrofrancesco",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/080.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c60ec8d2-fcc3-414e-a122-cca6aeef901d",
+      "email": "gale.mastrofrancesco@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c60ec8d2-fcc3-414e-a122-cca6aeef901d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c60ec8d2-fcc3-414e-a122-cca6aeef901d",
+      "profileUrls": []
+    },
+    "ocd-person_102845da-9b93-400d-b58a-fa3e7df1806e": {
+      "displayName": "Gary Winfield",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/102845da-9b93-400d-b58a-fa3e7df1806e",
+      "email": "winfield@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/102845da-9b93-400d-b58a-fa3e7df1806e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/102845da-9b93-400d-b58a-fa3e7df1806e",
+      "profileUrls": []
+    },
+    "ocd-person_36b9eb8c-9fd8-4f6e-ba6b-fddb03bf3be3": {
+      "displayName": "Gary Turco",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Turco/images/Turco_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/36b9eb8c-9fd8-4f6e-ba6b-fddb03bf3be3",
+      "email": "gary.turco@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/36b9eb8c-9fd8-4f6e-ba6b-fddb03bf3be3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/36b9eb8c-9fd8-4f6e-ba6b-fddb03bf3be3",
+      "profileUrls": []
+    },
+    "ocd-person_37f6cb6c-888c-44c1-8c21-b273d967a62d": {
+      "displayName": "Geoff Luxenberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Luxenberg/images/Luxenberg_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37f6cb6c-888c-44c1-8c21-b273d967a62d",
+      "email": "geoff.luxenberg@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37f6cb6c-888c-44c1-8c21-b273d967a62d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/37f6cb6c-888c-44c1-8c21-b273d967a62d",
+      "profileUrls": []
+    },
+    "ocd-person_f11b5a17-e613-4aa8-9b91-7e2583e1ced5": {
+      "displayName": "Geraldo Reyes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Reyes/images/Reyes_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f11b5a17-e613-4aa8-9b91-7e2583e1ced5",
+      "email": "geraldo.reyes@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f11b5a17-e613-4aa8-9b91-7e2583e1ced5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f11b5a17-e613-4aa8-9b91-7e2583e1ced5",
+      "profileUrls": []
+    },
+    "ocd-person_d8829ada-0b6e-4cbf-8aa6-e88c70d76e89": {
+      "displayName": "Greg Howard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/043.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d8829ada-0b6e-4cbf-8aa6-e88c70d76e89",
+      "email": "greg.howard@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d8829ada-0b6e-4cbf-8aa6-e88c70d76e89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d8829ada-0b6e-4cbf-8aa6-e88c70d76e89",
+      "profileUrls": []
+    },
+    "ocd-person_63a8e4ab-dfcd-4a69-8317-53b8e9a69729": {
+      "displayName": "Gregg Haddad",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Haddad/images/Haddad_19.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63a8e4ab-dfcd-4a69-8317-53b8e9a69729",
+      "email": "gregory.haddad@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63a8e4ab-dfcd-4a69-8317-53b8e9a69729"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/63a8e4ab-dfcd-4a69-8317-53b8e9a69729",
+      "profileUrls": []
+    },
+    "ocd-person_a648c360-3b9e-408d-ba2a-c171edada365": {
+      "displayName": "Heather Somers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a648c360-3b9e-408d-ba2a-c171edada365",
+      "email": "heather.somers@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a648c360-3b9e-408d-ba2a-c171edada365"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a648c360-3b9e-408d-ba2a-c171edada365",
+      "profileUrls": []
+    },
+    "ocd-person_f0ce3c59-536e-4e79-9fe6-20eb59d66c06": {
+      "displayName": "Héctor Arzeno",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "151",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/151.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0ce3c59-536e-4e79-9fe6-20eb59d66c06",
+      "email": "hector.arzeno@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0ce3c59-536e-4e79-9fe6-20eb59d66c06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f0ce3c59-536e-4e79-9fe6-20eb59d66c06",
+      "profileUrls": []
+    },
+    "ocd-person_ca8be710-988a-4415-bc37-6d3a92d1afcd": {
+      "displayName": "Henri Martin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/S31.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca8be710-988a-4415-bc37-6d3a92d1afcd",
+      "email": "henri.martin@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca8be710-988a-4415-bc37-6d3a92d1afcd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ca8be710-988a-4415-bc37-6d3a92d1afcd",
+      "profileUrls": []
+    },
+    "ocd-person_c07f613b-b79d-4e11-b959-589c8cefac41": {
+      "displayName": "Henry Genga",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Genga/images/Genga_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c07f613b-b79d-4e11-b959-589c8cefac41",
+      "email": "henry.genga@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c07f613b-b79d-4e11-b959-589c8cefac41"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c07f613b-b79d-4e11-b959-589c8cefac41",
+      "profileUrls": []
+    },
+    "ocd-person_3be9e2dc-7ffa-40fb-90c8-d25fe4970dee": {
+      "displayName": "Herron Gaston",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/S23.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3be9e2dc-7ffa-40fb-90c8-d25fe4970dee",
+      "email": "herron.gaston@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3be9e2dc-7ffa-40fb-90c8-d25fe4970dee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3be9e2dc-7ffa-40fb-90c8-d25fe4970dee",
+      "profileUrls": []
+    },
+    "ocd-person_568f232d-2133-4eee-a886-c1927f7f88bc": {
+      "displayName": "Hilda Santiago",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/SantiagoH/images/SantiagoH_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/568f232d-2133-4eee-a886-c1927f7f88bc",
+      "email": "hilda.santiago@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/568f232d-2133-4eee-a886-c1927f7f88bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/568f232d-2133-4eee-a886-c1927f7f88bc",
+      "profileUrls": []
+    },
+    "ocd-person_b666accd-c7f7-41e9-ade0-f64f6e438669": {
+      "displayName": "Hubert Delany",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "144",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Delany/images/Delany_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b666accd-c7f7-41e9-ade0-f64f6e438669",
+      "email": "hubert.delany@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b666accd-c7f7-41e9-ade0-f64f6e438669"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b666accd-c7f7-41e9-ade0-f64f6e438669",
+      "profileUrls": []
+    },
+    "ocd-person_02cd12d5-6a88-4834-b9b5-11fb491f6b4b": {
+      "displayName": "Irene Haines",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/02cd12d5-6a88-4834-b9b5-11fb491f6b4b",
+      "email": "irene.haines@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/02cd12d5-6a88-4834-b9b5-11fb491f6b4b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/02cd12d5-6a88-4834-b9b5-11fb491f6b4b",
+      "profileUrls": []
+    },
+    "ocd-person_30588b22-af2c-4f70-b824-c717ae60139f": {
+      "displayName": "Iris Sánchez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/30588b22-af2c-4f70-b824-c717ae60139f",
+      "email": "iris.sanchez@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30588b22-af2c-4f70-b824-c717ae60139f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/30588b22-af2c-4f70-b824-c717ae60139f",
+      "profileUrls": []
+    },
+    "ocd-person_784a12cd-3ecc-4fed-8b47-4e090038c2f8": {
+      "displayName": "Jaime Foster",
+      "party": "Democratic/Independence/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Foster/images/Foster_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/784a12cd-3ecc-4fed-8b47-4e090038c2f8",
+      "email": "jaime.foster@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/784a12cd-3ecc-4fed-8b47-4e090038c2f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/784a12cd-3ecc-4fed-8b47-4e090038c2f8",
+      "profileUrls": []
+    },
+    "ocd-person_f37ce303-e106-4972-b453-4287b7915762": {
+      "displayName": "James Maroney",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f37ce303-e106-4972-b453-4287b7915762",
+      "email": "maroney@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f37ce303-e106-4972-b453-4287b7915762"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f37ce303-e106-4972-b453-4287b7915762",
+      "profileUrls": []
+    },
+    "ocd-person_37cdaa0f-2531-44f6-95d0-41f9eefa6c97": {
+      "displayName": "Jimmy Sánchez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/006.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37cdaa0f-2531-44f6-95d0-41f9eefa6c97",
+      "email": "james.sanchez@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37cdaa0f-2531-44f6-95d0-41f9eefa6c97"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/37cdaa0f-2531-44f6-95d0-41f9eefa6c97",
+      "profileUrls": []
+    },
+    "ocd-person_e823b348-fd0f-410b-b3c1-62fe7a2982f6": {
+      "displayName": "Jan Hochadel",
+      "party": "Democratic/Working Families",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/S13.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e823b348-fd0f-410b-b3c1-62fe7a2982f6",
+      "email": "jan.hochadel@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e823b348-fd0f-410b-b3c1-62fe7a2982f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e823b348-fd0f-410b-b3c1-62fe7a2982f6",
+      "profileUrls": []
+    },
+    "ocd-person_fee3a7d8-7e51-4c5a-af29-190694152ccc": {
+      "displayName": "Jane Garibay",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Garibay/images/Garibay_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fee3a7d8-7e51-4c5a-af29-190694152ccc",
+      "email": "jane.garibay@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fee3a7d8-7e51-4c5a-af29-190694152ccc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fee3a7d8-7e51-4c5a-af29-190694152ccc",
+      "profileUrls": []
+    },
+    "ocd-person_ff87fec9-1c97-45e5-bdcc-a0ed0b3025cc": {
+      "displayName": "Jason Buchsbaum",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff87fec9-1c97-45e5-bdcc-a0ed0b3025cc",
+      "email": "jason.buchsbaum@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff87fec9-1c97-45e5-bdcc-a0ed0b3025cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ff87fec9-1c97-45e5-bdcc-a0ed0b3025cc",
+      "profileUrls": []
+    },
+    "ocd-person_33a50ad7-61f8-4e5a-92fc-a24efddc15f1": {
+      "displayName": "Jason Doucette",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Doucette/images/Doucette_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/33a50ad7-61f8-4e5a-92fc-a24efddc15f1",
+      "email": "jason.doucette@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33a50ad7-61f8-4e5a-92fc-a24efddc15f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/33a50ad7-61f8-4e5a-92fc-a24efddc15f1",
+      "profileUrls": []
+    },
+    "ocd-person_78bb88a9-cde1-4691-aa7a-e423ee16a147": {
+      "displayName": "Jason Perillo",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/113.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/78bb88a9-cde1-4691-aa7a-e423ee16a147",
+      "email": "jason.perillo@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/78bb88a9-cde1-4691-aa7a-e423ee16a147"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/78bb88a9-cde1-4691-aa7a-e423ee16a147",
+      "profileUrls": []
+    },
+    "ocd-person_94b3daf5-cbc7-4016-9297-8c0b8bc54944": {
+      "displayName": "Jason Rojas",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Rojas/images/Rojas_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/94b3daf5-cbc7-4016-9297-8c0b8bc54944",
+      "email": "jason.rojas@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94b3daf5-cbc7-4016-9297-8c0b8bc54944"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/94b3daf5-cbc7-4016-9297-8c0b8bc54944",
+      "profileUrls": []
+    },
+    "ocd-person_fc3cb4e1-f784-46ac-9d54-1dd44cb817b0": {
+      "displayName": "Jay Case",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc3cb4e1-f784-46ac-9d54-1dd44cb817b0",
+      "email": "jay.case@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc3cb4e1-f784-46ac-9d54-1dd44cb817b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fc3cb4e1-f784-46ac-9d54-1dd44cb817b0",
+      "profileUrls": []
+    },
+    "ocd-person_1a60b520-6887-4830-b33e-78520b7b53aa": {
+      "displayName": "Jeff Gordon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/S35.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a60b520-6887-4830-b33e-78520b7b53aa",
+      "email": "jeffrey.gordon@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a60b520-6887-4830-b33e-78520b7b53aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1a60b520-6887-4830-b33e-78520b7b53aa",
+      "profileUrls": []
+    },
+    "ocd-person_15c5ac01-eb03-4dd3-8ab6-d162e7420559": {
+      "displayName": "Jenn Leeper",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "132",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Leeper/images/Leeper_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15c5ac01-eb03-4dd3-8ab6-d162e7420559",
+      "email": "jennifer.leeper@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15c5ac01-eb03-4dd3-8ab6-d162e7420559"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/15c5ac01-eb03-4dd3-8ab6-d162e7420559",
+      "profileUrls": []
+    },
+    "ocd-person_629f89a2-138d-43b1-a39f-b420bd7bc061": {
+      "displayName": "Jill Barry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Barry/images/Barry_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/629f89a2-138d-43b1-a39f-b420bd7bc061",
+      "email": "jill.barry@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/629f89a2-138d-43b1-a39f-b420bd7bc061"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/629f89a2-138d-43b1-a39f-b420bd7bc061",
+      "profileUrls": []
+    },
+    "ocd-person_26149cc4-f15a-46fb-a9a5-7bc0544dc287": {
+      "displayName": "Jill Gilchrest",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Gilchrest/images/Gilchrest_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26149cc4-f15a-46fb-a9a5-7bc0544dc287",
+      "email": "jillian.gilchrest@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26149cc4-f15a-46fb-a9a5-7bc0544dc287"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/26149cc4-f15a-46fb-a9a5-7bc0544dc287",
+      "profileUrls": []
+    },
+    "ocd-person_2c22d680-9e92-423b-a943-20571186c91a": {
+      "displayName": "Joan Hartley",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c22d680-9e92-423b-a943-20571186c91a",
+      "email": "hartley@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c22d680-9e92-423b-a943-20571186c91a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2c22d680-9e92-423b-a943-20571186c91a",
+      "profileUrls": []
+    },
+    "ocd-person_5c3f590e-c576-43b7-ab1a-5607efbf7ad7": {
+      "displayName": "Joe Canino",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5c3f590e-c576-43b7-ab1a-5607efbf7ad7",
+      "email": "joe.canino@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5c3f590e-c576-43b7-ab1a-5607efbf7ad7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5c3f590e-c576-43b7-ab1a-5607efbf7ad7",
+      "profileUrls": []
+    },
+    "ocd-person_ab33209c-a8c8-4a6e-a480-ef298eeaa74a": {
+      "displayName": "Joe Hoxha",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab33209c-a8c8-4a6e-a480-ef298eeaa74a",
+      "email": "joe.hoxha@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab33209c-a8c8-4a6e-a480-ef298eeaa74a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ab33209c-a8c8-4a6e-a480-ef298eeaa74a",
+      "profileUrls": []
+    },
+    "ocd-person_df318645-047c-46a5-be61-682a7272e6b6": {
+      "displayName": "Joe Polletta",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/df318645-047c-46a5-be61-682a7272e6b6",
+      "email": "joe.polletta@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df318645-047c-46a5-be61-682a7272e6b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/df318645-047c-46a5-be61-682a7272e6b6",
+      "profileUrls": []
+    },
+    "ocd-person_da65a738-37c7-41c1-8cd4-abae65ef0167": {
+      "displayName": "John Kissel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/S07.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/da65a738-37c7-41c1-8cd4-abae65ef0167",
+      "email": "john.a.kissel@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da65a738-37c7-41c1-8cd4-abae65ef0167"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/da65a738-37c7-41c1-8cd4-abae65ef0167",
+      "profileUrls": []
+    },
+    "ocd-person_e7f7ad52-69a8-4306-8dfe-02368f74d75b": {
+      "displayName": "John Piscopo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7f7ad52-69a8-4306-8dfe-02368f74d75b",
+      "email": "john.piscopo@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7f7ad52-69a8-4306-8dfe-02368f74d75b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e7f7ad52-69a8-4306-8dfe-02368f74d75b",
+      "profileUrls": []
+    },
+    "ocd-person_7e0711c4-57d1-405e-afe7-33df0bf064d6": {
+      "displayName": "John-Michael Parker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Parker/images/Parker_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e0711c4-57d1-405e-afe7-33df0bf064d6",
+      "email": "john-michael.parker@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e0711c4-57d1-405e-afe7-33df0bf064d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7e0711c4-57d1-405e-afe7-33df0bf064d6",
+      "profileUrls": []
+    },
+    "ocd-person_3939d7ca-20d7-4587-9c34-c6ee9bb2014e": {
+      "displayName": "John Santanella",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3939d7ca-20d7-4587-9c34-c6ee9bb2014e",
+      "email": "john.santanella@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3939d7ca-20d7-4587-9c34-c6ee9bb2014e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3939d7ca-20d7-4587-9c34-c6ee9bb2014e",
+      "profileUrls": []
+    },
+    "ocd-person_749be8b3-0b40-41ec-8670-7dfbfbc90b6e": {
+      "displayName": "John Fonfara",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/749be8b3-0b40-41ec-8670-7dfbfbc90b6e",
+      "email": "fonfara@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/749be8b3-0b40-41ec-8670-7dfbfbc90b6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/749be8b3-0b40-41ec-8670-7dfbfbc90b6e",
+      "profileUrls": []
+    },
+    "ocd-person_cab156d4-4d6c-4c5f-ae17-c380f063d2b0": {
+      "displayName": "Jack Fazzino",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/083.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cab156d4-4d6c-4c5f-ae17-c380f063d2b0",
+      "email": "jack.fazzino@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cab156d4-4d6c-4c5f-ae17-c380f063d2b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cab156d4-4d6c-4c5f-ae17-c380f063d2b0",
+      "profileUrls": []
+    },
+    "ocd-person_c567ea19-728c-43ba-ba57-20e1499418f8": {
+      "displayName": "Jonathan Jacobson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "148",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c567ea19-728c-43ba-ba57-20e1499418f8",
+      "email": "jonathan.jacobson@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c567ea19-728c-43ba-ba57-20e1499418f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c567ea19-728c-43ba-ba57-20e1499418f8",
+      "profileUrls": []
+    },
+    "ocd-person_22b7b95d-3488-4c14-8365-c5157b3cb099": {
+      "displayName": "Jonathan Steinberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "136",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Steinberg/images/Steinberg_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/22b7b95d-3488-4c14-8365-c5157b3cb099",
+      "email": "jonathan.steinberg@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/22b7b95d-3488-4c14-8365-c5157b3cb099"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/22b7b95d-3488-4c14-8365-c5157b3cb099",
+      "profileUrls": []
+    },
+    "ocd-person_bb280880-afa9-43f3-91bf-b05af25b023d": {
+      "displayName": "Jorge Cabrera",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb280880-afa9-43f3-91bf-b05af25b023d",
+      "email": "jorge.cabrera@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb280880-afa9-43f3-91bf-b05af25b023d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bb280880-afa9-43f3-91bf-b05af25b023d",
+      "profileUrls": []
+    },
+    "ocd-person_391a83ee-0e23-4669-b3ae-b29bd9c77294": {
+      "displayName": "Joe Zullo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/099.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/391a83ee-0e23-4669-b3ae-b29bd9c77294",
+      "email": "joe.zullo@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/391a83ee-0e23-4669-b3ae-b29bd9c77294"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/391a83ee-0e23-4669-b3ae-b29bd9c77294",
+      "profileUrls": []
+    },
+    "ocd-person_06bb6ad8-3238-4ba7-8f83-47507541a300": {
+      "displayName": "Joe Gresko",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "121",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Gresko/images/gresko_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/06bb6ad8-3238-4ba7-8f83-47507541a300",
+      "email": "joseph.gresko@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/06bb6ad8-3238-4ba7-8f83-47507541a300"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/06bb6ad8-3238-4ba7-8f83-47507541a300",
+      "profileUrls": []
+    },
+    "ocd-person_57461c01-e706-4ce5-9dfd-8982e1f29021": {
+      "displayName": "Josh Elliott",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Elliott/images/Elliott_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57461c01-e706-4ce5-9dfd-8982e1f29021",
+      "email": "josh.elliott@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57461c01-e706-4ce5-9dfd-8982e1f29021"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/57461c01-e706-4ce5-9dfd-8982e1f29021",
+      "profileUrls": []
+    },
+    "ocd-person_acb9a83b-c921-4631-826e-ffd02e2203b9": {
+      "displayName": "Joshua Hall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Hall/images/Hall_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/acb9a83b-c921-4631-826e-ffd02e2203b9",
+      "email": "joshua.hall@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/acb9a83b-c921-4631-826e-ffd02e2203b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/acb9a83b-c921-4631-826e-ffd02e2203b9",
+      "profileUrls": []
+    },
+    "ocd-person_6af561a7-e6d7-4a29-8f65-9a22a5734639": {
+      "displayName": "Juan Candelaria",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Candelaria/images/Candelaria_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6af561a7-e6d7-4a29-8f65-9a22a5734639",
+      "email": "juan.candelaria@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6af561a7-e6d7-4a29-8f65-9a22a5734639"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6af561a7-e6d7-4a29-8f65-9a22a5734639",
+      "profileUrls": []
+    },
+    "ocd-person_34ca88f1-c2bc-430e-9f7c-93e8f3563e33": {
+      "displayName": "Julie Kushner",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/34ca88f1-c2bc-430e-9f7c-93e8f3563e33",
+      "email": "julie.kushner@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34ca88f1-c2bc-430e-9f7c-93e8f3563e33"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/34ca88f1-c2bc-430e-9f7c-93e8f3563e33",
+      "profileUrls": []
+    },
+    "ocd-person_d44bd84a-b02c-4c1b-94ee-05c8b1008e57": {
+      "displayName": "Julio Concepción",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Concepcion/images/Concepcion_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d44bd84a-b02c-4c1b-94ee-05c8b1008e57",
+      "email": "julio.concepcion@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d44bd84a-b02c-4c1b-94ee-05c8b1008e57"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d44bd84a-b02c-4c1b-94ee-05c8b1008e57",
+      "profileUrls": []
+    },
+    "ocd-person_86852522-4c4d-46ae-8a59-d81a16ad179a": {
+      "displayName": "Kadeem Roberts",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "137",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/137.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86852522-4c4d-46ae-8a59-d81a16ad179a",
+      "email": "kadeem.roberts@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86852522-4c4d-46ae-8a59-d81a16ad179a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/86852522-4c4d-46ae-8a59-d81a16ad179a",
+      "profileUrls": []
+    },
+    "ocd-person_75ee19d6-dea2-4ef3-9682-0bfa9f53fb38": {
+      "displayName": "Kai Belton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/100.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/75ee19d6-dea2-4ef3-9682-0bfa9f53fb38",
+      "email": "kai.belton@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75ee19d6-dea2-4ef3-9682-0bfa9f53fb38"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/75ee19d6-dea2-4ef3-9682-0bfa9f53fb38",
+      "profileUrls": []
+    },
+    "ocd-person_91e5bc44-6a8d-410d-bab5-5eb34b90d368": {
+      "displayName": "Kaitlyn Shake",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "120",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/91e5bc44-6a8d-410d-bab5-5eb34b90d368",
+      "email": "kaitlyn.shake@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91e5bc44-6a8d-410d-bab5-5eb34b90d368"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/91e5bc44-6a8d-410d-bab5-5eb34b90d368",
+      "profileUrls": []
+    },
+    "ocd-person_3969673d-4a3e-487e-a572-42ce9f79e6dd": {
+      "displayName": "Kara Rochelle",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Rochelle/images/Rochelle_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3969673d-4a3e-487e-a572-42ce9f79e6dd",
+      "email": "kara.rochelle@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3969673d-4a3e-487e-a572-42ce9f79e6dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3969673d-4a3e-487e-a572-42ce9f79e6dd",
+      "profileUrls": []
+    },
+    "ocd-person_56d4db3c-b047-4480-99ae-c99ed0131d69": {
+      "displayName": "Karen Reddington-Hughes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/066.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/56d4db3c-b047-4480-99ae-c99ed0131d69",
+      "email": "karen.reddington-hughes@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56d4db3c-b047-4480-99ae-c99ed0131d69"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/56d4db3c-b047-4480-99ae-c99ed0131d69",
+      "profileUrls": []
+    },
+    "ocd-person_96fa444a-7e86-4ead-9d2e-c3ffef258be2": {
+      "displayName": "Kate Farrar",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Farrar/images/Farrar_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96fa444a-7e86-4ead-9d2e-c3ffef258be2",
+      "email": "kate.farrar@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96fa444a-7e86-4ead-9d2e-c3ffef258be2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/96fa444a-7e86-4ead-9d2e-c3ffef258be2",
+      "profileUrls": []
+    },
+    "ocd-person_f0517411-fc60-49ad-86e6-1f025ab4579b": {
+      "displayName": "Kathy Kennedy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "119",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/119.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0517411-fc60-49ad-86e6-1f025ab4579b",
+      "email": "kathy.kennedy@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0517411-fc60-49ad-86e6-1f025ab4579b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f0517411-fc60-49ad-86e6-1f025ab4579b",
+      "profileUrls": []
+    },
+    "ocd-person_f086a8e8-70ea-40bc-a77f-2012b74f3a00": {
+      "displayName": "Ken Gucker",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "138",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/138.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f086a8e8-70ea-40bc-a77f-2012b74f3a00",
+      "email": "ken.gucker@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f086a8e8-70ea-40bc-a77f-2012b74f3a00"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f086a8e8-70ea-40bc-a77f-2012b74f3a00",
+      "profileUrls": []
+    },
+    "ocd-person_d71060b1-2bb9-4239-ab9b-fad7d1a4d903": {
+      "displayName": "Kerry Wood",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Wood/images/Wood_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d71060b1-2bb9-4239-ab9b-fad7d1a4d903",
+      "email": "kerry.wood@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d71060b1-2bb9-4239-ab9b-fad7d1a4d903"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d71060b1-2bb9-4239-ab9b-fad7d1a4d903",
+      "profileUrls": []
+    },
+    "ocd-person_ac2991dd-302d-430f-8878-0fbd393a5909": {
+      "displayName": "Kevin Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/056.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ac2991dd-302d-430f-8878-0fbd393a5909",
+      "email": "kevin.brown@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ac2991dd-302d-430f-8878-0fbd393a5909"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ac2991dd-302d-430f-8878-0fbd393a5909",
+      "profileUrls": []
+    },
+    "ocd-person_ffa361d0-7471-450e-aee8-cb0c32ee2742": {
+      "displayName": "Kurt Vail",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ffa361d0-7471-450e-aee8-cb0c32ee2742",
+      "email": "kurt.vail@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ffa361d0-7471-450e-aee8-cb0c32ee2742"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ffa361d0-7471-450e-aee8-cb0c32ee2742",
+      "profileUrls": []
+    },
+    "ocd-person_47282285-14de-4306-b33f-a82754702ec5": {
+      "displayName": "Larry Butler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Butler/images/Butler_HS.jpg?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/47282285-14de-4306-b33f-a82754702ec5",
+      "email": "larry.butler@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/47282285-14de-4306-b33f-a82754702ec5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/47282285-14de-4306-b33f-a82754702ec5",
+      "profileUrls": []
+    },
+    "ocd-person_cd552354-5729-4c68-8872-3e0f6693bcc1": {
+      "displayName": "Larry Pemberton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "139",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd552354-5729-4c68-8872-3e0f6693bcc1",
+      "email": "larry.pemberton@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd552354-5729-4c68-8872-3e0f6693bcc1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cd552354-5729-4c68-8872-3e0f6693bcc1",
+      "profileUrls": []
+    },
+    "ocd-person_4324ca37-42af-4095-b666-a4bf80af6df1": {
+      "displayName": "Laurie Sweet",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4324ca37-42af-4095-b666-a4bf80af6df1",
+      "email": "laurie.sweet@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4324ca37-42af-4095-b666-a4bf80af6df1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4324ca37-42af-4095-b666-a4bf80af6df1",
+      "profileUrls": []
+    },
+    "ocd-person_cddc0b8f-51e5-4ed1-af05-41de718801f3": {
+      "displayName": "Lezlye Zupkus",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cddc0b8f-51e5-4ed1-af05-41de718801f3",
+      "email": "lezlye.zupkus@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cddc0b8f-51e5-4ed1-af05-41de718801f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cddc0b8f-51e5-4ed1-af05-41de718801f3",
+      "profileUrls": []
+    },
+    "ocd-person_96e6350e-71c4-4031-8af8-a989d0ec3a01": {
+      "displayName": "Liz Linehan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Linehan/images/Linehan_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96e6350e-71c4-4031-8af8-a989d0ec3a01",
+      "email": "liz.linehan@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96e6350e-71c4-4031-8af8-a989d0ec3a01"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/96e6350e-71c4-4031-8af8-a989d0ec3a01",
+      "profileUrls": []
+    },
+    "ocd-person_2ed1f7b0-a1e3-4754-93a5-46b5a3fb9836": {
+      "displayName": "Lucy Dathan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "142",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Dathan/images/Dathan_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ed1f7b0-a1e3-4754-93a5-46b5a3fb9836",
+      "email": "lucy.dathan@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ed1f7b0-a1e3-4754-93a5-46b5a3fb9836"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2ed1f7b0-a1e3-4754-93a5-46b5a3fb9836",
+      "profileUrls": []
+    },
+    "ocd-person_277414ca-35b8-41dd-ae2e-e99fe9ecdb9b": {
+      "displayName": "M.D. Rahman",
+      "party": "Democratic/Working Families",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/S04.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/277414ca-35b8-41dd-ae2e-e99fe9ecdb9b",
+      "email": "md.rahman@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/277414ca-35b8-41dd-ae2e-e99fe9ecdb9b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/277414ca-35b8-41dd-ae2e-e99fe9ecdb9b",
+      "profileUrls": []
+    },
+    "ocd-person_79a30b4c-53c7-4031-9267-66fbae2df6c8": {
+      "displayName": "M.J. Shannon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/79a30b4c-53c7-4031-9267-66fbae2df6c8",
+      "email": "mj.shannon@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79a30b4c-53c7-4031-9267-66fbae2df6c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/79a30b4c-53c7-4031-9267-66fbae2df6c8",
+      "profileUrls": []
+    },
+    "ocd-person_77713b68-e8ef-455e-80a6-1614488fb71a": {
+      "displayName": "Mae Flexer",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/77713b68-e8ef-455e-80a6-1614488fb71a",
+      "email": "flexer@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77713b68-e8ef-455e-80a6-1614488fb71a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/77713b68-e8ef-455e-80a6-1614488fb71a",
+      "profileUrls": []
+    },
+    "ocd-person_4e77c536-5645-4e15-99b2-00a781896717": {
+      "displayName": "Marcus Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "127",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/127.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4e77c536-5645-4e15-99b2-00a781896717",
+      "email": "marcus.brown@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4e77c536-5645-4e15-99b2-00a781896717"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4e77c536-5645-4e15-99b2-00a781896717",
+      "profileUrls": []
+    },
+    "ocd-person_283ad876-68be-4235-a108-e0aedbadde40": {
+      "displayName": "Maria Horn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Horn/images/Horn_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/283ad876-68be-4235-a108-e0aedbadde40",
+      "email": "maria.horn@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/283ad876-68be-4235-a108-e0aedbadde40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/283ad876-68be-4235-a108-e0aedbadde40",
+      "profileUrls": []
+    },
+    "ocd-person_6130c80a-07b7-438e-8f5b-005e0a6b7034": {
+      "displayName": "Mark DeCaprio",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/048.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6130c80a-07b7-438e-8f5b-005e0a6b7034",
+      "email": "mark.decaprio@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6130c80a-07b7-438e-8f5b-005e0a6b7034"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6130c80a-07b7-438e-8f5b-005e0a6b7034",
+      "profileUrls": []
+    },
+    "ocd-person_135d2f43-c892-4a34-9651-a523e85dd6de": {
+      "displayName": "Mark Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/062.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/135d2f43-c892-4a34-9651-a523e85dd6de",
+      "email": "mark.anderson@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/135d2f43-c892-4a34-9651-a523e85dd6de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/135d2f43-c892-4a34-9651-a523e85dd6de",
+      "profileUrls": []
+    },
+    "ocd-person_e171a437-11bc-4200-ae58-f6f8c4971f39": {
+      "displayName": "Martha Marx",
+      "party": "Democratic/Working Families",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/S20.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e171a437-11bc-4200-ae58-f6f8c4971f39",
+      "email": "martha.marx@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e171a437-11bc-4200-ae58-f6f8c4971f39"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e171a437-11bc-4200-ae58-f6f8c4971f39",
+      "profileUrls": []
+    },
+    "ocd-person_2d21e401-cb76-4001-b836-e57f667f550f": {
+      "displayName": "Martin Looney",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d21e401-cb76-4001-b836-e57f667f550f",
+      "email": "looney@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d21e401-cb76-4001-b836-e57f667f550f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2d21e401-cb76-4001-b836-e57f667f550f",
+      "profileUrls": []
+    },
+    "ocd-person_f3b77c59-132b-4e51-a148-641a891a48a6": {
+      "displayName": "Marty Foncello",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/107.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f3b77c59-132b-4e51-a148-641a891a48a6",
+      "email": "martin.foncello@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f3b77c59-132b-4e51-a148-641a891a48a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f3b77c59-132b-4e51-a148-641a891a48a6",
+      "profileUrls": []
+    },
+    "ocd-person_dba46a90-f765-4508-a9e1-9bfdeb4a03dd": {
+      "displayName": "Mary Fortier",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/079.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dba46a90-f765-4508-a9e1-9bfdeb4a03dd",
+      "email": "mary.fortier@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dba46a90-f765-4508-a9e1-9bfdeb4a03dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/dba46a90-f765-4508-a9e1-9bfdeb4a03dd",
+      "profileUrls": []
+    },
+    "ocd-person_817e17bf-a01c-4bf1-b70f-3e16aeef088e": {
+      "displayName": "Mary Mushinsky",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Mushinsky/images/Mushinsky_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/817e17bf-a01c-4bf1-b70f-3e16aeef088e",
+      "email": "mary.mushinsky@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/817e17bf-a01c-4bf1-b70f-3e16aeef088e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/817e17bf-a01c-4bf1-b70f-3e16aeef088e",
+      "profileUrls": []
+    },
+    "ocd-person_53fa49be-9042-4e23-a1ff-a85f98a3d9f7": {
+      "displayName": "Mary Welander",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Welander/images/Welander_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53fa49be-9042-4e23-a1ff-a85f98a3d9f7",
+      "email": "mary.welander@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53fa49be-9042-4e23-a1ff-a85f98a3d9f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/53fa49be-9042-4e23-a1ff-a85f98a3d9f7",
+      "profileUrls": []
+    },
+    "ocd-person_298d6d03-248e-44c2-be42-269bc417745c": {
+      "displayName": "Maryam Khan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Khan/images/Khan_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/298d6d03-248e-44c2-be42-269bc417745c",
+      "email": "maryam.khan@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/298d6d03-248e-44c2-be42-269bc417745c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/298d6d03-248e-44c2-be42-269bc417745c",
+      "profileUrls": []
+    },
+    "ocd-person_9c5e5d75-a622-41d2-b607-2adbc12ee11f": {
+      "displayName": "Matt Blumenthal",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "147",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Blumenthal/images/Blumenthal_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c5e5d75-a622-41d2-b607-2adbc12ee11f",
+      "email": "matt.blumenthal@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c5e5d75-a622-41d2-b607-2adbc12ee11f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9c5e5d75-a622-41d2-b607-2adbc12ee11f",
+      "profileUrls": []
+    },
+    "ocd-person_f55ef0f9-f0ed-48ba-80b9-23ac643626cc": {
+      "displayName": "Matt Lesser",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f55ef0f9-f0ed-48ba-80b9-23ac643626cc",
+      "email": "matthew.lesser@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f55ef0f9-f0ed-48ba-80b9-23ac643626cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f55ef0f9-f0ed-48ba-80b9-23ac643626cc",
+      "profileUrls": []
+    },
+    "ocd-person_2a91c3d6-433a-4e8f-b5a5-38fc80b8ea57": {
+      "displayName": "Matt Ritter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a91c3d6-433a-4e8f-b5a5-38fc80b8ea57",
+      "email": "matthew.ritter@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a91c3d6-433a-4e8f-b5a5-38fc80b8ea57"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2a91c3d6-433a-4e8f-b5a5-38fc80b8ea57",
+      "profileUrls": []
+    },
+    "ocd-person_d16242a4-d3e1-45b3-9f95-8741980310cc": {
+      "displayName": "Melissa Osborne",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/016.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d16242a4-d3e1-45b3-9f95-8741980310cc",
+      "email": "melissa.osborne@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d16242a4-d3e1-45b3-9f95-8741980310cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d16242a4-d3e1-45b3-9f95-8741980310cc",
+      "profileUrls": []
+    },
+    "ocd-person_155c99fd-9d59-47e7-9134-12872a72426f": {
+      "displayName": "Michael Quinn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Quinn/images/Quinn_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/155c99fd-9d59-47e7-9134-12872a72426f",
+      "email": "michaeld.quinn@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/155c99fd-9d59-47e7-9134-12872a72426f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/155c99fd-9d59-47e7-9134-12872a72426f",
+      "profileUrls": []
+    },
+    "ocd-person_1e5a518e-ddf5-4976-b239-9a5324339a47": {
+      "displayName": "Michael DiGiovancarlo",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/DiGiovancarlo/images/DiGiovancarlo_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e5a518e-ddf5-4976-b239-9a5324339a47",
+      "email": "michael.digiovancarlo@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e5a518e-ddf5-4976-b239-9a5324339a47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1e5a518e-ddf5-4976-b239-9a5324339a47",
+      "profileUrls": []
+    },
+    "ocd-person_ca9357d4-dffa-456a-a715-d4a7671c1f84": {
+      "displayName": "Mike Demicco",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Demicco/images/Demicco_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca9357d4-dffa-456a-a715-d4a7671c1f84",
+      "email": "mike.demicco@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca9357d4-dffa-456a-a715-d4a7671c1f84"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ca9357d4-dffa-456a-a715-d4a7671c1f84",
+      "profileUrls": []
+    },
+    "ocd-person_57900db1-ade5-4107-8025-a0c664f41a32": {
+      "displayName": "Minnie Gonzalez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Gonzalez/images/Gonzalez_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57900db1-ade5-4107-8025-a0c664f41a32",
+      "email": "minnie.gonzalez@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57900db1-ade5-4107-8025-a0c664f41a32"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/57900db1-ade5-4107-8025-a0c664f41a32",
+      "profileUrls": []
+    },
+    "ocd-person_5af50689-4e90-49b1-8544-7a00048dad99": {
+      "displayName": "Mitch Bolinsky",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5af50689-4e90-49b1-8544-7a00048dad99",
+      "email": "mitch.bolinsky@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5af50689-4e90-49b1-8544-7a00048dad99"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5af50689-4e90-49b1-8544-7a00048dad99",
+      "profileUrls": []
+    },
+    "ocd-person_adb6f661-e282-42a5-8b55-cb1e5f56aa5a": {
+      "displayName": "Moira Rader",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/098.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/adb6f661-e282-42a5-8b55-cb1e5f56aa5a",
+      "email": "moira.rader@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/adb6f661-e282-42a5-8b55-cb1e5f56aa5a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/adb6f661-e282-42a5-8b55-cb1e5f56aa5a",
+      "profileUrls": []
+    },
+    "ocd-person_2f3d7307-89cd-4dac-a9ca-4b12d7bf777e": {
+      "displayName": "Nick Gauthier",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f3d7307-89cd-4dac-a9ca-4b12d7bf777e",
+      "email": "nick.gauthier@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f3d7307-89cd-4dac-a9ca-4b12d7bf777e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2f3d7307-89cd-4dac-a9ca-4b12d7bf777e",
+      "profileUrls": []
+    },
+    "ocd-person_467c2737-7494-44d0-a370-c38c178740e9": {
+      "displayName": "Nick Menapace",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/467c2737-7494-44d0-a370-c38c178740e9",
+      "email": "nick.menapace@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/467c2737-7494-44d0-a370-c38c178740e9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/467c2737-7494-44d0-a370-c38c178740e9",
+      "profileUrls": []
+    },
+    "ocd-person_71c15656-a6f4-4b95-9537-69a82b2cb54c": {
+      "displayName": "Nicole Klarides-Ditria",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/105.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/71c15656-a6f4-4b95-9537-69a82b2cb54c",
+      "email": "nicole.klarides-ditria@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71c15656-a6f4-4b95-9537-69a82b2cb54c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/71c15656-a6f4-4b95-9537-69a82b2cb54c",
+      "profileUrls": []
+    },
+    "ocd-person_109295ad-521f-463a-b0af-66c9f0598a97": {
+      "displayName": "Norm Needleman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/109295ad-521f-463a-b0af-66c9f0598a97",
+      "email": "norm.needleman@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/109295ad-521f-463a-b0af-66c9f0598a97"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/109295ad-521f-463a-b0af-66c9f0598a97",
+      "profileUrls": []
+    },
+    "ocd-person_23d08488-597c-4c35-b41a-f8aef1c264c4": {
+      "displayName": "Pat Dillon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Dillon/images/Dillon_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/23d08488-597c-4c35-b41a-f8aef1c264c4",
+      "email": "patricia.dillon@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23d08488-597c-4c35-b41a-f8aef1c264c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/23d08488-597c-4c35-b41a-f8aef1c264c4",
+      "profileUrls": []
+    },
+    "ocd-person_fcf63a22-3979-4cbf-a719-0d414d13e1ac": {
+      "displayName": "Pat Miller",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fcf63a22-3979-4cbf-a719-0d414d13e1ac",
+      "email": "patricia.miller@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fcf63a22-3979-4cbf-a719-0d414d13e1ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fcf63a22-3979-4cbf-a719-0d414d13e1ac",
+      "profileUrls": []
+    },
+    "ocd-person_9ddc7811-2c18-44e0-b0c9-dccded290a3e": {
+      "displayName": "Patrick Biggins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ddc7811-2c18-44e0-b0c9-dccded290a3e",
+      "email": "patrick.biggins@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ddc7811-2c18-44e0-b0c9-dccded290a3e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9ddc7811-2c18-44e0-b0c9-dccded290a3e",
+      "profileUrls": []
+    },
+    "ocd-person_72191c68-6a23-4fa2-93d4-ba8dc07c2025": {
+      "displayName": "Pat Callahan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/108.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72191c68-6a23-4fa2-93d4-ba8dc07c2025",
+      "email": "patrick.callahan@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72191c68-6a23-4fa2-93d4-ba8dc07c2025"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/72191c68-6a23-4fa2-93d4-ba8dc07c2025",
+      "profileUrls": []
+    },
+    "ocd-person_50e78f89-a9e7-43f5-9566-a9f2cb23a5c9": {
+      "displayName": "Pat Boyd",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Boyd/images/Boyd_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50e78f89-a9e7-43f5-9566-a9f2cb23a5c9",
+      "email": "pat.boyd@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50e78f89-a9e7-43f5-9566-a9f2cb23a5c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/50e78f89-a9e7-43f5-9566-a9f2cb23a5c9",
+      "profileUrls": []
+    },
+    "ocd-person_ca523a61-6db3-47c6-bf1f-8fd7638e999f": {
+      "displayName": "Paul Cicarella",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca523a61-6db3-47c6-bf1f-8fd7638e999f",
+      "email": "paul.cicarella@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca523a61-6db3-47c6-bf1f-8fd7638e999f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ca523a61-6db3-47c6-bf1f-8fd7638e999f",
+      "profileUrls": []
+    },
+    "ocd-person_98ba1778-693a-41a5-9f4a-94f10d1c9fcd": {
+      "displayName": "Paul Honig",
+      "party": "Democratic/Working Families",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/98ba1778-693a-41a5-9f4a-94f10d1c9fcd",
+      "email": "paul.honig@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/98ba1778-693a-41a5-9f4a-94f10d1c9fcd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/98ba1778-693a-41a5-9f4a-94f10d1c9fcd",
+      "profileUrls": []
+    },
+    "ocd-person_1a01451b-8c85-4bde-9cef-ab083d99ae84": {
+      "displayName": "Raghib Allie-Brennan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Allie-Brennan/images/Allie-Brennan_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a01451b-8c85-4bde-9cef-ab083d99ae84",
+      "email": "raghib.allie-brennan@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a01451b-8c85-4bde-9cef-ab083d99ae84"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1a01451b-8c85-4bde-9cef-ab083d99ae84",
+      "profileUrls": []
+    },
+    "ocd-person_606b5b0a-a9f3-4625-8224-e7f66bd3eed4": {
+      "displayName": "Rebecca Martinez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/022.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/606b5b0a-a9f3-4625-8224-e7f66bd3eed4",
+      "email": "rebecca.martinez@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/606b5b0a-a9f3-4625-8224-e7f66bd3eed4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/606b5b0a-a9f3-4625-8224-e7f66bd3eed4",
+      "profileUrls": []
+    },
+    "ocd-person_ed6fd366-fcec-4d7c-91fc-847667f604c9": {
+      "displayName": "Renee Muir",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed6fd366-fcec-4d7c-91fc-847667f604c9",
+      "email": "renee.lamarkmuir@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed6fd366-fcec-4d7c-91fc-847667f604c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ed6fd366-fcec-4d7c-91fc-847667f604c9",
+      "profileUrls": []
+    },
+    "ocd-person_bdc5f5a0-0285-45d2-a6fd-d29d8b31cd43": {
+      "displayName": "Rick Lopes",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdc5f5a0-0285-45d2-a6fd-d29d8b31cd43",
+      "email": "rick.lopes@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdc5f5a0-0285-45d2-a6fd-d29d8b31cd43"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bdc5f5a0-0285-45d2-a6fd-d29d8b31cd43",
+      "profileUrls": []
+    },
+    "ocd-person_0cdb540d-c360-4981-b7a9-2a67e2f91121": {
+      "displayName": "Rob Sampson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/S16.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0cdb540d-c360-4981-b7a9-2a67e2f91121",
+      "email": "rob.sampson@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0cdb540d-c360-4981-b7a9-2a67e2f91121"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0cdb540d-c360-4981-b7a9-2a67e2f91121",
+      "profileUrls": []
+    },
+    "ocd-person_5d963d6d-74c1-4282-9ad4-592c3760bead": {
+      "displayName": "Robin Comey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Comey/images/Comey_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d963d6d-74c1-4282-9ad4-592c3760bead",
+      "email": "robin.comey@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d963d6d-74c1-4282-9ad4-592c3760bead"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5d963d6d-74c1-4282-9ad4-592c3760bead",
+      "profileUrls": []
+    },
+    "ocd-person_273e9a65-2254-43f1-ae88-744e1fa3738a": {
+      "displayName": "Roland Lemar",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Lemar/images/Lemar_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/273e9a65-2254-43f1-ae88-744e1fa3738a",
+      "email": "roland.lemar@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/273e9a65-2254-43f1-ae88-744e1fa3738a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/273e9a65-2254-43f1-ae88-744e1fa3738a",
+      "profileUrls": []
+    },
+    "ocd-person_71fb3504-679f-419d-86bf-d1ae7d573244": {
+      "displayName": "Ron Napoli",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Napoli/images/Napoli_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/71fb3504-679f-419d-86bf-d1ae7d573244",
+      "email": "ron.napoli@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71fb3504-679f-419d-86bf-d1ae7d573244"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/71fb3504-679f-419d-86bf-d1ae7d573244",
+      "profileUrls": []
+    },
+    "ocd-person_c5800b0c-c84a-4e63-83fa-8aaad9b6535f": {
+      "displayName": "Ryan Fazio",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5800b0c-c84a-4e63-83fa-8aaad9b6535f",
+      "email": "ryan.fazio@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5800b0c-c84a-4e63-83fa-8aaad9b6535f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c5800b0c-c84a-4e63-83fa-8aaad9b6535f",
+      "profileUrls": []
+    },
+    "ocd-person_7af92839-ae80-4370-a84a-e63799ed5a48": {
+      "displayName": "Sarah Keitt",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "134",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/134.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7af92839-ae80-4370-a84a-e63799ed5a48",
+      "email": "sarah.keitt@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7af92839-ae80-4370-a84a-e63799ed5a48"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7af92839-ae80-4370-a84a-e63799ed5a48",
+      "profileUrls": []
+    },
+    "ocd-person_686df3d6-3199-4d48-a27e-7b3e7c65de66": {
+      "displayName": "Saud Anwar",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/686df3d6-3199-4d48-a27e-7b3e7c65de66",
+      "email": "saud.anwar@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/686df3d6-3199-4d48-a27e-7b3e7c65de66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/686df3d6-3199-4d48-a27e-7b3e7c65de66",
+      "profileUrls": []
+    },
+    "ocd-person_09dcfeba-575f-44d2-9566-1ba8471c0b4f": {
+      "displayName": "Savet Constantine",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/09dcfeba-575f-44d2-9566-1ba8471c0b4f",
+      "email": "savet.constantine@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/09dcfeba-575f-44d2-9566-1ba8471c0b4f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/09dcfeba-575f-44d2-9566-1ba8471c0b4f",
+      "profileUrls": []
+    },
+    "ocd-person_a0e90d7c-cc41-469e-a27a-7efa009ef801": {
+      "displayName": "Seth Bronko",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/070.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0e90d7c-cc41-469e-a27a-7efa009ef801",
+      "email": "seth.bronko@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0e90d7c-cc41-469e-a27a-7efa009ef801"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a0e90d7c-cc41-469e-a27a-7efa009ef801",
+      "profileUrls": []
+    },
+    "ocd-person_f0f89d15-9682-4a2e-8096-57700ac5b8dc": {
+      "displayName": "Stephen Harding",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0f89d15-9682-4a2e-8096-57700ac5b8dc",
+      "email": "stephen.harding@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0f89d15-9682-4a2e-8096-57700ac5b8dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f0f89d15-9682-4a2e-8096-57700ac5b8dc",
+      "profileUrls": []
+    },
+    "ocd-person_77dbf0fd-d45c-445c-9966-0135fff8feaa": {
+      "displayName": "Steve Meskers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "150",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Meskers/images/Meskers_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77dbf0fd-d45c-445c-9966-0135fff8feaa",
+      "email": "stephen.meskers@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77dbf0fd-d45c-445c-9966-0135fff8feaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/77dbf0fd-d45c-445c-9966-0135fff8feaa",
+      "profileUrls": []
+    },
+    "ocd-person_755c489b-dcb4-4037-8df7-d9e62006e844": {
+      "displayName": "Steve Weir",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/055.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/755c489b-dcb4-4037-8df7-d9e62006e844",
+      "email": "steve.weir@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/755c489b-dcb4-4037-8df7-d9e62006e844"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/755c489b-dcb4-4037-8df7-d9e62006e844",
+      "profileUrls": []
+    },
+    "ocd-person_cb252e7b-fffb-4bda-b951-d2b54a3c37e3": {
+      "displayName": "Steve Stafstrom",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "129",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Stafstrom/images/Stafstrom_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb252e7b-fffb-4bda-b951-d2b54a3c37e3",
+      "email": "steven.stafstrom@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb252e7b-fffb-4bda-b951-d2b54a3c37e3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cb252e7b-fffb-4bda-b951-d2b54a3c37e3",
+      "profileUrls": []
+    },
+    "ocd-person_17c7aeb7-7f31-4ca3-9d8c-041451663ff0": {
+      "displayName": "Steven Winter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/17c7aeb7-7f31-4ca3-9d8c-041451663ff0",
+      "email": "steve.winter@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17c7aeb7-7f31-4ca3-9d8c-041451663ff0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/17c7aeb7-7f31-4ca3-9d8c-041451663ff0",
+      "profileUrls": []
+    },
+    "ocd-person_2d581ca4-1fb8-4e7c-9f33-060db9ed895e": {
+      "displayName": "Sujata Gadkar-Wilcox",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d581ca4-1fb8-4e7c-9f33-060db9ed895e",
+      "email": "gadkarwilcox@senatedems.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d581ca4-1fb8-4e7c-9f33-060db9ed895e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2d581ca4-1fb8-4e7c-9f33-060db9ed895e",
+      "profileUrls": []
+    },
+    "ocd-person_454e5979-c5bb-4f4e-9f3d-dc11f5e5b6ca": {
+      "displayName": "Susan Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Johnson/images/Johnson_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/454e5979-c5bb-4f4e-9f3d-dc11f5e5b6ca",
+      "email": "susan.johnson@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/454e5979-c5bb-4f4e-9f3d-dc11f5e5b6ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/454e5979-c5bb-4f4e-9f3d-dc11f5e5b6ca",
+      "profileUrls": []
+    },
+    "ocd-person_b57c3599-c0b0-4fd3-a48c-2bfd32d95071": {
+      "displayName": "Tami Zawistowski",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b57c3599-c0b0-4fd3-a48c-2bfd32d95071",
+      "email": "tami.zawistowski@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b57c3599-c0b0-4fd3-a48c-2bfd32d95071"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b57c3599-c0b0-4fd3-a48c-2bfd32d95071",
+      "profileUrls": []
+    },
+    "ocd-person_cbdde335-cd3e-4769-b477-5893c46d96b6": {
+      "displayName": "Tammy Nuccio",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/053.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbdde335-cd3e-4769-b477-5893c46d96b6",
+      "email": "tammy.nuccio@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbdde335-cd3e-4769-b477-5893c46d96b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cbdde335-cd3e-4769-b477-5893c46d96b6",
+      "profileUrls": []
+    },
+    "ocd-person_8872e78b-25b4-406b-84b2-949c700f7b56": {
+      "displayName": "Tammy Exum",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Exum/images/Exum_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8872e78b-25b4-406b-84b2-949c700f7b56",
+      "email": "tammy.exum@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8872e78b-25b4-406b-84b2-949c700f7b56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8872e78b-25b4-406b-84b2-949c700f7b56",
+      "profileUrls": []
+    },
+    "ocd-person_d458d504-9053-4709-bf43-d955083a18ab": {
+      "displayName": "Tim Ackert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/008.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d458d504-9053-4709-bf43-d955083a18ab",
+      "email": "tim.ackert@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d458d504-9053-4709-bf43-d955083a18ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d458d504-9053-4709-bf43-d955083a18ab",
+      "profileUrls": []
+    },
+    "ocd-person_ca470373-9e97-47c5-ab96-96e3f93cee08": {
+      "displayName": "Tina Courpas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "149",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca470373-9e97-47c5-ab96-96e3f93cee08",
+      "email": "tina.courpas@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca470373-9e97-47c5-ab96-96e3f93cee08"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ca470373-9e97-47c5-ab96-96e3f93cee08",
+      "profileUrls": []
+    },
+    "ocd-person_8bf7e55e-afc1-4f5c-99c3-9b7a1356fbc3": {
+      "displayName": "Tom Delnicki",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/014.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8bf7e55e-afc1-4f5c-99c3-9b7a1356fbc3",
+      "email": "tom.delnicki@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8bf7e55e-afc1-4f5c-99c3-9b7a1356fbc3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8bf7e55e-afc1-4f5c-99c3-9b7a1356fbc3",
+      "profileUrls": []
+    },
+    "ocd-person_03642345-7acb-4294-91b5-84dcc3c18cc7": {
+      "displayName": "Tom O'Dea",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "125",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/03642345-7acb-4294-91b5-84dcc3c18cc7",
+      "email": "tom.odea@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03642345-7acb-4294-91b5-84dcc3c18cc7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/03642345-7acb-4294-91b5-84dcc3c18cc7",
+      "profileUrls": []
+    },
+    "ocd-person_59460c80-5324-423f-a06c-158d69a30b02": {
+      "displayName": "Toni Walker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Walker/images/Walker_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/59460c80-5324-423f-a06c-158d69a30b02",
+      "email": "toni.walker@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/59460c80-5324-423f-a06c-158d69a30b02"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/59460c80-5324-423f-a06c-158d69a30b02",
+      "profileUrls": []
+    },
+    "ocd-person_b1ab473b-e7ff-4c53-96af-ee796c89f4dd": {
+      "displayName": "Tony Hwang",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ct",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b1ab473b-e7ff-4c53-96af-ee796c89f4dd",
+      "email": "tony.hwang@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b1ab473b-e7ff-4c53-96af-ee796c89f4dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b1ab473b-e7ff-4c53-96af-ee796c89f4dd",
+      "profileUrls": []
+    },
+    "ocd-person_bc3200fa-f97b-433f-bb0b-ac15f71b2e92": {
+      "displayName": "Tony Scott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://cga.ct.gov/legpics/112.png?ver=",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc3200fa-f97b-433f-bb0b-ac15f71b2e92",
+      "email": "tony.scott@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc3200fa-f97b-433f-bb0b-ac15f71b2e92"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bc3200fa-f97b-433f-bb0b-ac15f71b2e92",
+      "profileUrls": []
+    },
+    "ocd-person_fd032e0e-7926-4f81-9477-6fdee260014b": {
+      "displayName": "Tracy Marra",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "141",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/141.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd032e0e-7926-4f81-9477-6fdee260014b",
+      "email": "tracy.marra@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd032e0e-7926-4f81-9477-6fdee260014b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fd032e0e-7926-4f81-9477-6fdee260014b",
+      "profileUrls": []
+    },
+    "ocd-person_9e9d6f02-ee29-4ff3-a6fe-1b8a0cec0612": {
+      "displayName": "Travis Simms",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "140",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/Simms/images/Simms_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9e9d6f02-ee29-4ff3-a6fe-1b8a0cec0612",
+      "email": "travis.simms@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9e9d6f02-ee29-4ff3-a6fe-1b8a0cec0612"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9e9d6f02-ee29-4ff3-a6fe-1b8a0cec0612",
+      "profileUrls": []
+    },
+    "ocd-person_5a41c633-8d04-43c6-b3c2-64cbbbbefcc4": {
+      "displayName": "Treneé McGee",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "116",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www2.housedems.ct.gov/McGeeT/images/McGeeT_HS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a41c633-8d04-43c6-b3c2-64cbbbbefcc4",
+      "email": "trenee.mcgee@cga.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a41c633-8d04-43c6-b3c2-64cbbbbefcc4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5a41c633-8d04-43c6-b3c2-64cbbbbefcc4",
+      "profileUrls": []
+    },
+    "ocd-person_1d02baaa-ab25-4607-b33f-40948893f928": {
+      "displayName": "Vin Candelora",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d02baaa-ab25-4607-b33f-40948893f928",
+      "email": "vincent.candelora@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1d02baaa-ab25-4607-b33f-40948893f928"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1d02baaa-ab25-4607-b33f-40948893f928",
+      "profileUrls": []
+    },
+    "ocd-person_f7127b57-a72f-4b84-abf6-77b021cddf3f": {
+      "displayName": "Bill Pizzuto",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ct",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cga.ct.gov/legpics/071.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f7127b57-a72f-4b84-abf6-77b021cddf3f",
+      "email": "william.pizzuto@housegop.ct.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f7127b57-a72f-4b84-abf6-77b021cddf3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ct.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f7127b57-a72f-4b84-abf6-77b021cddf3f",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 187,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-ct",
+      "enabled": false
+    }
+  }
+}

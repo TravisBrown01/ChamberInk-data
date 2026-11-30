@@ -1,0 +1,3797 @@
+{
+  "jurisdictionId": "us-or",
+  "generatedAt": "2026-11-30T04:06:35Z",
+  "count": 90,
+  "legislators": {
+    "ocd-person_8a65569e-4ed6-4952-86b8-d499bcbf1cae": {
+      "displayName": "Alek Skarlatos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Skarlatos/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a65569e-4ed6-4952-86b8-d499bcbf1cae",
+      "email": "rep.alekskarlatos@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8a65569e-4ed6-4952-86b8-d499bcbf1cae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/8a65569e-4ed6-4952-86b8-d499bcbf1cae",
+      "phone": "503-986-1404",
+      "address": "900 Court St NE, H-380, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Skarlatos",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Skarlatos"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1404",
+          "fax": null,
+          "address": "900 Court St NE, H-380, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_3efec526-6660-45fa-9a10-b02716b2a779": {
+      "displayName": "Andrea Valderrama",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/valderrama/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3efec526-6660-45fa-9a10-b02716b2a779",
+      "email": "rep.andreavalderrama@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3efec526-6660-45fa-9a10-b02716b2a779"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/3efec526-6660-45fa-9a10-b02716b2a779",
+      "phone": "503-986-1447",
+      "address": "900 Court St NE, H-286, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Valderrama",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Valderrama"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1447",
+          "fax": null,
+          "address": "900 Court St NE, H-286, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_a22ec130-3ba7-4304-9e6f-3a950b8454cb": {
+      "displayName": "Anna Scharf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/scharf/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a22ec130-3ba7-4304-9e6f-3a950b8454cb",
+      "email": "rep.annascharf@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a22ec130-3ba7-4304-9e6f-3a950b8454cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/a22ec130-3ba7-4304-9e6f-3a950b8454cb",
+      "phone": "503-986-1423",
+      "address": "900 Court St NE, H-387, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Scharf",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Scharf"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1423",
+          "fax": null,
+          "address": "900 Court St NE, H-387, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_7a36fd6a-105a-44b3-b7e3-b3447979db49": {
+      "displayName": "Annessa Hartman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Hartman/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a36fd6a-105a-44b3-b7e3-b3447979db49",
+      "email": "rep.annessahartman@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a36fd6a-105a-44b3-b7e3-b3447979db49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/7a36fd6a-105a-44b3-b7e3-b3447979db49",
+      "phone": "503-986-1440",
+      "address": "900 Court St NE, H-487, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Hartman",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Hartman"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1440",
+          "fax": null,
+          "address": "900 Court St NE, H-487, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_305e1426-2193-4e49-accf-6b26d224e92b": {
+      "displayName": "Anthony Broadman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Broadman/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/305e1426-2193-4e49-accf-6b26d224e92b",
+      "email": "sen.anthonybroadman@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/305e1426-2193-4e49-accf-6b26d224e92b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/305e1426-2193-4e49-accf-6b26d224e92b",
+      "phone": "503-986-1700",
+      "address": "900 Court St NE, S-223, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Broadman",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Broadman"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1700",
+          "fax": null,
+          "address": "900 Court St NE, S-223, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_571be1bf-e0ba-45a3-97be-d5df3bc98738": {
+      "displayName": "April Dobson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Dobson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/571be1bf-e0ba-45a3-97be-d5df3bc98738",
+      "email": "rep.aprildobson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/571be1bf-e0ba-45a3-97be-d5df3bc98738"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/571be1bf-e0ba-45a3-97be-d5df3bc98738",
+      "phone": "503-986-1439",
+      "address": "900 Court St NE, H-488, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Dobson",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Dobson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1439",
+          "fax": null,
+          "address": "900 Court St NE, H-488, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_a19e8e1f-4859-4d05-8dc7-6f0a352c0757": {
+      "displayName": "Ben Bowman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/bowman/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a19e8e1f-4859-4d05-8dc7-6f0a352c0757",
+      "email": "rep.benbowman@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a19e8e1f-4859-4d05-8dc7-6f0a352c0757"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/a19e8e1f-4859-4d05-8dc7-6f0a352c0757",
+      "phone": "503-986-1425",
+      "address": "900 Court St NE, H-, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Bowman",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Bowman"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1425",
+          "fax": null,
+          "address": "900 Court St NE, H-, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_4c9f2660-6dd3-49f5-a503-6fe5bc5c7787": {
+      "displayName": "Bobby Levy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/levy/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4c9f2660-6dd3-49f5-a503-6fe5bc5c7787",
+      "email": "rep.bobbylevy@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4c9f2660-6dd3-49f5-a503-6fe5bc5c7787"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/4c9f2660-6dd3-49f5-a503-6fe5bc5c7787",
+      "phone": "503-986-1458",
+      "address": "900 Court St NE, H-385, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Levy",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Levy"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1458",
+          "fax": null,
+          "address": "900 Court St NE, H-385, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_a95c31b3-9bfa-4ab1-93d1-278082ead92a": {
+      "displayName": "Boomer Wright",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/wright/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a95c31b3-9bfa-4ab1-93d1-278082ead92a",
+      "email": "rep.boomerwright@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a95c31b3-9bfa-4ab1-93d1-278082ead92a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/a95c31b3-9bfa-4ab1-93d1-278082ead92a",
+      "phone": "503-986-1409",
+      "address": "900 Court St NE, H-372, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Wright",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Wright"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1409",
+          "fax": null,
+          "address": "900 Court St NE, H-372, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_e420fffb-7b56-42db-8cc4-531526ad6802": {
+      "displayName": "Bruce Starr",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/starr/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e420fffb-7b56-42db-8cc4-531526ad6802",
+      "email": "sen.brucestarr@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e420fffb-7b56-42db-8cc4-531526ad6802"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/e420fffb-7b56-42db-8cc4-531526ad6802",
+      "phone": "503-986-1950",
+      "address": "900 Court St NE, S-323, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/starr",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/starr"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1950",
+          "fax": null,
+          "address": "900 Court St NE, S-323, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_95da50da-34df-41f5-8900-ff8bec038272": {
+      "displayName": "Cedric Hayden",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/hayden/PublishingImages/Pages/default/Sen%20Hayden%202023%20closer.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95da50da-34df-41f5-8900-ff8bec038272",
+      "email": "sen.cedrichayden@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95da50da-34df-41f5-8900-ff8bec038272"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/95da50da-34df-41f5-8900-ff8bec038272",
+      "phone": "503-986-1706",
+      "address": "900 Court St NE, S-315, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/hayden",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/hayden"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1706",
+          "fax": null,
+          "address": "900 Court St NE, S-315, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_d5d3b10e-9a5c-464a-93ad-bd824af1cbc0": {
+      "displayName": "Chris Gorsek",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/house/MemberPhotos/gorsek.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d5d3b10e-9a5c-464a-93ad-bd824af1cbc0",
+      "email": "sen.chrisgorsek@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d5d3b10e-9a5c-464a-93ad-bd824af1cbc0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/d5d3b10e-9a5c-464a-93ad-bd824af1cbc0",
+      "phone": "503-986-1725",
+      "address": "900 Court St NE, S-403, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/gorsek",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/gorsek"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1725",
+          "fax": null,
+          "address": "900 Court St NE, S-403, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_9c7dcacb-50b9-4338-924b-cf6d333dc43a": {
+      "displayName": "Christine Drazan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/drazan/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c7dcacb-50b9-4338-924b-cf6d333dc43a",
+      "email": "sen.christinedrazan@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c7dcacb-50b9-4338-924b-cf6d333dc43a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/9c7dcacb-50b9-4338-924b-cf6d333dc43a",
+      "phone": "503-986-1726",
+      "address": "900 Court St NE, S-303, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Drazan",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Drazan"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1726",
+          "fax": null,
+          "address": "900 Court St NE, S-303, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_aa0eac5e-9089-4c72-8edb-4493e1c4a0ad": {
+      "displayName": "Court Boice",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Boice/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa0eac5e-9089-4c72-8edb-4493e1c4a0ad",
+      "email": "rep.courtboice@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa0eac5e-9089-4c72-8edb-4493e1c4a0ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/aa0eac5e-9089-4c72-8edb-4493e1c4a0ad",
+      "phone": "503-986-1401",
+      "address": "900 Court St NE, H-476, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Boice",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Boice"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1401",
+          "fax": null,
+          "address": "900 Court St NE, H-476, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_2bf5a8ca-cadb-4544-89e2-749f13673599": {
+      "displayName": "Courtney Neron Misslin",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/neron/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2bf5a8ca-cadb-4544-89e2-749f13673599",
+      "email": "sen.courtneyneronmisslin@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2bf5a8ca-cadb-4544-89e2-749f13673599"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/2bf5a8ca-cadb-4544-89e2-749f13673599",
+      "phone": "503-986-1713",
+      "address": "900 Court St NE, S-425, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Neron",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Neron"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1713",
+          "fax": null,
+          "address": "900 Court St NE, S-425, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_1b0e1c41-4914-4f3d-8a49-fd11a019526a": {
+      "displayName": "Cyrus Javadi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/javadi/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b0e1c41-4914-4f3d-8a49-fd11a019526a",
+      "email": "rep.cyrusjavadi@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b0e1c41-4914-4f3d-8a49-fd11a019526a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/1b0e1c41-4914-4f3d-8a49-fd11a019526a",
+      "phone": "503-986-1432",
+      "address": "900 Court St NE, H-373, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Javadi",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Javadi"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1432",
+          "fax": null,
+          "address": "900 Court St NE, H-373, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_f08a3b2f-8e56-41e4-bf5f-84a43fd5aab5": {
+      "displayName": "Dacia Grayber",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/grayber/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f08a3b2f-8e56-41e4-bf5f-84a43fd5aab5",
+      "email": "rep.daciagrayber@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f08a3b2f-8e56-41e4-bf5f-84a43fd5aab5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/f08a3b2f-8e56-41e4-bf5f-84a43fd5aab5",
+      "phone": "503-986-1428",
+      "address": "900 Court St NE, H-492, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Grayber",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Grayber"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1428",
+          "fax": null,
+          "address": "900 Court St NE, H-492, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_4b30682c-7833-4375-815b-2412cb9c61c7": {
+      "displayName": "Daniel Nguyen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/nguyend/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b30682c-7833-4375-815b-2412cb9c61c7",
+      "email": "rep.danielnguyen@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b30682c-7833-4375-815b-2412cb9c61c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/4b30682c-7833-4375-815b-2412cb9c61c7",
+      "phone": "503-986-1438",
+      "address": "900 Court St NE, H-283, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/NguyenD",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/NguyenD"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1438",
+          "fax": null,
+          "address": "900 Court St NE, H-283, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_e8deb6b6-9cd0-498d-9422-81d731972da5": {
+      "displayName": "Darcey Edwards",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/edwards/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8deb6b6-9cd0-498d-9422-81d731972da5",
+      "email": "rep.darceyedwards@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8deb6b6-9cd0-498d-9422-81d731972da5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/e8deb6b6-9cd0-498d-9422-81d731972da5",
+      "phone": "503-986-1431",
+      "address": "900 Court St NE, H-374, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Edwards",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Edwards"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1431",
+          "fax": null,
+          "address": "900 Court St NE, H-374, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_69c394b0-4299-4776-82aa-f847907f5308": {
+      "displayName": "Darin Harbick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Harbick/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/69c394b0-4299-4776-82aa-f847907f5308",
+      "email": "rep.darinharbick@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69c394b0-4299-4776-82aa-f847907f5308"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/69c394b0-4299-4776-82aa-f847907f5308",
+      "phone": "503-986-1412",
+      "address": "900 Court St NE, H-376, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Harbick",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Harbick"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1412",
+          "fax": null,
+          "address": "900 Court St NE, H-376, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_26a734f0-51f9-4959-a213-bc345c1050ec": {
+      "displayName": "David Smith",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/smithd/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26a734f0-51f9-4959-a213-bc345c1050ec",
+      "email": "sen.davidbrocksmith@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26a734f0-51f9-4959-a213-bc345c1050ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/26a734f0-51f9-4959-a213-bc345c1050ec",
+      "phone": "503-986-1701",
+      "address": "900 Court St NE, S-316, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/smithd",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/smithd"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1701",
+          "fax": null,
+          "address": "900 Court St NE, S-316, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_db52dfee-b099-4ec9-800c-075d09710ca6": {
+      "displayName": "David Gomberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/gomberg/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/db52dfee-b099-4ec9-800c-075d09710ca6",
+      "email": "rep.davidgomberg@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/db52dfee-b099-4ec9-800c-075d09710ca6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/db52dfee-b099-4ec9-800c-075d09710ca6",
+      "phone": "503-986-1410",
+      "address": "900 Court St NE, H-480, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Gomberg",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Gomberg"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1410",
+          "fax": null,
+          "address": "900 Court St NE, H-480, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_6c867cbf-9d0b-4dd8-9537-55e834a42dc4": {
+      "displayName": "Deb Patterson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/patterson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c867cbf-9d0b-4dd8-9537-55e834a42dc4",
+      "email": "sen.debpatterson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c867cbf-9d0b-4dd8-9537-55e834a42dc4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/6c867cbf-9d0b-4dd8-9537-55e834a42dc4",
+      "phone": "503-986-1710",
+      "address": "900 Court St NE, S-411, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/patterson",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/patterson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1710",
+          "fax": null,
+          "address": "900 Court St NE, S-411, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_5ab0368e-6434-46c6-a7f4-7ee34b596fd1": {
+      "displayName": "Diane Linthicum",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Linthicum/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ab0368e-6434-46c6-a7f4-7ee34b596fd1",
+      "email": "sen.dianelinthicum@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ab0368e-6434-46c6-a7f4-7ee34b596fd1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/5ab0368e-6434-46c6-a7f4-7ee34b596fd1",
+      "phone": "503-986-1728",
+      "address": "900 Court St NE, S-305, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Linthicumd",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Linthicumd"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1728",
+          "fax": null,
+          "address": "900 Court St NE, S-305, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_5e28a30c-5ca9-4221-a331-9321267fbae6": {
+      "displayName": "Dick Anderson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/anderson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e28a30c-5ca9-4221-a331-9321267fbae6",
+      "email": "sen.dickanderson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e28a30c-5ca9-4221-a331-9321267fbae6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/5e28a30c-5ca9-4221-a331-9321267fbae6",
+      "phone": "503-986-1705",
+      "address": "900 Court St NE, S-311, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/anderson",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/anderson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1705",
+          "fax": null,
+          "address": "900 Court St NE, S-311, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_497f7e2e-b1d8-4803-8fb8-22dc045bc0b0": {
+      "displayName": "Dwayne Yunker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/yunker/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/497f7e2e-b1d8-4803-8fb8-22dc045bc0b0",
+      "email": "rep.dwayneyunker@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/497f7e2e-b1d8-4803-8fb8-22dc045bc0b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/497f7e2e-b1d8-4803-8fb8-22dc045bc0b0",
+      "phone": "503-986-1403",
+      "address": "900 Court St NE, H-377, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Yunker",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Yunker"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1403",
+          "fax": null,
+          "address": "900 Court St NE, H-377, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_709441c1-d716-47bc-8ac6-353abb1e039e": {
+      "displayName": "Werner Reschke",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/reschke/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/709441c1-d716-47bc-8ac6-353abb1e039e",
+      "email": "rep.ewernerreschke@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/709441c1-d716-47bc-8ac6-353abb1e039e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/709441c1-d716-47bc-8ac6-353abb1e039e",
+      "phone": "503-986-1455",
+      "address": "900 Court St NE, H-383, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Reschke",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Reschke"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1455",
+          "fax": null,
+          "address": "900 Court St NE, H-383, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_fa290a38-0cea-4dc8-a981-33ee4ff341f4": {
+      "displayName": "Ed Diehl",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/diehl/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa290a38-0cea-4dc8-a981-33ee4ff341f4",
+      "email": "rep.eddiehl@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa290a38-0cea-4dc8-a981-33ee4ff341f4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/fa290a38-0cea-4dc8-a981-33ee4ff341f4",
+      "phone": "503-986-1417",
+      "address": "900 Court St NE, H-378, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Diehl",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Diehl"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1417",
+          "fax": null,
+          "address": "900 Court St NE, H-378, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_2be8d7ed-5767-4a67-a5e9-b519691c14ef": {
+      "displayName": "Em Levy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/levye/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2be8d7ed-5767-4a67-a5e9-b519691c14ef",
+      "email": "rep.emersonlevy@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2be8d7ed-5767-4a67-a5e9-b519691c14ef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/2be8d7ed-5767-4a67-a5e9-b519691c14ef"
+    },
+    "ocd-person_2ef0c138-ff50-4a2b-9914-1a5edb506b49": {
+      "displayName": "Emily McIntire",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/mcintire/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ef0c138-ff50-4a2b-9914-1a5edb506b49",
+      "email": "rep.emilymcintire@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ef0c138-ff50-4a2b-9914-1a5edb506b49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/2ef0c138-ff50-4a2b-9914-1a5edb506b49",
+      "phone": "503-986-1456",
+      "address": "900 Court St NE, H-379, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/McIntire",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/McIntire"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1456",
+          "fax": null,
+          "address": "900 Court St NE, H-379, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_bec9a2c9-a77c-4ac9-b649-2a7360a5c0ad": {
+      "displayName": "Farrah Chaichi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/chaichi/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bec9a2c9-a77c-4ac9-b649-2a7360a5c0ad",
+      "email": "rep.farrahchaichi@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bec9a2c9-a77c-4ac9-b649-2a7360a5c0ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/bec9a2c9-a77c-4ac9-b649-2a7360a5c0ad",
+      "phone": "503-986-1435",
+      "address": "900 Court St NE, H-478, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Chaichi",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Chaichi"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1435",
+          "fax": null,
+          "address": "900 Court St NE, H-478, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_a36ed400-bbdd-4053-9ae4-576ba52e95ca": {
+      "displayName": "Floyd Prozanski",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/senate/MemberPhotos/prozanski.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a36ed400-bbdd-4053-9ae4-576ba52e95ca",
+      "email": "sen.floydprozanski@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a36ed400-bbdd-4053-9ae4-576ba52e95ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/a36ed400-bbdd-4053-9ae4-576ba52e95ca",
+      "phone": "503-986-1704",
+      "address": "900 Court St NE, S-413, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/prozanski",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/prozanski"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1704",
+          "fax": null,
+          "address": "900 Court St NE, S-413, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_aba97bd3-cdf6-4860-9b2c-cbd62e825e79": {
+      "displayName": "Fred Girod",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/senate/MemberPhotos/girod.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aba97bd3-cdf6-4860-9b2c-cbd62e825e79",
+      "email": "sen.fredgirod@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aba97bd3-cdf6-4860-9b2c-cbd62e825e79"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/aba97bd3-cdf6-4860-9b2c-cbd62e825e79",
+      "phone": "503-986-1709",
+      "address": "900 Court St NE, S-401, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/girod",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/girod"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1709",
+          "fax": null,
+          "address": "900 Court St NE, S-401, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_72dc94e8-e5d5-4376-aab5-06f6b3a771c7": {
+      "displayName": "Greg Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/house/MemberPhotos/smithg.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72dc94e8-e5d5-4376-aab5-06f6b3a771c7",
+      "email": "rep.gregsmith@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72dc94e8-e5d5-4376-aab5-06f6b3a771c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/72dc94e8-e5d5-4376-aab5-06f6b3a771c7"
+    },
+    "ocd-person_a13db125-e6e2-4621-a1a7-7de714796b90": {
+      "displayName": "Hai Pham",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/phamh/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a13db125-e6e2-4621-a1a7-7de714796b90",
+      "email": "rep.haipham@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a13db125-e6e2-4621-a1a7-7de714796b90"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/a13db125-e6e2-4621-a1a7-7de714796b90",
+      "phone": "503-986-1436",
+      "address": "900 Court St NE, H-282, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/PhamH",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/PhamH"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1436",
+          "fax": null,
+          "address": "900 Court St NE, H-282, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_f1be7436-8ea5-48b2-8997-53dd566633b9": {
+      "displayName": "James Manning",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/manning/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1be7436-8ea5-48b2-8997-53dd566633b9",
+      "email": "sen.jamesmanning@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1be7436-8ea5-48b2-8997-53dd566633b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/f1be7436-8ea5-48b2-8997-53dd566633b9",
+      "phone": "503-986-1707",
+      "address": "900 Court St NE, S-213, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Manning",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Manning"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1707",
+          "fax": null,
+          "address": "900 Court St NE, S-213, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_e0ac3b1f-565d-4766-b83d-3f08d6c0116b": {
+      "displayName": "Jami Cate",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/cate/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0ac3b1f-565d-4766-b83d-3f08d6c0116b",
+      "email": "rep.jamicate@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0ac3b1f-565d-4766-b83d-3f08d6c0116b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/e0ac3b1f-565d-4766-b83d-3f08d6c0116b",
+      "phone": "503-986-1411",
+      "address": "900 Court St NE, H-381, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Cate",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Cate"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1411",
+          "fax": null,
+          "address": "900 Court St NE, H-381, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_9d3f5669-f452-4926-91ec-a74a4c4a48e5": {
+      "displayName": "Janeen Sollman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/sollman/PublishingImages/Pages/staff/alteza_films-66_43format.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d3f5669-f452-4926-91ec-a74a4c4a48e5",
+      "email": "sen.janeensollman@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d3f5669-f452-4926-91ec-a74a4c4a48e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/9d3f5669-f452-4926-91ec-a74a4c4a48e5",
+      "phone": "503-986-1715",
+      "address": "900 Court St NE, S-207, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/sollman",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/sollman"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1715",
+          "fax": null,
+          "address": "900 Court St NE, S-207, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_47e270fe-abc4-4f5d-9bad-2b7979442f5d": {
+      "displayName": "Jason Kropf",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/kropf/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/47e270fe-abc4-4f5d-9bad-2b7979442f5d",
+      "email": "rep.jasonkropf@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/47e270fe-abc4-4f5d-9bad-2b7979442f5d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/47e270fe-abc4-4f5d-9bad-2b7979442f5d",
+      "phone": "503-986-1454",
+      "address": "900 Court St NE, H-491, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Kropf",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Kropf"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1454",
+          "fax": null,
+          "address": "900 Court St NE, H-491, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_0240017c-38e7-45da-8841-c40b007965dc": {
+      "displayName": "Jeff Golden",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/golden/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0240017c-38e7-45da-8841-c40b007965dc",
+      "email": "sen.jeffgolden@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0240017c-38e7-45da-8841-c40b007965dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/0240017c-38e7-45da-8841-c40b007965dc",
+      "phone": "503-986-1703",
+      "address": "900 Court St NE, S-415, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/golden",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/golden"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1703",
+          "fax": null,
+          "address": "900 Court St NE, S-415, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_936e2bdf-97c6-4297-80e7-faef3bb2e3d7": {
+      "displayName": "Jeff Helfrich",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/936e2bdf-97c6-4297-80e7-faef3bb2e3d7",
+      "email": "rep.jeffhelfrich@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/936e2bdf-97c6-4297-80e7-faef3bb2e3d7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/936e2bdf-97c6-4297-80e7-faef3bb2e3d7"
+    },
+    "ocd-person_13afc78a-1028-462e-8f98-6df3f7f028d5": {
+      "displayName": "John Lively",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/lively/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/13afc78a-1028-462e-8f98-6df3f7f028d5",
+      "email": "rep.johnlively@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/13afc78a-1028-462e-8f98-6df3f7f028d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/13afc78a-1028-462e-8f98-6df3f7f028d5",
+      "phone": "503-986-1407",
+      "address": "900 Court St NE, H-481, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Lively",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Lively"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1407",
+          "fax": null,
+          "address": "900 Court St NE, H-481, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_55ecfa8d-e89f-4a7b-af2d-6822f1025607": {
+      "displayName": "Jules Walters",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/house/MemberPhotos/walters.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/55ecfa8d-e89f-4a7b-af2d-6822f1025607",
+      "email": "rep.juleswalters@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55ecfa8d-e89f-4a7b-af2d-6822f1025607"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/55ecfa8d-e89f-4a7b-af2d-6822f1025607",
+      "phone": "503-986-1437",
+      "address": "900 Court St NE, H-489, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Walters",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Walters"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1437",
+          "fax": null,
+          "address": "900 Court St NE, H-489, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_b523dd9a-d913-4a8e-95e2-c546016f2b1a": {
+      "displayName": "Julie Fahey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/fahey/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b523dd9a-d913-4a8e-95e2-c546016f2b1a",
+      "email": "rep.juliefahey@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b523dd9a-d913-4a8e-95e2-c546016f2b1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/b523dd9a-d913-4a8e-95e2-c546016f2b1a",
+      "phone": "503-986-1414",
+      "address": "900 Court St NE, H-, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Fahey",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Fahey"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1414",
+          "fax": null,
+          "address": "900 Court St NE, H-, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_cc87cb36-e12e-42e1-ac5e-c2d50e1d2018": {
+      "displayName": "Kate Lieber",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/lieber/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc87cb36-e12e-42e1-ac5e-c2d50e1d2018",
+      "email": "sen.katelieber@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc87cb36-e12e-42e1-ac5e-c2d50e1d2018"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/cc87cb36-e12e-42e1-ac5e-c2d50e1d2018",
+      "phone": "503-986-1714",
+      "address": "900 Court St NE, S-205, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/lieber",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/lieber"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1714",
+          "fax": null,
+          "address": "900 Court St NE, S-205, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_97c2b8fd-9e87-43b7-b202-6541af36bab7": {
+      "displayName": "Kathleen Taylor",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/taylor/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/97c2b8fd-9e87-43b7-b202-6541af36bab7",
+      "email": "sen.kathleentaylor@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97c2b8fd-9e87-43b7-b202-6541af36bab7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/97c2b8fd-9e87-43b7-b202-6541af36bab7",
+      "phone": "503-986-1721",
+      "address": "900 Court St NE, S-209, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/taylor",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/taylor"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1721",
+          "fax": null,
+          "address": "900 Court St NE, S-209, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_7532bf1f-c85e-4683-a401-ca87af088e5e": {
+      "displayName": "Kayse Jama",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Jama/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7532bf1f-c85e-4683-a401-ca87af088e5e",
+      "email": "sen.kaysejama@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7532bf1f-c85e-4683-a401-ca87af088e5e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/7532bf1f-c85e-4683-a401-ca87af088e5e",
+      "phone": "503-986-1724",
+      "address": "900 Court St NE, S-423, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/jama",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/jama"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1724",
+          "fax": null,
+          "address": "900 Court St NE, S-423, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_3770e09c-3492-4388-8047-e3dc83f026f3": {
+      "displayName": "Ken Helm",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/helm/PublishingImages/HD18-784-Edit.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3770e09c-3492-4388-8047-e3dc83f026f3",
+      "email": "rep.kenhelm@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3770e09c-3492-4388-8047-e3dc83f026f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/3770e09c-3492-4388-8047-e3dc83f026f3",
+      "phone": "503-986-1427",
+      "address": "900 Court St NE, H-490, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Helm",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Helm"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1427",
+          "fax": null,
+          "address": "900 Court St NE, H-490, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_af99b8a9-452f-44e0-8404-83dfe05dbfd7": {
+      "displayName": "Kevin Mannix",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/mannix/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af99b8a9-452f-44e0-8404-83dfe05dbfd7",
+      "email": "rep.kevinmannix@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af99b8a9-452f-44e0-8404-83dfe05dbfd7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/af99b8a9-452f-44e0-8404-83dfe05dbfd7",
+      "phone": "503-986-1421",
+      "address": "900 Court St NE, H-384, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Mannix",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Mannix"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1421",
+          "fax": null,
+          "address": "900 Court St NE, H-384, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_3b7edee5-fb20-48d2-98db-541721e24e65": {
+      "displayName": "Khanh Pham",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/pham/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b7edee5-fb20-48d2-98db-541721e24e65",
+      "email": "sen.khanhpham@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b7edee5-fb20-48d2-98db-541721e24e65"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/3b7edee5-fb20-48d2-98db-541721e24e65",
+      "phone": "503-986-1723",
+      "address": "900 Court St NE, S-407, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/pham",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/pham"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1723",
+          "fax": null,
+          "address": "900 Court St NE, S-407, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_5947e2cd-aa8b-4df1-869f-961357705a3c": {
+      "displayName": "Kim Thatcher",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/thatcher/PublishingImages/thatcher2023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5947e2cd-aa8b-4df1-869f-961357705a3c",
+      "email": "sen.kimthatcher@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5947e2cd-aa8b-4df1-869f-961357705a3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/5947e2cd-aa8b-4df1-869f-961357705a3c",
+      "phone": "503-986-1713",
+      "address": "900 Court St NE, S-307, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/thatcher",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/thatcher"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1713",
+          "fax": null,
+          "address": "900 Court St NE, S-307, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_a2e34475-ba6f-41af-bf61-83c7160d6c10": {
+      "displayName": "Kim Wallan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/wallan/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a2e34475-ba6f-41af-bf61-83c7160d6c10",
+      "email": "rep.kimwallan@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a2e34475-ba6f-41af-bf61-83c7160d6c10"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/a2e34475-ba6f-41af-bf61-83c7160d6c10",
+      "phone": "503-986-1406",
+      "address": "900 Court St NE, H-388, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Wallan",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Wallan"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1406",
+          "fax": null,
+          "address": "900 Court St NE, H-388, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_c4974690-b877-4f28-a731-a29fdbd811c4": {
+      "displayName": "Lamar Wise",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/wise/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c4974690-b877-4f28-a731-a29fdbd811c4",
+      "email": "rep.lamarwise@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c4974690-b877-4f28-a731-a29fdbd811c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/c4974690-b877-4f28-a731-a29fdbd811c4"
+    },
+    "ocd-person_d452f3a7-efea-4ae5-8765-cbd5533462f2": {
+      "displayName": "Lesly Muñoz",
+      "party": "Democratic/Working Families",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/munoz/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d452f3a7-efea-4ae5-8765-cbd5533462f2",
+      "email": "rep.leslymunoz@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d452f3a7-efea-4ae5-8765-cbd5533462f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/d452f3a7-efea-4ae5-8765-cbd5533462f2",
+      "phone": "503-986-1422",
+      "address": "900 Court St NE, H-472, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Munoz",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Munoz"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1422",
+          "fax": null,
+          "address": "900 Court St NE, H-472, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_2256d4a8-f19b-4e1d-ba35-771cc0349b0b": {
+      "displayName": "Lew Frederick",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/frederick/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2256d4a8-f19b-4e1d-ba35-771cc0349b0b",
+      "email": "sen.lewfrederick@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2256d4a8-f19b-4e1d-ba35-771cc0349b0b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/2256d4a8-f19b-4e1d-ba35-771cc0349b0b",
+      "phone": "503-986-1722",
+      "address": "900 Court St NE, S-419, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/frederick",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/frederick"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1722",
+          "fax": null,
+          "address": "900 Court St NE, S-419, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_d75fd48f-fff7-4ccb-a46e-93854b4de3eb": {
+      "displayName": "Lisa Fragala",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/fragala/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d75fd48f-fff7-4ccb-a46e-93854b4de3eb",
+      "email": "rep.lisafragala@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d75fd48f-fff7-4ccb-a46e-93854b4de3eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/d75fd48f-fff7-4ccb-a46e-93854b4de3eb",
+      "phone": "503-986-1408",
+      "address": "900 Court St NE, H-484, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Fragala",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Fragala"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1408",
+          "fax": null,
+          "address": "900 Court St NE, H-484, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_53afaba4-8ddc-4784-87c3-aaede576ac44": {
+      "displayName": "Lisa Reynolds",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/reynolds/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53afaba4-8ddc-4784-87c3-aaede576ac44",
+      "email": "sen.lisareynolds@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53afaba4-8ddc-4784-87c3-aaede576ac44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/53afaba4-8ddc-4784-87c3-aaede576ac44",
+      "phone": "503-986-1717",
+      "address": "900 Court St NE, S-409, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/reynolds",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/reynolds"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1717",
+          "fax": null,
+          "address": "900 Court St NE, S-409, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_20f31b04-63fd-45a8-8075-5e6e1beae485": {
+      "displayName": "Lucetta Elmer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/elmer/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20f31b04-63fd-45a8-8075-5e6e1beae485",
+      "email": "rep.lucettaelmer@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20f31b04-63fd-45a8-8075-5e6e1beae485"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/20f31b04-63fd-45a8-8075-5e6e1beae485",
+      "phone": "503-986-1424",
+      "address": "900 Court St NE, H-395, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Elmer",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Elmer"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1424",
+          "fax": null,
+          "address": "900 Court St NE, H-395, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_2b313ed5-ef42-4c8f-ae67-5dbac7346118": {
+      "displayName": "Mari Watanabe",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Watanabe/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2b313ed5-ef42-4c8f-ae67-5dbac7346118",
+      "email": "rep.mariwatanabe@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2b313ed5-ef42-4c8f-ae67-5dbac7346118"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/2b313ed5-ef42-4c8f-ae67-5dbac7346118",
+      "phone": "503-986-1434",
+      "address": "900 Court St NE, H-483, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Watanabe",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Watanabe"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1434",
+          "fax": null,
+          "address": "900 Court St NE, H-483, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_6adb2361-6526-450f-b2b1-e9f32311ca7d": {
+      "displayName": "Mark Gamba",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/gamba/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6adb2361-6526-450f-b2b1-e9f32311ca7d",
+      "email": "rep.markgamba@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6adb2361-6526-450f-b2b1-e9f32311ca7d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/6adb2361-6526-450f-b2b1-e9f32311ca7d",
+      "phone": "503-986-1441",
+      "address": "900 Court St NE, H-274, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Gamba",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Gamba"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1441",
+          "fax": null,
+          "address": "900 Court St NE, H-274, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_d6379fd3-d283-4c6e-864b-7dca170b593d": {
+      "displayName": "Mark Meek",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/meek/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6379fd3-d283-4c6e-864b-7dca170b593d",
+      "email": "sen.markmeek@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6379fd3-d283-4c6e-864b-7dca170b593d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/d6379fd3-d283-4c6e-864b-7dca170b593d",
+      "phone": "503-986-1720",
+      "address": "900 Court St NE, S-417, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/meek",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/meek"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1720",
+          "fax": null,
+          "address": "900 Court St NE, S-417, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_f73d5af2-f2b6-47d0-a55a-84ac528343ff": {
+      "displayName": "Mark Owens",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/owens/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f73d5af2-f2b6-47d0-a55a-84ac528343ff",
+      "email": "rep.markowens@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f73d5af2-f2b6-47d0-a55a-84ac528343ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/f73d5af2-f2b6-47d0-a55a-84ac528343ff",
+      "phone": "503-986-1460",
+      "address": "900 Court St NE, H-475, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Owens",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Owens"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1460",
+          "fax": null,
+          "address": "900 Court St NE, H-475, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_fe73a3b7-97cd-43cc-bf41-26a952a9ee8f": {
+      "displayName": "Matt Bunch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/bunch/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe73a3b7-97cd-43cc-bf41-26a952a9ee8f",
+      "email": "rep.mattbunch@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe73a3b7-97cd-43cc-bf41-26a952a9ee8f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/fe73a3b7-97cd-43cc-bf41-26a952a9ee8f"
+    },
+    "ocd-person_f0091fb4-4207-4663-be23-7c9e77994048": {
+      "displayName": "Mike McLane",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/house/MemberPhotos/mclane.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0091fb4-4207-4663-be23-7c9e77994048",
+      "email": "sen.mikemclane@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0091fb4-4207-4663-be23-7c9e77994048"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/f0091fb4-4207-4663-be23-7c9e77994048",
+      "phone": "503-986-1730",
+      "address": "900 Court St NE, S-301, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/mclane",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/mclane"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1730",
+          "fax": null,
+          "address": "900 Court St NE, S-301, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_dd5774a0-d6fe-44cc-86b3-b197225666eb": {
+      "displayName": "Nancy Nathanson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/nathanson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd5774a0-d6fe-44cc-86b3-b197225666eb",
+      "email": "rep.nancynathanson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd5774a0-d6fe-44cc-86b3-b197225666eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/dd5774a0-d6fe-44cc-86b3-b197225666eb",
+      "phone": "503-986-1413",
+      "address": "900 Court St NE, H-279, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Nathanson",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Nathanson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1413",
+          "fax": null,
+          "address": "900 Court St NE, H-279, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_5615af6a-5232-45e0-b85b-bcb41e08391e": {
+      "displayName": "Nathan Sosa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/sosa/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5615af6a-5232-45e0-b85b-bcb41e08391e",
+      "email": "rep.nathansosa@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5615af6a-5232-45e0-b85b-bcb41e08391e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/5615af6a-5232-45e0-b85b-bcb41e08391e",
+      "phone": "503-986-1430",
+      "address": "900 Court St NE, H-280, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Sosa",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Sosa"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1430",
+          "fax": null,
+          "address": "900 Court St NE, H-280, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_15862ba2-3cdd-4a2e-a22e-28acdea73055": {
+      "displayName": "Noah Robinson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/Robinson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15862ba2-3cdd-4a2e-a22e-28acdea73055",
+      "email": "sen.noahrobinson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15862ba2-3cdd-4a2e-a22e-28acdea73055"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/15862ba2-3cdd-4a2e-a22e-28acdea73055",
+      "phone": "503-986-1702",
+      "address": "900 Court St NE, S-309, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Robinsonn",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Robinsonn"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1702",
+          "fax": null,
+          "address": "900 Court St NE, S-309, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_ec643441-bffe-4f43-80a4-ab834ae0f1bd": {
+      "displayName": "Pam Marsh",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/marsh/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec643441-bffe-4f43-80a4-ab834ae0f1bd",
+      "email": "rep.pammarsh@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec643441-bffe-4f43-80a4-ab834ae0f1bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/ec643441-bffe-4f43-80a4-ab834ae0f1bd",
+      "phone": "503-986-1405",
+      "address": "900 Court St NE, H-474, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Marsh",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Marsh"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1405",
+          "fax": null,
+          "address": "900 Court St NE, H-474, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_8334f7e1-d712-44b4-8570-d0d0a6d131d3": {
+      "displayName": "Paul Evans",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/evans/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8334f7e1-d712-44b4-8570-d0d0a6d131d3",
+      "email": "rep.paulevans@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8334f7e1-d712-44b4-8570-d0d0a6d131d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/8334f7e1-d712-44b4-8570-d0d0a6d131d3",
+      "phone": "503-986-1420",
+      "address": "900 Court St NE, H-471, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Evans",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Evans"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1420",
+          "fax": null,
+          "address": "900 Court St NE, H-471, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_dc371425-a173-439f-903c-6e2e3fd145cd": {
+      "displayName": "Rick Lewis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/lewis/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc371425-a173-439f-903c-6e2e3fd145cd",
+      "email": "rep.ricklewis@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc371425-a173-439f-903c-6e2e3fd145cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/dc371425-a173-439f-903c-6e2e3fd145cd",
+      "phone": "503-986-1418",
+      "address": "900 Court St NE, H-382, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Lewis",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Lewis"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1418",
+          "fax": null,
+          "address": "900 Court St NE, H-382, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_fce6eed7-4438-4f31-b47a-ee054c28d4f7": {
+      "displayName": "Ricki Ruiz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/ruiz/PublishingImages/Rep%20Ricki%20Ruiz%20Headshot%202026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fce6eed7-4438-4f31-b47a-ee054c28d4f7",
+      "email": "rep.rickiruiz@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fce6eed7-4438-4f31-b47a-ee054c28d4f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/fce6eed7-4438-4f31-b47a-ee054c28d4f7",
+      "phone": "503-986-1450",
+      "address": "900 Court St NE, H-272, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Ruiz",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Ruiz"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1450",
+          "fax": null,
+          "address": "900 Court St NE, H-272, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_2aa7ebf4-d8a7-42c6-8e20-1edef58aa545": {
+      "displayName": "Rob Nosse",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/house/MemberPhotos/nosse.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2aa7ebf4-d8a7-42c6-8e20-1edef58aa545",
+      "email": "rep.robnosse@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2aa7ebf4-d8a7-42c6-8e20-1edef58aa545"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/2aa7ebf4-d8a7-42c6-8e20-1edef58aa545",
+      "phone": "503-986-1442",
+      "address": "900 Court St NE, H-277, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Nosse",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Nosse"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1442",
+          "fax": null,
+          "address": "900 Court St NE, H-277, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_e40f7f2c-4c6a-4064-9fde-e6b380dde2aa": {
+      "displayName": "Rob Wagner",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/wagner/PublishingImages/Headshot%20in%20the%20shrub.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e40f7f2c-4c6a-4064-9fde-e6b380dde2aa",
+      "email": "sen.robwagner@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e40f7f2c-4c6a-4064-9fde-e6b380dde2aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/e40f7f2c-4c6a-4064-9fde-e6b380dde2aa",
+      "phone": "503-986-1600",
+      "address": "900 Court St NE, S-201, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/wagner",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/wagner"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1600",
+          "fax": null,
+          "address": "900 Court St NE, S-201, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_10b42647-1509-4e86-9155-4622c2d17315": {
+      "displayName": "Sara Gelser Blouin",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/senate/MemberPhotos/gelser.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10b42647-1509-4e86-9155-4622c2d17315",
+      "email": "sen.saragelser@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10b42647-1509-4e86-9155-4622c2d17315"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/10b42647-1509-4e86-9155-4622c2d17315",
+      "phone": "503-986-1708",
+      "address": "900 Court St NE, S-211, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/gelser",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/gelser"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1708",
+          "fax": null,
+          "address": "900 Court St NE, S-211, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_77cbf3a1-387e-424d-87fc-51a46d770921": {
+      "displayName": "Sarah McDonald",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/McDonald/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77cbf3a1-387e-424d-87fc-51a46d770921",
+      "email": "rep.sarahfingermcdonald@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77cbf3a1-387e-424d-87fc-51a46d770921"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/77cbf3a1-387e-424d-87fc-51a46d770921",
+      "phone": "503-986-1416",
+      "address": "900 Court St NE, H-477, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/McDonald",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/McDonald"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1416",
+          "fax": null,
+          "address": "900 Court St NE, H-477, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_4a77ea61-457a-4111-bd2e-f2ee054ab4dc": {
+      "displayName": "Shannon Isadore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/isadore/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a77ea61-457a-4111-bd2e-f2ee054ab4dc",
+      "email": "rep.shannonisadore@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a77ea61-457a-4111-bd2e-f2ee054ab4dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/4a77ea61-457a-4111-bd2e-f2ee054ab4dc",
+      "phone": "503-986-1433",
+      "address": "900 Court St NE, H-276, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Isadore",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Isadore"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1433",
+          "fax": null,
+          "address": "900 Court St NE, H-276, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_52af68c5-c141-4e35-912b-11d71b83af33": {
+      "displayName": "Shelly Davis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/boshartdavis/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52af68c5-c141-4e35-912b-11d71b83af33",
+      "email": "rep.shellyboshartdavis@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52af68c5-c141-4e35-912b-11d71b83af33"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/52af68c5-c141-4e35-912b-11d71b83af33",
+      "phone": "503-986-1415",
+      "address": "900 Court St NE, H-389, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/BoshartDavis",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/BoshartDavis"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1415",
+          "fax": null,
+          "address": "900 Court St NE, H-389, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_0f296591-6b7e-40b0-8a92-9198dd72bd7e": {
+      "displayName": "Sue Rieke Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/riekesmith/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f296591-6b7e-40b0-8a92-9198dd72bd7e",
+      "email": "rep.sueriekesmith@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f296591-6b7e-40b0-8a92-9198dd72bd7e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/0f296591-6b7e-40b0-8a92-9198dd72bd7e",
+      "phone": "503-986-1426",
+      "address": "900 Court St. NE, H-281, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/riekesmith",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/riekesmith"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1426",
+          "fax": null,
+          "address": "900 Court St. NE, H-281, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_62f98553-cc00-497f-ac14-97e0fc0e62c2": {
+      "displayName": "Susan McLain",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/mclain/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/62f98553-cc00-497f-ac14-97e0fc0e62c2",
+      "email": "rep.susanmclain@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/62f98553-cc00-497f-ac14-97e0fc0e62c2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/62f98553-cc00-497f-ac14-97e0fc0e62c2",
+      "phone": "503-986-1429",
+      "address": "900 Court St NE, H-493, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/McLain",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/McLain"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1429",
+          "fax": null,
+          "address": "900 Court St NE, H-493, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_835d23bd-afb1-4e82-93c4-4b1b1822aeb4": {
+      "displayName": "Suzanne Weber",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/weber/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/835d23bd-afb1-4e82-93c4-4b1b1822aeb4",
+      "email": "sen.suzanneweber@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/835d23bd-afb1-4e82-93c4-4b1b1822aeb4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/835d23bd-afb1-4e82-93c4-4b1b1822aeb4",
+      "phone": "503-986-1716",
+      "address": "900 Court St NE, S-405, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/weber",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/weber"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1716",
+          "fax": null,
+          "address": "900 Court St NE, S-405, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_c138ec96-0a6f-4dee-be06-be286b68cfbb": {
+      "displayName": "Tawna Sanchez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/sanchez/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c138ec96-0a6f-4dee-be06-be286b68cfbb",
+      "email": "rep.tawnasanchez@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c138ec96-0a6f-4dee-be06-be286b68cfbb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/c138ec96-0a6f-4dee-be06-be286b68cfbb",
+      "phone": "503-986-1443",
+      "address": "900 Court St NE, H-273, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Sanchez",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Sanchez"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1443",
+          "fax": null,
+          "address": "900 Court St NE, H-273, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_52058824-2f35-4f6b-877f-d48301bd99a0": {
+      "displayName": "Thuy Tran",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/tran/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52058824-2f35-4f6b-877f-d48301bd99a0",
+      "email": "rep.thuytran@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52058824-2f35-4f6b-877f-d48301bd99a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/52058824-2f35-4f6b-877f-d48301bd99a0",
+      "phone": "503-986-1445",
+      "address": "900 Court St NE, H-285, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Tran",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Tran"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1445",
+          "fax": null,
+          "address": "900 Court St NE, H-285, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_66c4922d-6b7e-4636-85a4-565e812df7a2": {
+      "displayName": "Todd Nash",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/nash/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/66c4922d-6b7e-4636-85a4-565e812df7a2",
+      "email": "sen.toddnash@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/66c4922d-6b7e-4636-85a4-565e812df7a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/66c4922d-6b7e-4636-85a4-565e812df7a2",
+      "phone": "503-986-1729",
+      "address": "900 Court St NE, S-421, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Nash",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Nash"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1729",
+          "fax": null,
+          "address": "900 Court St NE, S-421, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_4d850bbf-df69-4431-bad6-9444c63d4f0c": {
+      "displayName": "Tom Andersen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/andersen/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d850bbf-df69-4431-bad6-9444c63d4f0c",
+      "email": "rep.tomandersen@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d850bbf-df69-4431-bad6-9444c63d4f0c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/4d850bbf-df69-4431-bad6-9444c63d4f0c",
+      "phone": "503-986-1419",
+      "address": "900 Court St NE, H-479, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Andersen",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Andersen"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1419",
+          "fax": null,
+          "address": "900 Court St NE, H-479, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_e2a96554-b503-4aad-856c-84266386e957": {
+      "displayName": "Travis Nelson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/nelson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e2a96554-b503-4aad-856c-84266386e957",
+      "email": "rep.travisnelson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e2a96554-b503-4aad-856c-84266386e957"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/e2a96554-b503-4aad-856c-84266386e957",
+      "phone": "503-986-1444",
+      "address": "900 Court St NE, H-275, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Nelson",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Nelson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1444",
+          "fax": null,
+          "address": "900 Court St NE, H-275, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_a3140c7f-befe-4b83-bc54-1451b5fe00f5": {
+      "displayName": "Vikki Breese Iverson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/breese-iverson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3140c7f-befe-4b83-bc54-1451b5fe00f5",
+      "email": "rep.vikkibreeseiverson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3140c7f-befe-4b83-bc54-1451b5fe00f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/a3140c7f-befe-4b83-bc54-1451b5fe00f5",
+      "phone": "503-986-1459",
+      "address": "900 Court St NE, H-386, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Breese-Iverson",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Breese-Iverson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1459",
+          "fax": null,
+          "address": "900 Court St NE, H-386, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_f5938046-4558-441b-9e63-6bff0e114bf4": {
+      "displayName": "Virgle Osborne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/osborne/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f5938046-4558-441b-9e63-6bff0e114bf4",
+      "email": "rep.virgleosborne@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f5938046-4558-441b-9e63-6bff0e114bf4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/f5938046-4558-441b-9e63-6bff0e114bf4",
+      "phone": "503-986-1402",
+      "address": "900 Court St NE, H-375, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Osborne",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Osborne"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1402",
+          "fax": null,
+          "address": "900 Court St NE, H-375, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_21e83410-a7f5-43f1-a4ef-7cdc1d41c6b6": {
+      "displayName": "Willy Chotzen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/chotzen/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/21e83410-a7f5-43f1-a4ef-7cdc1d41c6b6",
+      "email": "rep.willychotzen@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/21e83410-a7f5-43f1-a4ef-7cdc1d41c6b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/21e83410-a7f5-43f1-a4ef-7cdc1d41c6b6",
+      "phone": "503-986-1446",
+      "address": "900 Court St NE, H-, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Chotzen",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Chotzen"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1446",
+          "fax": null,
+          "address": "900 Court St NE, H-, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_72027f00-3e3c-47c7-ab62-cc89ebb1ed72": {
+      "displayName": "Wlnsvey Campos",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-or",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/campos/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72027f00-3e3c-47c7-ab62-cc89ebb1ed72",
+      "email": "sen.wlnsveycampos@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72027f00-3e3c-47c7-ab62-cc89ebb1ed72"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/72027f00-3e3c-47c7-ab62-cc89ebb1ed72",
+      "phone": "503-986-1718",
+      "address": "900 Court St NE, S-215, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/campos",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/campos"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1718",
+          "fax": null,
+          "address": "900 Court St NE, S-215, Salem, OR, 97301"
+        }
+      ]
+    },
+    "ocd-person_83bbae41-6ba0-477e-a584-8ad7df1283d8": {
+      "displayName": "Zach Hudson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-or",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.oregonlegislature.gov/hudson/PublishingImages/member_photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/83bbae41-6ba0-477e-a584-8ad7df1283d8",
+      "email": "rep.zachhudson@oregonlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/83bbae41-6ba0-477e-a584-8ad7df1283d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/or.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:35Z",
+      "id": "ocd-person/83bbae41-6ba0-477e-a584-8ad7df1283d8",
+      "phone": "503-986-1449",
+      "address": "900 Court St NE, H-284, Salem, OR, 97301",
+      "capitolUrl": "https://www.oregonlegislature.gov/Hudson",
+      "sourceUrl": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025R1')/Legislators?$format=json",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.oregonlegislature.gov/Hudson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "503-986-1449",
+          "fax": null,
+          "address": "900 Court St NE, H-284, Salem, OR, 97301"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 90,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-or",
+      "enabled": true,
+      "oregon": {
+        "matched": 85,
+        "updated": 85,
+        "sourceRows": 90,
+        "error": null
+      }
+    }
+  }
+}

@@ -1,0 +1,3491 @@
+{
+  "jurisdictionId": "us-va",
+  "generatedAt": "2026-11-30T04:08:18Z",
+  "count": 139,
+  "legislators": {
+    "ocd-person_4a329580-86d3-4db3-915e-9f1af71e0a5a": {
+      "displayName": "Aaron Rouse",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Rouse22",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a329580-86d3-4db3-915e-9f1af71e0a5a",
+      "email": "district07@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a329580-86d3-4db3-915e-9f1af71e0a5a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4a329580-86d3-4db3-915e-9f1af71e0a5a",
+      "profileUrls": []
+    },
+    "ocd-person_d0de7acb-ce8d-4bb2-b6e5-99cefe5e76a6": {
+      "displayName": "Adele McClure",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0375",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0de7acb-ce8d-4bb2-b6e5-99cefe5e76a6",
+      "email": "delamcclure@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0de7acb-ce8d-4bb2-b6e5-99cefe5e76a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d0de7acb-ce8d-4bb2-b6e5-99cefe5e76a6",
+      "profileUrls": []
+    },
+    "ocd-person_3a48fc34-a650-4fd5-acea-e703e2b8de90": {
+      "displayName": "Alex Askew",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0311",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a48fc34-a650-4fd5-acea-e703e2b8de90",
+      "email": "delaaskew@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a48fc34-a650-4fd5-acea-e703e2b8de90"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3a48fc34-a650-4fd5-acea-e703e2b8de90",
+      "profileUrls": []
+    },
+    "ocd-person_ed935430-db59-4962-91f7-c0eeca2ef8e2": {
+      "displayName": "Alfonso Lopez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0239",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed935430-db59-4962-91f7-c0eeca2ef8e2",
+      "email": "delalopez@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed935430-db59-4962-91f7-c0eeca2ef8e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ed935430-db59-4962-91f7-c0eeca2ef8e2",
+      "profileUrls": []
+    },
+    "ocd-person_7e0776e4-a915-4758-a7b3-70ca42ce3fe4": {
+      "displayName": "Amy Laufer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0371",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e0776e4-a915-4758-a7b3-70ca42ce3fe4",
+      "email": "delalaufer@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e0776e4-a915-4758-a7b3-70ca42ce3fe4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7e0776e4-a915-4758-a7b3-70ca42ce3fe4",
+      "profileUrls": []
+    },
+    "ocd-person_7517f920-b2ba-4759-a80a-246816ebb09b": {
+      "displayName": "Andrew Rice",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7517f920-b2ba-4759-a80a-246816ebb09b",
+      "email": "delarice@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7517f920-b2ba-4759-a80a-246816ebb09b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7517f920-b2ba-4759-a80a-246816ebb09b",
+      "profileUrls": []
+    },
+    "ocd-person_f747c790-f609-4da1-b125-73f1807e1430": {
+      "displayName": "Angelia Graves",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Williams%20Graves21",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f747c790-f609-4da1-b125-73f1807e1430",
+      "email": "senatorwilliamsgraves@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f747c790-f609-4da1-b125-73f1807e1430"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f747c790-f609-4da1-b125-73f1807e1430",
+      "profileUrls": []
+    },
+    "ocd-person_9fd6fbd7-5e4e-4426-9d5a-43173ab01489": {
+      "displayName": "Anne Ferrell Tata",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0345.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9fd6fbd7-5e4e-4426-9d5a-43173ab01489",
+      "email": "delaftata@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9fd6fbd7-5e4e-4426-9d5a-43173ab01489"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9fd6fbd7-5e4e-4426-9d5a-43173ab01489",
+      "profileUrls": []
+    },
+    "ocd-person_38f25fcb-2f54-411a-84d5-2d1f748d4183": {
+      "displayName": "Atoosa Reaser",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0380",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38f25fcb-2f54-411a-84d5-2d1f748d4183",
+      "email": "delareaser@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38f25fcb-2f54-411a-84d5-2d1f748d4183"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/38f25fcb-2f54-411a-84d5-2d1f748d4183",
+      "profileUrls": []
+    },
+    "ocd-person_72ecc30c-7175-4aef-9762-fda3ba5b451e": {
+      "displayName": "Barbara Favola",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Favola40",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72ecc30c-7175-4aef-9762-fda3ba5b451e",
+      "email": "senatorfavola@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72ecc30c-7175-4aef-9762-fda3ba5b451e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/72ecc30c-7175-4aef-9762-fda3ba5b451e",
+      "profileUrls": []
+    },
+    "ocd-person_a6f78488-1c78-4409-8c4a-bf0d0920e852": {
+      "displayName": "Betsy Carr",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0212",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a6f78488-1c78-4409-8c4a-bf0d0920e852",
+      "email": "delbcarr@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a6f78488-1c78-4409-8c4a-bf0d0920e852"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a6f78488-1c78-4409-8c4a-bf0d0920e852",
+      "profileUrls": []
+    },
+    "ocd-person_ec14a514-ce1c-4fba-b053-fcf133793445": {
+      "displayName": "Bill DeSteph",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.dlas.virginia.gov/senatepics/newbiopics/DeSteph08.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec14a514-ce1c-4fba-b053-fcf133793445",
+      "email": "senatordesteph@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec14a514-ce1c-4fba-b053-fcf133793445"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ec14a514-ce1c-4fba-b053-fcf133793445",
+      "profileUrls": []
+    },
+    "ocd-person_725be36e-2485-4f9f-a15f-86c574cc8d4b": {
+      "displayName": "Bonita Anthony",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0353",
+      "bioguide": null,
+      "openstatesId": "ocd-person/725be36e-2485-4f9f-a15f-86c574cc8d4b",
+      "email": "delbanthony@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/725be36e-2485-4f9f-a15f-86c574cc8d4b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/725be36e-2485-4f9f-a15f-86c574cc8d4b",
+      "profileUrls": []
+    },
+    "ocd-person_23775904-887c-4a2c-9424-0683608193ba": {
+      "displayName": "Briana Sewell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0343",
+      "bioguide": null,
+      "openstatesId": "ocd-person/23775904-887c-4a2c-9424-0683608193ba",
+      "email": "delbsewell@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23775904-887c-4a2c-9424-0683608193ba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/23775904-887c-4a2c-9424-0683608193ba",
+      "profileUrls": []
+    },
+    "ocd-person_adb58f21-f2fd-4830-85b6-f490b0867d14": {
+      "displayName": "Bryce Reeves",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Reeves28",
+      "bioguide": null,
+      "openstatesId": "ocd-person/adb58f21-f2fd-4830-85b6-f490b0867d14",
+      "email": "senatorreeves@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/adb58f21-f2fd-4830-85b6-f490b0867d14"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/adb58f21-f2fd-4830-85b6-f490b0867d14",
+      "profileUrls": []
+    },
+    "ocd-person_77b071e3-b8fa-4455-b2e6-3d487a8145c8": {
+      "displayName": "Cliff Hayes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0285",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77b071e3-b8fa-4455-b2e6-3d487a8145c8",
+      "email": "delchayes@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77b071e3-b8fa-4455-b2e6-3d487a8145c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/77b071e3-b8fa-4455-b2e6-3d487a8145c8",
+      "profileUrls": []
+    },
+    "ocd-person_2bb39b59-47d3-4e05-aa76-fc0df791faa7": {
+      "displayName": "Charlie Schmidt",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0402.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2bb39b59-47d3-4e05-aa76-fc0df791faa7",
+      "email": "delcschmidt@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2bb39b59-47d3-4e05-aa76-fc0df791faa7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2bb39b59-47d3-4e05-aa76-fc0df791faa7",
+      "profileUrls": []
+    },
+    "ocd-person_a0b9b444-ee25-48a1-ab61-cf0be462e89d": {
+      "displayName": "Charniele Herring",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0208",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0b9b444-ee25-48a1-ab61-cf0be462e89d",
+      "email": "delcherring@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0b9b444-ee25-48a1-ab61-cf0be462e89d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a0b9b444-ee25-48a1-ab61-cf0be462e89d",
+      "profileUrls": []
+    },
+    "ocd-person_bbb38d6c-3b3d-4ce8-bb2f-3d9346ff86f7": {
+      "displayName": "Chris Runion",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0321",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bbb38d6c-3b3d-4ce8-bb2f-3d9346ff86f7",
+      "email": "delcrunion@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bbb38d6c-3b3d-4ce8-bb2f-3d9346ff86f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bbb38d6c-3b3d-4ce8-bb2f-3d9346ff86f7",
+      "profileUrls": []
+    },
+    "ocd-person_f17d0fd9-266c-4192-af9b-2cf9a621867a": {
+      "displayName": "Christie Craig",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Craig19",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f17d0fd9-266c-4192-af9b-2cf9a621867a",
+      "email": "senatorcraig@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f17d0fd9-266c-4192-af9b-2cf9a621867a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f17d0fd9-266c-4192-af9b-2cf9a621867a",
+      "profileUrls": []
+    },
+    "ocd-person_3a8cbf64-e1b7-43b6-ade9-57808519405a": {
+      "displayName": "Chris Head",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Head3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a8cbf64-e1b7-43b6-ade9-57808519405a",
+      "email": "senatorhead@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a8cbf64-e1b7-43b6-ade9-57808519405a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3a8cbf64-e1b7-43b6-ade9-57808519405a",
+      "profileUrls": []
+    },
+    "ocd-person_5e5e025d-7e50-4c2f-ba81-720f19aa0d81": {
+      "displayName": "Dan Helmer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0317",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e5e025d-7e50-4c2f-ba81-720f19aa0d81",
+      "email": "deldhelmer@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e5e025d-7e50-4c2f-ba81-720f19aa0d81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5e5e025d-7e50-4c2f-ba81-720f19aa0d81",
+      "profileUrls": []
+    },
+    "ocd-person_3a2855f7-5ff7-4c5e-9d28-803d99f19d3f": {
+      "displayName": "Danica Roem",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Roem30",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a2855f7-5ff7-4c5e-9d28-803d99f19d3f",
+      "email": "senatorroem@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a2855f7-5ff7-4c5e-9d28-803d99f19d3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3a2855f7-5ff7-4c5e-9d28-803d99f19d3f",
+      "profileUrls": []
+    },
+    "ocd-person_0258144f-e8e8-4710-a80c-362f2077f57b": {
+      "displayName": "David Reid",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0301",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0258144f-e8e8-4710-a80c-362f2077f57b",
+      "email": "deldreid@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0258144f-e8e8-4710-a80c-362f2077f57b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0258144f-e8e8-4710-a80c-362f2077f57b",
+      "profileUrls": []
+    },
+    "ocd-person_73e0de29-93b1-4c5c-af72-6c4a3d3950bd": {
+      "displayName": "David Suetterlein",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Suetterlein4",
+      "bioguide": null,
+      "openstatesId": "ocd-person/73e0de29-93b1-4c5c-af72-6c4a3d3950bd",
+      "email": "senatorsuetterlein@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73e0de29-93b1-4c5c-af72-6c4a3d3950bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/73e0de29-93b1-4c5c-af72-6c4a3d3950bd",
+      "profileUrls": []
+    },
+    "ocd-person_22817a2c-911a-458a-b2a6-b7f237ef68f0": {
+      "displayName": "Dave Marsden",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Marsden35",
+      "bioguide": null,
+      "openstatesId": "ocd-person/22817a2c-911a-458a-b2a6-b7f237ef68f0",
+      "email": "senatormarsden@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/22817a2c-911a-458a-b2a6-b7f237ef68f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/22817a2c-911a-458a-b2a6-b7f237ef68f0",
+      "profileUrls": []
+    },
+    "ocd-person_28a2a753-16db-4236-baf0-398c0cafa259": {
+      "displayName": "Debra Gardner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0361",
+      "bioguide": null,
+      "openstatesId": "ocd-person/28a2a753-16db-4236-baf0-398c0cafa259",
+      "email": "deldgardner@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28a2a753-16db-4236-baf0-398c0cafa259"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/28a2a753-16db-4236-baf0-398c0cafa259",
+      "profileUrls": []
+    },
+    "ocd-person_4ae07d5d-1da3-4370-b796-7698013ca994": {
+      "displayName": "Delores McQuinn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0207",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ae07d5d-1da3-4370-b796-7698013ca994",
+      "email": "deldmcquinn@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ae07d5d-1da3-4370-b796-7698013ca994"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4ae07d5d-1da3-4370-b796-7698013ca994",
+      "profileUrls": []
+    },
+    "ocd-person_aabaa796-77f3-4b39-a626-ae05944ec484": {
+      "displayName": "Delores Oates",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0377",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aabaa796-77f3-4b39-a626-ae05944ec484",
+      "email": "deldoates@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aabaa796-77f3-4b39-a626-ae05944ec484"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aabaa796-77f3-4b39-a626-ae05944ec484",
+      "profileUrls": []
+    },
+    "ocd-person_43d936f6-2ae8-42fe-a9a9-a4f139842afa": {
+      "displayName": "Destiny LeVere Bolling",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/43d936f6-2ae8-42fe-a9a9-a4f139842afa",
+      "email": "deldleverebolling@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43d936f6-2ae8-42fe-a9a9-a4f139842afa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/43d936f6-2ae8-42fe-a9a9-a4f139842afa",
+      "profileUrls": []
+    },
+    "ocd-person_f8cafb3b-ed12-40e9-b062-318790434179": {
+      "displayName": "Don Scott",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0322",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8cafb3b-ed12-40e9-b062-318790434179",
+      "email": "deldscott@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8cafb3b-ed12-40e9-b062-318790434179"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f8cafb3b-ed12-40e9-b062-318790434179",
+      "profileUrls": []
+    },
+    "ocd-person_c3b0c2fc-c7bf-45f8-8ee3-50d5a57bad08": {
+      "displayName": "Elizabeth Bennett-Parker",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0334",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3b0c2fc-c7bf-45f8-8ee3-50d5a57bad08",
+      "email": "senatorbennett-parker@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3b0c2fc-c7bf-45f8-8ee3-50d5a57bad08"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c3b0c2fc-c7bf-45f8-8ee3-50d5a57bad08",
+      "profileUrls": []
+    },
+    "ocd-person_34c31079-0077-4ce5-9985-d0f2a95a12a7": {
+      "displayName": "Liz Guzmán",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0297",
+      "bioguide": null,
+      "openstatesId": "ocd-person/34c31079-0077-4ce5-9985-d0f2a95a12a7",
+      "email": "deleguzman@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34c31079-0077-4ce5-9985-d0f2a95a12a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/34c31079-0077-4ce5-9985-d0f2a95a12a7",
+      "profileUrls": []
+    },
+    "ocd-person_318cc276-b981-4744-82ff-1c7cc7d0c0b6": {
+      "displayName": "Ellen McLaughlin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0350",
+      "bioguide": null,
+      "openstatesId": "ocd-person/318cc276-b981-4744-82ff-1c7cc7d0c0b6",
+      "email": "delemclaughlin@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/318cc276-b981-4744-82ff-1c7cc7d0c0b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/318cc276-b981-4744-82ff-1c7cc7d0c0b6",
+      "profileUrls": []
+    },
+    "ocd-person_f1a906cd-6602-492c-88dc-61887401c346": {
+      "displayName": "Emily Jordan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Jordan17",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1a906cd-6602-492c-88dc-61887401c346",
+      "email": "senatorjordan@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1a906cd-6602-492c-88dc-61887401c346"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f1a906cd-6602-492c-88dc-61887401c346",
+      "profileUrls": []
+    },
+    "ocd-person_704cecad-ef53-44e4-ad55-6c7a7e385e5c": {
+      "displayName": "Eric Phillips",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0384",
+      "bioguide": null,
+      "openstatesId": "ocd-person/704cecad-ef53-44e4-ad55-6c7a7e385e5c",
+      "email": "delephillips@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/704cecad-ef53-44e4-ad55-6c7a7e385e5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/704cecad-ef53-44e4-ad55-6c7a7e385e5c",
+      "profileUrls": []
+    },
+    "ocd-person_0bd1b9d6-e02e-4cb4-91c8-c87466ebf1db": {
+      "displayName": "Eric Zehr",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0383",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bd1b9d6-e02e-4cb4-91c8-c87466ebf1db",
+      "email": "delezehr@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bd1b9d6-e02e-4cb4-91c8-c87466ebf1db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0bd1b9d6-e02e-4cb4-91c8-c87466ebf1db",
+      "profileUrls": []
+    },
+    "ocd-person_418a32b0-5822-4673-9293-e8363038805b": {
+      "displayName": "Garrett McGuire",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0405.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/418a32b0-5822-4673-9293-e8363038805b",
+      "email": "delgmcguire@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/418a32b0-5822-4673-9293-e8363038805b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/418a32b0-5822-4673-9293-e8363038805b",
+      "profileUrls": []
+    },
+    "ocd-person_815f7b31-d344-481a-9922-ad77d16b808a": {
+      "displayName": "Glen Sturtevant",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Sturtevant12",
+      "bioguide": null,
+      "openstatesId": "ocd-person/815f7b31-d344-481a-9922-ad77d16b808a",
+      "email": "senatorsturtevant@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/815f7b31-d344-481a-9922-ad77d16b808a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/815f7b31-d344-481a-9922-ad77d16b808a",
+      "profileUrls": []
+    },
+    "ocd-person_b151be46-5943-466a-afc5-93355840fe90": {
+      "displayName": "Gretchen Bulova",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0403.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b151be46-5943-466a-afc5-93355840fe90",
+      "email": "delgbulova@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b151be46-5943-466a-afc5-93355840fe90"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b151be46-5943-466a-afc5-93355840fe90",
+      "profileUrls": []
+    },
+    "ocd-person_496f9aa1-91ba-4386-9530-f52ea56e17bf": {
+      "displayName": "Otto Wachsmann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0347",
+      "bioguide": null,
+      "openstatesId": "ocd-person/496f9aa1-91ba-4386-9530-f52ea56e17bf",
+      "email": "delowachsmann@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/496f9aa1-91ba-4386-9530-f52ea56e17bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/496f9aa1-91ba-4386-9530-f52ea56e17bf",
+      "profileUrls": []
+    },
+    "ocd-person_ec11a019-459d-4184-b0d7-8e88ab5f7dd6": {
+      "displayName": "Hillary Pugh Kent",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec11a019-459d-4184-b0d7-8e88ab5f7dd6",
+      "email": "delhkent@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec11a019-459d-4184-b0d7-8e88ab5f7dd6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ec11a019-459d-4184-b0d7-8e88ab5f7dd6",
+      "profileUrls": []
+    },
+    "ocd-person_745d2197-96c4-4e10-be1d-19f70c35f541": {
+      "displayName": "Holly Seibold",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0351",
+      "bioguide": null,
+      "openstatesId": "ocd-person/745d2197-96c4-4e10-be1d-19f70c35f541",
+      "email": "delhseibold@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/745d2197-96c4-4e10-be1d-19f70c35f541"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/745d2197-96c4-4e10-be1d-19f70c35f541",
+      "profileUrls": []
+    },
+    "ocd-person_e2ce02ec-6a92-435d-8ae2-bead5abe5ace": {
+      "displayName": "Buddy Fowler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0259",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e2ce02ec-6a92-435d-8ae2-bead5abe5ace",
+      "email": "delbfowler@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e2ce02ec-6a92-435d-8ae2-bead5abe5ace"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e2ce02ec-6a92-435d-8ae2-bead5abe5ace",
+      "profileUrls": []
+    },
+    "ocd-person_3f02dc5d-5107-4620-add7-c32a2ea8bf44": {
+      "displayName": "Irene Shin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0344",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f02dc5d-5107-4620-add7-c32a2ea8bf44",
+      "email": "delishin@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f02dc5d-5107-4620-add7-c32a2ea8bf44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3f02dc5d-5107-4620-add7-c32a2ea8bf44",
+      "profileUrls": []
+    },
+    "ocd-person_4524f0db-f682-4b90-9cd5-628eb1d16ca7": {
+      "displayName": "Israel O'Quinn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0242",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4524f0db-f682-4b90-9cd5-628eb1d16ca7",
+      "email": "delioquinn@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4524f0db-f682-4b90-9cd5-628eb1d16ca7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4524f0db-f682-4b90-9cd5-628eb1d16ca7",
+      "profileUrls": []
+    },
+    "ocd-person_ebdc449e-b987-4c44-895b-5047e343c0a0": {
+      "displayName": "Danny Diggs",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ebdc449e-b987-4c44-895b-5047e343c0a0",
+      "email": "senatordiggs@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ebdc449e-b987-4c44-895b-5047e343c0a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ebdc449e-b987-4c44-895b-5047e343c0a0",
+      "profileUrls": []
+    },
+    "ocd-person_837c9441-c0d2-497e-80e9-955bf152831b": {
+      "displayName": "J.J. Singh",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0385",
+      "bioguide": null,
+      "openstatesId": "ocd-person/837c9441-c0d2-497e-80e9-955bf152831b",
+      "email": "deljsingh@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/837c9441-c0d2-497e-80e9-955bf152831b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/837c9441-c0d2-497e-80e9-955bf152831b",
+      "profileUrls": []
+    },
+    "ocd-person_dae8ce89-647a-407a-9550-60c404a89e29": {
+      "displayName": "Jackie Glass",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0349",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dae8ce89-647a-407a-9550-60c404a89e29",
+      "email": "deljglass@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dae8ce89-647a-407a-9550-60c404a89e29"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/dae8ce89-647a-407a-9550-60c404a89e29",
+      "profileUrls": []
+    },
+    "ocd-person_a551cb4b-014c-4423-a9d7-7a35cc0c7bdd": {
+      "displayName": "Jay Leftwich",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0262",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a551cb4b-014c-4423-a9d7-7a35cc0c7bdd",
+      "email": "deljleftwich@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a551cb4b-014c-4423-a9d7-7a35cc0c7bdd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a551cb4b-014c-4423-a9d7-7a35cc0c7bdd",
+      "profileUrls": []
+    },
+    "ocd-person_0f77b7d1-a89e-41cd-ae83-28d267dab0e2": {
+      "displayName": "Will Morefield",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0224",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f77b7d1-a89e-41cd-ae83-28d267dab0e2",
+      "email": "deljmorefield@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f77b7d1-a89e-41cd-ae83-28d267dab0e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0f77b7d1-a89e-41cd-ae83-28d267dab0e2",
+      "profileUrls": []
+    },
+    "ocd-person_80c98569-2ce0-44e9-8cf4-632f2dce684c": {
+      "displayName": "Jason Ballard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0333",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80c98569-2ce0-44e9-8cf4-632f2dce684c",
+      "email": "deljballard@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80c98569-2ce0-44e9-8cf4-632f2dce684c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/80c98569-2ce0-44e9-8cf4-632f2dce684c",
+      "profileUrls": []
+    },
+    "ocd-person_f3e15ab0-8419-43c2-ab7a-f3984419d1eb": {
+      "displayName": "Jeion Ward",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0173",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f3e15ab0-8419-43c2-ab7a-f3984419d1eb",
+      "email": "deljward@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f3e15ab0-8419-43c2-ab7a-f3984419d1eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f3e15ab0-8419-43c2-ab7a-f3984419d1eb",
+      "profileUrls": []
+    },
+    "ocd-person_27eeaa71-8938-412b-90ce-f83370824485": {
+      "displayName": "Jennifer Boysko",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Boysko38",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27eeaa71-8938-412b-90ce-f83370824485",
+      "email": "senatorboysko@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27eeaa71-8938-412b-90ce-f83370824485"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/27eeaa71-8938-412b-90ce-f83370824485",
+      "profileUrls": []
+    },
+    "ocd-person_32dae8e8-9901-4705-b012-f8ce186f8403": {
+      "displayName": "Jennifer Carroll Foy",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Carroll%20Foy33",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32dae8e8-9901-4705-b012-f8ce186f8403",
+      "email": "senatorcarrollfoy@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32dae8e8-9901-4705-b012-f8ce186f8403"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/32dae8e8-9901-4705-b012-f8ce186f8403",
+      "profileUrls": []
+    },
+    "ocd-person_500ff29f-8ae7-4886-93ec-eec1ad91d299": {
+      "displayName": "Jeremy McPike",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/McPike29.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/500ff29f-8ae7-4886-93ec-eec1ad91d299",
+      "email": "senatormcpike@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/500ff29f-8ae7-4886-93ec-eec1ad91d299"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/500ff29f-8ae7-4886-93ec-eec1ad91d299",
+      "profileUrls": []
+    },
+    "ocd-person_f2a47eb9-0839-48e8-baf2-c2d638bf380b": {
+      "displayName": "Jessica Anderson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2a47eb9-0839-48e8-baf2-c2d638bf380b",
+      "email": "deljanderson@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2a47eb9-0839-48e8-baf2-c2d638bf380b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f2a47eb9-0839-48e8-baf2-c2d638bf380b",
+      "profileUrls": []
+    },
+    "ocd-person_fef2f7f3-d388-4bf6-818f-6a58ae193721": {
+      "displayName": "John McAuliff",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0395.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fef2f7f3-d388-4bf6-818f-6a58ae193721",
+      "email": "deljmcauliff@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fef2f7f3-d388-4bf6-818f-6a58ae193721"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fef2f7f3-d388-4bf6-818f-6a58ae193721",
+      "profileUrls": []
+    },
+    "ocd-person_a0178eeb-c6bb-4e20-9024-f859d4780be6": {
+      "displayName": "Joe McNamara",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0308",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0178eeb-c6bb-4e20-9024-f859d4780be6",
+      "email": "deljmcnamara@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0178eeb-c6bb-4e20-9024-f859d4780be6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a0178eeb-c6bb-4e20-9024-f859d4780be6",
+      "profileUrls": []
+    },
+    "ocd-person_b6db5cc9-d9d3-4cbd-9532-6126a47c2ab3": {
+      "displayName": "Josh Thomas",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6db5cc9-d9d3-4cbd-9532-6126a47c2ab3",
+      "email": "deljthomas@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6db5cc9-d9d3-4cbd-9532-6126a47c2ab3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b6db5cc9-d9d3-4cbd-9532-6126a47c2ab3",
+      "profileUrls": []
+    },
+    "ocd-person_986f0601-025b-4fa7-acda-b2d3c2280784": {
+      "displayName": "Josh Cole",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0314",
+      "bioguide": null,
+      "openstatesId": "ocd-person/986f0601-025b-4fa7-acda-b2d3c2280784",
+      "email": "deljcole@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/986f0601-025b-4fa7-acda-b2d3c2280784"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/986f0601-025b-4fa7-acda-b2d3c2280784",
+      "profileUrls": []
+    },
+    "ocd-person_ee82c166-4df9-4e98-8399-1e10d48dcd06": {
+      "displayName": "Justin Pence",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0398.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ee82c166-4df9-4e98-8399-1e10d48dcd06",
+      "email": "deljpence@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ee82c166-4df9-4e98-8399-1e10d48dcd06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ee82c166-4df9-4e98-8399-1e10d48dcd06",
+      "profileUrls": []
+    },
+    "ocd-person_aeba499e-3396-4787-bd81-e9b16a8898f7": {
+      "displayName": "Kacey Carnegie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0387.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aeba499e-3396-4787-bd81-e9b16a8898f7",
+      "email": "delkcarnegie@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aeba499e-3396-4787-bd81-e9b16a8898f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aeba499e-3396-4787-bd81-e9b16a8898f7",
+      "profileUrls": []
+    },
+    "ocd-person_eb7a5152-f275-4dfe-a303-742f7218fb27": {
+      "displayName": "Kannan Srinivasan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0381",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb7a5152-f275-4dfe-a303-742f7218fb27",
+      "email": "senatorsrinivasan@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb7a5152-f275-4dfe-a303-742f7218fb27"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/eb7a5152-f275-4dfe-a303-742f7218fb27",
+      "profileUrls": []
+    },
+    "ocd-person_b209f24e-0f1f-4f80-b2d9-1c05ee94ba4e": {
+      "displayName": "Karen Hamilton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0394.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b209f24e-0f1f-4f80-b2d9-1c05ee94ba4e",
+      "email": "delkhamilton@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b209f24e-0f1f-4f80-b2d9-1c05ee94ba4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b209f24e-0f1f-4f80-b2d9-1c05ee94ba4e",
+      "profileUrls": []
+    },
+    "ocd-person_7c045b50-e18d-422e-b87f-26eb7b61d651": {
+      "displayName": "Karen Keys-Gamarra",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0370",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c045b50-e18d-422e-b87f-26eb7b61d651",
+      "email": "delkkeys-gamarra@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c045b50-e18d-422e-b87f-26eb7b61d651"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7c045b50-e18d-422e-b87f-26eb7b61d651",
+      "profileUrls": []
+    },
+    "ocd-person_7ec1cbe4-667d-4dbb-a840-459449ccd5df": {
+      "displayName": "Karrie Delaney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0294",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ec1cbe4-667d-4dbb-a840-459449ccd5df",
+      "email": "delkdelaney@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ec1cbe4-667d-4dbb-a840-459449ccd5df"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7ec1cbe4-667d-4dbb-a840-459449ccd5df",
+      "profileUrls": []
+    },
+    "ocd-person_ddba8b1b-8a1d-42c2-aba5-adc1331ee6f1": {
+      "displayName": "Kathy Tran",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0305",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ddba8b1b-8a1d-42c2-aba5-adc1331ee6f1",
+      "email": "delktran@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ddba8b1b-8a1d-42c2-aba5-adc1331ee6f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ddba8b1b-8a1d-42c2-aba5-adc1331ee6f1",
+      "profileUrls": []
+    },
+    "ocd-person_d0263d88-91b1-414d-b58b-1ff0523f75ec": {
+      "displayName": "Katrina Callsen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0354",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0263d88-91b1-414d-b58b-1ff0523f75ec",
+      "email": "delkcallsen@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0263d88-91b1-414d-b58b-1ff0523f75ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d0263d88-91b1-414d-b58b-1ff0523f75ec",
+      "profileUrls": []
+    },
+    "ocd-person_bf558d98-23da-41c4-8ae2-4dc45631808c": {
+      "displayName": "Kelly Fowler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0295",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf558d98-23da-41c4-8ae2-4dc45631808c",
+      "email": "delkconvirs-fowler@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf558d98-23da-41c4-8ae2-4dc45631808c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bf558d98-23da-41c4-8ae2-4dc45631808c",
+      "profileUrls": []
+    },
+    "ocd-person_9f8c35c8-2a50-407f-815a-603b9c9d8bad": {
+      "displayName": "Kim Adams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0399.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f8c35c8-2a50-407f-815a-603b9c9d8bad",
+      "email": "delkpopeadams@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f8c35c8-2a50-407f-815a-603b9c9d8bad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9f8c35c8-2a50-407f-815a-603b9c9d8bad",
+      "profileUrls": []
+    },
+    "ocd-person_b0a785c3-d317-455f-9d0e-ab08a727e44f": {
+      "displayName": "Kirk McPike",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0406.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b0a785c3-d317-455f-9d0e-ab08a727e44f",
+      "email": "delkmcpike@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b0a785c3-d317-455f-9d0e-ab08a727e44f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b0a785c3-d317-455f-9d0e-ab08a727e44f",
+      "profileUrls": []
+    },
+    "ocd-person_5be2e2f9-b644-4fb4-bfbf-d4c38e858ee2": {
+      "displayName": "Louise Lucas",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.dlas.virginia.gov/senatepics/newbiopics/Lucas2018.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5be2e2f9-b644-4fb4-bfbf-d4c38e858ee2",
+      "email": "senatorlucas@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5be2e2f9-b644-4fb4-bfbf-d4c38e858ee2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5be2e2f9-b644-4fb4-bfbf-d4c38e858ee2",
+      "profileUrls": []
+    },
+    "ocd-person_fa49c701-d235-4f56-b9af-b772dec36d02": {
+      "displayName": "Lamont Bagby",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Bagby14",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa49c701-d235-4f56-b9af-b772dec36d02",
+      "email": "lbagby@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa49c701-d235-4f56-b9af-b772dec36d02"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fa49c701-d235-4f56-b9af-b772dec36d02",
+      "profileUrls": []
+    },
+    "ocd-person_448bfee3-3314-4608-8531-811fdf9d0c23": {
+      "displayName": "Lashrecse Aird",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Aird13",
+      "bioguide": null,
+      "openstatesId": "ocd-person/448bfee3-3314-4608-8531-811fdf9d0c23",
+      "email": "senatoraird@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/448bfee3-3314-4608-8531-811fdf9d0c23"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/448bfee3-3314-4608-8531-811fdf9d0c23",
+      "profileUrls": []
+    },
+    "ocd-person_6840c55c-6496-44ce-8a60-3288e222ddc0": {
+      "displayName": "Laura Jane Cohen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6840c55c-6496-44ce-8a60-3288e222ddc0",
+      "email": "delljcohen@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6840c55c-6496-44ce-8a60-3288e222ddc0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6840c55c-6496-44ce-8a60-3288e222ddc0",
+      "profileUrls": []
+    },
+    "ocd-person_9c41c70b-7162-48e5-a868-aca213cf8f6d": {
+      "displayName": "Leslie Mehta",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0396.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c41c70b-7162-48e5-a868-aca213cf8f6d",
+      "email": "dellmehta@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c41c70b-7162-48e5-a868-aca213cf8f6d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9c41c70b-7162-48e5-a868-aca213cf8f6d",
+      "profileUrls": []
+    },
+    "ocd-person_ae28ba3f-6c53-463c-ac43-a5549ef51d48": {
+      "displayName": "Lily Franklin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0393.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ae28ba3f-6c53-463c-ac43-a5549ef51d48",
+      "email": "dellfranklin@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ae28ba3f-6c53-463c-ac43-a5549ef51d48"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ae28ba3f-6c53-463c-ac43-a5549ef51d48",
+      "profileUrls": []
+    },
+    "ocd-person_1084ab28-a14a-4814-8501-96cfd1b17d1d": {
+      "displayName": "Lindsey Dougherty",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0391.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1084ab28-a14a-4814-8501-96cfd1b17d1d",
+      "email": "delldougherty@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1084ab28-a14a-4814-8501-96cfd1b17d1d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1084ab28-a14a-4814-8501-96cfd1b17d1d",
+      "profileUrls": []
+    },
+    "ocd-person_44ebbeab-055c-402b-a56e-bb7487d0da62": {
+      "displayName": "Luke Torian",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0227",
+      "bioguide": null,
+      "openstatesId": "ocd-person/44ebbeab-055c-402b-a56e-bb7487d0da62",
+      "email": "delltorian@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/44ebbeab-055c-402b-a56e-bb7487d0da62"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/44ebbeab-055c-402b-a56e-bb7487d0da62",
+      "profileUrls": []
+    },
+    "ocd-person_e58b604d-0c92-489e-8d03-7d0126d07eeb": {
+      "displayName": "Luther Cifers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Cifers10",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e58b604d-0c92-489e-8d03-7d0126d07eeb",
+      "email": "senatorcifers@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e58b604d-0c92-489e-8d03-7d0126d07eeb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e58b604d-0c92-489e-8d03-7d0126d07eeb",
+      "profileUrls": []
+    },
+    "ocd-person_06c0d909-22c8-4d71-9b6c-cc363a0c9553": {
+      "displayName": "Keith Hodges",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0238",
+      "bioguide": null,
+      "openstatesId": "ocd-person/06c0d909-22c8-4d71-9b6c-cc363a0c9553",
+      "email": "delkhodges@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/06c0d909-22c8-4d71-9b6c-cc363a0c9553"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/06c0d909-22c8-4d71-9b6c-cc363a0c9553",
+      "profileUrls": []
+    },
+    "ocd-person_b448d4e4-ec11-452e-ae35-2bffc0662f75": {
+      "displayName": "Madison Whittle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0401.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b448d4e4-ec11-452e-ae35-2bffc0662f75",
+      "email": "delmwhittle@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b448d4e4-ec11-452e-ae35-2bffc0662f75"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b448d4e4-ec11-452e-ae35-2bffc0662f75",
+      "profileUrls": []
+    },
+    "ocd-person_48911708-f8c9-4fa5-bf7c-7d035b08874e": {
+      "displayName": "Mamie Locke",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Locke23",
+      "bioguide": null,
+      "openstatesId": "ocd-person/48911708-f8c9-4fa5-bf7c-7d035b08874e",
+      "email": "senatorlocke@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/48911708-f8c9-4fa5-bf7c-7d035b08874e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/48911708-f8c9-4fa5-bf7c-7d035b08874e",
+      "profileUrls": []
+    },
+    "ocd-person_58b46062-f618-4b27-b0ec-3bbb57db839b": {
+      "displayName": "Cia Price",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0284",
+      "bioguide": null,
+      "openstatesId": "ocd-person/58b46062-f618-4b27-b0ec-3bbb57db839b",
+      "email": "delmprice@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58b46062-f618-4b27-b0ec-3bbb57db839b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/58b46062-f618-4b27-b0ec-3bbb57db839b",
+      "profileUrls": []
+    },
+    "ocd-person_ca122856-dfc5-4ba1-84bb-48fdcf7a36f5": {
+      "displayName": "Marcus Simon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0264",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca122856-dfc5-4ba1-84bb-48fdcf7a36f5",
+      "email": "delmsimon@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca122856-dfc5-4ba1-84bb-48fdcf7a36f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ca122856-dfc5-4ba1-84bb-48fdcf7a36f5",
+      "profileUrls": []
+    },
+    "ocd-person_71c20dff-ae7b-4799-bd80-7e0c03c402fc": {
+      "displayName": "Margaret Franklin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.pwcva.gov/assets/2024-01/dsc_6818retouch.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/71c20dff-ae7b-4799-bd80-7e0c03c402fc",
+      "email": "delmfranklin@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71c20dff-ae7b-4799-bd80-7e0c03c402fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/71c20dff-ae7b-4799-bd80-7e0c03c402fc",
+      "profileUrls": []
+    },
+    "ocd-person_b5ce9d0e-c76e-4424-bb84-57ceb335dc52": {
+      "displayName": "Mark Obenshain",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Obenshain2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5ce9d0e-c76e-4424-bb84-57ceb335dc52",
+      "email": "senatorobenshain@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5ce9d0e-c76e-4424-bb84-57ceb335dc52"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b5ce9d0e-c76e-4424-bb84-57ceb335dc52",
+      "profileUrls": []
+    },
+    "ocd-person_3ae2755c-8274-4d09-bad4-243275577ba2": {
+      "displayName": "Mark Downey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0392.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ae2755c-8274-4d09-bad4-243275577ba2",
+      "email": "delmdowney@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ae2755c-8274-4d09-bad4-243275577ba2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3ae2755c-8274-4d09-bad4-243275577ba2",
+      "profileUrls": []
+    },
+    "ocd-person_e4396bfa-d22d-457e-b79a-f4bc36046a08": {
+      "displayName": "Mark Peake",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Peake8",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4396bfa-d22d-457e-b79a-f4bc36046a08",
+      "email": "senatorpeake@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4396bfa-d22d-457e-b79a-f4bc36046a08"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e4396bfa-d22d-457e-b79a-f4bc36046a08",
+      "profileUrls": []
+    },
+    "ocd-person_beaab5ae-3e8d-4c12-b388-a59cdc467771": {
+      "displayName": "Marty Martinez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0374",
+      "bioguide": null,
+      "openstatesId": "ocd-person/beaab5ae-3e8d-4c12-b388-a59cdc467771",
+      "email": "delmmartinez@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/beaab5ae-3e8d-4c12-b388-a59cdc467771"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/beaab5ae-3e8d-4c12-b388-a59cdc467771",
+      "profileUrls": []
+    },
+    "ocd-person_50a18b88-f257-4234-920f-cfa531a28be4": {
+      "displayName": "May Nivar",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0397.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50a18b88-f257-4234-920f-cfa531a28be4",
+      "email": "delmnivar@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50a18b88-f257-4234-920f-cfa531a28be4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/50a18b88-f257-4234-920f-cfa531a28be4",
+      "profileUrls": []
+    },
+    "ocd-person_cbf3268e-ced2-4aad-8ed1-18e4f37534ec": {
+      "displayName": "Michael Feggans",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbf3268e-ced2-4aad-8ed1-18e4f37534ec",
+      "email": "delmfeggans@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbf3268e-ced2-4aad-8ed1-18e4f37534ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cbf3268e-ced2-4aad-8ed1-18e4f37534ec",
+      "profileUrls": []
+    },
+    "ocd-person_3ceca66a-bf31-47c8-a1a6-e2f789b41be3": {
+      "displayName": "Mike Jones",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Jones15",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ceca66a-bf31-47c8-a1a6-e2f789b41be3",
+      "email": "senatorjones@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ceca66a-bf31-47c8-a1a6-e2f789b41be3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3ceca66a-bf31-47c8-a1a6-e2f789b41be3",
+      "profileUrls": []
+    },
+    "ocd-person_bf425b62-d078-45bd-957c-baceb4bfad1b": {
+      "displayName": "Mike Webert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0247",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf425b62-d078-45bd-957c-baceb4bfad1b",
+      "email": "delmwebert@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf425b62-d078-45bd-957c-baceb4bfad1b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bf425b62-d078-45bd-957c-baceb4bfad1b",
+      "profileUrls": []
+    },
+    "ocd-person_32b96a0d-662a-4c8f-9b2b-f86365640624": {
+      "displayName": "Mike Cherry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0335",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32b96a0d-662a-4c8f-9b2b-f86365640624",
+      "email": "delmcherry@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32b96a0d-662a-4c8f-9b2b-f86365640624"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/32b96a0d-662a-4c8f-9b2b-f86365640624",
+      "profileUrls": []
+    },
+    "ocd-person_e766f1e0-8651-4cc2-a394-904fa6f3aea0": {
+      "displayName": "Mitchell Cornett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0390.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e766f1e0-8651-4cc2-a394-904fa6f3aea0",
+      "email": "delmcornett@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e766f1e0-8651-4cc2-a394-904fa6f3aea0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e766f1e0-8651-4cc2-a394-904fa6f3aea0",
+      "profileUrls": []
+    },
+    "ocd-person_a7fd18db-f30c-45c6-aa90-bdb6f2ce412b": {
+      "displayName": "Nadarius Clark",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0336",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7fd18db-f30c-45c6-aa90-bdb6f2ce412b",
+      "email": "delnclark@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7fd18db-f30c-45c6-aa90-bdb6f2ce412b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a7fd18db-f30c-45c6-aa90-bdb6f2ce412b",
+      "profileUrls": []
+    },
+    "ocd-person_f09abfed-0fb2-4ef3-966c-4cc0246b701d": {
+      "displayName": "Nicole Cole",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f09abfed-0fb2-4ef3-966c-4cc0246b701d",
+      "email": "delncole@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f09abfed-0fb2-4ef3-966c-4cc0246b701d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f09abfed-0fb2-4ef3-966c-4cc0246b701d",
+      "profileUrls": []
+    },
+    "ocd-person_c10414ad-5251-4fba-8ad9-a541311f2b9f": {
+      "displayName": "Patrick Hope",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0219",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c10414ad-5251-4fba-8ad9-a541311f2b9f",
+      "email": "delphope@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c10414ad-5251-4fba-8ad9-a541311f2b9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c10414ad-5251-4fba-8ad9-a541311f2b9f",
+      "profileUrls": []
+    },
+    "ocd-person_d90e6a36-4464-4481-b00d-74ed9964d45e": {
+      "displayName": "Paul Krizek",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0281",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d90e6a36-4464-4481-b00d-74ed9964d45e",
+      "email": "delpkrizek@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d90e6a36-4464-4481-b00d-74ed9964d45e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d90e6a36-4464-4481-b00d-74ed9964d45e",
+      "profileUrls": []
+    },
+    "ocd-person_bbd31428-1b2b-48c6-aa76-cb785e91ca8f": {
+      "displayName": "Phil Hernandez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0366",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bbd31428-1b2b-48c6-aa76-cb785e91ca8f",
+      "email": "delphernandez@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bbd31428-1b2b-48c6-aa76-cb785e91ca8f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bbd31428-1b2b-48c6-aa76-cb785e91ca8f",
+      "profileUrls": []
+    },
+    "ocd-person_6a07d7b6-a4b4-42f8-9a06-6a860249f5b9": {
+      "displayName": "Phil Scott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0342",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a07d7b6-a4b4-42f8-9a06-6a860249f5b9",
+      "email": "delpscott@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a07d7b6-a4b4-42f8-9a06-6a860249f5b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6a07d7b6-a4b4-42f8-9a06-6a860249f5b9",
+      "profileUrls": []
+    },
+    "ocd-person_ad107e73-7e1e-45dd-ab19-52005a0b948c": {
+      "displayName": "Creigh Deeds",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Deeds11",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad107e73-7e1e-45dd-ab19-52005a0b948c",
+      "email": "senatordeeds@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad107e73-7e1e-45dd-ab19-52005a0b948c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ad107e73-7e1e-45dd-ab19-52005a0b948c",
+      "profileUrls": []
+    },
+    "ocd-person_865dace5-518d-4f4f-b393-c197064affe6": {
+      "displayName": "Lee Ware",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0124",
+      "bioguide": null,
+      "openstatesId": "ocd-person/865dace5-518d-4f4f-b393-c197064affe6",
+      "email": "dellware@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/865dace5-518d-4f4f-b393-c197064affe6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/865dace5-518d-4f4f-b393-c197064affe6",
+      "profileUrls": []
+    },
+    "ocd-person_359eaeba-903c-42b4-b9e3-5c5b4e9d721d": {
+      "displayName": "Rae Cousins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0356.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/359eaeba-903c-42b4-b9e3-5c5b4e9d721d",
+      "email": "delrcousins@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/359eaeba-903c-42b4-b9e3-5c5b4e9d721d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/359eaeba-903c-42b4-b9e3-5c5b4e9d721d",
+      "profileUrls": []
+    },
+    "ocd-person_658209cc-5e85-4c57-aa94-878089f3d816": {
+      "displayName": "Rip Sullivan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0269",
+      "bioguide": null,
+      "openstatesId": "ocd-person/658209cc-5e85-4c57-aa94-878089f3d816",
+      "email": "delrsullivan@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/658209cc-5e85-4c57-aa94-878089f3d816"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/658209cc-5e85-4c57-aa94-878089f3d816",
+      "profileUrls": []
+    },
+    "ocd-person_52e67ab6-2039-458e-b7a8-9bb5f3694e11": {
+      "displayName": "Richard Stuart",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Stuart25",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52e67ab6-2039-458e-b7a8-9bb5f3694e11",
+      "email": "senatorstuart@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52e67ab6-2039-458e-b7a8-9bb5f3694e11"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/52e67ab6-2039-458e-b7a8-9bb5f3694e11",
+      "profileUrls": []
+    },
+    "ocd-person_10868c64-b4b8-41ca-90ac-a981f9fa47ff": {
+      "displayName": "Rob Bloxom",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0267",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10868c64-b4b8-41ca-90ac-a981f9fa47ff",
+      "email": "delrbloxom@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10868c64-b4b8-41ca-90ac-a981f9fa47ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/10868c64-b4b8-41ca-90ac-a981f9fa47ff",
+      "profileUrls": []
+    },
+    "ocd-person_8ec90d7b-fd5f-4157-b779-1979e7a54e76": {
+      "displayName": "Rod Willett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0327",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ec90d7b-fd5f-4157-b779-1979e7a54e76",
+      "email": "delrwillett@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ec90d7b-fd5f-4157-b779-1979e7a54e76"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8ec90d7b-fd5f-4157-b779-1979e7a54e76",
+      "profileUrls": []
+    },
+    "ocd-person_892b7901-d71e-4d8b-b8d0-9034a3d4a066": {
+      "displayName": "J.R. Henson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0365",
+      "bioguide": null,
+      "openstatesId": "ocd-person/892b7901-d71e-4d8b-b8d0-9034a3d4a066",
+      "email": "delrhenson@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/892b7901-d71e-4d8b-b8d0-9034a3d4a066"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/892b7901-d71e-4d8b-b8d0-9034a3d4a066",
+      "profileUrls": []
+    },
+    "ocd-person_bf0211bf-d8ac-4343-bcd8-181e2d2e58a6": {
+      "displayName": "Russet Perry",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf0211bf-d8ac-4343-bcd8-181e2d2e58a6",
+      "email": "senatorperry@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf0211bf-d8ac-4343-bcd8-181e2d2e58a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bf0211bf-d8ac-4343-bcd8-181e2d2e58a6",
+      "profileUrls": []
+    },
+    "ocd-person_995be769-49d1-40b6-8177-e8ee31087af1": {
+      "displayName": "Ryan McDougle",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/McDougle26",
+      "bioguide": null,
+      "openstatesId": "ocd-person/995be769-49d1-40b6-8177-e8ee31087af1",
+      "email": "senatormcdougle@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/995be769-49d1-40b6-8177-e8ee31087af1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/995be769-49d1-40b6-8177-e8ee31087af1",
+      "profileUrls": []
+    },
+    "ocd-person_8a50ceeb-1ded-4586-a04a-19115fddc3c5": {
+      "displayName": "Saddam Salim",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Salim37",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a50ceeb-1ded-4586-a04a-19115fddc3c5",
+      "email": "senatorsalim@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8a50ceeb-1ded-4586-a04a-19115fddc3c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8a50ceeb-1ded-4586-a04a-19115fddc3c5",
+      "profileUrls": []
+    },
+    "ocd-person_6ab67007-e48a-4048-bb7b-20a608a88f77": {
+      "displayName": "Sam Rasoul",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0266",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ab67007-e48a-4048-bb7b-20a608a88f77",
+      "email": "delsrasoul@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ab67007-e48a-4048-bb7b-20a608a88f77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6ab67007-e48a-4048-bb7b-20a608a88f77",
+      "profileUrls": []
+    },
+    "ocd-person_aec7ee58-7da0-41e1-88d0-5c9e68737a0f": {
+      "displayName": "Schuyler VanValkenburg",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/VanValkenburg16",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aec7ee58-7da0-41e1-88d0-5c9e68737a0f",
+      "email": "senatorvanvalkenburg@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aec7ee58-7da0-41e1-88d0-5c9e68737a0f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aec7ee58-7da0-41e1-88d0-5c9e68737a0f",
+      "profileUrls": []
+    },
+    "ocd-person_50a6c704-2ba7-4ecc-a24c-8f55b400709b": {
+      "displayName": "Scott Surovell",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Surovell34",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50a6c704-2ba7-4ecc-a24c-8f55b400709b",
+      "email": "senatorsurovell@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50a6c704-2ba7-4ecc-a24c-8f55b400709b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/50a6c704-2ba7-4ecc-a24c-8f55b400709b",
+      "profileUrls": []
+    },
+    "ocd-person_2a831795-d6fc-4635-88bf-4fd5f72ab1e7": {
+      "displayName": "Scott Wyatt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0328",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a831795-d6fc-4635-88bf-4fd5f72ab1e7",
+      "email": "delswyatt@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a831795-d6fc-4635-88bf-4fd5f72ab1e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2a831795-d6fc-4635-88bf-4fd5f72ab1e7",
+      "profileUrls": []
+    },
+    "ocd-person_8329b3a6-9d6f-427e-9342-e53277e7c6ff": {
+      "displayName": "Shelly Simonds",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0323",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8329b3a6-9d6f-427e-9342-e53277e7c6ff",
+      "email": "delssimonds@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8329b3a6-9d6f-427e-9342-e53277e7c6ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8329b3a6-9d6f-427e-9342-e53277e7c6ff",
+      "profileUrls": []
+    },
+    "ocd-person_4caa245e-038f-4a7f-8cb3-ecd9da716885": {
+      "displayName": "Stacey Carroll",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0388.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4caa245e-038f-4a7f-8cb3-ecd9da716885",
+      "email": "delscarroll@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4caa245e-038f-4a7f-8cb3-ecd9da716885"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4caa245e-038f-4a7f-8cb3-ecd9da716885",
+      "profileUrls": []
+    },
+    "ocd-person_138f964d-7137-487b-96d6-ad836b67db83": {
+      "displayName": "Stella Pekarsky",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Pekarsky36",
+      "bioguide": null,
+      "openstatesId": "ocd-person/138f964d-7137-487b-96d6-ad836b67db83",
+      "email": "senatorpekarsky@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/138f964d-7137-487b-96d6-ad836b67db83"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/138f964d-7137-487b-96d6-ad836b67db83",
+      "profileUrls": []
+    },
+    "ocd-person_3605a4dd-d800-4820-a50c-6cd3b0ab4511": {
+      "displayName": "Travis Hackworth",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Hackworth5",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3605a4dd-d800-4820-a50c-6cd3b0ab4511",
+      "email": "senatorhackworth@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3605a4dd-d800-4820-a50c-6cd3b0ab4511"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3605a4dd-d800-4820-a50c-6cd3b0ab4511",
+      "profileUrls": []
+    },
+    "ocd-person_c3391ffd-a783-4d34-81ca-ecad4cd6d16a": {
+      "displayName": "Tammy Mulchi",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Mulchi9",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3391ffd-a783-4d34-81ca-ecad4cd6d16a",
+      "email": "senatormulchi@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3391ffd-a783-4d34-81ca-ecad4cd6d16a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c3391ffd-a783-4d34-81ca-ecad4cd6d16a",
+      "profileUrls": []
+    },
+    "ocd-person_e142c869-a7a9-411a-8d73-563403f6ddd4": {
+      "displayName": "Tara Durant",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Durant27",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e142c869-a7a9-411a-8d73-563403f6ddd4",
+      "email": "senatordurant@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e142c869-a7a9-411a-8d73-563403f6ddd4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e142c869-a7a9-411a-8d73-563403f6ddd4",
+      "profileUrls": []
+    },
+    "ocd-person_9303514b-3bce-4ddc-87d2-17a6ba4d6194": {
+      "displayName": "Terry Kilgore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0056",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9303514b-3bce-4ddc-87d2-17a6ba4d6194",
+      "email": "deltkilgore@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9303514b-3bce-4ddc-87d2-17a6ba4d6194"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9303514b-3bce-4ddc-87d2-17a6ba4d6194",
+      "profileUrls": []
+    },
+    "ocd-person_cb9573ab-1bf6-45d5-a8d7-476d7bed94a8": {
+      "displayName": "Terry Austin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0253",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb9573ab-1bf6-45d5-a8d7-476d7bed94a8",
+      "email": "deltaustin@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb9573ab-1bf6-45d5-a8d7-476d7bed94a8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cb9573ab-1bf6-45d5-a8d7-476d7bed94a8",
+      "profileUrls": []
+    },
+    "ocd-person_894118dd-1470-48b7-b84b-831ddba58e1b": {
+      "displayName": "Tommy Wright",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0136",
+      "bioguide": null,
+      "openstatesId": "ocd-person/894118dd-1470-48b7-b84b-831ddba58e1b",
+      "email": "deltwright@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/894118dd-1470-48b7-b84b-831ddba58e1b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/894118dd-1470-48b7-b84b-831ddba58e1b",
+      "profileUrls": []
+    },
+    "ocd-person_d112b6c3-e52f-4da4-a6fe-5866bf3f6799": {
+      "displayName": "Tim Griffin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0364",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d112b6c3-e52f-4da4-a6fe-5866bf3f6799",
+      "email": "deltgriffin@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d112b6c3-e52f-4da4-a6fe-5866bf3f6799"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d112b6c3-e52f-4da4-a6fe-5866bf3f6799",
+      "profileUrls": []
+    },
+    "ocd-person_ba57d68e-01e5-46ed-b305-ec08dece665b": {
+      "displayName": "Timmy French",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba57d68e-01e5-46ed-b305-ec08dece665b",
+      "email": "senatorfrench@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba57d68e-01e5-46ed-b305-ec08dece665b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ba57d68e-01e5-46ed-b305-ec08dece665b",
+      "profileUrls": []
+    },
+    "ocd-person_0d2983ef-93a5-4d84-9fa3-2c796024562a": {
+      "displayName": "Todd Pillion",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://apps.senate.virginia.gov/Senator/images/member_photos/Pillion6",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0d2983ef-93a5-4d84-9fa3-2c796024562a",
+      "email": "senatorpillion@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0d2983ef-93a5-4d84-9fa3-2c796024562a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0d2983ef-93a5-4d84-9fa3-2c796024562a",
+      "profileUrls": []
+    },
+    "ocd-person_0bba07ba-7713-4ca7-8f44-699c832e0d2a": {
+      "displayName": "Tom Garrett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0362",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bba07ba-7713-4ca7-8f44-699c832e0d2a",
+      "email": "deltgarrett@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bba07ba-7713-4ca7-8f44-699c832e0d2a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0bba07ba-7713-4ca7-8f44-699c832e0d2a",
+      "profileUrls": []
+    },
+    "ocd-person_94fa59c7-00b0-4e15-9887-8af534217476": {
+      "displayName": "Tony Wilt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0231",
+      "bioguide": null,
+      "openstatesId": "ocd-person/94fa59c7-00b0-4e15-9887-8af534217476",
+      "email": "deltwilt@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94fa59c7-00b0-4e15-9887-8af534217476"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/94fa59c7-00b0-4e15-9887-8af534217476",
+      "profileUrls": []
+    },
+    "ocd-person_63c0c8ef-ded6-406e-9d5d-a114fa35e26a": {
+      "displayName": "Virgil Thornton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.vga.virginia.gov/delegate_photos/H0400.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63c0c8ef-ded6-406e-9d5d-a114fa35e26a",
+      "email": "delvthornton@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63c0c8ef-ded6-406e-9d5d-a114fa35e26a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/63c0c8ef-ded6-406e-9d5d-a114fa35e26a",
+      "profileUrls": []
+    },
+    "ocd-person_b251a648-d2d3-4799-8213-e803fed621de": {
+      "displayName": "Vivian Watts",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0108",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b251a648-d2d3-4799-8213-e803fed621de",
+      "email": "delvwatts@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b251a648-d2d3-4799-8213-e803fed621de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b251a648-d2d3-4799-8213-e803fed621de",
+      "profileUrls": []
+    },
+    "ocd-person_18756686-0b6c-4a7d-ade9-db2cafcac870": {
+      "displayName": "Wendell Walker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0325",
+      "bioguide": null,
+      "openstatesId": "ocd-person/18756686-0b6c-4a7d-ade9-db2cafcac870",
+      "email": "delwwalker@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18756686-0b6c-4a7d-ade9-db2cafcac870"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/18756686-0b6c-4a7d-ade9-db2cafcac870",
+      "profileUrls": []
+    },
+    "ocd-person_53937ad8-9c5b-4493-95fc-a18565577dd8": {
+      "displayName": "Will Davis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0357",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53937ad8-9c5b-4493-95fc-a18565577dd8",
+      "email": "delwdavis@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53937ad8-9c5b-4493-95fc-a18565577dd8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/53937ad8-9c5b-4493-95fc-a18565577dd8",
+      "profileUrls": []
+    },
+    "ocd-person_eacc546e-93d4-4189-92fb-8c969b1b545c": {
+      "displayName": "Bill Stanley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-va",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/eacc546e-93d4-4189-92fb-8c969b1b545c",
+      "email": "senatorstanley@senate.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eacc546e-93d4-4189-92fb-8c969b1b545c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/eacc546e-93d4-4189-92fb-8c969b1b545c",
+      "profileUrls": []
+    },
+    "ocd-person_ec0c5f08-2974-4f9c-896c-34c9d5d33fac": {
+      "displayName": "Bill Wiley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0329",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec0c5f08-2974-4f9c-896c-34c9d5d33fac",
+      "email": "delbwiley@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec0c5f08-2974-4f9c-896c-34c9d5d33fac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ec0c5f08-2974-4f9c-896c-34c9d5d33fac",
+      "profileUrls": []
+    },
+    "ocd-person_d3a4b614-4a6f-4b38-b3cc-8990f0f7d4d3": {
+      "displayName": "Wren Williams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-va",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://memdata.virginiageneralassembly.gov/images/display_image/H0348",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3a4b614-4a6f-4b38-b3cc-8990f0f7d4d3",
+      "email": "delwwilliams@house.virginia.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3a4b614-4a6f-4b38-b3cc-8990f0f7d4d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/va.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d3a4b614-4a6f-4b38-b3cc-8990f0f7d4d3",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 139,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-va",
+      "enabled": false
+    }
+  }
+}

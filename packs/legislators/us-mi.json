@@ -1,0 +1,3716 @@
+{
+  "jurisdictionId": "us-mi",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 148,
+  "legislators": {
+    "ocd-person_788d408d-cb80-43fd-802a-4778a930894d": {
+      "displayName": "Alabas Farhat",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Farhat-003.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/788d408d-cb80-43fd-802a-4778a930894d",
+      "email": "alabasfarhat@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/788d408d-cb80-43fd-802a-4778a930894d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/788d408d-cb80-43fd-802a-4778a930894d",
+      "profileUrls": []
+    },
+    "ocd-person_81da0894-0569-4c8d-9c4e-befd39650fee": {
+      "displayName": "Alicia St. Germaine",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/St. Germaine-062.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/81da0894-0569-4c8d-9c4e-befd39650fee",
+      "email": "aliciastgermaine@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/81da0894-0569-4c8d-9c4e-befd39650fee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/81da0894-0569-4c8d-9c4e-befd39650fee",
+      "profileUrls": []
+    },
+    "ocd-person_5f160dff-1ce1-4606-a469-fdd08125beb4": {
+      "displayName": "Amos O'Neal",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/O%27Neal-094.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f160dff-1ce1-4606-a469-fdd08125beb4",
+      "email": "amosoneal@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f160dff-1ce1-4606-a469-fdd08125beb4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5f160dff-1ce1-4606-a469-fdd08125beb4",
+      "profileUrls": []
+    },
+    "ocd-person_527d59db-a346-4a91-8f98-e1b57947b58c": {
+      "displayName": "Angela Rigas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Rigas-079.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/527d59db-a346-4a91-8f98-e1b57947b58c",
+      "email": "angelarigas@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/527d59db-a346-4a91-8f98-e1b57947b58c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/527d59db-a346-4a91-8f98-e1b57947b58c",
+      "profileUrls": []
+    },
+    "ocd-person_0db39d07-a543-4e52-82b0-457f406855e8": {
+      "displayName": "Angela Witwer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0db39d07-a543-4e52-82b0-457f406855e8",
+      "email": "angelawitwer@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0db39d07-a543-4e52-82b0-457f406855e8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0db39d07-a543-4e52-82b0-457f406855e8",
+      "profileUrls": []
+    },
+    "ocd-person_3a9d71dc-da5b-4bd3-8062-c8387292dc52": {
+      "displayName": "Ann Bollin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a9d71dc-da5b-4bd3-8062-c8387292dc52",
+      "email": "annbollin@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a9d71dc-da5b-4bd3-8062-c8387292dc52"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3a9d71dc-da5b-4bd3-8062-c8387292dc52",
+      "profileUrls": []
+    },
+    "ocd-person_6d11944d-f19f-4697-811c-0c9dca750c57": {
+      "displayName": "Aric Nesbitt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d11944d-f19f-4697-811c-0c9dca750c57",
+      "email": "senanesbitt@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d11944d-f19f-4697-811c-0c9dca750c57"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d11944d-f19f-4697-811c-0c9dca750c57",
+      "profileUrls": []
+    },
+    "ocd-person_80ccf9a5-7303-4218-be3e-0ab6f8e90eee": {
+      "displayName": "Betsy Coffia",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Coffia-103.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80ccf9a5-7303-4218-be3e-0ab6f8e90eee",
+      "email": "betsycoffia@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80ccf9a5-7303-4218-be3e-0ab6f8e90eee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80ccf9a5-7303-4218-be3e-0ab6f8e90eee",
+      "profileUrls": []
+    },
+    "ocd-person_5355f558-55bb-4f29-81eb-89179f55d69a": {
+      "displayName": "Bill Schuette",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Schuette-095.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5355f558-55bb-4f29-81eb-89179f55d69a",
+      "email": "billschuette@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5355f558-55bb-4f29-81eb-89179f55d69a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5355f558-55bb-4f29-81eb-89179f55d69a",
+      "profileUrls": []
+    },
+    "ocd-person_04a88313-6387-44ab-972c-b000b3c316f4": {
+      "displayName": "Brad Paquette",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/04a88313-6387-44ab-972c-b000b3c316f4",
+      "email": "bradpaquette@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04a88313-6387-44ab-972c-b000b3c316f4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04a88313-6387-44ab-972c-b000b3c316f4",
+      "profileUrls": []
+    },
+    "ocd-person_38c62407-9471-40de-8a1c-44142573c79a": {
+      "displayName": "Brad Slagh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/38c62407-9471-40de-8a1c-44142573c79a",
+      "email": "bradleyslagh@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38c62407-9471-40de-8a1c-44142573c79a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38c62407-9471-40de-8a1c-44142573c79a",
+      "profileUrls": []
+    },
+    "ocd-person_0019e62f-6671-4085-b2d3-55d3c4a23717": {
+      "displayName": "Brenda Carter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0019e62f-6671-4085-b2d3-55d3c4a23717",
+      "email": "brendacarter@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0019e62f-6671-4085-b2d3-55d3c4a23717"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0019e62f-6671-4085-b2d3-55d3c4a23717",
+      "profileUrls": []
+    },
+    "ocd-person_172b6e7c-3765-4978-bc03-3d19a92d5164": {
+      "displayName": "Brian BeGole",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/BeGole-071.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/172b6e7c-3765-4978-bc03-3d19a92d5164",
+      "email": "brianbegole@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/172b6e7c-3765-4978-bc03-3d19a92d5164"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/172b6e7c-3765-4978-bc03-3d19a92d5164",
+      "profileUrls": []
+    },
+    "ocd-person_c925c469-552f-448d-a89f-ef456e15da21": {
+      "displayName": "Bryan Posthumus",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c925c469-552f-448d-a89f-ef456e15da21",
+      "email": "bryanposthumus@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c925c469-552f-448d-a89f-ef456e15da21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c925c469-552f-448d-a89f-ef456e15da21",
+      "profileUrls": []
+    },
+    "ocd-person_60ae519b-a739-4dc5-80bb-c0161269607a": {
+      "displayName": "Cam Cavitt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Cavitt-106.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/60ae519b-a739-4dc5-80bb-c0161269607a",
+      "email": "camcavitt@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60ae519b-a739-4dc5-80bb-c0161269607a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60ae519b-a739-4dc5-80bb-c0161269607a",
+      "profileUrls": []
+    },
+    "ocd-person_86812673-e63a-4f36-aa3e-26de84380657": {
+      "displayName": "Carol Glanville",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Glanville-084.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86812673-e63a-4f36-aa3e-26de84380657",
+      "email": "caglanville@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86812673-e63a-4f36-aa3e-26de84380657"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86812673-e63a-4f36-aa3e-26de84380657",
+      "profileUrls": []
+    },
+    "ocd-person_2f75473d-b2e6-49fd-914e-1e552ebc38a6": {
+      "displayName": "Carrie Rheingans",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Rheingans-047.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f75473d-b2e6-49fd-914e-1e552ebc38a6",
+      "email": "carrierheingans@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f75473d-b2e6-49fd-914e-1e552ebc38a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f75473d-b2e6-49fd-914e-1e552ebc38a6",
+      "profileUrls": []
+    },
+    "ocd-person_b5b41ca8-2f16-4df4-9808-66b2a13bfecc": {
+      "displayName": "Chedrick Greene",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5b41ca8-2f16-4df4-9808-66b2a13bfecc",
+      "email": "sencgreene@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5b41ca8-2f16-4df4-9808-66b2a13bfecc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b5b41ca8-2f16-4df4-9808-66b2a13bfecc",
+      "profileUrls": []
+    },
+    "ocd-person_b0804883-3f8c-4341-bbc1-26a0346b37c4": {
+      "displayName": "Curt VanderWall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b0804883-3f8c-4341-bbc1-26a0346b37c4",
+      "email": "curtisvanderwall@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b0804883-3f8c-4341-bbc1-26a0346b37c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b0804883-3f8c-4341-bbc1-26a0346b37c4",
+      "profileUrls": []
+    },
+    "ocd-person_7e3c6932-35bd-43f6-b1ca-d8fd6d5c0040": {
+      "displayName": "Cynthia Neeley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Neeley-070.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e3c6932-35bd-43f6-b1ca-d8fd6d5c0040",
+      "email": "cynthianeeley@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e3c6932-35bd-43f6-b1ca-d8fd6d5c0040"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e3c6932-35bd-43f6-b1ca-d8fd6d5c0040",
+      "profileUrls": []
+    },
+    "ocd-person_30afc35e-fa35-448c-b303-e0f6cc456c77": {
+      "displayName": "Dan Lauwers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/30afc35e-fa35-448c-b303-e0f6cc456c77",
+      "email": "sendlauwers@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30afc35e-fa35-448c-b303-e0f6cc456c77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/30afc35e-fa35-448c-b303-e0f6cc456c77",
+      "profileUrls": []
+    },
+    "ocd-person_5d2fbcb4-0e27-4cb5-99bf-f94693b3aa12": {
+      "displayName": "Darrin Camilleri",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d2fbcb4-0e27-4cb5-99bf-f94693b3aa12",
+      "email": "sendcamilleri@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d2fbcb4-0e27-4cb5-99bf-f94693b3aa12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5d2fbcb4-0e27-4cb5-99bf-f94693b3aa12",
+      "profileUrls": []
+    },
+    "ocd-person_95434509-a8fd-4e25-9f04-a952416d6da3": {
+      "displayName": "David Martin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Martin-068.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95434509-a8fd-4e25-9f04-a952416d6da3",
+      "email": "davidmartin@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95434509-a8fd-4e25-9f04-a952416d6da3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95434509-a8fd-4e25-9f04-a952416d6da3",
+      "profileUrls": []
+    },
+    "ocd-person_addfe9a4-4b73-4dec-95a9-4bb7cd0d6bd2": {
+      "displayName": "Dave Prestin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Prestin-108.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/addfe9a4-4b73-4dec-95a9-4bb7cd0d6bd2",
+      "email": "daveprestin@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/addfe9a4-4b73-4dec-95a9-4bb7cd0d6bd2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/addfe9a4-4b73-4dec-95a9-4bb7cd0d6bd2",
+      "profileUrls": []
+    },
+    "ocd-person_f266a938-3705-4c7c-994f-859b2b6024dc": {
+      "displayName": "Dayna Polehanki",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f266a938-3705-4c7c-994f-859b2b6024dc",
+      "email": "sendpolehanki@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f266a938-3705-4c7c-994f-859b2b6024dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f266a938-3705-4c7c-994f-859b2b6024dc",
+      "profileUrls": []
+    },
+    "ocd-person_7e4be084-8c26-421f-ab31-81893f7ac525": {
+      "displayName": "Denise Mentzer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Mentzer-061.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e4be084-8c26-421f-ab31-81893f7ac525",
+      "email": "denisementzer@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e4be084-8c26-421f-ab31-81893f7ac525"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e4be084-8c26-421f-ab31-81893f7ac525",
+      "profileUrls": []
+    },
+    "ocd-person_36e87b55-c5db-4331-8088-8fe1dbc544f9": {
+      "displayName": "Donavan McKinney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/36e87b55-c5db-4331-8088-8fe1dbc544f9",
+      "email": "donavanmckinney@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/36e87b55-c5db-4331-8088-8fe1dbc544f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/36e87b55-c5db-4331-8088-8fe1dbc544f9",
+      "profileUrls": []
+    },
+    "ocd-person_4a5a14f9-56b4-4f7a-ad0c-bfe3750912a3": {
+      "displayName": "Donni Steele",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Steele-054.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a5a14f9-56b4-4f7a-ad0c-bfe3750912a3",
+      "email": "donnisteele@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a5a14f9-56b4-4f7a-ad0c-bfe3750912a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a5a14f9-56b4-4f7a-ad0c-bfe3750912a3",
+      "profileUrls": []
+    },
+    "ocd-person_2e512bae-42f3-4ce8-b565-df48469da08a": {
+      "displayName": "Doug Wozniak",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2e512bae-42f3-4ce8-b565-df48469da08a",
+      "email": "douglaswozniak@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2e512bae-42f3-4ce8-b565-df48469da08a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2e512bae-42f3-4ce8-b565-df48469da08a",
+      "profileUrls": []
+    },
+    "ocd-person_07ff51f1-6cd0-4004-b618-bc70e5a2e551": {
+      "displayName": "Dylan Wegela",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Wegela-026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07ff51f1-6cd0-4004-b618-bc70e5a2e551",
+      "email": "dylanwegela@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07ff51f1-6cd0-4004-b618-bc70e5a2e551"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07ff51f1-6cd0-4004-b618-bc70e5a2e551",
+      "profileUrls": []
+    },
+    "ocd-person_4fc7e235-2446-405d-9a56-5e010017f617": {
+      "displayName": "Ed McBroom",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4fc7e235-2446-405d-9a56-5e010017f617",
+      "email": "senemcbroom@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4fc7e235-2446-405d-9a56-5e010017f617"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4fc7e235-2446-405d-9a56-5e010017f617",
+      "profileUrls": []
+    },
+    "ocd-person_10e1b0b6-8c1d-4f2b-b29a-08770991b1d4": {
+      "displayName": "Emily Dievendorf",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Dievendorf-077.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10e1b0b6-8c1d-4f2b-b29a-08770991b1d4",
+      "email": "emilydievendorf@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10e1b0b6-8c1d-4f2b-b29a-08770991b1d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/10e1b0b6-8c1d-4f2b-b29a-08770991b1d4",
+      "profileUrls": []
+    },
+    "ocd-person_ebc9981a-cbe1-4d37-99b0-89d3c350fd3f": {
+      "displayName": "Erika Geiss",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ebc9981a-cbe1-4d37-99b0-89d3c350fd3f",
+      "email": "senegeiss@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ebc9981a-cbe1-4d37-99b0-89d3c350fd3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ebc9981a-cbe1-4d37-99b0-89d3c350fd3f",
+      "profileUrls": []
+    },
+    "ocd-person_3d6727ea-1a91-414d-aac4-ba312cbfaabc": {
+      "displayName": "Erin Byrnes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Byrnes-015.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d6727ea-1a91-414d-aac4-ba312cbfaabc",
+      "email": "erinbyrnes@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d6727ea-1a91-414d-aac4-ba312cbfaabc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3d6727ea-1a91-414d-aac4-ba312cbfaabc",
+      "profileUrls": []
+    },
+    "ocd-person_37cbe31c-4d9d-4f77-847f-ce463e1bec58": {
+      "displayName": "Gina Johnsen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Johnsen-078.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37cbe31c-4d9d-4f77-847f-ce463e1bec58",
+      "email": "ginajohnsen@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37cbe31c-4d9d-4f77-847f-ce463e1bec58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37cbe31c-4d9d-4f77-847f-ce463e1bec58",
+      "profileUrls": []
+    },
+    "ocd-person_960d6487-b202-46fa-8905-e001b6954d5a": {
+      "displayName": "Greg VanWoerkom",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/960d6487-b202-46fa-8905-e001b6954d5a",
+      "email": "gregvanwoerkom@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/960d6487-b202-46fa-8905-e001b6954d5a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/960d6487-b202-46fa-8905-e001b6954d5a",
+      "profileUrls": []
+    },
+    "ocd-person_fc7627d7-6c08-49e7-9edc-6f419443ffaa": {
+      "displayName": "Greg Alexander",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Alexander-098.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc7627d7-6c08-49e7-9edc-6f419443ffaa",
+      "email": "gregalexander@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc7627d7-6c08-49e7-9edc-6f419443ffaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc7627d7-6c08-49e7-9edc-6f419443ffaa",
+      "profileUrls": []
+    },
+    "ocd-person_a3b57cdd-ae52-49af-9456-bc1f212fe970": {
+      "displayName": "Greg Markkanen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3b57cdd-ae52-49af-9456-bc1f212fe970",
+      "email": "gregmarkkanen@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3b57cdd-ae52-49af-9456-bc1f212fe970"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3b57cdd-ae52-49af-9456-bc1f212fe970",
+      "profileUrls": []
+    },
+    "ocd-person_6751fa70-04e4-45e1-b3c5-6e0a5a397f8f": {
+      "displayName": "Helena Scott",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6751fa70-04e4-45e1-b3c5-6e0a5a397f8f",
+      "email": "helenascott@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6751fa70-04e4-45e1-b3c5-6e0a5a397f8f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6751fa70-04e4-45e1-b3c5-6e0a5a397f8f",
+      "profileUrls": []
+    },
+    "ocd-person_fe33333e-a9ff-4279-ae47-1cc27703ee5c": {
+      "displayName": "Jaime Greene",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Greene-065.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe33333e-a9ff-4279-ae47-1cc27703ee5c",
+      "email": "jaimegreene@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe33333e-a9ff-4279-ae47-1cc27703ee5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe33333e-a9ff-4279-ae47-1cc27703ee5c",
+      "profileUrls": []
+    },
+    "ocd-person_af4a0996-bcf0-4e8f-9165-4290343e905f": {
+      "displayName": "Jim DeSana",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/DeSana-029.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af4a0996-bcf0-4e8f-9165-4290343e905f",
+      "email": "jamesdesana@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af4a0996-bcf0-4e8f-9165-4290343e905f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af4a0996-bcf0-4e8f-9165-4290343e905f",
+      "profileUrls": []
+    },
+    "ocd-person_ea1e2bf8-dd08-4785-a7f7-48e7c9e8a53c": {
+      "displayName": "Jamie Thompson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Thompson-028.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea1e2bf8-dd08-4785-a7f7-48e7c9e8a53c",
+      "email": "jamiethompson@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea1e2bf8-dd08-4785-a7f7-48e7c9e8a53c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea1e2bf8-dd08-4785-a7f7-48e7c9e8a53c",
+      "profileUrls": []
+    },
+    "ocd-person_d6da4c9b-26ef-4fa9-a1c6-a79d843abe09": {
+      "displayName": "Jason Hoskins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Hoskins-018.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6da4c9b-26ef-4fa9-a1c6-a79d843abe09",
+      "email": "jasonhoskins@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6da4c9b-26ef-4fa9-a1c6-a79d843abe09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6da4c9b-26ef-4fa9-a1c6-a79d843abe09",
+      "profileUrls": []
+    },
+    "ocd-person_9b0967d9-1238-4f90-8e03-233a17fc03e0": {
+      "displayName": "Jason Morgan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Morgan-023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b0967d9-1238-4f90-8e03-233a17fc03e0",
+      "email": "jasonmorgan@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b0967d9-1238-4f90-8e03-233a17fc03e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b0967d9-1238-4f90-8e03-233a17fc03e0",
+      "profileUrls": []
+    },
+    "ocd-person_4831928f-e1e5-4905-928b-633128aefa77": {
+      "displayName": "Jason Woolford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4831928f-e1e5-4905-928b-633128aefa77",
+      "email": "jasonwoolford@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4831928f-e1e5-4905-928b-633128aefa77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4831928f-e1e5-4905-928b-633128aefa77",
+      "profileUrls": []
+    },
+    "ocd-person_124196c5-fa79-4958-97c1-364026ae5f36": {
+      "displayName": "Jaz Martus",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Martus-069.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/124196c5-fa79-4958-97c1-364026ae5f36",
+      "email": "jaspermartus@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/124196c5-fa79-4958-97c1-364026ae5f36"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/124196c5-fa79-4958-97c1-364026ae5f36",
+      "profileUrls": []
+    },
+    "ocd-person_569bf706-64ce-4dd7-8639-886beb018d8c": {
+      "displayName": "Jay DeBoyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/DeBoyer-063.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/569bf706-64ce-4dd7-8639-886beb018d8c",
+      "email": "jaydeboyer@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/569bf706-64ce-4dd7-8639-886beb018d8c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/569bf706-64ce-4dd7-8639-886beb018d8c",
+      "profileUrls": []
+    },
+    "ocd-person_a1c1163d-af8d-4b88-9365-07717d4a45c3": {
+      "displayName": "Jeff Irwin",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1c1163d-af8d-4b88-9365-07717d4a45c3",
+      "email": "senjirwin@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1c1163d-af8d-4b88-9365-07717d4a45c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1c1163d-af8d-4b88-9365-07717d4a45c3",
+      "profileUrls": []
+    },
+    "ocd-person_99ac6698-e0f9-4ddf-9df6-2d82aa70468f": {
+      "displayName": "Jennifer Conlin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Conlin-048.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/99ac6698-e0f9-4ddf-9df6-2d82aa70468f",
+      "email": "jenniferconlin@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/99ac6698-e0f9-4ddf-9df6-2d82aa70468f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/99ac6698-e0f9-4ddf-9df6-2d82aa70468f",
+      "profileUrls": []
+    },
+    "ocd-person_be12c20b-e96b-4326-a1c2-8cabe83f4f2b": {
+      "displayName": "Jennifer Wortz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/be12c20b-e96b-4326-a1c2-8cabe83f4f2b",
+      "email": "jenniferwortz@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be12c20b-e96b-4326-a1c2-8cabe83f4f2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be12c20b-e96b-4326-a1c2-8cabe83f4f2b",
+      "profileUrls": []
+    },
+    "ocd-person_d1c4631b-145d-4418-8a29-24683b83ae44": {
+      "displayName": "Jeremy Moss",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1c4631b-145d-4418-8a29-24683b83ae44",
+      "email": "senjmoss@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1c4631b-145d-4418-8a29-24683b83ae44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1c4631b-145d-4418-8a29-24683b83ae44",
+      "profileUrls": []
+    },
+    "ocd-person_549e485e-c1ea-4582-8db3-91d1e15fe27a": {
+      "displayName": "Jerry Neyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Neyer-092.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/549e485e-c1ea-4582-8db3-91d1e15fe27a",
+      "email": "jerryneyer@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/549e485e-c1ea-4582-8db3-91d1e15fe27a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/549e485e-c1ea-4582-8db3-91d1e15fe27a",
+      "profileUrls": []
+    },
+    "ocd-person_e0a8928d-8ccc-4e1e-9ca5-d7f50642ff91": {
+      "displayName": "Jim Runestad",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0a8928d-8ccc-4e1e-9ca5-d7f50642ff91",
+      "email": "senjrunestad@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0a8928d-8ccc-4e1e-9ca5-d7f50642ff91"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0a8928d-8ccc-4e1e-9ca5-d7f50642ff91",
+      "profileUrls": []
+    },
+    "ocd-person_8560a009-9142-4824-bec4-67559d8d0add": {
+      "displayName": "Jimmie Wilson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Wilson-032.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8560a009-9142-4824-bec4-67559d8d0add",
+      "email": "jimmiewilson@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8560a009-9142-4824-bec4-67559d8d0add"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8560a009-9142-4824-bec4-67559d8d0add",
+      "profileUrls": []
+    },
+    "ocd-person_65bb5257-9a90-4b14-a7bd-aee9efd0ab55": {
+      "displayName": "Joe Pavlov",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/65bb5257-9a90-4b14-a7bd-aee9efd0ab55",
+      "email": "josephpavlov@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65bb5257-9a90-4b14-a7bd-aee9efd0ab55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65bb5257-9a90-4b14-a7bd-aee9efd0ab55",
+      "profileUrls": []
+    },
+    "ocd-person_19b8cf37-0b98-4194-9d2c-db6da3fae35c": {
+      "displayName": "Joe Tate",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/19b8cf37-0b98-4194-9d2c-db6da3fae35c",
+      "email": "joetate@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/19b8cf37-0b98-4194-9d2c-db6da3fae35c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/19b8cf37-0b98-4194-9d2c-db6da3fae35c",
+      "profileUrls": []
+    },
+    "ocd-person_fd51ab83-f1b7-4044-b794-871ba167b504": {
+      "displayName": "Joey Andrews",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Andrews-038.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd51ab83-f1b7-4044-b794-871ba167b504",
+      "email": "joeyandrews@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd51ab83-f1b7-4044-b794-871ba167b504"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fd51ab83-f1b7-4044-b794-871ba167b504",
+      "profileUrls": []
+    },
+    "ocd-person_de1a4de4-aa34-4487-98f8-27b140fed784": {
+      "displayName": "John Cherry",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/de1a4de4-aa34-4487-98f8-27b140fed784",
+      "email": "senjcherry@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de1a4de4-aa34-4487-98f8-27b140fed784"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de1a4de4-aa34-4487-98f8-27b140fed784",
+      "profileUrls": []
+    },
+    "ocd-person_071e391f-da3d-4e66-ae78-61a63bc23729": {
+      "displayName": "John Damoose",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/071e391f-da3d-4e66-ae78-61a63bc23729",
+      "email": "senjdamoose@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/071e391f-da3d-4e66-ae78-61a63bc23729"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/071e391f-da3d-4e66-ae78-61a63bc23729",
+      "profileUrls": []
+    },
+    "ocd-person_9f4f8b82-e4ee-4e50-a2ea-d46bbf264d34": {
+      "displayName": "John Fitzgerald",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Fitzgerald-083.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f4f8b82-e4ee-4e50-a2ea-d46bbf264d34",
+      "email": "johnfitzgerald@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f4f8b82-e4ee-4e50-a2ea-d46bbf264d34"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9f4f8b82-e4ee-4e50-a2ea-d46bbf264d34",
+      "profileUrls": []
+    },
+    "ocd-person_e1147656-e038-47fa-ad70-4d206233db72": {
+      "displayName": "J.R. Roth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1147656-e038-47fa-ad70-4d206233db72",
+      "email": "johnroth@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1147656-e038-47fa-ad70-4d206233db72"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e1147656-e038-47fa-ad70-4d206233db72",
+      "profileUrls": []
+    },
+    "ocd-person_5a58fa81-639b-4304-87ca-7471ba9ade96": {
+      "displayName": "Jon Bumstead",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a58fa81-639b-4304-87ca-7471ba9ade96",
+      "email": "senjbumstead@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a58fa81-639b-4304-87ca-7471ba9ade96"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a58fa81-639b-4304-87ca-7471ba9ade96",
+      "profileUrls": []
+    },
+    "ocd-person_a16e3693-0703-40fb-b508-3b2812079548": {
+      "displayName": "Jonathan Lindsey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a16e3693-0703-40fb-b508-3b2812079548",
+      "email": "senjlindsey@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a16e3693-0703-40fb-b508-3b2812079548"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a16e3693-0703-40fb-b508-3b2812079548",
+      "profileUrls": []
+    },
+    "ocd-person_f66dcbe7-c834-4c23-83ca-38eb5d1a1ba9": {
+      "displayName": "Joe Aragona",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Aragona-060.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f66dcbe7-c834-4c23-83ca-38eb5d1a1ba9",
+      "email": "josepharagona@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f66dcbe7-c834-4c23-83ca-38eb5d1a1ba9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f66dcbe7-c834-4c23-83ca-38eb5d1a1ba9",
+      "profileUrls": []
+    },
+    "ocd-person_e394293d-abd7-46a9-a60f-6c75e369468e": {
+      "displayName": "Joe Bellino",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e394293d-abd7-46a9-a60f-6c75e369468e",
+      "email": "senjbellino@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e394293d-abd7-46a9-a60f-6c75e369468e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e394293d-abd7-46a9-a60f-6c75e369468e",
+      "profileUrls": []
+    },
+    "ocd-person_ba49b4ef-08fb-48a0-b8a9-495a3605ef0a": {
+      "displayName": "Joseph Fox",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Fox-101.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba49b4ef-08fb-48a0-b8a9-495a3605ef0a",
+      "email": "josephfox@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba49b4ef-08fb-48a0-b8a9-495a3605ef0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba49b4ef-08fb-48a0-b8a9-495a3605ef0a",
+      "profileUrls": []
+    },
+    "ocd-person_f6df9fad-c6ec-4abf-b175-ac1e9d672759": {
+      "displayName": "Josh Schriver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Schriver-066.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6df9fad-c6ec-4abf-b175-ac1e9d672759",
+      "email": "joshschriver@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6df9fad-c6ec-4abf-b175-ac1e9d672759"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f6df9fad-c6ec-4abf-b175-ac1e9d672759",
+      "profileUrls": []
+    },
+    "ocd-person_192ea166-adcc-4d74-b497-2fd4db882a00": {
+      "displayName": "Julie Brixie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/192ea166-adcc-4d74-b497-2fd4db882a00",
+      "email": "juliebrixie@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/192ea166-adcc-4d74-b497-2fd4db882a00"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/192ea166-adcc-4d74-b497-2fd4db882a00",
+      "profileUrls": []
+    },
+    "ocd-person_5154033e-e367-449c-a719-9437a309e269": {
+      "displayName": "Julie Rogers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Rogers-041.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5154033e-e367-449c-a719-9437a309e269",
+      "email": "julierogers@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5154033e-e367-449c-a719-9437a309e269"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5154033e-e367-449c-a719-9437a309e269",
+      "profileUrls": []
+    },
+    "ocd-person_f5c9b37d-39a5-4c63-a526-6f35f45cf5cf": {
+      "displayName": "Kara Hope",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f5c9b37d-39a5-4c63-a526-6f35f45cf5cf",
+      "email": "karahope@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f5c9b37d-39a5-4c63-a526-6f35f45cf5cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f5c9b37d-39a5-4c63-a526-6f35f45cf5cf",
+      "profileUrls": []
+    },
+    "ocd-person_1b71cbce-bf12-4009-b1cd-79da2f22b9aa": {
+      "displayName": "Karen Whitsett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b71cbce-bf12-4009-b1cd-79da2f22b9aa",
+      "email": "karenwhitsett@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b71cbce-bf12-4009-b1cd-79da2f22b9aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1b71cbce-bf12-4009-b1cd-79da2f22b9aa",
+      "profileUrls": []
+    },
+    "ocd-person_e3bae1dd-d4b9-48c3-8e40-112987214638": {
+      "displayName": "Karl Bohnak",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e3bae1dd-d4b9-48c3-8e40-112987214638",
+      "email": "karlbohnak@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e3bae1dd-d4b9-48c3-8e40-112987214638"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e3bae1dd-d4b9-48c3-8e40-112987214638",
+      "profileUrls": []
+    },
+    "ocd-person_e21ee6f1-0fdc-4ee6-8432-6149de16046d": {
+      "displayName": "Kathy Schmaltz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Schmaltz-046.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e21ee6f1-0fdc-4ee6-8432-6149de16046d",
+      "email": "kathyschmaltz@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e21ee6f1-0fdc-4ee6-8432-6149de16046d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e21ee6f1-0fdc-4ee6-8432-6149de16046d",
+      "profileUrls": []
+    },
+    "ocd-person_6f366c7a-8dab-4d39-90b0-3a25760d2234": {
+      "displayName": "Kelly Breen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Breen-021.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f366c7a-8dab-4d39-90b0-3a25760d2234",
+      "email": "kellybreen@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f366c7a-8dab-4d39-90b0-3a25760d2234"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6f366c7a-8dab-4d39-90b0-3a25760d2234",
+      "profileUrls": []
+    },
+    "ocd-person_f38453af-388f-48fc-a18e-f709dba5153c": {
+      "displayName": "Ken Borton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f38453af-388f-48fc-a18e-f709dba5153c",
+      "email": "kenborton@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f38453af-388f-48fc-a18e-f709dba5153c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f38453af-388f-48fc-a18e-f709dba5153c",
+      "profileUrls": []
+    },
+    "ocd-person_cf7ed8de-2df4-41ff-9dcb-489980b031a0": {
+      "displayName": "Kevin Daley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf7ed8de-2df4-41ff-9dcb-489980b031a0",
+      "email": "senkdaley@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf7ed8de-2df4-41ff-9dcb-489980b031a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cf7ed8de-2df4-41ff-9dcb-489980b031a0",
+      "profileUrls": []
+    },
+    "ocd-person_cbfd5eae-d312-4498-a988-bcb52883f637": {
+      "displayName": "Kevin Hertel",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbfd5eae-d312-4498-a988-bcb52883f637",
+      "email": "senkhertel@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbfd5eae-d312-4498-a988-bcb52883f637"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cbfd5eae-d312-4498-a988-bcb52883f637",
+      "profileUrls": []
+    },
+    "ocd-person_e1d87954-4ee4-4668-9075-c6240dbe8c9b": {
+      "displayName": "Kimberly Edwards",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Edwards-012.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1d87954-4ee4-4668-9075-c6240dbe8c9b",
+      "email": "kimberlyedwards@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1d87954-4ee4-4668-9075-c6240dbe8c9b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e1d87954-4ee4-4668-9075-c6240dbe8c9b",
+      "profileUrls": []
+    },
+    "ocd-person_642baa61-66d3-44c1-997f-58b2c5740b4f": {
+      "displayName": "Kristian Grant",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Grant-082.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/642baa61-66d3-44c1-997f-58b2c5740b4f",
+      "email": "kristiangrant@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/642baa61-66d3-44c1-997f-58b2c5740b4f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/642baa61-66d3-44c1-997f-58b2c5740b4f",
+      "profileUrls": []
+    },
+    "ocd-person_4fa99fea-71fd-4f21-9f75-157e6a946c80": {
+      "displayName": "Lana Theis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4fa99fea-71fd-4f21-9f75-157e6a946c80",
+      "email": "senltheis@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4fa99fea-71fd-4f21-9f75-157e6a946c80"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4fa99fea-71fd-4f21-9f75-157e6a946c80",
+      "profileUrls": []
+    },
+    "ocd-person_64f12acb-0356-4726-ab8e-0c9c1945d5b0": {
+      "displayName": "Laurie Pohutsky",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/64f12acb-0356-4726-ab8e-0c9c1945d5b0",
+      "email": "lauriepohutsky@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64f12acb-0356-4726-ab8e-0c9c1945d5b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64f12acb-0356-4726-ab8e-0c9c1945d5b0",
+      "profileUrls": []
+    },
+    "ocd-person_187a5c10-ccc0-4c94-a4c9-4c208ace4776": {
+      "displayName": "Luke Meerman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/187a5c10-ccc0-4c94-a4c9-4c208ace4776",
+      "email": "lukemeerman@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/187a5c10-ccc0-4c94-a4c9-4c208ace4776"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/187a5c10-ccc0-4c94-a4c9-4c208ace4776",
+      "profileUrls": []
+    },
+    "ocd-person_cd44a574-079b-4fd8-82cd-0daea8d7ff96": {
+      "displayName": "Mai Xiong",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd44a574-079b-4fd8-82cd-0daea8d7ff96",
+      "email": "maixiong@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd44a574-079b-4fd8-82cd-0daea8d7ff96"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cd44a574-079b-4fd8-82cd-0daea8d7ff96",
+      "profileUrls": []
+    },
+    "ocd-person_dc6ff9c0-f2b1-433d-a96b-292cf05bcb50": {
+      "displayName": "Mallory McMorrow",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc6ff9c0-f2b1-433d-a96b-292cf05bcb50",
+      "email": "senmmcmorrow@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc6ff9c0-f2b1-433d-a96b-292cf05bcb50"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dc6ff9c0-f2b1-433d-a96b-292cf05bcb50",
+      "profileUrls": []
+    },
+    "ocd-person_8564d477-bb39-47a4-87e1-3ceacd7d3abe": {
+      "displayName": "Mark Huizenga",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8564d477-bb39-47a4-87e1-3ceacd7d3abe",
+      "email": "senmhuizenga@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8564d477-bb39-47a4-87e1-3ceacd7d3abe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8564d477-bb39-47a4-87e1-3ceacd7d3abe",
+      "profileUrls": []
+    },
+    "ocd-person_a5bb89cb-ac42-47c0-bcc8-96bf18e4d865": {
+      "displayName": "Mark Tisdel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5bb89cb-ac42-47c0-bcc8-96bf18e4d865",
+      "email": "marktisdel@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5bb89cb-ac42-47c0-bcc8-96bf18e4d865"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5bb89cb-ac42-47c0-bcc8-96bf18e4d865",
+      "profileUrls": []
+    },
+    "ocd-person_a9e6b2e4-016d-481e-9f34-1f1b33d857ca": {
+      "displayName": "Mary Cavanagh",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9e6b2e4-016d-481e-9f34-1f1b33d857ca",
+      "email": "senmcavanagh@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9e6b2e4-016d-481e-9f34-1f1b33d857ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a9e6b2e4-016d-481e-9f34-1f1b33d857ca",
+      "profileUrls": []
+    },
+    "ocd-person_33fdbffe-7e3d-4146-bd91-bddc098a7bf3": {
+      "displayName": "Matt Bierlein",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Bierlein-097.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/33fdbffe-7e3d-4146-bd91-bddc098a7bf3",
+      "email": "matthewbierlein@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33fdbffe-7e3d-4146-bd91-bddc098a7bf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/33fdbffe-7e3d-4146-bd91-bddc098a7bf3",
+      "profileUrls": []
+    },
+    "ocd-person_dc7344e8-b8bf-4f0d-924d-4f4b5ea40554": {
+      "displayName": "Matt Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+      "email": "matthall@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc7344e8-b8bf-4f0d-924d-4f4b5ea40554"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+      "profileUrls": []
+    },
+    "ocd-person_42a456fa-8979-468f-b2a6-30f81ff20299": {
+      "displayName": "Matt Koleszar",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/42a456fa-8979-468f-b2a6-30f81ff20299",
+      "email": "mattkoleszar@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/42a456fa-8979-468f-b2a6-30f81ff20299"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/42a456fa-8979-468f-b2a6-30f81ff20299",
+      "profileUrls": []
+    },
+    "ocd-person_cf865d78-f3ea-43f7-b843-a06dbb4bf4be": {
+      "displayName": "Matt Longjohn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf865d78-f3ea-43f7-b843-a06dbb4bf4be",
+      "email": "mattlongjohn@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf865d78-f3ea-43f7-b843-a06dbb4bf4be"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cf865d78-f3ea-43f7-b843-a06dbb4bf4be",
+      "profileUrls": []
+    },
+    "ocd-person_241c969f-c72f-4acb-9a37-529e6ec0d955": {
+      "displayName": "Matt Maddock",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/241c969f-c72f-4acb-9a37-529e6ec0d955",
+      "email": "mattmaddock@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/241c969f-c72f-4acb-9a37-529e6ec0d955"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/241c969f-c72f-4acb-9a37-529e6ec0d955",
+      "profileUrls": []
+    },
+    "ocd-person_be2c96ad-1304-4c25-8cab-2c8ec5d6475f": {
+      "displayName": "Michael Webber",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/be2c96ad-1304-4c25-8cab-2c8ec5d6475f",
+      "email": "senmwebber@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be2c96ad-1304-4c25-8cab-2c8ec5d6475f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be2c96ad-1304-4c25-8cab-2c8ec5d6475f",
+      "profileUrls": []
+    },
+    "ocd-person_0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53": {
+      "displayName": "Michele Hoitenga",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53",
+      "email": "senmhoitenga@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53",
+      "profileUrls": []
+    },
+    "ocd-person_a93eaebe-bdac-4292-a28f-6a3b04efd191": {
+      "displayName": "Mike Harris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a93eaebe-bdac-4292-a28f-6a3b04efd191",
+      "email": "mikeharris@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a93eaebe-bdac-4292-a28f-6a3b04efd191"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a93eaebe-bdac-4292-a28f-6a3b04efd191",
+      "profileUrls": []
+    },
+    "ocd-person_0991c39a-0216-491e-a2c1-e7b61b11275d": {
+      "displayName": "Mike Hoadley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Hoadley-099.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0991c39a-0216-491e-a2c1-e7b61b11275d",
+      "email": "mikehoadley@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0991c39a-0216-491e-a2c1-e7b61b11275d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0991c39a-0216-491e-a2c1-e7b61b11275d",
+      "profileUrls": []
+    },
+    "ocd-person_b34263be-1f2e-49db-a261-b30e76ba790a": {
+      "displayName": "Mike McFall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b34263be-1f2e-49db-a261-b30e76ba790a",
+      "email": "mikemcfall@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b34263be-1f2e-49db-a261-b30e76ba790a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b34263be-1f2e-49db-a261-b30e76ba790a",
+      "profileUrls": []
+    },
+    "ocd-person_bdbada04-5616-4e9c-91db-f709e24d43f3": {
+      "displayName": "Mike Mueller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdbada04-5616-4e9c-91db-f709e24d43f3",
+      "email": "mikemueller@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdbada04-5616-4e9c-91db-f709e24d43f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bdbada04-5616-4e9c-91db-f709e24d43f3",
+      "profileUrls": []
+    },
+    "ocd-person_0cec5462-4aa6-423a-a946-c13d03370565": {
+      "displayName": "Morgan Foreman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0cec5462-4aa6-423a-a946-c13d03370565",
+      "email": "morganforeman@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0cec5462-4aa6-423a-a946-c13d03370565"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0cec5462-4aa6-423a-a946-c13d03370565",
+      "profileUrls": []
+    },
+    "ocd-person_ffae0dee-fb80-4434-bc8c-8e510d3bc495": {
+      "displayName": "Nancy DeBoer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/De Boer-086.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ffae0dee-fb80-4434-bc8c-8e510d3bc495",
+      "email": "nancydeboer@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ffae0dee-fb80-4434-bc8c-8e510d3bc495"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ffae0dee-fb80-4434-bc8c-8e510d3bc495",
+      "profileUrls": []
+    },
+    "ocd-person_b8703f11-7463-4df6-aedb-9b3d51560bcb": {
+      "displayName": "Nancy Jenkins-Arno",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b8703f11-7463-4df6-aedb-9b3d51560bcb",
+      "email": "nancyjenkinsarno@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b8703f11-7463-4df6-aedb-9b3d51560bcb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b8703f11-7463-4df6-aedb-9b3d51560bcb",
+      "profileUrls": []
+    },
+    "ocd-person_2c6f93a7-f08a-4ad4-9424-cdd857401e6e": {
+      "displayName": "Natalie Price",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c6f93a7-f08a-4ad4-9424-cdd857401e6e",
+      "email": "natalieprice@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c6f93a7-f08a-4ad4-9424-cdd857401e6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2c6f93a7-f08a-4ad4-9424-cdd857401e6e",
+      "profileUrls": []
+    },
+    "ocd-person_3b59f672-58f4-4d87-8b6e-6f9cc63a4d4c": {
+      "displayName": "Noah Arbit",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Arbit-020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b59f672-58f4-4d87-8b6e-6f9cc63a4d4c",
+      "email": "noaharbit@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b59f672-58f4-4d87-8b6e-6f9cc63a4d4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b59f672-58f4-4d87-8b6e-6f9cc63a4d4c",
+      "profileUrls": []
+    },
+    "ocd-person_9cf66125-7bd7-4991-bee6-ddc21fd23b5d": {
+      "displayName": "Parker Fairbairn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9cf66125-7bd7-4991-bee6-ddc21fd23b5d",
+      "email": "parker.fairbairn@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9cf66125-7bd7-4991-bee6-ddc21fd23b5d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9cf66125-7bd7-4991-bee6-ddc21fd23b5d",
+      "profileUrls": []
+    },
+    "ocd-person_1a809c60-e0a4-4b43-bdba-43f097021b1f": {
+      "displayName": "Pat Outman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a809c60-e0a4-4b43-bdba-43f097021b1f",
+      "email": "patoutman@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a809c60-e0a4-4b43-bdba-43f097021b1f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a809c60-e0a4-4b43-bdba-43f097021b1f",
+      "profileUrls": []
+    },
+    "ocd-person_1d71200f-5f95-46e8-ac9b-a35c6c0178d8": {
+      "displayName": "Paul Wojno",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d71200f-5f95-46e8-ac9b-a35c6c0178d8",
+      "email": "senpwojno@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1d71200f-5f95-46e8-ac9b-a35c6c0178d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1d71200f-5f95-46e8-ac9b-a35c6c0178d8",
+      "profileUrls": []
+    },
+    "ocd-person_f749bf7e-46bc-482d-ac6e-60288f3b722e": {
+      "displayName": "Pauline Wendzel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f749bf7e-46bc-482d-ac6e-60288f3b722e",
+      "email": "paulinewendzel@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f749bf7e-46bc-482d-ac6e-60288f3b722e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f749bf7e-46bc-482d-ac6e-60288f3b722e",
+      "profileUrls": []
+    },
+    "ocd-person_026c8d4d-bdd5-4b1f-838e-12c191323540": {
+      "displayName": "Penelope Tsernoglou",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Tsernoglou-075.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/026c8d4d-bdd5-4b1f-838e-12c191323540",
+      "email": "penelopetsernoglou@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/026c8d4d-bdd5-4b1f-838e-12c191323540"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/026c8d4d-bdd5-4b1f-838e-12c191323540",
+      "profileUrls": []
+    },
+    "ocd-person_8e6c8809-d207-477d-8bdc-6646878249c5": {
+      "displayName": "Peter Herzberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8e6c8809-d207-477d-8bdc-6646878249c5",
+      "email": "peterherzberg@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8e6c8809-d207-477d-8bdc-6646878249c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8e6c8809-d207-477d-8bdc-6646878249c5",
+      "profileUrls": []
+    },
+    "ocd-person_67081474-baf6-465a-bcd2-b2b84ab5c36b": {
+      "displayName": "Phil Green",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/67081474-baf6-465a-bcd2-b2b84ab5c36b",
+      "email": "repphilgreen@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/67081474-baf6-465a-bcd2-b2b84ab5c36b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/67081474-baf6-465a-bcd2-b2b84ab5c36b",
+      "profileUrls": []
+    },
+    "ocd-person_a61c6338-85df-446c-854a-17991386d252": {
+      "displayName": "Phil Skaggs",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Skaggs-080.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a61c6338-85df-446c-854a-17991386d252",
+      "email": "philskaggs@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a61c6338-85df-446c-854a-17991386d252"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a61c6338-85df-446c-854a-17991386d252",
+      "profileUrls": []
+    },
+    "ocd-person_6c955ba2-9448-43ae-8d7f-c3d76329ad60": {
+      "displayName": "Rachelle Smit",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Smit-043.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c955ba2-9448-43ae-8d7f-c3d76329ad60",
+      "email": "rachellesmit@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c955ba2-9448-43ae-8d7f-c3d76329ad60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c955ba2-9448-43ae-8d7f-c3d76329ad60",
+      "profileUrls": []
+    },
+    "ocd-person_1a16bef8-b655-46da-a5c5-07a8c5569eed": {
+      "displayName": "Ranjeev Puri",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Puri-024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a16bef8-b655-46da-a5c5-07a8c5569eed",
+      "email": "ranjeevpuri@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a16bef8-b655-46da-a5c5-07a8c5569eed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a16bef8-b655-46da-a5c5-07a8c5569eed",
+      "profileUrls": []
+    },
+    "ocd-person_50d75ced-0a70-4f88-aada-57015d799fd0": {
+      "displayName": "Reggie Miller",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Miller-031.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50d75ced-0a70-4f88-aada-57015d799fd0",
+      "email": "reggiemiller@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50d75ced-0a70-4f88-aada-57015d799fd0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50d75ced-0a70-4f88-aada-57015d799fd0",
+      "profileUrls": []
+    },
+    "ocd-person_ae5a3a48-9948-4c6c-95c2-c2d0915fd866": {
+      "displayName": "Regina Weiss",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ae5a3a48-9948-4c6c-95c2-c2d0915fd866",
+      "email": "reginaweiss@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ae5a3a48-9948-4c6c-95c2-c2d0915fd866"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ae5a3a48-9948-4c6c-95c2-c2d0915fd866",
+      "profileUrls": []
+    },
+    "ocd-person_9c525554-fb85-45f3-87fa-cf6a3208ce32": {
+      "displayName": "Rick Outman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c525554-fb85-45f3-87fa-cf6a3208ce32",
+      "email": "senroutman@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c525554-fb85-45f3-87fa-cf6a3208ce32"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c525554-fb85-45f3-87fa-cf6a3208ce32",
+      "profileUrls": []
+    },
+    "ocd-person_b6d8b86d-2975-4d07-83fe-a1841f39806b": {
+      "displayName": "Roger Hauck",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6d8b86d-2975-4d07-83fe-a1841f39806b",
+      "email": "senrhauck@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6d8b86d-2975-4d07-83fe-a1841f39806b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6d8b86d-2975-4d07-83fe-a1841f39806b",
+      "profileUrls": []
+    },
+    "ocd-person_cd36ab04-a62b-41fa-8b91-d6c792f6719e": {
+      "displayName": "Roger Victory",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd36ab04-a62b-41fa-8b91-d6c792f6719e",
+      "email": "senrvictory@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd36ab04-a62b-41fa-8b91-d6c792f6719e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cd36ab04-a62b-41fa-8b91-d6c792f6719e",
+      "profileUrls": []
+    },
+    "ocd-person_cda45c1f-0a65-4c08-b912-a90cd945f4ec": {
+      "displayName": "Ron Robinson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cda45c1f-0a65-4c08-b912-a90cd945f4ec",
+      "email": "ronrobinson@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cda45c1f-0a65-4c08-b912-a90cd945f4ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cda45c1f-0a65-4c08-b912-a90cd945f4ec",
+      "profileUrls": []
+    },
+    "ocd-person_3e24c95f-2ed8-442a-a41f-1a3a9a0b95ed": {
+      "displayName": "Rosemary Bayer",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e24c95f-2ed8-442a-a41f-1a3a9a0b95ed",
+      "email": "senrbayer@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e24c95f-2ed8-442a-a41f-1a3a9a0b95ed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e24c95f-2ed8-442a-a41f-1a3a9a0b95ed",
+      "profileUrls": []
+    },
+    "ocd-person_8d0d58dd-a718-4f8f-bb7f-c530e039c0c5": {
+      "displayName": "Ruth Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8d0d58dd-a718-4f8f-bb7f-c530e039c0c5",
+      "email": "senrjohnson@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8d0d58dd-a718-4f8f-bb7f-c530e039c0c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8d0d58dd-a718-4f8f-bb7f-c530e039c0c5",
+      "profileUrls": []
+    },
+    "ocd-person_c1ac9f88-970a-4930-8249-7c15e77210ed": {
+      "displayName": "Rylee Linting",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1ac9f88-970a-4930-8249-7c15e77210ed",
+      "email": "ryleelinting@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1ac9f88-970a-4930-8249-7c15e77210ed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1ac9f88-970a-4930-8249-7c15e77210ed",
+      "profileUrls": []
+    },
+    "ocd-person_9271c2c7-01d8-44f1-95a4-1496b8716268": {
+      "displayName": "Sam Singh",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9271c2c7-01d8-44f1-95a4-1496b8716268",
+      "email": "senssingh@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9271c2c7-01d8-44f1-95a4-1496b8716268"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9271c2c7-01d8-44f1-95a4-1496b8716268",
+      "profileUrls": []
+    },
+    "ocd-person_5a99ab1c-62e3-4424-9bb1-310ffcecc3e3": {
+      "displayName": "Samantha Steckloff",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Steckloff-019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a99ab1c-62e3-4424-9bb1-310ffcecc3e3",
+      "email": "samanthasteckloff@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a99ab1c-62e3-4424-9bb1-310ffcecc3e3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a99ab1c-62e3-4424-9bb1-310ffcecc3e3",
+      "profileUrls": []
+    },
+    "ocd-person_08eac592-a25a-444f-aea7-db0cdfa79e7b": {
+      "displayName": "Sarah Anthony",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/08eac592-a25a-444f-aea7-db0cdfa79e7b",
+      "email": "sensanthony@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08eac592-a25a-444f-aea7-db0cdfa79e7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08eac592-a25a-444f-aea7-db0cdfa79e7b",
+      "profileUrls": []
+    },
+    "ocd-person_ef5b60a6-d301-4433-8e85-6c14ba254011": {
+      "displayName": "Sarah Lightner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef5b60a6-d301-4433-8e85-6c14ba254011",
+      "email": "sarahlightner@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef5b60a6-d301-4433-8e85-6c14ba254011"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef5b60a6-d301-4433-8e85-6c14ba254011",
+      "profileUrls": []
+    },
+    "ocd-person_c15f272e-73f2-410c-8afe-1cc91ad3603a": {
+      "displayName": "Sean McCann",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c15f272e-73f2-410c-8afe-1cc91ad3603a",
+      "email": "sensmccann@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c15f272e-73f2-410c-8afe-1cc91ad3603a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c15f272e-73f2-410c-8afe-1cc91ad3603a",
+      "profileUrls": []
+    },
+    "ocd-person_55a6fa48-006b-48ee-bffd-655ed7e56fce": {
+      "displayName": "Sharon MacDonell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/MacDonell-056.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/55a6fa48-006b-48ee-bffd-655ed7e56fce",
+      "email": "sharonmacdonell@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55a6fa48-006b-48ee-bffd-655ed7e56fce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55a6fa48-006b-48ee-bffd-655ed7e56fce",
+      "profileUrls": []
+    },
+    "ocd-person_1d297b7e-2e51-4e1a-a208-2f5505e9f1f7": {
+      "displayName": "Stephanie Chang",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d297b7e-2e51-4e1a-a208-2f5505e9f1f7",
+      "email": "senschang@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1d297b7e-2e51-4e1a-a208-2f5505e9f1f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1d297b7e-2e51-4e1a-a208-2f5505e9f1f7",
+      "profileUrls": []
+    },
+    "ocd-person_ea254169-e403-4e29-ab06-8f40fb869ac2": {
+      "displayName": "Stephanie Young",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Young-016.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea254169-e403-4e29-ab06-8f40fb869ac2",
+      "email": "stephanieyoung@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea254169-e403-4e29-ab06-8f40fb869ac2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea254169-e403-4e29-ab06-8f40fb869ac2",
+      "profileUrls": []
+    },
+    "ocd-person_a071cb31-2347-40a8-a88b-ec72bacdeffd": {
+      "displayName": "Stephen Wooden",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a071cb31-2347-40a8-a88b-ec72bacdeffd",
+      "email": "stephenwooden@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a071cb31-2347-40a8-a88b-ec72bacdeffd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a071cb31-2347-40a8-a88b-ec72bacdeffd",
+      "profileUrls": []
+    },
+    "ocd-person_4dee484b-79f4-4ca2-92dc-2ed7e0623d6b": {
+      "displayName": "Steve Carra",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4dee484b-79f4-4ca2-92dc-2ed7e0623d6b",
+      "email": "stevecarra@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4dee484b-79f4-4ca2-92dc-2ed7e0623d6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4dee484b-79f4-4ca2-92dc-2ed7e0623d6b",
+      "profileUrls": []
+    },
+    "ocd-person_c62d1d8e-1e35-48c2-a869-6801ad396875": {
+      "displayName": "Steve Frisbie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c62d1d8e-1e35-48c2-a869-6801ad396875",
+      "email": "stevefrisbie@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c62d1d8e-1e35-48c2-a869-6801ad396875"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c62d1d8e-1e35-48c2-a869-6801ad396875",
+      "profileUrls": []
+    },
+    "ocd-person_38c58e5f-715a-4943-a8d9-2b557db3db02": {
+      "displayName": "Sue Shink",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/38c58e5f-715a-4943-a8d9-2b557db3db02",
+      "email": "sensshink@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38c58e5f-715a-4943-a8d9-2b557db3db02"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38c58e5f-715a-4943-a8d9-2b557db3db02",
+      "profileUrls": []
+    },
+    "ocd-person_8e302b97-4868-4575-a56f-3881e91ae0f8": {
+      "displayName": "Sylvia Santana",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8e302b97-4868-4575-a56f-3881e91ae0f8",
+      "email": "senssantana@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8e302b97-4868-4575-a56f-3881e91ae0f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8e302b97-4868-4575-a56f-3881e91ae0f8",
+      "profileUrls": []
+    },
+    "ocd-person_c96aa62f-6a2c-4d37-9074-2c25875c639b": {
+      "displayName": "Thomas Albert",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c96aa62f-6a2c-4d37-9074-2c25875c639b",
+      "email": "sentalbert@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c96aa62f-6a2c-4d37-9074-2c25875c639b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c96aa62f-6a2c-4d37-9074-2c25875c639b",
+      "profileUrls": []
+    },
+    "ocd-person_58e6e432-e6a2-44f4-8dda-cc3d8e01ca7e": {
+      "displayName": "Tom Kuhn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Kuhn-057.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/58e6e432-e6a2-44f4-8dda-cc3d8e01ca7e",
+      "email": "tomkuhn@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58e6e432-e6a2-44f4-8dda-cc3d8e01ca7e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/58e6e432-e6a2-44f4-8dda-cc3d8e01ca7e",
+      "profileUrls": []
+    },
+    "ocd-person_679924dd-c6da-467c-9a9c-1f5a22aa1787": {
+      "displayName": "Tim Kelly",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/679924dd-c6da-467c-9a9c-1f5a22aa1787",
+      "email": "timkelly@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/679924dd-c6da-467c-9a9c-1f5a22aa1787"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/679924dd-c6da-467c-9a9c-1f5a22aa1787",
+      "profileUrls": []
+    },
+    "ocd-person_6b7aadaf-f690-487f-bec8-95f095f6b565": {
+      "displayName": "Timmy Beson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6b7aadaf-f690-487f-bec8-95f095f6b565",
+      "email": "timothybeson@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6b7aadaf-f690-487f-bec8-95f095f6b565"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6b7aadaf-f690-487f-bec8-95f095f6b565",
+      "profileUrls": []
+    },
+    "ocd-person_462dc80a-8642-40d7-9c22-f6234da5451e": {
+      "displayName": "Tom Kunse",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Kunse-100.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/462dc80a-8642-40d7-9c22-f6234da5451e",
+      "email": "tomkunse@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/462dc80a-8642-40d7-9c22-f6234da5451e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/462dc80a-8642-40d7-9c22-f6234da5451e",
+      "profileUrls": []
+    },
+    "ocd-person_787d9bda-d4dd-47fe-aaf0-348c505211e4": {
+      "displayName": "Tonya Phillips",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/787d9bda-d4dd-47fe-aaf0-348c505211e4",
+      "email": "tonyamyersphillips@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/787d9bda-d4dd-47fe-aaf0-348c505211e4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/787d9bda-d4dd-47fe-aaf0-348c505211e4",
+      "profileUrls": []
+    },
+    "ocd-person_4d548157-c00e-4131-bf2b-5838ffc5281a": {
+      "displayName": "Tullio Liberati",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Liberati-002.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d548157-c00e-4131-bf2b-5838ffc5281a",
+      "email": "tullioliberati@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d548157-c00e-4131-bf2b-5838ffc5281a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4d548157-c00e-4131-bf2b-5838ffc5281a",
+      "profileUrls": []
+    },
+    "ocd-person_38d2f8c4-f40c-44b7-a2dd-57a4d5375572": {
+      "displayName": "Tyrone Carter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/38d2f8c4-f40c-44b7-a2dd-57a4d5375572",
+      "email": "tyronecarter@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38d2f8c4-f40c-44b7-a2dd-57a4d5375572"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38d2f8c4-f40c-44b7-a2dd-57a4d5375572",
+      "profileUrls": []
+    },
+    "ocd-person_3cef42f4-ef0b-43c2-b0b8-01f7f399af2f": {
+      "displayName": "Veronica Klinefelt",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
+      "email": "senvklinefelt@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3cef42f4-ef0b-43c2-b0b8-01f7f399af2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
+      "profileUrls": []
+    },
+    "ocd-person_8c335851-e7f6-40d6-b83c-fe413f21934e": {
+      "displayName": "Veronica Paiz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c335851-e7f6-40d6-b83c-fe413f21934e",
+      "email": "veronicapaiz@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c335851-e7f6-40d6-b83c-fe413f21934e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c335851-e7f6-40d6-b83c-fe413f21934e",
+      "profileUrls": []
+    },
+    "ocd-person_a9f36e83-23ad-4912-a183-8b1e93ef3e81": {
+      "displayName": "Will Bruck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Bruck-030.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9f36e83-23ad-4912-a183-8b1e93ef3e81",
+      "email": "williambruck@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9f36e83-23ad-4912-a183-8b1e93ef3e81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a9f36e83-23ad-4912-a183-8b1e93ef3e81",
+      "profileUrls": []
+    },
+    "ocd-person_6f36a657-51ea-4c74-b1fd-7bc69ad222bd": {
+      "displayName": "Will Snyder",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-mi",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.mi.gov/media/Representatives/Snyder-087.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f36a657-51ea-4c74-b1fd-7bc69ad222bd",
+      "email": "willsnyder@house.mi.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f36a657-51ea-4c74-b1fd-7bc69ad222bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6f36a657-51ea-4c74-b1fd-7bc69ad222bd",
+      "profileUrls": []
+    },
+    "ocd-person_de38477b-6f3e-44cd-96d0-bd81ff831948": {
+      "displayName": "Winnie Brinks",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-mi",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/de38477b-6f3e-44cd-96d0-bd81ff831948",
+      "email": "senwbrinks@senate.michigan.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de38477b-6f3e-44cd-96d0-bd81ff831948"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/mi.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de38477b-6f3e-44cd-96d0-bd81ff831948",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 148,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-mi",
+      "enabled": false
+    }
+  }
+}

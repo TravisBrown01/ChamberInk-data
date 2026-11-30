@@ -1,0 +1,4291 @@
+{
+  "jurisdictionId": "us-ms",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 171,
+  "legislators": {
+    "ocd-person_c012fed5-c753-4a01-9c3c-9924d178c24d": {
+      "displayName": "Albert Butler",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c012fed5-c753-4a01-9c3c-9924d178c24d",
+      "email": "abutler@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c012fed5-c753-4a01-9c3c-9924d178c24d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c012fed5-c753-4a01-9c3c-9924d178c24d",
+      "profileUrls": []
+    },
+    "ocd-person_80fca1ba-017c-4941-990c-a5e2ff34aea0": {
+      "displayName": "Andy Berry",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/80fca1ba-017c-4941-990c-a5e2ff34aea0",
+      "email": "aberry@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80fca1ba-017c-4941-990c-a5e2ff34aea0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80fca1ba-017c-4941-990c-a5e2ff34aea0",
+      "profileUrls": []
+    },
+    "ocd-person_95d25b69-8eb7-44cd-a789-54351e17970c": {
+      "displayName": "Andy Boyd",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/95d25b69-8eb7-44cd-a789-54351e17970c",
+      "email": "aboyd@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95d25b69-8eb7-44cd-a789-54351e17970c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95d25b69-8eb7-44cd-a789-54351e17970c",
+      "profileUrls": []
+    },
+    "ocd-person_4004cf9a-6d23-4323-b158-00f22078d2b4": {
+      "displayName": "Angela Hill",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4004cf9a-6d23-4323-b158-00f22078d2b4",
+      "email": "ahill@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4004cf9a-6d23-4323-b158-00f22078d2b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4004cf9a-6d23-4323-b158-00f22078d2b4",
+      "profileUrls": []
+    },
+    "ocd-person_83f9f72e-ec2d-4351-a227-d8a6aec18eed": {
+      "displayName": "Angela Cockerham",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/83f9f72e-ec2d-4351-a227-d8a6aec18eed",
+      "email": "acockerham@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/83f9f72e-ec2d-4351-a227-d8a6aec18eed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/83f9f72e-ec2d-4351-a227-d8a6aec18eed",
+      "profileUrls": []
+    },
+    "ocd-person_74d0c9b2-58a2-41a7-b2a0-582924a45adf": {
+      "displayName": "Angela Turner-Ford",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/74d0c9b2-58a2-41a7-b2a0-582924a45adf",
+      "email": "aturner@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74d0c9b2-58a2-41a7-b2a0-582924a45adf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/74d0c9b2-58a2-41a7-b2a0-582924a45adf",
+      "profileUrls": []
+    },
+    "ocd-person_3b2b3cb2-3ef8-400d-b395-6b0895ea7631": {
+      "displayName": "Bradford Blackmon",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b2b3cb2-3ef8-400d-b395-6b0895ea7631",
+      "email": "bblackmon@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b2b3cb2-3ef8-400d-b395-6b0895ea7631"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b2b3cb2-3ef8-400d-b395-6b0895ea7631",
+      "profileUrls": []
+    },
+    "ocd-person_5f65f3a3-db2a-4573-a5c8-59b6cc0dbf40": {
+      "displayName": "Bart Williams",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f65f3a3-db2a-4573-a5c8-59b6cc0dbf40",
+      "email": "bwilliams@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f65f3a3-db2a-4573-a5c8-59b6cc0dbf40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5f65f3a3-db2a-4573-a5c8-59b6cc0dbf40",
+      "profileUrls": []
+    },
+    "ocd-person_4b865b47-4811-4437-be08-0f3bf10d461c": {
+      "displayName": "Becky Currie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b865b47-4811-4437-be08-0f3bf10d461c",
+      "email": "bcurrie@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b865b47-4811-4437-be08-0f3bf10d461c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b865b47-4811-4437-be08-0f3bf10d461c",
+      "profileUrls": []
+    },
+    "ocd-person_ba13036f-790b-4745-b008-eeb74f1c86a1": {
+      "displayName": "Ben Suber",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba13036f-790b-4745-b008-eeb74f1c86a1",
+      "email": "bsuber@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba13036f-790b-4745-b008-eeb74f1c86a1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba13036f-790b-4745-b008-eeb74f1c86a1",
+      "profileUrls": []
+    },
+    "ocd-person_27f187c6-8755-4a18-a32a-dd5b5d7831c8": {
+      "displayName": "Beth Waldo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/27f187c6-8755-4a18-a32a-dd5b5d7831c8",
+      "email": "bwaldo@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27f187c6-8755-4a18-a32a-dd5b5d7831c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/27f187c6-8755-4a18-a32a-dd5b5d7831c8",
+      "profileUrls": []
+    },
+    "ocd-person_af66e7a0-2b1a-4fa0-a66c-e6e7a2541cb1": {
+      "displayName": "Bill Kinkade",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/af66e7a0-2b1a-4fa0-a66c-e6e7a2541cb1",
+      "email": "bkinkade@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af66e7a0-2b1a-4fa0-a66c-e6e7a2541cb1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af66e7a0-2b1a-4fa0-a66c-e6e7a2541cb1",
+      "profileUrls": []
+    },
+    "ocd-person_2fed984f-0f51-40d2-9881-ec16131a6a2f": {
+      "displayName": "Bill Pigott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2fed984f-0f51-40d2-9881-ec16131a6a2f",
+      "email": "bpigott@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2fed984f-0f51-40d2-9881-ec16131a6a2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2fed984f-0f51-40d2-9881-ec16131a6a2f",
+      "profileUrls": []
+    },
+    "ocd-person_15f21051-d36c-4a2a-aa96-100bb8cb693b": {
+      "displayName": "Billy Adam Calvert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/15f21051-d36c-4a2a-aa96-100bb8cb693b",
+      "email": "bcalvert@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15f21051-d36c-4a2a-aa96-100bb8cb693b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15f21051-d36c-4a2a-aa96-100bb8cb693b",
+      "profileUrls": []
+    },
+    "ocd-person_7fe0478b-3777-490c-93cb-20f83baf3d3f": {
+      "displayName": "Bob Evans",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7fe0478b-3777-490c-93cb-20f83baf3d3f",
+      "email": "bevans@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7fe0478b-3777-490c-93cb-20f83baf3d3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7fe0478b-3777-490c-93cb-20f83baf3d3f",
+      "profileUrls": []
+    },
+    "ocd-person_487214e9-b0e2-4741-8bd4-a043a1dd19a5": {
+      "displayName": "Brad Mattox",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/487214e9-b0e2-4741-8bd4-a043a1dd19a5",
+      "email": "mattox@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/487214e9-b0e2-4741-8bd4-a043a1dd19a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/487214e9-b0e2-4741-8bd4-a043a1dd19a5",
+      "profileUrls": []
+    },
+    "ocd-person_307ab2ac-eafb-4d68-8e02-1fff040f50e4": {
+      "displayName": "Brent Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "122",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/307ab2ac-eafb-4d68-8e02-1fff040f50e4",
+      "email": "banderson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/307ab2ac-eafb-4d68-8e02-1fff040f50e4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/307ab2ac-eafb-4d68-8e02-1fff040f50e4",
+      "profileUrls": []
+    },
+    "ocd-person_222077fd-0e92-4437-a156-59521d7faffa": {
+      "displayName": "Brent Powell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/222077fd-0e92-4437-a156-59521d7faffa",
+      "email": "bpowell@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/222077fd-0e92-4437-a156-59521d7faffa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/222077fd-0e92-4437-a156-59521d7faffa",
+      "profileUrls": []
+    },
+    "ocd-person_77852654-cea4-4555-899c-641494605220": {
+      "displayName": "Brian Rhodes",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/77852654-cea4-4555-899c-641494605220",
+      "email": "brhodes@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77852654-cea4-4555-899c-641494605220"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77852654-cea4-4555-899c-641494605220",
+      "profileUrls": []
+    },
+    "ocd-person_7e27e9e0-fe62-4fc0-b8b0-c2ac9c9ce28d": {
+      "displayName": "Brice Wiggins",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "52",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e27e9e0-fe62-4fc0-b8b0-c2ac9c9ce28d",
+      "email": "bwiggins@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e27e9e0-fe62-4fc0-b8b0-c2ac9c9ce28d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e27e9e0-fe62-4fc0-b8b0-c2ac9c9ce28d",
+      "profileUrls": []
+    },
+    "ocd-person_0d191683-0d9c-408f-812b-5d986a3030a6": {
+      "displayName": "Bryant Clark",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0d191683-0d9c-408f-812b-5d986a3030a6",
+      "email": "bclark@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0d191683-0d9c-408f-812b-5d986a3030a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0d191683-0d9c-408f-812b-5d986a3030a6",
+      "profileUrls": []
+    },
+    "ocd-person_796d8875-e1a2-4274-bdba-2e689d99929c": {
+      "displayName": "Scott Bounds",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/796d8875-e1a2-4274-bdba-2e689d99929c",
+      "email": "sbounds@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/796d8875-e1a2-4274-bdba-2e689d99929c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/796d8875-e1a2-4274-bdba-2e689d99929c",
+      "profileUrls": []
+    },
+    "ocd-person_6e50b530-8c0e-485a-a568-6d40ba83127d": {
+      "displayName": "Carl Mickens",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e50b530-8c0e-485a-a568-6d40ba83127d",
+      "email": "cmickens@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e50b530-8c0e-485a-a568-6d40ba83127d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e50b530-8c0e-485a-a568-6d40ba83127d",
+      "profileUrls": []
+    },
+    "ocd-person_7e340127-bea2-48af-95a8-368b99160880": {
+      "displayName": "Carolyn Crawford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "121",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e340127-bea2-48af-95a8-368b99160880",
+      "email": "ccrawford@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e340127-bea2-48af-95a8-368b99160880"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e340127-bea2-48af-95a8-368b99160880",
+      "profileUrls": []
+    },
+    "ocd-person_7f1357e0-62b5-412c-b121-6cb5a5aced0e": {
+      "displayName": "Casey Eure",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "116",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f1357e0-62b5-412c-b121-6cb5a5aced0e",
+      "email": "ceure@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f1357e0-62b5-412c-b121-6cb5a5aced0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f1357e0-62b5-412c-b121-6cb5a5aced0e",
+      "profileUrls": []
+    },
+    "ocd-person_379b9fd9-2da7-4e20-b0ed-4319ead3a1db": {
+      "displayName": "Cedric Burnett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/379b9fd9-2da7-4e20-b0ed-4319ead3a1db",
+      "email": "cburnett@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/379b9fd9-2da7-4e20-b0ed-4319ead3a1db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/379b9fd9-2da7-4e20-b0ed-4319ead3a1db",
+      "profileUrls": []
+    },
+    "ocd-person_c854a4e7-61d0-4c5e-8623-694a38f0ad20": {
+      "displayName": "Celeste Hurst",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c854a4e7-61d0-4c5e-8623-694a38f0ad20",
+      "email": "churst@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c854a4e7-61d0-4c5e-8623-694a38f0ad20"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c854a4e7-61d0-4c5e-8623-694a38f0ad20",
+      "profileUrls": []
+    },
+    "ocd-person_17a5d5bb-d52b-4d53-a6a0-bcaa7c5538d7": {
+      "displayName": "Chad McMahan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/17a5d5bb-d52b-4d53-a6a0-bcaa7c5538d7",
+      "email": "cmcmahan@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17a5d5bb-d52b-4d53-a6a0-bcaa7c5538d7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/17a5d5bb-d52b-4d53-a6a0-bcaa7c5538d7",
+      "profileUrls": []
+    },
+    "ocd-person_74ef0a3e-35c9-4729-b6fd-2c07c165864d": {
+      "displayName": "Cheikh Taylor",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/74ef0a3e-35c9-4729-b6fd-2c07c165864d",
+      "email": "ctaylor@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74ef0a3e-35c9-4729-b6fd-2c07c165864d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/74ef0a3e-35c9-4729-b6fd-2c07c165864d",
+      "profileUrls": []
+    },
+    "ocd-person_20510bb3-edcd-4cb8-a41a-e0114e6215c9": {
+      "displayName": "Chris Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/20510bb3-edcd-4cb8-a41a-e0114e6215c9",
+      "email": "chjohnson@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20510bb3-edcd-4cb8-a41a-e0114e6215c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20510bb3-edcd-4cb8-a41a-e0114e6215c9",
+      "profileUrls": []
+    },
+    "ocd-person_5aa9d603-5bb2-4c1d-9a0b-1baaf91c425d": {
+      "displayName": "Chris Bell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5aa9d603-5bb2-4c1d-9a0b-1baaf91c425d",
+      "email": "cbell@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5aa9d603-5bb2-4c1d-9a0b-1baaf91c425d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5aa9d603-5bb2-4c1d-9a0b-1baaf91c425d",
+      "profileUrls": []
+    },
+    "ocd-person_4a046f0b-1286-4bb3-aea0-7284adab76fd": {
+      "displayName": "Chuck Blackwell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a046f0b-1286-4bb3-aea0-7284adab76fd",
+      "email": "cblackwell@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a046f0b-1286-4bb3-aea0-7284adab76fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a046f0b-1286-4bb3-aea0-7284adab76fd",
+      "profileUrls": []
+    },
+    "ocd-person_c22d208a-59c7-4e90-bbe0-37b953a00b41": {
+      "displayName": "Chuck Younger",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c22d208a-59c7-4e90-bbe0-37b953a00b41",
+      "email": "cyounger@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c22d208a-59c7-4e90-bbe0-37b953a00b41"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c22d208a-59c7-4e90-bbe0-37b953a00b41",
+      "profileUrls": []
+    },
+    "ocd-person_0c9a7d35-4b91-42c7-8af2-39b6514c23d8": {
+      "displayName": "Clay Deweese",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c9a7d35-4b91-42c7-8af2-39b6514c23d8",
+      "email": "cdeweese@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c9a7d35-4b91-42c7-8af2-39b6514c23d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0c9a7d35-4b91-42c7-8af2-39b6514c23d8",
+      "profileUrls": []
+    },
+    "ocd-person_bb9ba950-b671-4c41-b851-4a2c86d2059d": {
+      "displayName": "Clay Mansell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb9ba950-b671-4c41-b851-4a2c86d2059d",
+      "email": "cmansell@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb9ba950-b671-4c41-b851-4a2c86d2059d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bb9ba950-b671-4c41-b851-4a2c86d2059d",
+      "profileUrls": []
+    },
+    "ocd-person_48567f29-ec70-4ff5-bda5-873f2e42933b": {
+      "displayName": "Dan Eubanks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/48567f29-ec70-4ff5-bda5-873f2e42933b",
+      "email": "deubanks@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/48567f29-ec70-4ff5-bda5-873f2e42933b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/48567f29-ec70-4ff5-bda5-873f2e42933b",
+      "profileUrls": []
+    },
+    "ocd-person_22afa0b0-e76a-4ac0-af9a-fa158c55daea": {
+      "displayName": "Dana McLean",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/22afa0b0-e76a-4ac0-af9a-fa158c55daea",
+      "email": "dmclean@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/22afa0b0-e76a-4ac0-af9a-fa158c55daea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/22afa0b0-e76a-4ac0-af9a-fa158c55daea",
+      "profileUrls": []
+    },
+    "ocd-person_32153f0b-aa40-4989-9787-e2608c55a87e": {
+      "displayName": "Daniel Sparks",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/32153f0b-aa40-4989-9787-e2608c55a87e",
+      "email": "dsparks@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32153f0b-aa40-4989-9787-e2608c55a87e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32153f0b-aa40-4989-9787-e2608c55a87e",
+      "profileUrls": []
+    },
+    "ocd-person_da9d953d-a95f-4166-9b94-e6c5e5b40c86": {
+      "displayName": "Daryl Porter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/da9d953d-a95f-4166-9b94-e6c5e5b40c86",
+      "email": "dporter@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da9d953d-a95f-4166-9b94-e6c5e5b40c86"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/da9d953d-a95f-4166-9b94-e6c5e5b40c86",
+      "profileUrls": []
+    },
+    "ocd-person_c8e4b4c1-6c8f-4b95-9b48-c73997b3f518": {
+      "displayName": "David Blount",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8e4b4c1-6c8f-4b95-9b48-c73997b3f518",
+      "email": "dblount@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8e4b4c1-6c8f-4b95-9b48-c73997b3f518"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8e4b4c1-6c8f-4b95-9b48-c73997b3f518",
+      "profileUrls": []
+    },
+    "ocd-person_d1572354-a456-47fa-aa21-58be9884a3bb": {
+      "displayName": "Dean Kirby",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1572354-a456-47fa-aa21-58be9884a3bb",
+      "email": "dkirby@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1572354-a456-47fa-aa21-58be9884a3bb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1572354-a456-47fa-aa21-58be9884a3bb",
+      "profileUrls": []
+    },
+    "ocd-person_8c139a04-43ed-48c5-98cc-e2d308efa65b": {
+      "displayName": "Dennis DeBar",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c139a04-43ed-48c5-98cc-e2d308efa65b",
+      "email": "ddebar@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c139a04-43ed-48c5-98cc-e2d308efa65b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c139a04-43ed-48c5-98cc-e2d308efa65b",
+      "profileUrls": []
+    },
+    "ocd-person_3ea1bab4-64f2-4ff3-b0a9-e04a8caa3e9f": {
+      "displayName": "Derrick Simmons",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ea1bab4-64f2-4ff3-b0a9-e04a8caa3e9f",
+      "email": "dsimmons@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ea1bab4-64f2-4ff3-b0a9-e04a8caa3e9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ea1bab4-64f2-4ff3-b0a9-e04a8caa3e9f",
+      "profileUrls": []
+    },
+    "ocd-person_7051aea6-71cf-4c6e-a3f7-5eebe826aa44": {
+      "displayName": "Doc Harris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7051aea6-71cf-4c6e-a3f7-5eebe826aa44",
+      "email": "wharris@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7051aea6-71cf-4c6e-a3f7-5eebe826aa44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7051aea6-71cf-4c6e-a3f7-5eebe826aa44",
+      "profileUrls": []
+    },
+    "ocd-person_035cf383-3d6b-401c-955e-2dcc3a95e4a5": {
+      "displayName": "Don Hartness",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/035cf383-3d6b-401c-955e-2dcc3a95e4a5",
+      "email": "dhartness@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/035cf383-3d6b-401c-955e-2dcc3a95e4a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/035cf383-3d6b-401c-955e-2dcc3a95e4a5",
+      "profileUrls": []
+    },
+    "ocd-person_fd1a4542-8537-4af3-90c8-4052be561c66": {
+      "displayName": "Donnie Bell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd1a4542-8537-4af3-90c8-4052be561c66",
+      "email": "dbell@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd1a4542-8537-4af3-90c8-4052be561c66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fd1a4542-8537-4af3-90c8-4052be561c66",
+      "profileUrls": []
+    },
+    "ocd-person_2118023c-ed1d-455f-b3a6-faeefd0e87b5": {
+      "displayName": "Donnie Scoggin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2118023c-ed1d-455f-b3a6-faeefd0e87b5",
+      "email": "dscoggin@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2118023c-ed1d-455f-b3a6-faeefd0e87b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2118023c-ed1d-455f-b3a6-faeefd0e87b5",
+      "profileUrls": []
+    },
+    "ocd-person_4fa41145-35bf-442b-bdfe-cf54ea53da69": {
+      "displayName": "Earle Banks",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4fa41145-35bf-442b-bdfe-cf54ea53da69",
+      "email": "ebankslaw@aol.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4fa41145-35bf-442b-bdfe-cf54ea53da69"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4fa41145-35bf-442b-bdfe-cf54ea53da69",
+      "profileUrls": []
+    },
+    "ocd-person_c38da14f-37fd-48fd-9903-e63ce18c1215": {
+      "displayName": "Lawrence Blackmon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c38da14f-37fd-48fd-9903-e63ce18c1215",
+      "email": "lblackmon@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c38da14f-37fd-48fd-9903-e63ce18c1215"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c38da14f-37fd-48fd-9903-e63ce18c1215",
+      "profileUrls": []
+    },
+    "ocd-person_bb2a876e-ca55-46dd-842d-9b89a910848d": {
+      "displayName": "Elliot Burch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb2a876e-ca55-46dd-842d-9b89a910848d",
+      "email": "burch@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb2a876e-ca55-46dd-842d-9b89a910848d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bb2a876e-ca55-46dd-842d-9b89a910848d",
+      "profileUrls": []
+    },
+    "ocd-person_706088db-555c-4dac-b9c4-ca6574241ca4": {
+      "displayName": "Fabian Nelson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/706088db-555c-4dac-b9c4-ca6574241ca4",
+      "email": "nelson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/706088db-555c-4dac-b9c4-ca6574241ca4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/706088db-555c-4dac-b9c4-ca6574241ca4",
+      "profileUrls": []
+    },
+    "ocd-person_002bdecd-2374-44d8-8280-e0636c5f4897": {
+      "displayName": "Fred Shanks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/002bdecd-2374-44d8-8280-e0636c5f4897",
+      "email": "fshanks@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/002bdecd-2374-44d8-8280-e0636c5f4897"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/002bdecd-2374-44d8-8280-e0636c5f4897",
+      "profileUrls": []
+    },
+    "ocd-person_dcae79b5-ddc5-48e8-86c2-54d5c47f0656": {
+      "displayName": "Gary Brumfield",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcae79b5-ddc5-48e8-86c2-54d5c47f0656",
+      "email": "gbrumfield@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcae79b5-ddc5-48e8-86c2-54d5c47f0656"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dcae79b5-ddc5-48e8-86c2-54d5c47f0656",
+      "profileUrls": []
+    },
+    "ocd-person_2fe9c09d-6213-4576-b0e4-6e89330f41bc": {
+      "displayName": "Gene Newman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2fe9c09d-6213-4576-b0e4-6e89330f41bc",
+      "email": "gnewman@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2fe9c09d-6213-4576-b0e4-6e89330f41bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2fe9c09d-6213-4576-b0e4-6e89330f41bc",
+      "profileUrls": []
+    },
+    "ocd-person_c38f3e52-9594-4580-a280-bdaa11a33b66": {
+      "displayName": "Greg Haney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c38f3e52-9594-4580-a280-bdaa11a33b66",
+      "email": "ghaney@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c38f3e52-9594-4580-a280-bdaa11a33b66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c38f3e52-9594-4580-a280-bdaa11a33b66",
+      "profileUrls": []
+    },
+    "ocd-person_9b5e1a7c-98cd-448e-9f75-d59a5591f1a4": {
+      "displayName": "Gregory Elliott",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b5e1a7c-98cd-448e-9f75-d59a5591f1a4",
+      "email": "gelliott@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b5e1a7c-98cd-448e-9f75-d59a5591f1a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b5e1a7c-98cd-448e-9f75-d59a5591f1a4",
+      "profileUrls": []
+    },
+    "ocd-person_745b9724-e66d-46ec-874a-d658f01b78a6": {
+      "displayName": "Greg Holloway",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/745b9724-e66d-46ec-874a-d658f01b78a6",
+      "email": "gholloway@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/745b9724-e66d-46ec-874a-d658f01b78a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/745b9724-e66d-46ec-874a-d658f01b78a6",
+      "profileUrls": []
+    },
+    "ocd-person_4ead62fd-15e5-4662-8f9b-21a8b0fa8ebe": {
+      "displayName": "Hank Zuber",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "113",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ead62fd-15e5-4662-8f9b-21a8b0fa8ebe",
+      "email": "hzuber@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ead62fd-15e5-4662-8f9b-21a8b0fa8ebe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4ead62fd-15e5-4662-8f9b-21a8b0fa8ebe",
+      "profileUrls": []
+    },
+    "ocd-person_3a2e8f7d-e657-45e2-93d7-2f5e8499ccfd": {
+      "displayName": "Hester Jackson-McCray",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a2e8f7d-e657-45e2-93d7-2f5e8499ccfd",
+      "email": "hmccray@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a2e8f7d-e657-45e2-93d7-2f5e8499ccfd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3a2e8f7d-e657-45e2-93d7-2f5e8499ccfd",
+      "profileUrls": []
+    },
+    "ocd-person_92659a52-eda2-41a1-9300-40ca7fc3a46b": {
+      "displayName": "Hillman Frazier",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/92659a52-eda2-41a1-9300-40ca7fc3a46b",
+      "email": "hfrazier@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92659a52-eda2-41a1-9300-40ca7fc3a46b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92659a52-eda2-41a1-9300-40ca7fc3a46b",
+      "profileUrls": []
+    },
+    "ocd-person_717de4df-c8b0-4387-a767-4d37b577f370": {
+      "displayName": "Hob Bryan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/717de4df-c8b0-4387-a767-4d37b577f370",
+      "email": "hbryan@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/717de4df-c8b0-4387-a767-4d37b577f370"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/717de4df-c8b0-4387-a767-4d37b577f370",
+      "profileUrls": []
+    },
+    "ocd-person_61c65e25-07c9-445c-8cef-1e6d53cbbfb3": {
+      "displayName": "Walter Michel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/61c65e25-07c9-445c-8cef-1e6d53cbbfb3",
+      "email": "wmichel@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/61c65e25-07c9-445c-8cef-1e6d53cbbfb3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/61c65e25-07c9-445c-8cef-1e6d53cbbfb3",
+      "profileUrls": []
+    },
+    "ocd-person_8a829f4e-388e-41c5-bbc6-9e4292ff9539": {
+      "displayName": "Jansen Owen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a829f4e-388e-41c5-bbc6-9e4292ff9539",
+      "email": "jowen@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8a829f4e-388e-41c5-bbc6-9e4292ff9539"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8a829f4e-388e-41c5-bbc6-9e4292ff9539",
+      "profileUrls": []
+    },
+    "ocd-person_c664f98f-0d57-4d32-abf1-a95dcec7fa31": {
+      "displayName": "Jason Barrett",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c664f98f-0d57-4d32-abf1-a95dcec7fa31",
+      "email": "jbarrett@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c664f98f-0d57-4d32-abf1-a95dcec7fa31"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c664f98f-0d57-4d32-abf1-a95dcec7fa31",
+      "profileUrls": []
+    },
+    "ocd-person_fa29dc4f-e4cb-45dd-a450-a1911d529801": {
+      "displayName": "Jason White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa29dc4f-e4cb-45dd-a450-a1911d529801",
+      "email": "jwhite@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa29dc4f-e4cb-45dd-a450-a1911d529801"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa29dc4f-e4cb-45dd-a450-a1911d529801",
+      "profileUrls": []
+    },
+    "ocd-person_7674b0fc-99c4-44a7-85ec-7edd5e6e85a0": {
+      "displayName": "Jay McKnight",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7674b0fc-99c4-44a7-85ec-7edd5e6e85a0",
+      "email": "jmcknight@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7674b0fc-99c4-44a7-85ec-7edd5e6e85a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7674b0fc-99c4-44a7-85ec-7edd5e6e85a0",
+      "profileUrls": []
+    },
+    "ocd-person_ffba30ff-86d3-42db-ab94-0028df181da1": {
+      "displayName": "Jeff Hale",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ffba30ff-86d3-42db-ab94-0028df181da1",
+      "email": "jhale@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ffba30ff-86d3-42db-ab94-0028df181da1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ffba30ff-86d3-42db-ab94-0028df181da1",
+      "profileUrls": []
+    },
+    "ocd-person_9839c663-7ae3-4437-82d8-c985975309d8": {
+      "displayName": "Jeff Tate",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9839c663-7ae3-4437-82d8-c985975309d8",
+      "email": "jtate@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9839c663-7ae3-4437-82d8-c985975309d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9839c663-7ae3-4437-82d8-c985975309d8",
+      "profileUrls": []
+    },
+    "ocd-person_73fee1dd-f8c0-40a7-a4f9-e7576b4ecc3f": {
+      "displayName": "Jeffery Harness",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/73fee1dd-f8c0-40a7-a4f9-e7576b4ecc3f",
+      "email": "jharness@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73fee1dd-f8c0-40a7-a4f9-e7576b4ecc3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/73fee1dd-f8c0-40a7-a4f9-e7576b4ecc3f",
+      "profileUrls": []
+    },
+    "ocd-person_249c4603-1fce-4c28-84be-5fa6fc5420b4": {
+      "displayName": "Jeffrey Hulum",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "119",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/249c4603-1fce-4c28-84be-5fa6fc5420b4",
+      "email": "jhulum@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/249c4603-1fce-4c28-84be-5fa6fc5420b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/249c4603-1fce-4c28-84be-5fa6fc5420b4",
+      "profileUrls": []
+    },
+    "ocd-person_c5ec6885-a7dc-48f4-a2e4-7aa85397f337": {
+      "displayName": "Jeff Guice",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5ec6885-a7dc-48f4-a2e4-7aa85397f337",
+      "email": "jguice@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5ec6885-a7dc-48f4-a2e4-7aa85397f337"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c5ec6885-a7dc-48f4-a2e4-7aa85397f337",
+      "profileUrls": []
+    },
+    "ocd-person_29c08356-5e03-4aed-8518-28da6090a14b": {
+      "displayName": "Jeramey Anderson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/29c08356-5e03-4aed-8518-28da6090a14b",
+      "email": "janderson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/29c08356-5e03-4aed-8518-28da6090a14b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/29c08356-5e03-4aed-8518-28da6090a14b",
+      "profileUrls": []
+    },
+    "ocd-person_33ffa85f-af2b-41bc-89ce-3c59341d17ab": {
+      "displayName": "Jeremy England",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "51",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/33ffa85f-af2b-41bc-89ce-3c59341d17ab",
+      "email": "jengland@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33ffa85f-af2b-41bc-89ce-3c59341d17ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/33ffa85f-af2b-41bc-89ce-3c59341d17ab",
+      "profileUrls": []
+    },
+    "ocd-person_52d3da6f-c397-4795-9bd8-5a3f17657129": {
+      "displayName": "Jerry Turner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/52d3da6f-c397-4795-9bd8-5a3f17657129",
+      "email": "jturner@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52d3da6f-c397-4795-9bd8-5a3f17657129"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52d3da6f-c397-4795-9bd8-5a3f17657129",
+      "profileUrls": []
+    },
+    "ocd-person_922a1ebe-1f17-497b-af99-5f14b6b0f66a": {
+      "displayName": "Jill Ford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/922a1ebe-1f17-497b-af99-5f14b6b0f66a",
+      "email": "jford@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/922a1ebe-1f17-497b-af99-5f14b6b0f66a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/922a1ebe-1f17-497b-af99-5f14b6b0f66a",
+      "profileUrls": []
+    },
+    "ocd-person_822c7153-6b04-4db2-bec4-b6f9d074fb75": {
+      "displayName": "Jim Estrada",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/822c7153-6b04-4db2-bec4-b6f9d074fb75",
+      "email": "jestrada@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/822c7153-6b04-4db2-bec4-b6f9d074fb75"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/822c7153-6b04-4db2-bec4-b6f9d074fb75",
+      "profileUrls": []
+    },
+    "ocd-person_af90acc6-0f51-4638-9b7a-51afc5acb0a3": {
+      "displayName": "Jimmy Fondren",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/af90acc6-0f51-4638-9b7a-51afc5acb0a3",
+      "email": "fondren@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af90acc6-0f51-4638-9b7a-51afc5acb0a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af90acc6-0f51-4638-9b7a-51afc5acb0a3",
+      "profileUrls": []
+    },
+    "ocd-person_f4bd4ab9-cb95-4b3e-95cb-68312eda5b16": {
+      "displayName": "Jody Steverson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f4bd4ab9-cb95-4b3e-95cb-68312eda5b16",
+      "email": "jsteverson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f4bd4ab9-cb95-4b3e-95cb-68312eda5b16"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f4bd4ab9-cb95-4b3e-95cb-68312eda5b16",
+      "profileUrls": []
+    },
+    "ocd-person_cc55837a-0a3e-4bcf-8255-b8786fc2b43f": {
+      "displayName": "Joel Carter",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "49",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc55837a-0a3e-4bcf-8255-b8786fc2b43f",
+      "email": "jcarter@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc55837a-0a3e-4bcf-8255-b8786fc2b43f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc55837a-0a3e-4bcf-8255-b8786fc2b43f",
+      "profileUrls": []
+    },
+    "ocd-person_bc0bd61c-da9a-40db-bf66-a0108b01275e": {
+      "displayName": "Joey Fillingane",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc0bd61c-da9a-40db-bf66-a0108b01275e",
+      "email": "jfillingane@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc0bd61c-da9a-40db-bf66-a0108b01275e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bc0bd61c-da9a-40db-bf66-a0108b01275e",
+      "profileUrls": []
+    },
+    "ocd-person_622761e7-fba1-4a35-879b-45a6dd021ab0": {
+      "displayName": "Joey Hood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/622761e7-fba1-4a35-879b-45a6dd021ab0",
+      "email": "jhood@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/622761e7-fba1-4a35-879b-45a6dd021ab0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/622761e7-fba1-4a35-879b-45a6dd021ab0",
+      "profileUrls": []
+    },
+    "ocd-person_26c38427-62d3-440b-9253-c3e485fbd8ea": {
+      "displayName": "John Faulkner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/26c38427-62d3-440b-9253-c3e485fbd8ea",
+      "email": "jfaulkner@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26c38427-62d3-440b-9253-c3e485fbd8ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/26c38427-62d3-440b-9253-c3e485fbd8ea",
+      "profileUrls": []
+    },
+    "ocd-person_6c7089b2-5e2d-4049-9aee-5fd76004af16": {
+      "displayName": "John Read",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c7089b2-5e2d-4049-9aee-5fd76004af16",
+      "email": "jread@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c7089b2-5e2d-4049-9aee-5fd76004af16"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c7089b2-5e2d-4049-9aee-5fd76004af16",
+      "profileUrls": []
+    },
+    "ocd-person_c655558e-dfac-468a-a633-85f380c538b6": {
+      "displayName": "Trey Lamar",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c655558e-dfac-468a-a633-85f380c538b6",
+      "email": "jlamar@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c655558e-dfac-468a-a633-85f380c538b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c655558e-dfac-468a-a633-85f380c538b6",
+      "profileUrls": []
+    },
+    "ocd-person_a432eb59-5656-4869-aedc-832b2206b4a5": {
+      "displayName": "John Hines",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a432eb59-5656-4869-aedc-832b2206b4a5",
+      "email": "jhines@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a432eb59-5656-4869-aedc-832b2206b4a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a432eb59-5656-4869-aedc-832b2206b4a5",
+      "profileUrls": []
+    },
+    "ocd-person_b05ddbc1-7d61-4f78-bbd3-e0f9ea4de84a": {
+      "displayName": "Johnny DuPree",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b05ddbc1-7d61-4f78-bbd3-e0f9ea4de84a",
+      "email": "jdupree@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b05ddbc1-7d61-4f78-bbd3-e0f9ea4de84a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b05ddbc1-7d61-4f78-bbd3-e0f9ea4de84a",
+      "profileUrls": []
+    },
+    "ocd-person_392af292-07d5-4bfd-9636-fe4257df61b3": {
+      "displayName": "Jonathan McMillan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/392af292-07d5-4bfd-9636-fe4257df61b3",
+      "email": "mcmillan@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/392af292-07d5-4bfd-9636-fe4257df61b3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/392af292-07d5-4bfd-9636-fe4257df61b3",
+      "profileUrls": []
+    },
+    "ocd-person_70b45762-64ee-4a16-b15a-194e4e3c9bf6": {
+      "displayName": "Mike Seymour",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/70b45762-64ee-4a16-b15a-194e4e3c9bf6",
+      "email": "mseymour@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/70b45762-64ee-4a16-b15a-194e4e3c9bf6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/70b45762-64ee-4a16-b15a-194e4e3c9bf6",
+      "profileUrls": []
+    },
+    "ocd-person_13131d55-19a4-49cd-aba9-e8eef7aedb06": {
+      "displayName": "Joseph Thomas",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/13131d55-19a4-49cd-aba9-e8eef7aedb06",
+      "email": "jthomas@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/13131d55-19a4-49cd-aba9-e8eef7aedb06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/13131d55-19a4-49cd-aba9-e8eef7aedb06",
+      "profileUrls": []
+    },
+    "ocd-person_820dcd6c-fdeb-4244-8ceb-7f5ce3048674": {
+      "displayName": "Bubba Tubb",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/820dcd6c-fdeb-4244-8ceb-7f5ce3048674",
+      "email": "jtubb@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/820dcd6c-fdeb-4244-8ceb-7f5ce3048674"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/820dcd6c-fdeb-4244-8ceb-7f5ce3048674",
+      "profileUrls": []
+    },
+    "ocd-person_13163ae5-a55d-4eff-8b23-b9f7df9e354a": {
+      "displayName": "Josh Harkins",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/13163ae5-a55d-4eff-8b23-b9f7df9e354a",
+      "email": "jharkins@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/13163ae5-a55d-4eff-8b23-b9f7df9e354a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/13163ae5-a55d-4eff-8b23-b9f7df9e354a",
+      "profileUrls": []
+    },
+    "ocd-person_5ad5b396-01a0-40eb-8d4b-0f76f2727406": {
+      "displayName": "Josh Hawkins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ad5b396-01a0-40eb-8d4b-0f76f2727406",
+      "email": "jhawkins@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ad5b396-01a0-40eb-8d4b-0f76f2727406"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5ad5b396-01a0-40eb-8d4b-0f76f2727406",
+      "profileUrls": []
+    },
+    "ocd-person_2289ffac-b812-4f76-89a8-d8e77df4de2c": {
+      "displayName": "Justin Crosby",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2289ffac-b812-4f76-89a8-d8e77df4de2c",
+      "email": "jcrosby@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2289ffac-b812-4f76-89a8-d8e77df4de2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2289ffac-b812-4f76-89a8-d8e77df4de2c",
+      "profileUrls": []
+    },
+    "ocd-person_9eae167e-9e7e-4334-a67e-5b686617c71c": {
+      "displayName": "Justin Keen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9eae167e-9e7e-4334-a67e-5b686617c71c",
+      "email": "jkeen@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9eae167e-9e7e-4334-a67e-5b686617c71c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9eae167e-9e7e-4334-a67e-5b686617c71c",
+      "profileUrls": []
+    },
+    "ocd-person_78171f60-d4f8-470f-85ef-0636656eb0d5": {
+      "displayName": "Justin Pope",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/78171f60-d4f8-470f-85ef-0636656eb0d5",
+      "email": "jpope@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/78171f60-d4f8-470f-85ef-0636656eb0d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/78171f60-d4f8-470f-85ef-0636656eb0d5",
+      "profileUrls": []
+    },
+    "ocd-person_48af55d6-95ef-4e57-9ec3-a566af0ce517": {
+      "displayName": "Justis Gibbs",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/48af55d6-95ef-4e57-9ec3-a566af0ce517",
+      "email": "jgibbs@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/48af55d6-95ef-4e57-9ec3-a566af0ce517"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/48af55d6-95ef-4e57-9ec3-a566af0ce517",
+      "profileUrls": []
+    },
+    "ocd-person_a1fef221-e3ca-4598-a7f9-cf6862b3007a": {
+      "displayName": "Kabir Karriem",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1fef221-e3ca-4598-a7f9-cf6862b3007a",
+      "email": "kkarriem@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1fef221-e3ca-4598-a7f9-cf6862b3007a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1fef221-e3ca-4598-a7f9-cf6862b3007a",
+      "profileUrls": []
+    },
+    "ocd-person_d0269daa-032c-482b-9faf-1d569a4645a9": {
+      "displayName": "Kamesha Mumford",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0269daa-032c-482b-9faf-1d569a4645a9",
+      "email": "kmumford@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0269daa-032c-482b-9faf-1d569a4645a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d0269daa-032c-482b-9faf-1d569a4645a9",
+      "profileUrls": []
+    },
+    "ocd-person_38d590c5-20ff-42d5-b9dd-af77664213cf": {
+      "displayName": "Karl Gibbs",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/38d590c5-20ff-42d5-b9dd-af77664213cf",
+      "email": "kgibbs@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38d590c5-20ff-42d5-b9dd-af77664213cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38d590c5-20ff-42d5-b9dd-af77664213cf",
+      "profileUrls": []
+    },
+    "ocd-person_761527db-bbe0-43e5-90e0-2a06528ebfa4": {
+      "displayName": "Karl Oliver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/761527db-bbe0-43e5-90e0-2a06528ebfa4",
+      "email": "koliver@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/761527db-bbe0-43e5-90e0-2a06528ebfa4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/761527db-bbe0-43e5-90e0-2a06528ebfa4",
+      "profileUrls": []
+    },
+    "ocd-person_cc7b9351-ea3c-4436-8cc7-9ec0f34b3e0a": {
+      "displayName": "Kathy Chism",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc7b9351-ea3c-4436-8cc7-9ec0f34b3e0a",
+      "email": "kchism@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc7b9351-ea3c-4436-8cc7-9ec0f34b3e0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc7b9351-ea3c-4436-8cc7-9ec0f34b3e0a",
+      "profileUrls": []
+    },
+    "ocd-person_0f07445d-ab7a-4c6f-9b3c-a402436afbed": {
+      "displayName": "Keith Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f07445d-ab7a-4c6f-9b3c-a402436afbed",
+      "email": "jackson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f07445d-ab7a-4c6f-9b3c-a402436afbed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f07445d-ab7a-4c6f-9b3c-a402436afbed",
+      "profileUrls": []
+    },
+    "ocd-person_da8a0173-20dc-4979-949d-57d902e744e0": {
+      "displayName": "Ken Morgan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/da8a0173-20dc-4979-949d-57d902e744e0",
+      "email": "kmorgan@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da8a0173-20dc-4979-949d-57d902e744e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/da8a0173-20dc-4979-949d-57d902e744e0",
+      "profileUrls": []
+    },
+    "ocd-person_f0fd6950-d890-445b-834e-a635715b75d5": {
+      "displayName": "Kenji Holloway",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0fd6950-d890-445b-834e-a635715b75d5",
+      "email": "holloway@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0fd6950-d890-445b-834e-a635715b75d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f0fd6950-d890-445b-834e-a635715b75d5",
+      "profileUrls": []
+    },
+    "ocd-person_63655fb4-af7a-4b96-95f0-5aa1bd93da62": {
+      "displayName": "Kent McCarty",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/63655fb4-af7a-4b96-95f0-5aa1bd93da62",
+      "email": "kmccarty@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63655fb4-af7a-4b96-95f0-5aa1bd93da62"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63655fb4-af7a-4b96-95f0-5aa1bd93da62",
+      "profileUrls": []
+    },
+    "ocd-person_b58c7115-6f1d-4de3-9327-eef3b6f0c83c": {
+      "displayName": "Kevin Blackwell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b58c7115-6f1d-4de3-9327-eef3b6f0c83c",
+      "email": "kblackwell@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b58c7115-6f1d-4de3-9327-eef3b6f0c83c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b58c7115-6f1d-4de3-9327-eef3b6f0c83c",
+      "profileUrls": []
+    },
+    "ocd-person_9967ba62-2eb6-452e-8445-d3422c62a813": {
+      "displayName": "Kevin Felsher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9967ba62-2eb6-452e-8445-d3422c62a813",
+      "email": "kfelsher@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9967ba62-2eb6-452e-8445-d3422c62a813"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9967ba62-2eb6-452e-8445-d3422c62a813",
+      "profileUrls": []
+    },
+    "ocd-person_7a9174a7-1301-407a-8c77-5f70e70fde92": {
+      "displayName": "Kevin Ford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a9174a7-1301-407a-8c77-5f70e70fde92",
+      "email": "kford@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a9174a7-1301-407a-8c77-5f70e70fde92"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7a9174a7-1301-407a-8c77-5f70e70fde92",
+      "profileUrls": []
+    },
+    "ocd-person_b339d980-af38-4e76-b53c-215c26191cc1": {
+      "displayName": "Kevin Horan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b339d980-af38-4e76-b53c-215c26191cc1",
+      "email": "khoran@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b339d980-af38-4e76-b53c-215c26191cc1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b339d980-af38-4e76-b53c-215c26191cc1",
+      "profileUrls": []
+    },
+    "ocd-person_58bd4b77-f7d6-45bd-bb3e-0386cf36bbf3": {
+      "displayName": "Kimberly Remak",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/58bd4b77-f7d6-45bd-bb3e-0386cf36bbf3",
+      "email": "remak@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58bd4b77-f7d6-45bd-bb3e-0386cf36bbf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/58bd4b77-f7d6-45bd-bb3e-0386cf36bbf3",
+      "profileUrls": []
+    },
+    "ocd-person_f9eedb57-45af-4743-b869-ece1ccb643e2": {
+      "displayName": "Lance Varner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f9eedb57-45af-4743-b869-ece1ccb643e2",
+      "email": "varner@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f9eedb57-45af-4743-b869-ece1ccb643e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f9eedb57-45af-4743-b869-ece1ccb643e2",
+      "profileUrls": []
+    },
+    "ocd-person_b273517c-b673-4bf0-a084-b960bc943953": {
+      "displayName": "Lane Taylor",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b273517c-b673-4bf0-a084-b960bc943953",
+      "email": "ltaylor@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b273517c-b673-4bf0-a084-b960bc943953"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b273517c-b673-4bf0-a084-b960bc943953",
+      "profileUrls": []
+    },
+    "ocd-person_57419404-003c-4a1d-93c0-dce987b11c00": {
+      "displayName": "Larry Byrd",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/57419404-003c-4a1d-93c0-dce987b11c00",
+      "email": "lbyrd@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57419404-003c-4a1d-93c0-dce987b11c00"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/57419404-003c-4a1d-93c0-dce987b11c00",
+      "profileUrls": []
+    },
+    "ocd-person_843ed177-0a3d-4f96-9df2-28ad7333c5a6": {
+      "displayName": "Lataisha Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/843ed177-0a3d-4f96-9df2-28ad7333c5a6",
+      "email": "ljackson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/843ed177-0a3d-4f96-9df2-28ad7333c5a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/843ed177-0a3d-4f96-9df2-28ad7333c5a6",
+      "profileUrls": []
+    },
+    "ocd-person_fe627b98-efb2-43b0-a6e5-7ad967c1a2fc": {
+      "displayName": "Lee Yancey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe627b98-efb2-43b0-a6e5-7ad967c1a2fc",
+      "email": "lyancey@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe627b98-efb2-43b0-a6e5-7ad967c1a2fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe627b98-efb2-43b0-a6e5-7ad967c1a2fc",
+      "profileUrls": []
+    },
+    "ocd-person_dcc9906b-9a0a-4503-9128-006317d5ff3f": {
+      "displayName": "Bubba Carpenter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcc9906b-9a0a-4503-9128-006317d5ff3f",
+      "email": "lcarpenter@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcc9906b-9a0a-4503-9128-006317d5ff3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dcc9906b-9a0a-4503-9128-006317d5ff3f",
+      "profileUrls": []
+    },
+    "ocd-person_094c0731-4932-4400-ad96-84c83ba1dd59": {
+      "displayName": "Lydia Chassaniol",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/094c0731-4932-4400-ad96-84c83ba1dd59",
+      "email": "lchassaniol@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/094c0731-4932-4400-ad96-84c83ba1dd59"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/094c0731-4932-4400-ad96-84c83ba1dd59",
+      "profileUrls": []
+    },
+    "ocd-person_c3ea3d93-cd2d-48f4-babd-a47bbd951108": {
+      "displayName": "Manly Barton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3ea3d93-cd2d-48f4-babd-a47bbd951108",
+      "email": "mbarton@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3ea3d93-cd2d-48f4-babd-a47bbd951108"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3ea3d93-cd2d-48f4-babd-a47bbd951108",
+      "profileUrls": []
+    },
+    "ocd-person_3439bb59-6632-4653-83e1-031422ad832f": {
+      "displayName": "Mark Tullos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3439bb59-6632-4653-83e1-031422ad832f",
+      "email": "mtullos@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3439bb59-6632-4653-83e1-031422ad832f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3439bb59-6632-4653-83e1-031422ad832f",
+      "profileUrls": []
+    },
+    "ocd-person_017dec88-1105-454d-b55b-eeb3a3c85b55": {
+      "displayName": "Michael McLendon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/017dec88-1105-454d-b55b-eeb3a3c85b55",
+      "email": "mmclendon@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/017dec88-1105-454d-b55b-eeb3a3c85b55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/017dec88-1105-454d-b55b-eeb3a3c85b55",
+      "profileUrls": []
+    },
+    "ocd-person_eaa39996-c8a7-4568-b01e-d7685667227b": {
+      "displayName": "Mike Thompson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "48",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/eaa39996-c8a7-4568-b01e-d7685667227b",
+      "email": "mthompson@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eaa39996-c8a7-4568-b01e-d7685667227b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eaa39996-c8a7-4568-b01e-d7685667227b",
+      "profileUrls": []
+    },
+    "ocd-person_e645db95-2862-40dd-b548-b84b6f0b5f3f": {
+      "displayName": "Missy McGee",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e645db95-2862-40dd-b548-b84b6f0b5f3f",
+      "email": "mmcgee@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e645db95-2862-40dd-b548-b84b6f0b5f3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e645db95-2862-40dd-b548-b84b6f0b5f3f",
+      "profileUrls": []
+    },
+    "ocd-person_60cdec6e-abad-4d5c-97ca-83da67ed7a67": {
+      "displayName": "Neil Whaley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/60cdec6e-abad-4d5c-97ca-83da67ed7a67",
+      "email": "nwhaley@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60cdec6e-abad-4d5c-97ca-83da67ed7a67"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60cdec6e-abad-4d5c-97ca-83da67ed7a67",
+      "profileUrls": []
+    },
+    "ocd-person_befe53fc-f95d-49df-93f4-9985e00151e6": {
+      "displayName": "Nicole Boyd",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/befe53fc-f95d-49df-93f4-9985e00151e6",
+      "email": "nboyd@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/befe53fc-f95d-49df-93f4-9985e00151e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/befe53fc-f95d-49df-93f4-9985e00151e6",
+      "profileUrls": []
+    },
+    "ocd-person_86dbc7dc-6cd5-4005-b076-9b1bb674e331": {
+      "displayName": "Noah Sanford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/86dbc7dc-6cd5-4005-b076-9b1bb674e331",
+      "email": "nsanford@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86dbc7dc-6cd5-4005-b076-9b1bb674e331"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86dbc7dc-6cd5-4005-b076-9b1bb674e331",
+      "profileUrls": []
+    },
+    "ocd-person_ee6c2cb7-6d0f-4b45-9e06-2ba1dfae8ecb": {
+      "displayName": "Omeria Scott",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ee6c2cb7-6d0f-4b45-9e06-2ba1dfae8ecb",
+      "email": "oscott@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ee6c2cb7-6d0f-4b45-9e06-2ba1dfae8ecb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ee6c2cb7-6d0f-4b45-9e06-2ba1dfae8ecb",
+      "profileUrls": []
+    },
+    "ocd-person_5fb7e1d6-24ab-41e1-b0b2-d1445bf6abd3": {
+      "displayName": "Oscar Denton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5fb7e1d6-24ab-41e1-b0b2-d1445bf6abd3",
+      "email": "odenton@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5fb7e1d6-24ab-41e1-b0b2-d1445bf6abd3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5fb7e1d6-24ab-41e1-b0b2-d1445bf6abd3",
+      "profileUrls": []
+    },
+    "ocd-person_c730cb69-8d30-4676-afe8-0fb513f3845f": {
+      "displayName": "Otha Williams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c730cb69-8d30-4676-afe8-0fb513f3845f",
+      "email": "owilliams@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c730cb69-8d30-4676-afe8-0fb513f3845f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c730cb69-8d30-4676-afe8-0fb513f3845f",
+      "profileUrls": []
+    },
+    "ocd-person_d4007757-e112-43b0-8261-1dd806f658c8": {
+      "displayName": "Otis Anthony",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4007757-e112-43b0-8261-1dd806f658c8",
+      "email": "oanthony@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4007757-e112-43b0-8261-1dd806f658c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4007757-e112-43b0-8261-1dd806f658c8",
+      "profileUrls": []
+    },
+    "ocd-person_7dcb0b5b-3eb3-4db2-8666-0eb83589289f": {
+      "displayName": "Percy Watson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7dcb0b5b-3eb3-4db2-8666-0eb83589289f",
+      "email": "pwatson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7dcb0b5b-3eb3-4db2-8666-0eb83589289f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7dcb0b5b-3eb3-4db2-8666-0eb83589289f",
+      "profileUrls": []
+    },
+    "ocd-person_a91418ca-cbde-4a6f-8c9d-889f406c4ed8": {
+      "displayName": "Perry Bailey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a91418ca-cbde-4a6f-8c9d-889f406c4ed8",
+      "email": "pbailey@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a91418ca-cbde-4a6f-8c9d-889f406c4ed8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a91418ca-cbde-4a6f-8c9d-889f406c4ed8",
+      "profileUrls": []
+    },
+    "ocd-person_7aef9236-de61-47cf-8243-b5a21fcac9dc": {
+      "displayName": "Philman Ladner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7aef9236-de61-47cf-8243-b5a21fcac9dc",
+      "email": "pladner@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7aef9236-de61-47cf-8243-b5a21fcac9dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7aef9236-de61-47cf-8243-b5a21fcac9dc",
+      "profileUrls": []
+    },
+    "ocd-person_defa75f7-917e-42da-9d2c-403ad80d1995": {
+      "displayName": "Randy Boyd",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/defa75f7-917e-42da-9d2c-403ad80d1995",
+      "email": "rboyd@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/defa75f7-917e-42da-9d2c-403ad80d1995"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/defa75f7-917e-42da-9d2c-403ad80d1995",
+      "profileUrls": []
+    },
+    "ocd-person_af2a8aef-177c-49d2-9b77-f1f19f7b8eaa": {
+      "displayName": "Randy Rushing",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/af2a8aef-177c-49d2-9b77-f1f19f7b8eaa",
+      "email": "rrushing@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af2a8aef-177c-49d2-9b77-f1f19f7b8eaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af2a8aef-177c-49d2-9b77-f1f19f7b8eaa",
+      "profileUrls": []
+    },
+    "ocd-person_4b4c6bbd-fcbb-4c7e-9746-83acffe80898": {
+      "displayName": "Richard Bennett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "120",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b4c6bbd-fcbb-4c7e-9746-83acffe80898",
+      "email": "rbennett@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b4c6bbd-fcbb-4c7e-9746-83acffe80898"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b4c6bbd-fcbb-4c7e-9746-83acffe80898",
+      "profileUrls": []
+    },
+    "ocd-person_f8b65fd8-7b11-4954-93fd-47a5cbbd53c8": {
+      "displayName": "Rickey Thompson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8b65fd8-7b11-4954-93fd-47a5cbbd53c8",
+      "email": "rthompson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8b65fd8-7b11-4954-93fd-47a5cbbd53c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f8b65fd8-7b11-4954-93fd-47a5cbbd53c8",
+      "profileUrls": []
+    },
+    "ocd-person_d618a68e-ed3a-47a5-be24-852af75d9ab3": {
+      "displayName": "Rita Parks",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d618a68e-ed3a-47a5-be24-852af75d9ab3",
+      "email": "rparks@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d618a68e-ed3a-47a5-be24-852af75d9ab3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d618a68e-ed3a-47a5-be24-852af75d9ab3",
+      "profileUrls": []
+    },
+    "ocd-person_e36cdae5-3437-48fc-93b4-280b09af661b": {
+      "displayName": "Rob Roberson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e36cdae5-3437-48fc-93b4-280b09af661b",
+      "email": "rroberson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e36cdae5-3437-48fc-93b4-280b09af661b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e36cdae5-3437-48fc-93b4-280b09af661b",
+      "profileUrls": []
+    },
+    "ocd-person_0fde8bcf-e43a-4b39-a9a5-b7869424e2d9": {
+      "displayName": "Reginald Jackson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0fde8bcf-e43a-4b39-a9a5-b7869424e2d9",
+      "email": "rjackson@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0fde8bcf-e43a-4b39-a9a5-b7869424e2d9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0fde8bcf-e43a-4b39-a9a5-b7869424e2d9",
+      "profileUrls": []
+    },
+    "ocd-person_0de22359-9403-4bec-917a-985b26fd45ff": {
+      "displayName": "Robert Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0de22359-9403-4bec-917a-985b26fd45ff",
+      "email": "rjohnson@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0de22359-9403-4bec-917a-985b26fd45ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0de22359-9403-4bec-917a-985b26fd45ff",
+      "profileUrls": []
+    },
+    "ocd-person_e7684f57-ee0c-48ea-8157-8f04c2b8e685": {
+      "displayName": "Robert Sanders",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7684f57-ee0c-48ea-8157-8f04c2b8e685",
+      "email": "rsanders@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7684f57-ee0c-48ea-8157-8f04c2b8e685"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e7684f57-ee0c-48ea-8157-8f04c2b8e685",
+      "profileUrls": []
+    },
+    "ocd-person_eb5bde8b-1497-4a27-9806-128cf68cb00d": {
+      "displayName": "Rod Hickman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb5bde8b-1497-4a27-9806-128cf68cb00d",
+      "email": "rhickman@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb5bde8b-1497-4a27-9806-128cf68cb00d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eb5bde8b-1497-4a27-9806-128cf68cb00d",
+      "profileUrls": []
+    },
+    "ocd-person_6d293363-c72f-479b-81fc-225071ac4913": {
+      "displayName": "Rodney Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d293363-c72f-479b-81fc-225071ac4913",
+      "email": "rhall@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d293363-c72f-479b-81fc-225071ac4913"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d293363-c72f-479b-81fc-225071ac4913",
+      "profileUrls": []
+    },
+    "ocd-person_fee2ce67-1403-487e-b891-587e625ce15c": {
+      "displayName": "Ronnie Crudup",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fee2ce67-1403-487e-b891-587e625ce15c",
+      "email": "rcrudup@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fee2ce67-1403-487e-b891-587e625ce15c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fee2ce67-1403-487e-b891-587e625ce15c",
+      "profileUrls": []
+    },
+    "ocd-person_0bf76f2b-9380-45c1-8809-315a682322a3": {
+      "displayName": "Sam Mims",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bf76f2b-9380-45c1-8809-315a682322a3",
+      "email": "smims@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bf76f2b-9380-45c1-8809-315a682322a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0bf76f2b-9380-45c1-8809-315a682322a3",
+      "profileUrls": []
+    },
+    "ocd-person_d79acfe3-5991-41ae-b245-f7b7f877febb": {
+      "displayName": "Sam Creekmore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d79acfe3-5991-41ae-b245-f7b7f877febb",
+      "email": "screekmore@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d79acfe3-5991-41ae-b245-f7b7f877febb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d79acfe3-5991-41ae-b245-f7b7f877febb",
+      "profileUrls": []
+    },
+    "ocd-person_f1012c43-9559-4f7a-8b70-8dd9cf88bab1": {
+      "displayName": "Sarita Simmons",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1012c43-9559-4f7a-8b70-8dd9cf88bab1",
+      "email": "ssimmons@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1012c43-9559-4f7a-8b70-8dd9cf88bab1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1012c43-9559-4f7a-8b70-8dd9cf88bab1",
+      "profileUrls": []
+    },
+    "ocd-person_8467b994-f651-446b-b77f-0632ff790ff8": {
+      "displayName": "Scott DeLano",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "50",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8467b994-f651-446b-b77f-0632ff790ff8",
+      "email": "sdelano@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8467b994-f651-446b-b77f-0632ff790ff8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8467b994-f651-446b-b77f-0632ff790ff8",
+      "profileUrls": []
+    },
+    "ocd-person_de5a9a25-1b08-45ba-9aff-e635905498ba": {
+      "displayName": "Shanda Yates",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/de5a9a25-1b08-45ba-9aff-e635905498ba",
+      "email": "syates@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de5a9a25-1b08-45ba-9aff-e635905498ba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de5a9a25-1b08-45ba-9aff-e635905498ba",
+      "profileUrls": []
+    },
+    "ocd-person_4a73b9e6-c66b-4022-b380-6caea6b48265": {
+      "displayName": "Shane Aguirre",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a73b9e6-c66b-4022-b380-6caea6b48265",
+      "email": "saguirre@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a73b9e6-c66b-4022-b380-6caea6b48265"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a73b9e6-c66b-4022-b380-6caea6b48265",
+      "profileUrls": []
+    },
+    "ocd-person_9b8df60b-26ba-4cdc-b862-87b15f81fdc1": {
+      "displayName": "Shane Barnett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b8df60b-26ba-4cdc-b862-87b15f81fdc1",
+      "email": "sbarnett@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b8df60b-26ba-4cdc-b862-87b15f81fdc1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b8df60b-26ba-4cdc-b862-87b15f81fdc1",
+      "profileUrls": []
+    },
+    "ocd-person_4b5fb3d4-b284-4886-bb0b-4c00febb1724": {
+      "displayName": "Sollie Norwood",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b5fb3d4-b284-4886-bb0b-4c00febb1724",
+      "email": "snorwood@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b5fb3d4-b284-4886-bb0b-4c00febb1724"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b5fb3d4-b284-4886-bb0b-4c00febb1724",
+      "profileUrls": []
+    },
+    "ocd-person_23d69b3d-2f17-4fa9-a23c-c9ad8db4f7a9": {
+      "displayName": "Solomon Osborne",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/23d69b3d-2f17-4fa9-a23c-c9ad8db4f7a9",
+      "email": "sosborne@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23d69b3d-2f17-4fa9-a23c-c9ad8db4f7a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/23d69b3d-2f17-4fa9-a23c-c9ad8db4f7a9",
+      "profileUrls": []
+    },
+    "ocd-person_fa44d12a-cb19-426b-94d3-6fb68b4095c8": {
+      "displayName": "Stacey Hobgood-Wilkes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa44d12a-cb19-426b-94d3-6fb68b4095c8",
+      "email": "swilkes@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa44d12a-cb19-426b-94d3-6fb68b4095c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa44d12a-cb19-426b-94d3-6fb68b4095c8",
+      "profileUrls": []
+    },
+    "ocd-person_1253bd3e-36dd-4f23-a671-ab24dc4aed12": {
+      "displayName": "Stephanie Foster",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1253bd3e-36dd-4f23-a671-ab24dc4aed12",
+      "email": "sfoster@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1253bd3e-36dd-4f23-a671-ab24dc4aed12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1253bd3e-36dd-4f23-a671-ab24dc4aed12",
+      "profileUrls": []
+    },
+    "ocd-person_f1e7e5ba-29b7-42e2-bb70-5ab4c7923c77": {
+      "displayName": "Steve Horne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1e7e5ba-29b7-42e2-bb70-5ab4c7923c77",
+      "email": "shorne@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1e7e5ba-29b7-42e2-bb70-5ab4c7923c77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1e7e5ba-29b7-42e2-bb70-5ab4c7923c77",
+      "profileUrls": []
+    },
+    "ocd-person_df77d55d-10c7-4ecb-9ed9-b8f989da339e": {
+      "displayName": "Steve Lott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/df77d55d-10c7-4ecb-9ed9-b8f989da339e",
+      "email": "lott@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df77d55d-10c7-4ecb-9ed9-b8f989da339e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df77d55d-10c7-4ecb-9ed9-b8f989da339e",
+      "profileUrls": []
+    },
+    "ocd-person_abfa015f-301e-4e17-9917-535bb9079768": {
+      "displayName": "Steve Massengill",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/abfa015f-301e-4e17-9917-535bb9079768",
+      "email": "smassengill@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/abfa015f-301e-4e17-9917-535bb9079768"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/abfa015f-301e-4e17-9917-535bb9079768",
+      "profileUrls": []
+    },
+    "ocd-person_c135a4b0-9620-4eef-b561-2b08beda7289": {
+      "displayName": "Grace Butler-Washington",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c135a4b0-9620-4eef-b561-2b08beda7289",
+      "email": "gbutlerwashington@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c135a4b0-9620-4eef-b561-2b08beda7289"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c135a4b0-9620-4eef-b561-2b08beda7289",
+      "profileUrls": []
+    },
+    "ocd-person_34b84276-9c36-4f69-b015-ba05a1c5ee58": {
+      "displayName": "Theresa Gillespie Isom",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/34b84276-9c36-4f69-b015-ba05a1c5ee58",
+      "email": "tgillespie-isom@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34b84276-9c36-4f69-b015-ba05a1c5ee58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/34b84276-9c36-4f69-b015-ba05a1c5ee58",
+      "profileUrls": []
+    },
+    "ocd-person_3312edf4-798e-4333-b2c8-4d73f246de01": {
+      "displayName": "Timaka James-Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3312edf4-798e-4333-b2c8-4d73f246de01",
+      "email": "james-jones@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3312edf4-798e-4333-b2c8-4d73f246de01"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3312edf4-798e-4333-b2c8-4d73f246de01",
+      "profileUrls": []
+    },
+    "ocd-person_53869ff4-415d-466a-ad71-c13485b83318": {
+      "displayName": "Timmy Ladner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/53869ff4-415d-466a-ad71-c13485b83318",
+      "email": "tladner@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53869ff4-415d-466a-ad71-c13485b83318"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/53869ff4-415d-466a-ad71-c13485b83318",
+      "profileUrls": []
+    },
+    "ocd-person_b37913d2-9f6e-4f1c-b6c8-7a19863be463": {
+      "displayName": "Tracey Rosebud",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b37913d2-9f6e-4f1c-b6c8-7a19863be463",
+      "email": "trosebud@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b37913d2-9f6e-4f1c-b6c8-7a19863be463"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b37913d2-9f6e-4f1c-b6c8-7a19863be463",
+      "profileUrls": []
+    },
+    "ocd-person_5ff548a6-827f-4ab7-a4a5-5b510712f6a2": {
+      "displayName": "Troy Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ff548a6-827f-4ab7-a4a5-5b510712f6a2",
+      "email": "tsmith@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ff548a6-827f-4ab7-a4a5-5b510712f6a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5ff548a6-827f-4ab7-a4a5-5b510712f6a2",
+      "profileUrls": []
+    },
+    "ocd-person_bd335f00-4e41-4972-b8f4-f2249b410614": {
+      "displayName": "Tyler McCaughn",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd335f00-4e41-4972-b8f4-f2249b410614",
+      "email": "tmccaughn@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd335f00-4e41-4972-b8f4-f2249b410614"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd335f00-4e41-4972-b8f4-f2249b410614",
+      "profileUrls": []
+    },
+    "ocd-person_c0d8a1af-3036-4aee-89e7-f98cc40203cd": {
+      "displayName": "Vince Mangold",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0d8a1af-3036-4aee-89e7-f98cc40203cd",
+      "email": "vmangold@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0d8a1af-3036-4aee-89e7-f98cc40203cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0d8a1af-3036-4aee-89e7-f98cc40203cd",
+      "profileUrls": []
+    },
+    "ocd-person_f275881b-1096-4a6a-a607-b417eae41f2e": {
+      "displayName": "Briggs Hopson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ms",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f275881b-1096-4a6a-a607-b417eae41f2e",
+      "email": "bhopson@senate.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f275881b-1096-4a6a-a607-b417eae41f2e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f275881b-1096-4a6a-a607-b417eae41f2e",
+      "profileUrls": []
+    },
+    "ocd-person_2601640f-867f-480f-83a1-c59c332c0b82": {
+      "displayName": "Tracy Arnold",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://da.mdah.ms.gov/series-files/legislature/composites/2016/500/house-of-representatives/2016_2020HousePhotos/Tracy.Arnold.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2601640f-867f-480f-83a1-c59c332c0b82",
+      "email": "warnold@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2601640f-867f-480f-83a1-c59c332c0b82"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2601640f-867f-480f-83a1-c59c332c0b82",
+      "profileUrls": []
+    },
+    "ocd-person_bec0f8f6-7f4c-442b-be25-14e2a2c1f5cb": {
+      "displayName": "Willie Bailey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bec0f8f6-7f4c-442b-be25-14e2a2c1f5cb",
+      "email": "wbailey@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bec0f8f6-7f4c-442b-be25-14e2a2c1f5cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bec0f8f6-7f4c-442b-be25-14e2a2c1f5cb",
+      "profileUrls": []
+    },
+    "ocd-person_b62cfb62-68b6-4804-a1ff-f0259e7513b4": {
+      "displayName": "Zack Grady",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b62cfb62-68b6-4804-a1ff-f0259e7513b4",
+      "email": "zgrady@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b62cfb62-68b6-4804-a1ff-f0259e7513b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b62cfb62-68b6-4804-a1ff-f0259e7513b4",
+      "profileUrls": []
+    },
+    "ocd-person_56158045-4973-4fd2-9589-01ad212f2975": {
+      "displayName": "Zakiya Summers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ms",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/56158045-4973-4fd2-9589-01ad212f2975",
+      "email": "zsummers@house.ms.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56158045-4973-4fd2-9589-01ad212f2975"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ms.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/56158045-4973-4fd2-9589-01ad212f2975",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 171,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-ms",
+      "enabled": false
+    }
+  }
+}

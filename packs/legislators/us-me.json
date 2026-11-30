@@ -1,0 +1,4716 @@
+{
+  "jurisdictionId": "us-me",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 188,
+  "legislators": {
+    "ocd-person_906cd606-c6ff-41e5-87a6-e038b711fa61": {
+      "displayName": "Aaron Dana",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "Passamaquoddy Tribe",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/27852f04-e612-46a5-9727-1bbd1d5e48e0_DANA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/906cd606-c6ff-41e5-87a6-e038b711fa61",
+      "email": "aaron.dana@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/906cd606-c6ff-41e5-87a6-e038b711fa61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/906cd606-c6ff-41e5-87a6-e038b711fa61",
+      "profileUrls": []
+    },
+    "ocd-person_b6cdaab7-6aec-4c65-a239-e18c6e839fbc": {
+      "displayName": "Abden Simmons",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/75e9b804-f745-4f44-9817-146eb1a8c378_simmas[1].jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6cdaab7-6aec-4c65-a239-e18c6e839fbc",
+      "email": "abden.simmons@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6cdaab7-6aec-4c65-a239-e18c6e839fbc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6cdaab7-6aec-4c65-a239-e18c6e839fbc",
+      "profileUrls": []
+    },
+    "ocd-person_513edd6e-0d85-4ad6-8852-577cd5c0ee02": {
+      "displayName": "Abigail Griffin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/513edd6e-0d85-4ad6-8852-577cd5c0ee02",
+      "email": "abigail.griffin@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/513edd6e-0d85-4ad6-8852-577cd5c0ee02"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/513edd6e-0d85-4ad6-8852-577cd5c0ee02",
+      "profileUrls": []
+    },
+    "ocd-person_dff0e200-fd8c-4ada-ac3d-e014a529dd59": {
+      "displayName": "Adam Lee",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/cc770c67-4f1f-4e24-a168-4a359d33b108_ALEE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dff0e200-fd8c-4ada-ac3d-e014a529dd59",
+      "email": "adam.lee@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dff0e200-fd8c-4ada-ac3d-e014a529dd59"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dff0e200-fd8c-4ada-ac3d-e014a529dd59",
+      "profileUrls": []
+    },
+    "ocd-person_4bc2b129-52c1-4dfd-99af-dd38f620183a": {
+      "displayName": "Alicia Collins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4bc2b129-52c1-4dfd-99af-dd38f620183a",
+      "email": "alicia.collins@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4bc2b129-52c1-4dfd-99af-dd38f620183a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4bc2b129-52c1-4dfd-99af-dd38f620183a",
+      "profileUrls": []
+    },
+    "ocd-person_82b51bea-5f96-46d6-bbcf-4d973f701b27": {
+      "displayName": "Allison Hepler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/82b51bea-5f96-46d6-bbcf-4d973f701b27",
+      "email": "allison.hepler@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82b51bea-5f96-46d6-bbcf-4d973f701b27"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/82b51bea-5f96-46d6-bbcf-4d973f701b27",
+      "profileUrls": []
+    },
+    "ocd-person_1e7a6a8f-7160-4bee-80d1-b1dc47b3db4f": {
+      "displayName": "Amanda Collamore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e7a6a8f-7160-4bee-80d1-b1dc47b3db4f",
+      "email": "amanda.collamore@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e7a6a8f-7160-4bee-80d1-b1dc47b3db4f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e7a6a8f-7160-4bee-80d1-b1dc47b3db4f",
+      "profileUrls": []
+    },
+    "ocd-person_8f61f208-cf99-489a-aa36-847438b0ed60": {
+      "displayName": "Ambureen Rana",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/1f89f046-4256-4341-9236-68c67e6efd77_ARANA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f61f208-cf99-489a-aa36-847438b0ed60",
+      "email": "ambureen.rana@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f61f208-cf99-489a-aa36-847438b0ed60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8f61f208-cf99-489a-aa36-847438b0ed60",
+      "profileUrls": []
+    },
+    "ocd-person_20082672-8aa7-4d49-bad7-fe5a92d1720d": {
+      "displayName": "Amy Arata",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/20082672-8aa7-4d49-bad7-fe5a92d1720d",
+      "email": "amy.arata@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20082672-8aa7-4d49-bad7-fe5a92d1720d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20082672-8aa7-4d49-bad7-fe5a92d1720d",
+      "profileUrls": []
+    },
+    "ocd-person_d9825f86-280b-4b70-9a6e-2bb7f02e239a": {
+      "displayName": "Amy Kuhn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a99f9866-50ae-4e3a-8eee-10a3e0d00dce_AKUHN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9825f86-280b-4b70-9a6e-2bb7f02e239a",
+      "email": "amy.kuhn@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9825f86-280b-4b70-9a6e-2bb7f02e239a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9825f86-280b-4b70-9a6e-2bb7f02e239a",
+      "profileUrls": []
+    },
+    "ocd-person_42c79801-802e-4f3d-8917-f3f956766e50": {
+      "displayName": "Amy Roeder",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/42c79801-802e-4f3d-8917-f3f956766e50",
+      "email": "amy.roeder@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/42c79801-802e-4f3d-8917-f3f956766e50"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/42c79801-802e-4f3d-8917-f3f956766e50",
+      "profileUrls": []
+    },
+    "ocd-person_8646c09c-1d84-4065-bcf2-8be6a8baf494": {
+      "displayName": "Ann Fredericks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "143",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8646c09c-1d84-4065-bcf2-8be6a8baf494",
+      "email": "ann.fredericks@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8646c09c-1d84-4065-bcf2-8be6a8baf494"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8646c09c-1d84-4065-bcf2-8be6a8baf494",
+      "profileUrls": []
+    },
+    "ocd-person_187c138c-d84d-4813-884e-553b8a9354f1": {
+      "displayName": "Ann Matlack",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/187c138c-d84d-4813-884e-553b8a9354f1",
+      "email": "ann.matlack@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/187c138c-d84d-4813-884e-553b8a9354f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/187c138c-d84d-4813-884e-553b8a9354f1",
+      "profileUrls": []
+    },
+    "ocd-person_db11e611-94a4-4451-8486-f941a532789d": {
+      "displayName": "Pinny Beebe-Center",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/beebe-center-1024x1024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/db11e611-94a4-4451-8486-f941a532789d",
+      "email": "anne.beebe-center@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/db11e611-94a4-4451-8486-f941a532789d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/db11e611-94a4-4451-8486-f941a532789d",
+      "profileUrls": []
+    },
+    "ocd-person_50f75f0e-328c-413c-8733-de2872c5b7b0": {
+      "displayName": "Anne Carney",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/carney-web-1-1024x854.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50f75f0e-328c-413c-8733-de2872c5b7b0",
+      "email": "anne.carney@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50f75f0e-328c-413c-8733-de2872c5b7b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50f75f0e-328c-413c-8733-de2872c5b7b0",
+      "profileUrls": []
+    },
+    "ocd-person_56960ccd-b154-42ae-9fb3-c323e07c23b1": {
+      "displayName": "Anne-Marie Mastraccio",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "142",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/56960ccd-b154-42ae-9fb3-c323e07c23b1",
+      "email": "anne-marie.mastraccio@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56960ccd-b154-42ae-9fb3-c323e07c23b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/56960ccd-b154-42ae-9fb3-c323e07c23b1",
+      "profileUrls": []
+    },
+    "ocd-person_2f7e7649-5c68-4f8f-8c9a-7993b66d383a": {
+      "displayName": "Annie Graham",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3c31dd8d-1de9-4bf3-b506-b7c45790974f_AGRAHAM.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f7e7649-5c68-4f8f-8c9a-7993b66d383a",
+      "email": "anne.graham@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f7e7649-5c68-4f8f-8c9a-7993b66d383a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f7e7649-5c68-4f8f-8c9a-7993b66d383a",
+      "profileUrls": []
+    },
+    "ocd-person_7777fc5c-d508-4332-aac4-ec4799cf1721": {
+      "displayName": "Art Bell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7777fc5c-d508-4332-aac4-ec4799cf1721",
+      "email": "arthur.bell@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7777fc5c-d508-4332-aac4-ec4799cf1721"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7777fc5c-d508-4332-aac4-ec4799cf1721",
+      "profileUrls": []
+    },
+    "ocd-person_28891c40-a850-4e37-a339-4f60976ab515": {
+      "displayName": "Artie Mingo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/a95e40c7-2d4d-43b4-9294-4c29dced0cc4_Mingo-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/28891c40-a850-4e37-a339-4f60976ab515",
+      "email": "arthur.mingo@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28891c40-a850-4e37-a339-4f60976ab515"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/28891c40-a850-4e37-a339-4f60976ab515",
+      "profileUrls": []
+    },
+    "ocd-person_72cc3b25-8e1e-4095-93be-216ee191572c": {
+      "displayName": "Barbara Bagshaw",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/d2a8373a-d1e8-4e25-936a-4fbcd3ac4087_BBAGSHAW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72cc3b25-8e1e-4095-93be-216ee191572c",
+      "email": "barbara.bagshaw@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72cc3b25-8e1e-4095-93be-216ee191572c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72cc3b25-8e1e-4095-93be-216ee191572c",
+      "profileUrls": []
+    },
+    "ocd-person_f52b3788-349b-4b6c-84a3-72d02a953616": {
+      "displayName": "Ben Hymes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/04372b02-d30f-4b91-a71e-0d7e188b385f_HYMES.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f52b3788-349b-4b6c-84a3-72d02a953616",
+      "email": "benjamin.hymes@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f52b3788-349b-4b6c-84a3-72d02a953616"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f52b3788-349b-4b6c-84a3-72d02a953616",
+      "profileUrls": []
+    },
+    "ocd-person_43c2650b-6248-46f9-a553-8c2bd0bab294": {
+      "displayName": "Billy Bob Faulkingham",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b1dc14b4-920f-4f14-99c9-bce559bceb76_FaulkinghamNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43c2650b-6248-46f9-a553-8c2bd0bab294",
+      "email": "william.faulkingham@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43c2650b-6248-46f9-a553-8c2bd0bab294"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43c2650b-6248-46f9-a553-8c2bd0bab294",
+      "profileUrls": []
+    },
+    "ocd-person_72193c8f-2b94-4e56-bff4-482bde6037eb": {
+      "displayName": "Brad Farrin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/farrin-bradlee-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72193c8f-2b94-4e56-bff4-482bde6037eb",
+      "email": "brad.farrin@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72193c8f-2b94-4e56-bff4-482bde6037eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72193c8f-2b94-4e56-bff4-482bde6037eb",
+      "profileUrls": []
+    },
+    "ocd-person_81ab0331-83cd-4551-bf74-b732623c86b8": {
+      "displayName": "Brian Reynolds",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "Houlton Band of Maliseet Indians",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/909de2c4-7928-4af4-8767-3f32cbb0fab6_Reynolds-R-2025.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/81ab0331-83cd-4551-bf74-b732623c86b8",
+      "email": "brian.reynolds@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/81ab0331-83cd-4551-bf74-b732623c86b8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/81ab0331-83cd-4551-bf74-b732623c86b8",
+      "profileUrls": []
+    },
+    "ocd-person_0b3965de-8fe2-42b4-bc21-115d6b2b470f": {
+      "displayName": "Bruce Bickford",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/6512eb18-497f-48cf-8e14-5c46c8827181_bickba.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b3965de-8fe2-42b4-bc21-115d6b2b470f",
+      "email": "bruce.bickford@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b3965de-8fe2-42b4-bc21-115d6b2b470f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0b3965de-8fe2-42b4-bc21-115d6b2b470f",
+      "profileUrls": []
+    },
+    "ocd-person_cf1f0a32-7107-44ea-96f2-1f3c604d87cc": {
+      "displayName": "Caldwell Jackson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/4a816ecf-f3c1-49e1-88e9-f7a4d18cb5de_JACKSON.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf1f0a32-7107-44ea-96f2-1f3c604d87cc",
+      "email": "caldwell.jackson@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf1f0a32-7107-44ea-96f2-1f3c604d87cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cf1f0a32-7107-44ea-96f2-1f3c604d87cc",
+      "profileUrls": []
+    },
+    "ocd-person_38a3d5d7-cc62-4479-bfba-03d40099e7cd": {
+      "displayName": "Cameron Reny",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/reny-2.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38a3d5d7-cc62-4479-bfba-03d40099e7cd",
+      "email": "cameron.reny@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38a3d5d7-cc62-4479-bfba-03d40099e7cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38a3d5d7-cc62-4479-bfba-03d40099e7cd",
+      "profileUrls": []
+    },
+    "ocd-person_e1e7623e-aee4-4631-942c-e65c56d514c3": {
+      "displayName": "Cassie Julia",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1e7623e-aee4-4631-942c-e65c56d514c3",
+      "email": "cassie.julia@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1e7623e-aee4-4631-942c-e65c56d514c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e1e7623e-aee4-4631-942c-e65c56d514c3",
+      "profileUrls": []
+    },
+    "ocd-person_1793f579-da58-422f-bc22-36da20ce246c": {
+      "displayName": "Chad Perkins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a6f40ce5-a695-480d-92cf-cfe044f027ac_CPERKINS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1793f579-da58-422f-bc22-36da20ce246c",
+      "email": "chad.perkins@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1793f579-da58-422f-bc22-36da20ce246c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1793f579-da58-422f-bc22-36da20ce246c",
+      "profileUrls": []
+    },
+    "ocd-person_d87034c7-fd93-4ba1-a61b-f4ea810506c9": {
+      "displayName": "Charles Skold",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "119",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/f62e4eee-633b-458e-9410-219176bec3a2_CSKOLD.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d87034c7-fd93-4ba1-a61b-f4ea810506c9",
+      "email": "charles.skold@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d87034c7-fd93-4ba1-a61b-f4ea810506c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d87034c7-fd93-4ba1-a61b-f4ea810506c9",
+      "profileUrls": []
+    },
+    "ocd-person_cef7caa9-828c-4272-a694-2aa16a5397ea": {
+      "displayName": "Cheryl Golek",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/bedcf53e-b367-42a7-9db6-a1c317f925af_GOLEK.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cef7caa9-828c-4272-a694-2aa16a5397ea",
+      "email": "cheryl.golek@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cef7caa9-828c-4272-a694-2aa16a5397ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cef7caa9-828c-4272-a694-2aa16a5397ea",
+      "profileUrls": []
+    },
+    "ocd-person_bdb29bb6-c6a2-461a-8527-06ac1ba20049": {
+      "displayName": "Christina Mitchell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdb29bb6-c6a2-461a-8527-06ac1ba20049",
+      "email": "christina.mitchell@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdb29bb6-c6a2-461a-8527-06ac1ba20049"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bdb29bb6-c6a2-461a-8527-06ac1ba20049",
+      "profileUrls": []
+    },
+    "ocd-person_14000c75-b0e9-451c-a081-9121970897de": {
+      "displayName": "Christopher Kessler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "121",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/14000c75-b0e9-451c-a081-9121970897de",
+      "email": "christopher.kessler@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/14000c75-b0e9-451c-a081-9121970897de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/14000c75-b0e9-451c-a081-9121970897de",
+      "profileUrls": []
+    },
+    "ocd-person_5a475e6f-5277-425e-bb09-1c55facbc736": {
+      "displayName": "Craig Hickman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/hickman-1024x1024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a475e6f-5277-425e-bb09-1c55facbc736",
+      "email": "craig.hickman@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a475e6f-5277-425e-bb09-1c55facbc736"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a475e6f-5277-425e-bb09-1c55facbc736",
+      "profileUrls": []
+    },
+    "ocd-person_49a5c100-0379-4ce8-af49-de4c4f817abc": {
+      "displayName": "Dani O'Halloran",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/49a5c100-0379-4ce8-af49-de4c4f817abc",
+      "email": "dani.o'halloran@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/49a5c100-0379-4ce8-af49-de4c4f817abc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/49a5c100-0379-4ce8-af49-de4c4f817abc",
+      "profileUrls": []
+    },
+    "ocd-person_eb5efd36-8020-46f1-a6ef-6dac6873f692": {
+      "displayName": "Dan Ankeles",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/4ce09159-182e-48aa-93cb-0c127b0abe7c_ANKELES.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb5efd36-8020-46f1-a6ef-6dac6873f692",
+      "email": "daniel.ankeles@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb5efd36-8020-46f1-a6ef-6dac6873f692"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eb5efd36-8020-46f1-a6ef-6dac6873f692",
+      "profileUrls": []
+    },
+    "ocd-person_43e6cd5d-1e16-4099-b46b-1b6883e679b6": {
+      "displayName": "Dan Shagoury",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/43e6cd5d-1e16-4099-b46b-1b6883e679b6",
+      "email": "daniel.shagoury@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43e6cd5d-1e16-4099-b46b-1b6883e679b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43e6cd5d-1e16-4099-b46b-1b6883e679b6",
+      "profileUrls": []
+    },
+    "ocd-person_f9010476-1b1e-4407-b672-b81cd0ee8ae6": {
+      "displayName": "Dan Sayre",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "135",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/5eaede44-a899-42af-a114-5ea2bc5af4db_DSAYRE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f9010476-1b1e-4407-b672-b81cd0ee8ae6",
+      "email": "daniel.sayre@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f9010476-1b1e-4407-b672-b81cd0ee8ae6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f9010476-1b1e-4407-b672-b81cd0ee8ae6",
+      "profileUrls": []
+    },
+    "ocd-person_1e9dcfd4-a93c-49e3-9099-fa4a85f732d0": {
+      "displayName": "Dave Rollins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e9dcfd4-a93c-49e3-9099-fa4a85f732d0",
+      "email": "david.rollins@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e9dcfd4-a93c-49e3-9099-fa4a85f732d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e9dcfd4-a93c-49e3-9099-fa4a85f732d0",
+      "profileUrls": []
+    },
+    "ocd-person_8dd63807-ac15-408c-97de-c8e9195a6a42": {
+      "displayName": "David Sinclair",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/10a6470d-cab7-4912-8ce5-b2ed172f4f28_SinclairCropped3.JPG",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8dd63807-ac15-408c-97de-c8e9195a6a42",
+      "email": "david.sinclair@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8dd63807-ac15-408c-97de-c8e9195a6a42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8dd63807-ac15-408c-97de-c8e9195a6a42",
+      "profileUrls": []
+    },
+    "ocd-person_30414bf4-13ad-4bd5-a1d9-3cf11be6464d": {
+      "displayName": "Woody Woodsome",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "139",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/woodsome-5x7-2.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/30414bf4-13ad-4bd5-a1d9-3cf11be6464d",
+      "email": "david.woodsome@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30414bf4-13ad-4bd5-a1d9-3cf11be6464d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/30414bf4-13ad-4bd5-a1d9-3cf11be6464d",
+      "profileUrls": []
+    },
+    "ocd-person_b3f3ab98-9169-42f8-b7d7-c04b3bdfb545": {
+      "displayName": "David Haggan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/ef1b37a7-5997-414d-9ae4-6f38e8f619d8_haggdg.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b3f3ab98-9169-42f8-b7d7-c04b3bdfb545",
+      "email": "david.haggan@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b3f3ab98-9169-42f8-b7d7-c04b3bdfb545"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b3f3ab98-9169-42f8-b7d7-c04b3bdfb545",
+      "profileUrls": []
+    },
+    "ocd-person_f338ea4f-b539-450c-bca4-161c427bb81a": {
+      "displayName": "David Boyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f338ea4f-b539-450c-bca4-161c427bb81a",
+      "email": "david.boyer@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f338ea4f-b539-450c-bca4-161c427bb81a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f338ea4f-b539-450c-bca4-161c427bb81a",
+      "profileUrls": []
+    },
+    "ocd-person_8bc14822-ff62-4ffe-bf42-4114bd5bd99b": {
+      "displayName": "Dean Cray",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/898a0677-23f7-4936-a1a4-c913ae94227c_CRAY.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8bc14822-ff62-4ffe-bf42-4114bd5bd99b",
+      "email": "dean.cray@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8bc14822-ff62-4ffe-bf42-4114bd5bd99b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8bc14822-ff62-4ffe-bf42-4114bd5bd99b",
+      "profileUrls": []
+    },
+    "ocd-person_0321d169-de06-4377-8cd5-6cdb51471393": {
+      "displayName": "Denise Tepler",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/da8c36fc-c7af-419a-b9a9-a0b4080be157_teplda[1].jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0321d169-de06-4377-8cd5-6cdb51471393",
+      "email": "denise.tepler@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0321d169-de06-4377-8cd5-6cdb51471393"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0321d169-de06-4377-8cd5-6cdb51471393",
+      "profileUrls": []
+    },
+    "ocd-person_3080d13f-59de-437a-b405-a2313be6ee89": {
+      "displayName": "Deqa Dhalac",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "120",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/57526b13-6bb7-4ccf-b3e4-136ae6208e84_DHALAC.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3080d13f-59de-437a-b405-a2313be6ee89",
+      "email": "deqa.dhalac@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3080d13f-59de-437a-b405-a2313be6ee89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3080d13f-59de-437a-b405-a2313be6ee89",
+      "profileUrls": []
+    },
+    "ocd-person_1b986e08-1270-49ba-b6d0-941a950d3008": {
+      "displayName": "Donald Ardell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3bf42df4-0f16-418b-ad61-621fd8c4c1e0_ARDELL.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b986e08-1270-49ba-b6d0-941a950d3008",
+      "email": "donald.ardell@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b986e08-1270-49ba-b6d0-941a950d3008"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1b986e08-1270-49ba-b6d0-941a950d3008",
+      "profileUrls": []
+    },
+    "ocd-person_d071215f-4839-4c4c-ab4d-f3c7179004a6": {
+      "displayName": "Donna Bailey",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/bailey-donna-6.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d071215f-4839-4c4c-ab4d-f3c7179004a6",
+      "email": "donna.bailey@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d071215f-4839-4c4c-ab4d-f3c7179004a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d071215f-4839-4c4c-ab4d-f3c7179004a6",
+      "profileUrls": []
+    },
+    "ocd-person_81123167-ba38-419a-92e5-fe0102d6a553": {
+      "displayName": "Drew Gattine",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "126",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a5278ffe-f50e-4998-83fb-cad702fc9659_gattam.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/81123167-ba38-419a-92e5-fe0102d6a553",
+      "email": "andrew.gattine@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/81123167-ba38-419a-92e5-fe0102d6a553"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/81123167-ba38-419a-92e5-fe0102d6a553",
+      "profileUrls": []
+    },
+    "ocd-person_03370150-e682-4bce-9989-4a8b73f10042": {
+      "displayName": "Dylan Pugh",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/03370150-e682-4bce-9989-4a8b73f10042",
+      "email": "dylan.pugh@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03370150-e682-4bce-9989-4a8b73f10042"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03370150-e682-4bce-9989-4a8b73f10042",
+      "profileUrls": []
+    },
+    "ocd-person_65c05666-3d38-4098-b2fc-6a519f21f71f": {
+      "displayName": "Ellie Sato",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/65c05666-3d38-4098-b2fc-6a519f21f71f",
+      "email": "eleanor.sato@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65c05666-3d38-4098-b2fc-6a519f21f71f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65c05666-3d38-4098-b2fc-6a519f21f71f",
+      "profileUrls": []
+    },
+    "ocd-person_1e34b996-ad95-4a32-866c-dd65ee82e3f4": {
+      "displayName": "Flavia DeBrito",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e34b996-ad95-4a32-866c-dd65ee82e3f4",
+      "email": "flavia.debrito@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e34b996-ad95-4a32-866c-dd65ee82e3f4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e34b996-ad95-4a32-866c-dd65ee82e3f4",
+      "profileUrls": []
+    },
+    "ocd-person_7893adc7-d4fb-42e4-bae0-1258ce673096": {
+      "displayName": "Gary Drinkwater",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3b421f7d-d986-4022-886f-90d3f5e19f79_drinkwater.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7893adc7-d4fb-42e4-bae0-1258ce673096",
+      "email": "gary.drinkwater@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7893adc7-d4fb-42e4-bae0-1258ce673096"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7893adc7-d4fb-42e4-bae0-1258ce673096",
+      "profileUrls": []
+    },
+    "ocd-person_55262df3-ff33-4e9e-a504-912ac2558ede": {
+      "displayName": "Gary Friedmann",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/55262df3-ff33-4e9e-a504-912ac2558ede",
+      "email": "gary.friedmann@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55262df3-ff33-4e9e-a504-912ac2558ede"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55262df3-ff33-4e9e-a504-912ac2558ede",
+      "profileUrls": []
+    },
+    "ocd-person_6d397c09-c2d3-41ff-b33a-c42efae4f187": {
+      "displayName": "Chip Curry",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/chipcurry-web-1024x683.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d397c09-c2d3-41ff-b33a-c42efae4f187",
+      "email": "chip.curry@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d397c09-c2d3-41ff-b33a-c42efae4f187"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d397c09-c2d3-41ff-b33a-c42efae4f187",
+      "profileUrls": []
+    },
+    "ocd-person_f6eea224-7845-41b1-8e05-030ef3d8d886": {
+      "displayName": "Grayson Lookner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "113",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6eea224-7845-41b1-8e05-030ef3d8d886",
+      "email": "grayson.lookner@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6eea224-7845-41b1-8e05-030ef3d8d886"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f6eea224-7845-41b1-8e05-030ef3d8d886",
+      "profileUrls": []
+    },
+    "ocd-person_90989c27-4cd8-409e-8325-9bd50dac9cf4": {
+      "displayName": "Gregg Swallow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/e42361cf-f827-42a9-85de-64b34fc21ab3_swallow.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/90989c27-4cd8-409e-8325-9bd50dac9cf4",
+      "email": "gregory.swallow@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/90989c27-4cd8-409e-8325-9bd50dac9cf4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/90989c27-4cd8-409e-8325-9bd50dac9cf4",
+      "profileUrls": []
+    },
+    "ocd-person_bd417e77-81d9-4e60-8b2a-b940da10bc37": {
+      "displayName": "Trey Stewart",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/stewart-harold-trey-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd417e77-81d9-4e60-8b2a-b940da10bc37",
+      "email": "trey.stewart@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd417e77-81d9-4e60-8b2a-b940da10bc37"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd417e77-81d9-4e60-8b2a-b940da10bc37",
+      "profileUrls": []
+    },
+    "ocd-person_050d357e-3b22-4647-942f-56c9d8755194": {
+      "displayName": "Henry Ingwersen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/ingwersen-1024x1024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/050d357e-3b22-4647-942f-56c9d8755194",
+      "email": "henry.ingwersen@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/050d357e-3b22-4647-942f-56c9d8755194"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/050d357e-3b22-4647-942f-56c9d8755194",
+      "profileUrls": []
+    },
+    "ocd-person_468ba602-86c5-4293-85b2-45e87313c1c3": {
+      "displayName": "Holly Stover",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/fc29e232-5948-4268-8919-22a92f6ab7ab_stover.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/468ba602-86c5-4293-85b2-45e87313c1c3",
+      "email": "holly.stover@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/468ba602-86c5-4293-85b2-45e87313c1c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/468ba602-86c5-4293-85b2-45e87313c1c3",
+      "profileUrls": []
+    },
+    "ocd-person_cd08563e-987c-4c06-9487-4a22015e18a9": {
+      "displayName": "Holly Eaton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/56d51271-b0dc-43ea-8f70-423d544537d5_EATON.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd08563e-987c-4c06-9487-4a22015e18a9",
+      "email": "holly.eaton@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd08563e-987c-4c06-9487-4a22015e18a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cd08563e-987c-4c06-9487-4a22015e18a9",
+      "profileUrls": []
+    },
+    "ocd-person_82f5c446-4f81-4c54-98ae-7b302003d39d": {
+      "displayName": "Holly Sargent",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "147",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/191052f1-463d-4a44-bfdc-ecde7bb45ec0_SARGENT.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/82f5c446-4f81-4c54-98ae-7b302003d39d",
+      "email": "holly.sargent@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82f5c446-4f81-4c54-98ae-7b302003d39d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/82f5c446-4f81-4c54-98ae-7b302003d39d",
+      "profileUrls": []
+    },
+    "ocd-person_e603c478-27c7-4f68-ba31-4ef3732ab916": {
+      "displayName": "Irene Gifford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/af5019e3-ac57-47c4-bc0e-b9eb39973a6f_GIFFORD.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e603c478-27c7-4f68-ba31-4ef3732ab916",
+      "email": "irene.gifford@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e603c478-27c7-4f68-ba31-4ef3732ab916"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e603c478-27c7-4f68-ba31-4ef3732ab916",
+      "profileUrls": []
+    },
+    "ocd-person_e4f0e3da-2e65-4986-96ad-1ef21f9da73d": {
+      "displayName": "Jim Thorne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/92dc9462-f2b9-4767-8dec-39b147b90d53_ThorneNEWNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4f0e3da-2e65-4986-96ad-1ef21f9da73d",
+      "email": "jim.thorne@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4f0e3da-2e65-4986-96ad-1ef21f9da73d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4f0e3da-2e65-4986-96ad-1ef21f9da73d",
+      "profileUrls": []
+    },
+    "ocd-person_a3281b8a-e758-4804-a964-e8db96d043a8": {
+      "displayName": "Jim Dill",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/dill-5x7.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3281b8a-e758-4804-a964-e8db96d043a8",
+      "email": "james.dill@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3281b8a-e758-4804-a964-e8db96d043a8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3281b8a-e758-4804-a964-e8db96d043a8",
+      "profileUrls": []
+    },
+    "ocd-person_54f9af68-0a59-4cd7-a448-40725e8781ab": {
+      "displayName": "Jim White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/4f4a6b7f-2c72-4910-848e-2f14ebf20832_WHITEJ.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/54f9af68-0a59-4cd7-a448-40725e8781ab",
+      "email": "james.white@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/54f9af68-0a59-4cd7-a448-40725e8781ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/54f9af68-0a59-4cd7-a448-40725e8781ab",
+      "profileUrls": []
+    },
+    "ocd-person_32c9dbd7-beb7-481e-b0f4-22f3eaa00e50": {
+      "displayName": "Jim Libby",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/libby-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32c9dbd7-beb7-481e-b0f4-22f3eaa00e50",
+      "email": "james.libby@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32c9dbd7-beb7-481e-b0f4-22f3eaa00e50"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32c9dbd7-beb7-481e-b0f4-22f3eaa00e50",
+      "profileUrls": []
+    },
+    "ocd-person_b7b97724-7abc-44fb-bace-d3606d3fadb2": {
+      "displayName": "Jan Dodge",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3966d66f-a9d5-4de6-963e-cbe39eacecb3_JDODGE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b7b97724-7abc-44fb-bace-d3606d3fadb2",
+      "email": "jan.dodge@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b7b97724-7abc-44fb-bace-d3606d3fadb2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b7b97724-7abc-44fb-bace-d3606d3fadb2",
+      "profileUrls": []
+    },
+    "ocd-person_3ef077c6-482d-4dc2-92ef-69ac2a09bf06": {
+      "displayName": "Jeff Timberlake",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/timberlake-jeff-3.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ef077c6-482d-4dc2-92ef-69ac2a09bf06",
+      "email": "jeffrey.timberlake@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ef077c6-482d-4dc2-92ef-69ac2a09bf06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ef077c6-482d-4dc2-92ef-69ac2a09bf06",
+      "profileUrls": []
+    },
+    "ocd-person_2288cf22-64f4-4f1f-b5e3-b1ada5c72914": {
+      "displayName": "Jeff Adams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "144",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/19be31f4-e0c7-4466-bcc7-ba2191307f59_ADAMS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2288cf22-64f4-4f1f-b5e3-b1ada5c72914",
+      "email": "jeffrey.adams@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2288cf22-64f4-4f1f-b5e3-b1ada5c72914"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2288cf22-64f4-4f1f-b5e3-b1ada5c72914",
+      "profileUrls": []
+    },
+    "ocd-person_b873e7d2-9103-47e9-8c25-df94056f728d": {
+      "displayName": "Jennifer Poirier",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b873e7d2-9103-47e9-8c25-df94056f728d",
+      "email": "jennifer.poirier@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b873e7d2-9103-47e9-8c25-df94056f728d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b873e7d2-9103-47e9-8c25-df94056f728d",
+      "profileUrls": []
+    },
+    "ocd-person_c2268745-e66c-42d5-93bf-3b52819006e9": {
+      "displayName": "Jill Duson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/duson-3.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2268745-e66c-42d5-93bf-3b52819006e9",
+      "email": "jill.duson@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2268745-e66c-42d5-93bf-3b52819006e9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c2268745-e66c-42d5-93bf-3b52819006e9",
+      "profileUrls": []
+    },
+    "ocd-person_8f4aa04f-f106-456f-a09f-e901c78939b6": {
+      "displayName": "Joe Martin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f4aa04f-f106-456f-a09f-e901c78939b6",
+      "email": "joseph.martin@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f4aa04f-f106-456f-a09f-e901c78939b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8f4aa04f-f106-456f-a09f-e901c78939b6",
+      "profileUrls": []
+    },
+    "ocd-person_d72eadfd-23ee-4ecb-9853-e139ea82aec3": {
+      "displayName": "Jack Ducharme",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d72eadfd-23ee-4ecb-9853-e139ea82aec3",
+      "email": "jack.ducharme@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d72eadfd-23ee-4ecb-9853-e139ea82aec3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d72eadfd-23ee-4ecb-9853-e139ea82aec3",
+      "profileUrls": []
+    },
+    "ocd-person_9a9e7eab-5a12-452d-8d3b-57aa2dfa34b4": {
+      "displayName": "John Eder",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "136",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9a9e7eab-5a12-452d-8d3b-57aa2dfa34b4",
+      "email": "john.eder@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9a9e7eab-5a12-452d-8d3b-57aa2dfa34b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9a9e7eab-5a12-452d-8d3b-57aa2dfa34b4",
+      "profileUrls": []
+    },
+    "ocd-person_34231d57-22e2-4f2f-be41-d2734fa6211f": {
+      "displayName": "Joe Baldacci",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/baldacci-1024x683.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/34231d57-22e2-4f2f-be41-d2734fa6211f",
+      "email": "joe.baldacci@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34231d57-22e2-4f2f-be41-d2734fa6211f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/34231d57-22e2-4f2f-be41-d2734fa6211f",
+      "profileUrls": []
+    },
+    "ocd-person_b6102f7e-216a-4632-901c-25b2b446f080": {
+      "displayName": "Joseph Underwood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6102f7e-216a-4632-901c-25b2b446f080",
+      "email": "joseph.underwood@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6102f7e-216a-4632-901c-25b2b446f080"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6102f7e-216a-4632-901c-25b2b446f080",
+      "profileUrls": []
+    },
+    "ocd-person_8c2c2996-5a72-4c9a-a0d9-958099f3a304": {
+      "displayName": "Joe Rafferty",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/rafferty-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c2c2996-5a72-4c9a-a0d9-958099f3a304",
+      "email": "joe.rafferty@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c2c2996-5a72-4c9a-a0d9-958099f3a304"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c2c2996-5a72-4c9a-a0d9-958099f3a304",
+      "profileUrls": []
+    },
+    "ocd-person_64a07a85-a469-4c9d-9b7c-bf4de46ade74": {
+      "displayName": "Josh Morris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/78e82de0-6a49-4118-9325-db07c8e934df_morris.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64a07a85-a469-4c9d-9b7c-bf4de46ade74",
+      "email": "joshua.morris@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64a07a85-a469-4c9d-9b7c-bf4de46ade74"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64a07a85-a469-4c9d-9b7c-bf4de46ade74",
+      "profileUrls": []
+    },
+    "ocd-person_ec1a81b6-7c7f-4bac-99d4-ab0677e865d1": {
+      "displayName": "Julie McCabe",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec1a81b6-7c7f-4bac-99d4-ab0677e865d1",
+      "email": "julia.mccabe@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec1a81b6-7c7f-4bac-99d4-ab0677e865d1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ec1a81b6-7c7f-4bac-99d4-ab0677e865d1",
+      "profileUrls": []
+    },
+    "ocd-person_80900bc0-7e26-4195-a0af-ec56b9f34fe0": {
+      "displayName": "Karen Montell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/509661e8-e573-4bef-b8ed-47c5c0a586a4_MONTELL.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80900bc0-7e26-4195-a0af-ec56b9f34fe0",
+      "email": "karen.montell@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80900bc0-7e26-4195-a0af-ec56b9f34fe0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80900bc0-7e26-4195-a0af-ec56b9f34fe0",
+      "profileUrls": []
+    },
+    "ocd-person_b07e421b-8c1f-473d-aa7a-10d71e8a443b": {
+      "displayName": "Katrina Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/5d2a8b6b-bea9-4f98-ad05-6d20c8f83aa6_KSMITH.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b07e421b-8c1f-473d-aa7a-10d71e8a443b",
+      "email": "katrina.smith@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b07e421b-8c1f-473d-aa7a-10d71e8a443b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b07e421b-8c1f-473d-aa7a-10d71e8a443b",
+      "profileUrls": []
+    },
+    "ocd-person_8abb4c0b-ed96-442e-8483-93a05845dcc5": {
+      "displayName": "Kelly Murphy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "125",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/17a7b5d3-e413-418b-bad4-831e543f1099_MURPHY.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8abb4c0b-ed96-442e-8483-93a05845dcc5",
+      "email": "kelly.murphy@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8abb4c0b-ed96-442e-8483-93a05845dcc5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8abb4c0b-ed96-442e-8483-93a05845dcc5",
+      "profileUrls": []
+    },
+    "ocd-person_1c52b583-18c3-4e12-ae7a-2b07d589f753": {
+      "displayName": "Ken Fredette",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/2eb41d60-324f-4af1-ac82-41e394b822ca_fredkw.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c52b583-18c3-4e12-ae7a-2b07d589f753",
+      "email": "kenneth.fredette@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c52b583-18c3-4e12-ae7a-2b07d589f753"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c52b583-18c3-4e12-ae7a-2b07d589f753",
+      "profileUrls": []
+    },
+    "ocd-person_f905d6bf-dd0b-4637-94ba-381e14083f6e": {
+      "displayName": "Kilton Webb",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f905d6bf-dd0b-4637-94ba-381e14083f6e",
+      "email": "kilton.webb@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f905d6bf-dd0b-4637-94ba-381e14083f6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f905d6bf-dd0b-4637-94ba-381e14083f6e",
+      "profileUrls": []
+    },
+    "ocd-person_59048d8e-de6a-4f84-aa27-0ae867742214": {
+      "displayName": "Kim Haggan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/633ecbdc-c8fb-433c-b17a-cfd59543905d_Haggan-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/59048d8e-de6a-4f84-aa27-0ae867742214",
+      "email": "kimberly.haggan@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/59048d8e-de6a-4f84-aa27-0ae867742214"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/59048d8e-de6a-4f84-aa27-0ae867742214",
+      "profileUrls": []
+    },
+    "ocd-person_410a9d92-cdb2-4927-b589-72e32d525883": {
+      "displayName": "Kim Pomerleau",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/be0d0db4-52a9-40c7-8300-6cbb2e7e652d_POMERLEAU.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/410a9d92-cdb2-4927-b589-72e32d525883",
+      "email": "kimberly.pomerleau@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/410a9d92-cdb2-4927-b589-72e32d525883"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/410a9d92-cdb2-4927-b589-72e32d525883",
+      "profileUrls": []
+    },
+    "ocd-person_375e5fda-9367-4ce3-a209-1c772c32219f": {
+      "displayName": "Kristi Mathieson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "151",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/61a4ca7c-418f-4f26-a7eb-e355ea89333e_Mathieson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/375e5fda-9367-4ce3-a209-1c772c32219f",
+      "email": "kristi.mathieson@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/375e5fda-9367-4ce3-a209-1c772c32219f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/375e5fda-9367-4ce3-a209-1c772c32219f",
+      "profileUrls": []
+    },
+    "ocd-person_a65cc42d-ae91-4f47-8269-4673f106682f": {
+      "displayName": "Laura Supica",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/1a8dbf21-c24a-4e1c-89e3-53030c1ecfe5_Supica.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a65cc42d-ae91-4f47-8269-4673f106682f",
+      "email": "laura.supica@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a65cc42d-ae91-4f47-8269-4673f106682f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a65cc42d-ae91-4f47-8269-4673f106682f",
+      "profileUrls": []
+    },
+    "ocd-person_5df4dc20-8fb9-432c-8844-c72a66a325d6": {
+      "displayName": "Laurel Libby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5df4dc20-8fb9-432c-8844-c72a66a325d6",
+      "email": "laurel.libby@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5df4dc20-8fb9-432c-8844-c72a66a325d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5df4dc20-8fb9-432c-8844-c72a66a325d6",
+      "profileUrls": []
+    },
+    "ocd-person_051d0089-f1cc-4523-a48d-ae98700165f8": {
+      "displayName": "Laurie Osher",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/051d0089-f1cc-4523-a48d-ae98700165f8",
+      "email": "laurie.osher@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/051d0089-f1cc-4523-a48d-ae98700165f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/051d0089-f1cc-4523-a48d-ae98700165f8",
+      "profileUrls": []
+    },
+    "ocd-person_12fc57e0-db0e-4112-a7c0-226b952a11b8": {
+      "displayName": "Liz Caruso",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/12fc57e0-db0e-4112-a7c0-226b952a11b8",
+      "email": "elizabeth.caruso@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/12fc57e0-db0e-4112-a7c0-226b952a11b8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/12fc57e0-db0e-4112-a7c0-226b952a11b8",
+      "profileUrls": []
+    },
+    "ocd-person_3cdb36ad-77a1-401d-8479-630ae970300b": {
+      "displayName": "Lori Gramlich",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "131",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/d346883e-e53b-4578-bd40-44eb245624e9_gramlich.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3cdb36ad-77a1-401d-8479-630ae970300b",
+      "email": "lori.gramlich@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3cdb36ad-77a1-401d-8479-630ae970300b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3cdb36ad-77a1-401d-8479-630ae970300b",
+      "profileUrls": []
+    },
+    "ocd-person_85c0e0b8-2654-4da5-96e6-8745ec68d0af": {
+      "displayName": "Lucas Lanigan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "141",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/beba31fd-c03d-41e8-91d9-97bf04b13254_LANIGAN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85c0e0b8-2654-4da5-96e6-8745ec68d0af",
+      "email": "lucas.lanigan@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85c0e0b8-2654-4da5-96e6-8745ec68d0af"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/85c0e0b8-2654-4da5-96e6-8745ec68d0af",
+      "profileUrls": []
+    },
+    "ocd-person_1f33e4be-1228-4c31-9b0f-c79012be9d07": {
+      "displayName": "Lucien Daigle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/834a7b36-8074-466c-b489-a7e7894105ed_Daigle-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f33e4be-1228-4c31-9b0f-c79012be9d07",
+      "email": "lucien.daigle@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f33e4be-1228-4c31-9b0f-c79012be9d07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f33e4be-1228-4c31-9b0f-c79012be9d07",
+      "profileUrls": []
+    },
+    "ocd-person_b795e4ca-6b0d-4101-902d-8db5c1b54485": {
+      "displayName": "Lydia Crafts",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/aee526c2-f213-42e1-b859-11325b8c555a_Crafts.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b795e4ca-6b0d-4101-902d-8db5c1b54485",
+      "email": "lydia.crafts@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b795e4ca-6b0d-4101-902d-8db5c1b54485"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b795e4ca-6b0d-4101-902d-8db5c1b54485",
+      "profileUrls": []
+    },
+    "ocd-person_61ef08d1-e345-42af-a56e-4fcd5076f0f5": {
+      "displayName": "Lynn Copeland",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "130",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/61ef08d1-e345-42af-a56e-4fcd5076f0f5",
+      "email": "lynn.copeland@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/61ef08d1-e345-42af-a56e-4fcd5076f0f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/61ef08d1-e345-42af-a56e-4fcd5076f0f5",
+      "profileUrls": []
+    },
+    "ocd-person_0bb988f9-6dca-4fd8-ac06-3603af31094f": {
+      "displayName": "Mana Abdi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/0b0aefe9-d3ab-435e-bf39-4028eaabde3a_MABDI.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bb988f9-6dca-4fd8-ac06-3603af31094f",
+      "email": "mana.abdi@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bb988f9-6dca-4fd8-ac06-3603af31094f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0bb988f9-6dca-4fd8-ac06-3603af31094f",
+      "profileUrls": []
+    },
+    "ocd-person_48305a9e-8f2a-4cea-8689-b93491c82ad5": {
+      "displayName": "Marc Malon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "133",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/24740258-3b61-4d37-9179-239dbb5b64ee_MMALON.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/48305a9e-8f2a-4cea-8689-b93491c82ad5",
+      "email": "marc.malon@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/48305a9e-8f2a-4cea-8689-b93491c82ad5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/48305a9e-8f2a-4cea-8689-b93491c82ad5",
+      "profileUrls": []
+    },
+    "ocd-person_062977a2-a482-4c4f-b053-75cae4bdce31": {
+      "displayName": "Peggy Rotundo",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/rotundo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/062977a2-a482-4c4f-b053-75cae4bdce31",
+      "email": "margaret.rotundo@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/062977a2-a482-4c4f-b053-75cae4bdce31"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/062977a2-a482-4c4f-b053-75cae4bdce31",
+      "profileUrls": []
+    },
+    "ocd-person_24bd9e6e-f10d-4e0d-a4b1-72bbe45f4e0d": {
+      "displayName": "Marianne Moore",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/moore-5x7.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/24bd9e6e-f10d-4e0d-a4b1-72bbe45f4e0d",
+      "email": "marianne.moore@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/24bd9e6e-f10d-4e0d-a4b1-72bbe45f4e0d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/24bd9e6e-f10d-4e0d-a4b1-72bbe45f4e0d",
+      "profileUrls": []
+    },
+    "ocd-person_0e9ec0ba-18f6-4dd5-90c2-5893f0216138": {
+      "displayName": "Mark Cooper",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e9ec0ba-18f6-4dd5-90c2-5893f0216138",
+      "email": "mark.cooper@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e9ec0ba-18f6-4dd5-90c2-5893f0216138"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e9ec0ba-18f6-4dd5-90c2-5893f0216138",
+      "profileUrls": []
+    },
+    "ocd-person_134a1697-216a-4761-827f-840f72c640a0": {
+      "displayName": "Mark Blier",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "138",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/0b41e77d-6373-4758-bc30-be7babfa921e_BlierNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/134a1697-216a-4761-827f-840f72c640a0",
+      "email": "mark.blier@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/134a1697-216a-4761-827f-840f72c640a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/134a1697-216a-4761-827f-840f72c640a0",
+      "profileUrls": []
+    },
+    "ocd-person_ce4a4a85-e41d-410f-bfba-07f7f5b9dee0": {
+      "displayName": "Mark Lawrence",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/lawrence-5x7-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce4a4a85-e41d-410f-bfba-07f7f5b9dee0",
+      "email": "mark.lawrence@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce4a4a85-e41d-410f-bfba-07f7f5b9dee0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ce4a4a85-e41d-410f-bfba-07f7f5b9dee0",
+      "profileUrls": []
+    },
+    "ocd-person_a3a29593-781a-462d-93cc-685be03b3b56": {
+      "displayName": "Mark Babin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/05fa532f-1a27-4521-af69-ceecf5c3311e_BABIN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3a29593-781a-462d-93cc-685be03b3b56",
+      "email": "mark.babin@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3a29593-781a-462d-93cc-685be03b3b56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3a29593-781a-462d-93cc-685be03b3b56",
+      "profileUrls": []
+    },
+    "ocd-person_d16d8ff0-3e6f-4970-9baf-767c9eb09fab": {
+      "displayName": "Mark Walker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/006156d6-d589-47bc-a865-871a85279134_MWALKER.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d16d8ff0-3e6f-4970-9baf-767c9eb09fab",
+      "email": "mark.walker@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d16d8ff0-3e6f-4970-9baf-767c9eb09fab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d16d8ff0-3e6f-4970-9baf-767c9eb09fab",
+      "profileUrls": []
+    },
+    "ocd-person_9b3c17b4-3c7a-4f8d-96bb-8215a385fdd2": {
+      "displayName": "Marshall Archer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "129",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b3c17b4-3c7a-4f8d-96bb-8215a385fdd2",
+      "email": "marshall.archer@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b3c17b4-3c7a-4f8d-96bb-8215a385fdd2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b3c17b4-3c7a-4f8d-96bb-8215a385fdd2",
+      "profileUrls": []
+    },
+    "ocd-person_ef0c0f85-eacc-4f97-9dba-d0781c40f274": {
+      "displayName": "Marygrace Cimino",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/ce529467-4c75-45cf-be2a-29c267886c71_Cimino-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef0c0f85-eacc-4f97-9dba-d0781c40f274",
+      "email": "marygrace.cimino@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef0c0f85-eacc-4f97-9dba-d0781c40f274"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef0c0f85-eacc-4f97-9dba-d0781c40f274",
+      "profileUrls": []
+    },
+    "ocd-person_95538c83-57ab-4334-92a9-1991de0c3c9f": {
+      "displayName": "Mathew McIntyre",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/3194672c-489a-4fb8-a53b-e826685a318e_McIntyre-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95538c83-57ab-4334-92a9-1991de0c3c9f",
+      "email": "mathew.mcintyre@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95538c83-57ab-4334-92a9-1991de0c3c9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95538c83-57ab-4334-92a9-1991de0c3c9f",
+      "profileUrls": []
+    },
+    "ocd-person_dec943c1-07d5-479a-972f-a3c1cc6a2714": {
+      "displayName": "Matt Beck",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "122",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/10b00e2f-ff9f-4f15-b72a-1b8ed89dc9a8_BECK.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dec943c1-07d5-479a-972f-a3c1cc6a2714",
+      "email": "matthew.beck@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dec943c1-07d5-479a-972f-a3c1cc6a2714"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dec943c1-07d5-479a-972f-a3c1cc6a2714",
+      "profileUrls": []
+    },
+    "ocd-person_7f03a30f-5a77-49b2-8c92-57f7a4238052": {
+      "displayName": "Matt Moonen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/5ce2da1b-2227-407f-8f25-9cc5647cf4c5_moonen.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f03a30f-5a77-49b2-8c92-57f7a4238052",
+      "email": "matt.moonen@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f03a30f-5a77-49b2-8c92-57f7a4238052"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f03a30f-5a77-49b2-8c92-57f7a4238052",
+      "profileUrls": []
+    },
+    "ocd-person_863a9ef0-5916-40d6-9929-7a7b498af0ec": {
+      "displayName": "Mattie Daughtry",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/daughtry-matthea-2.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/863a9ef0-5916-40d6-9929-7a7b498af0ec",
+      "email": "mattie.daughtry@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/863a9ef0-5916-40d6-9929-7a7b498af0ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/863a9ef0-5916-40d6-9929-7a7b498af0ec",
+      "profileUrls": []
+    },
+    "ocd-person_f4b39a4f-3a31-4e15-9b0a-459cb260f535": {
+      "displayName": "Matt Harrington",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/harrington-matt.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f4b39a4f-3a31-4e15-9b0a-459cb260f535",
+      "email": "matthew.harrington@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f4b39a4f-3a31-4e15-9b0a-459cb260f535"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f4b39a4f-3a31-4e15-9b0a-459cb260f535",
+      "profileUrls": []
+    },
+    "ocd-person_efda26eb-c8f7-443c-a963-95419878a856": {
+      "displayName": "Melanie Sachs",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/efda26eb-c8f7-443c-a963-95419878a856",
+      "email": "melanie.sachs@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/efda26eb-c8f7-443c-a963-95419878a856"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/efda26eb-c8f7-443c-a963-95419878a856",
+      "profileUrls": []
+    },
+    "ocd-person_b0c25078-ee4b-4638-9523-17997681a6e7": {
+      "displayName": "Michael Brennan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3626b818-d26c-4777-99c6-0a04ef459fc3_brennan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b0c25078-ee4b-4638-9523-17997681a6e7",
+      "email": "michael.brennan@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b0c25078-ee4b-4638-9523-17997681a6e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b0c25078-ee4b-4638-9523-17997681a6e7",
+      "profileUrls": []
+    },
+    "ocd-person_feb330d7-8122-4547-b38a-38279732a9ce": {
+      "displayName": "Michael Lemelin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/2f05ff55-e46c-41ce-b4b9-5d144bc7b7ee_LemelinNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/feb330d7-8122-4547-b38a-38279732a9ce",
+      "email": "michael.lemelin@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/feb330d7-8122-4547-b38a-38279732a9ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/feb330d7-8122-4547-b38a-38279732a9ce",
+      "profileUrls": []
+    },
+    "ocd-person_fc107a79-150e-414f-b796-960c96d75eb6": {
+      "displayName": "Mike Soboleski",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/cb4e1505-8bc4-478c-a23c-d677f2d58e50_MSOBOLESKI.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc107a79-150e-414f-b796-960c96d75eb6",
+      "email": "michael.soboleski@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc107a79-150e-414f-b796-960c96d75eb6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc107a79-150e-414f-b796-960c96d75eb6",
+      "profileUrls": []
+    },
+    "ocd-person_a18c5356-5572-4a99-8a7c-e86105afb821": {
+      "displayName": "Mike Tipping",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/tipping-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a18c5356-5572-4a99-8a7c-e86105afb821",
+      "email": "mike.tipping@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a18c5356-5572-4a99-8a7c-e86105afb821"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a18c5356-5572-4a99-8a7c-e86105afb821",
+      "profileUrls": []
+    },
+    "ocd-person_c3185181-4ae9-42ce-8bf5-9a2f04c2422b": {
+      "displayName": "Mike Lajoie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/5dfb974c-7ace-4bd3-86bf-d975d1ac8aa1_lajoma.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3185181-4ae9-42ce-8bf5-9a2f04c2422b",
+      "email": "michel.lajoie@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3185181-4ae9-42ce-8bf5-9a2f04c2422b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3185181-4ae9-42ce-8bf5-9a2f04c2422b",
+      "profileUrls": []
+    },
+    "ocd-person_e26fdc8a-3099-4ea4-ad2d-1ccdc45ce1e6": {
+      "displayName": "Michele Meyer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "150",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b1004d88-844a-4d6d-9e4a-e6a329b430c9_meyer.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e26fdc8a-3099-4ea4-ad2d-1ccdc45ce1e6",
+      "email": "michele.meyer@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e26fdc8a-3099-4ea4-ad2d-1ccdc45ce1e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e26fdc8a-3099-4ea4-ad2d-1ccdc45ce1e6",
+      "profileUrls": []
+    },
+    "ocd-person_0b6557f4-ce52-460b-99af-ec88b847d81a": {
+      "displayName": "Michelle Boyer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "123",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b6557f4-ce52-460b-99af-ec88b847d81a",
+      "email": "michelle.boyer@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b6557f4-ce52-460b-99af-ec88b847d81a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0b6557f4-ce52-460b-99af-ec88b847d81a",
+      "profileUrls": []
+    },
+    "ocd-person_a2494f1d-e78d-4a29-b631-5c40b3fe43d8": {
+      "displayName": "Mike Lance",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/506f411f-8742-4cf7-b70e-23fb22504635_Lance-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a2494f1d-e78d-4a29-b631-5c40b3fe43d8",
+      "email": "michael.lance@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a2494f1d-e78d-4a29-b631-5c40b3fe43d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a2494f1d-e78d-4a29-b631-5c40b3fe43d8",
+      "profileUrls": []
+    },
+    "ocd-person_648b245c-8c13-4caf-944c-f775ff48aab2": {
+      "displayName": "Mike Ray",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/648b245c-8c13-4caf-944c-f775ff48aab2",
+      "email": "michael.ray@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/648b245c-8c13-4caf-944c-f775ff48aab2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/648b245c-8c13-4caf-944c-f775ff48aab2",
+      "profileUrls": []
+    },
+    "ocd-person_35363ed2-34d2-4f93-bbce-2b0fe26d962e": {
+      "displayName": "Morgan Rielly",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "127",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/35363ed2-34d2-4f93-bbce-2b0fe26d962e",
+      "email": "morgan.rielly@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/35363ed2-34d2-4f93-bbce-2b0fe26d962e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/35363ed2-34d2-4f93-bbce-2b0fe26d962e",
+      "profileUrls": []
+    },
+    "ocd-person_58e6cfa5-f375-4619-b8b3-2ce7d176cb55": {
+      "displayName": "Nancy Theriault",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/58e6cfa5-f375-4619-b8b3-2ce7d176cb55",
+      "email": "nancy.theriault@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58e6cfa5-f375-4619-b8b3-2ce7d176cb55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/58e6cfa5-f375-4619-b8b3-2ce7d176cb55",
+      "profileUrls": []
+    },
+    "ocd-person_bed16528-b0ae-40e0-89a0-7303b946fb71": {
+      "displayName": "Nate Wadsworth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/2925429e-835c-40cd-8b4d-3176e74732b9_wadsnj.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bed16528-b0ae-40e0-89a0-7303b946fb71",
+      "email": "nathan.wadsworth@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bed16528-b0ae-40e0-89a0-7303b946fb71"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bed16528-b0ae-40e0-89a0-7303b946fb71",
+      "profileUrls": []
+    },
+    "ocd-person_69e87146-73a0-434e-9cbb-8d7c80e7ce30": {
+      "displayName": "Nathan Carlow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "137",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/69e87146-73a0-434e-9cbb-8d7c80e7ce30",
+      "email": "nathan.carlow@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69e87146-73a0-434e-9cbb-8d7c80e7ce30"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/69e87146-73a0-434e-9cbb-8d7c80e7ce30",
+      "profileUrls": []
+    },
+    "ocd-person_e53a09e6-a38e-4622-97e4-c40bf2d93faa": {
+      "displayName": "Nicole Grohoski",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/senator-grohoski-photo-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e53a09e6-a38e-4622-97e4-c40bf2d93faa",
+      "email": "nicole.grohoski@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e53a09e6-a38e-4622-97e4-c40bf2d93faa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e53a09e6-a38e-4622-97e4-c40bf2d93faa",
+      "profileUrls": []
+    },
+    "ocd-person_a1ab39cd-e95b-4f16-9fdc-9f7d2685fc45": {
+      "displayName": "Nina Milliken",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1ab39cd-e95b-4f16-9fdc-9f7d2685fc45",
+      "email": "nina.milliken@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1ab39cd-e95b-4f16-9fdc-9f7d2685fc45"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1ab39cd-e95b-4f16-9fdc-9f7d2685fc45",
+      "profileUrls": []
+    },
+    "ocd-person_a3686503-340d-4f8b-91d3-6f8de4d8a55d": {
+      "displayName": "Parnell Terry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3686503-340d-4f8b-91d3-6f8de4d8a55d",
+      "email": "parnell.terry@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3686503-340d-4f8b-91d3-6f8de4d8a55d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3686503-340d-4f8b-91d3-6f8de4d8a55d",
+      "profileUrls": []
+    },
+    "ocd-person_ff5fbabd-df54-46a9-a36c-e78dad524105": {
+      "displayName": "Paul Flynn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/901b5f84-dce7-4b2b-880f-7db6e971a263_Flynn-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff5fbabd-df54-46a9-a36c-e78dad524105",
+      "email": "paul.flynn@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff5fbabd-df54-46a9-a36c-e78dad524105"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ff5fbabd-df54-46a9-a36c-e78dad524105",
+      "profileUrls": []
+    },
+    "ocd-person_dac0a6d5-74a6-4948-8e27-cd036a44668d": {
+      "displayName": "Peter Wood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dac0a6d5-74a6-4948-8e27-cd036a44668d",
+      "email": "peter.wood@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dac0a6d5-74a6-4948-8e27-cd036a44668d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dac0a6d5-74a6-4948-8e27-cd036a44668d",
+      "profileUrls": []
+    },
+    "ocd-person_522f7557-1c06-451b-9c81-78080fc5c21c": {
+      "displayName": "Poppy Arford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/e67bda1d-1bd9-46a4-8dca-4c3616a20dfa_ArfordNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/522f7557-1c06-451b-9c81-78080fc5c21c",
+      "email": "poppy.arford@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/522f7557-1c06-451b-9c81-78080fc5c21c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/522f7557-1c06-451b-9c81-78080fc5c21c",
+      "profileUrls": []
+    },
+    "ocd-person_d2a31aea-936e-459b-85e8-a031ba2756e9": {
+      "displayName": "Quentin Chapman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2a31aea-936e-459b-85e8-a031ba2756e9",
+      "email": "quentin.chapman@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2a31aea-936e-459b-85e8-a031ba2756e9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d2a31aea-936e-459b-85e8-a031ba2756e9",
+      "profileUrls": []
+    },
+    "ocd-person_b61923e6-c463-4df4-95b2-117d74c030bd": {
+      "displayName": "Rachel Henderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/7c8fd3af-5878-4aea-91fe-0faa167ad005_HENDERSON.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b61923e6-c463-4df4-95b2-117d74c030bd",
+      "email": "rachel.henderson@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b61923e6-c463-4df4-95b2-117d74c030bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b61923e6-c463-4df4-95b2-117d74c030bd",
+      "profileUrls": []
+    },
+    "ocd-person_a3fd29b8-0e0e-4559-a71f-6f7cf20be60f": {
+      "displayName": "Rachel Talbot Ross",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/5a851e9e-6f42-4467-adb4-dbfc44dee0ad_talbr_[1].jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3fd29b8-0e0e-4559-a71f-6f7cf20be60f",
+      "email": "rachel.talbotross@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3fd29b8-0e0e-4559-a71f-6f7cf20be60f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3fd29b8-0e0e-4559-a71f-6f7cf20be60f",
+      "profileUrls": []
+    },
+    "ocd-person_ef82117f-6819-4f84-92dc-a49bebded523": {
+      "displayName": "Rafael Macias",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef82117f-6819-4f84-92dc-a49bebded523",
+      "email": "rafael.macias@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef82117f-6819-4f84-92dc-a49bebded523"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef82117f-6819-4f84-92dc-a49bebded523",
+      "profileUrls": []
+    },
+    "ocd-person_abfa3321-4f0f-42a1-81ef-25b5d7bbfd3e": {
+      "displayName": "Randall Greenwood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/abfa3321-4f0f-42a1-81ef-25b5d7bbfd3e",
+      "email": "randall.greenwood@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/abfa3321-4f0f-42a1-81ef-25b5d7bbfd3e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/abfa3321-4f0f-42a1-81ef-25b5d7bbfd3e",
+      "profileUrls": []
+    },
+    "ocd-person_8a7d14ca-669e-4984-8a28-0086e2b9b2ae": {
+      "displayName": "Randy Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a7d14ca-669e-4984-8a28-0086e2b9b2ae",
+      "email": "randall.hall@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8a7d14ca-669e-4984-8a28-0086e2b9b2ae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8a7d14ca-669e-4984-8a28-0086e2b9b2ae",
+      "profileUrls": []
+    },
+    "ocd-person_76ab2f9a-14e8-4eb5-ae0e-1a26e4a3a04c": {
+      "displayName": "Reagan Paul",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/76ab2f9a-14e8-4eb5-ae0e-1a26e4a3a04c",
+      "email": "reagan.paul@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/76ab2f9a-14e8-4eb5-ae0e-1a26e4a3a04c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/76ab2f9a-14e8-4eb5-ae0e-1a26e4a3a04c",
+      "profileUrls": []
+    },
+    "ocd-person_4276be86-7dfa-4817-9792-52622b93ff40": {
+      "displayName": "Rick Bennett",
+      "party": "Independent",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/bennett-5x7.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4276be86-7dfa-4817-9792-52622b93ff40",
+      "email": "richard.bennett@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4276be86-7dfa-4817-9792-52622b93ff40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4276be86-7dfa-4817-9792-52622b93ff40",
+      "profileUrls": []
+    },
+    "ocd-person_6c313875-2dc9-4ef5-b869-c3cc0b7d5c97": {
+      "displayName": "Rick Mason",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/00d3edf9-afa9-42a9-894e-6f123441a00b_MasonNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c313875-2dc9-4ef5-b869-c3cc0b7d5c97",
+      "email": "richard.mason@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c313875-2dc9-4ef5-b869-c3cc0b7d5c97"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c313875-2dc9-4ef5-b869-c3cc0b7d5c97",
+      "profileUrls": []
+    },
+    "ocd-person_0f9ba178-89fb-439e-afa2-c327414d966d": {
+      "displayName": "Dick Campbell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/8be4f86f-6d8b-4193-a213-a97eb6b5ac5b_camprh.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f9ba178-89fb-439e-afa2-c327414d966d",
+      "email": "richard.campbell@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f9ba178-89fb-439e-afa2-c327414d966d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f9ba178-89fb-439e-afa2-c327414d966d",
+      "profileUrls": []
+    },
+    "ocd-person_ec504278-9872-4842-a99c-80b31e563707": {
+      "displayName": "Dick Bradstreet",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/25f23c49-eaab-420a-8fdd-b4d2afb931bc_bradrt.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec504278-9872-4842-a99c-80b31e563707",
+      "email": "dick.bradstreet@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec504278-9872-4842-a99c-80b31e563707"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ec504278-9872-4842-a99c-80b31e563707",
+      "profileUrls": []
+    },
+    "ocd-person_8292a538-3cda-492f-8686-da248f432df3": {
+      "displayName": "Bob Foley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "145",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8292a538-3cda-492f-8686-da248f432df3",
+      "email": "robert.foley@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8292a538-3cda-492f-8686-da248f432df3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8292a538-3cda-492f-8686-da248f432df3",
+      "profileUrls": []
+    },
+    "ocd-person_32f4600c-1bc1-4758-8d94-69878c863e00": {
+      "displayName": "Bob Nutting",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/10857e45-bb21-4dfb-92af-ab7059898dbe_nuttrw.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32f4600c-1bc1-4758-8d94-69878c863e00",
+      "email": "robert.nutting@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32f4600c-1bc1-4758-8d94-69878c863e00"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32f4600c-1bc1-4758-8d94-69878c863e00",
+      "profileUrls": []
+    },
+    "ocd-person_c76a67f9-4d87-4a73-8d89-eea7cd8a3a98": {
+      "displayName": "Roger Albert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/ce15102a-72b1-4d16-adcc-ec90fdd077e0_ALBERT.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c76a67f9-4d87-4a73-8d89-eea7cd8a3a98",
+      "email": "roger.albert@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c76a67f9-4d87-4a73-8d89-eea7cd8a3a98"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c76a67f9-4d87-4a73-8d89-eea7cd8a3a98",
+      "profileUrls": []
+    },
+    "ocd-person_df555146-b927-4268-b8cf-d3d7b0848b14": {
+      "displayName": "Rolf Olsen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/00f934af-625c-437b-93c8-aa709cdce2e1_Olsen-2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df555146-b927-4268-b8cf-d3d7b0848b14",
+      "email": "rolf.olsen@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df555146-b927-4268-b8cf-d3d7b0848b14"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df555146-b927-4268-b8cf-d3d7b0848b14",
+      "profileUrls": []
+    },
+    "ocd-person_6e471a24-9252-4c4d-aff6-a00c0c84604d": {
+      "displayName": "Russ White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e471a24-9252-4c4d-aff6-a00c0c84604d",
+      "email": "russell.white@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e471a24-9252-4c4d-aff6-a00c0c84604d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e471a24-9252-4c4d-aff6-a00c0c84604d",
+      "profileUrls": []
+    },
+    "ocd-person_fa3e8ae3-757e-44fb-9451-6bf381d748ce": {
+      "displayName": "Russell Black",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/black-5x7.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa3e8ae3-757e-44fb-9451-6bf381d748ce",
+      "email": "russell.black@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa3e8ae3-757e-44fb-9451-6bf381d748ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa3e8ae3-757e-44fb-9451-6bf381d748ce",
+      "profileUrls": []
+    },
+    "ocd-person_b890f601-0023-4d87-acf7-a4db5cbf2b62": {
+      "displayName": "Ryan Fecteau",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "132",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b890f601-0023-4d87-acf7-a4db5cbf2b62",
+      "email": "ryan.fecteau@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b890f601-0023-4d87-acf7-a4db5cbf2b62"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b890f601-0023-4d87-acf7-a4db5cbf2b62",
+      "profileUrls": []
+    },
+    "ocd-person_d91a8965-c40d-481f-af61-5acb9b953fd3": {
+      "displayName": "Sally Cluchey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/c6886b51-5eda-49d0-b7ad-a5315555764c_SCLUCHEY.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d91a8965-c40d-481f-af61-5acb9b953fd3",
+      "email": "sally.cluchey@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d91a8965-c40d-481f-af61-5acb9b953fd3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d91a8965-c40d-481f-af61-5acb9b953fd3",
+      "profileUrls": []
+    },
+    "ocd-person_59c5505d-902d-4b6a-b3d5-8e036e640348": {
+      "displayName": "Sam Zager",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "116",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b6cd2a0d-2b96-4103-a43b-bea5aef4a435_Zager.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/59c5505d-902d-4b6a-b3d5-8e036e640348",
+      "email": "sam.zager@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/59c5505d-902d-4b6a-b3d5-8e036e640348"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/59c5505d-902d-4b6a-b3d5-8e036e640348",
+      "profileUrls": []
+    },
+    "ocd-person_07984348-1057-4adf-9816-8407548bdb35": {
+      "displayName": "Scott Harriman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/ddd48478-638e-42c1-93e2-0353f0175cad_Harriman-S-2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07984348-1057-4adf-9816-8407548bdb35",
+      "email": "scott.harriman@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07984348-1057-4adf-9816-8407548bdb35"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07984348-1057-4adf-9816-8407548bdb35",
+      "profileUrls": []
+    },
+    "ocd-person_73dfc0b1-9ce4-4d8e-8119-1dc7396fbb2c": {
+      "displayName": "Scott Cyrway",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/cyrway-5x7-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/73dfc0b1-9ce4-4d8e-8119-1dc7396fbb2c",
+      "email": "scott.cyrway@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73dfc0b1-9ce4-4d8e-8119-1dc7396fbb2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/73dfc0b1-9ce4-4d8e-8119-1dc7396fbb2c",
+      "profileUrls": []
+    },
+    "ocd-person_9db9a9ba-552e-446f-b5a3-58f74596a115": {
+      "displayName": "Sean Faircloth",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/2c8093b5-54a4-4729-881d-dfa0a55451b2_Faircloth-S-2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9db9a9ba-552e-446f-b5a3-58f74596a115",
+      "email": "sean.faircloth@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9db9a9ba-552e-446f-b5a3-58f74596a115"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9db9a9ba-552e-446f-b5a3-58f74596a115",
+      "profileUrls": []
+    },
+    "ocd-person_05a89099-12b0-46b5-9f6e-002e1e621583": {
+      "displayName": "Sharon Frost",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/05a89099-12b0-46b5-9f6e-002e1e621583",
+      "email": "sharon.frost@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/05a89099-12b0-46b5-9f6e-002e1e621583"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/05a89099-12b0-46b5-9f6e-002e1e621583",
+      "profileUrls": []
+    },
+    "ocd-person_7498179f-e3de-47b7-9aee-9abee716522a": {
+      "displayName": "Sheila Lyman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/07bd7878-b32c-4a23-b44a-9f56e3353fdf_LymanNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7498179f-e3de-47b7-9aee-9abee716522a",
+      "email": "sheila.lyman@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7498179f-e3de-47b7-9aee-9abee716522a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7498179f-e3de-47b7-9aee-9abee716522a",
+      "profileUrls": []
+    },
+    "ocd-person_2c48b67e-10dd-4162-af2b-add94f3bc728": {
+      "displayName": "Shelley Rudnicki",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c48b67e-10dd-4162-af2b-add94f3bc728",
+      "email": "shelley.rudnicki@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c48b67e-10dd-4162-af2b-add94f3bc728"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2c48b67e-10dd-4162-af2b-add94f3bc728",
+      "profileUrls": []
+    },
+    "ocd-person_140459ab-ba63-410a-819c-aec28c2f2f66": {
+      "displayName": "Sophie Warren",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "124",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/cf752b53-787f-40ea-980b-165536a3a6c7_Warren.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/140459ab-ba63-410a-819c-aec28c2f2f66",
+      "email": "sophia.warren@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/140459ab-ba63-410a-819c-aec28c2f2f66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/140459ab-ba63-410a-819c-aec28c2f2f66",
+      "profileUrls": []
+    },
+    "ocd-person_3439fe0c-fb43-4977-ac8c-1dd1f8f10e96": {
+      "displayName": "Stacey Guerin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/guerin-headshot-outdoors-rgb.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3439fe0c-fb43-4977-ac8c-1dd1f8f10e96",
+      "email": "stacey.guerin@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3439fe0c-fb43-4977-ac8c-1dd1f8f10e96"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3439fe0c-fb43-4977-ac8c-1dd1f8f10e96",
+      "profileUrls": []
+    },
+    "ocd-person_b060c143-2734-491d-b28f-f6e4e2c77cb8": {
+      "displayName": "Stacy Brenner",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/brenner-1022x1024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b060c143-2734-491d-b28f-f6e4e2c77cb8",
+      "email": "stacy.brenner@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b060c143-2734-491d-b28f-f6e4e2c77cb8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b060c143-2734-491d-b28f-f6e4e2c77cb8",
+      "profileUrls": []
+    },
+    "ocd-person_94645c8f-f06c-485e-b5fa-797e3590ea30": {
+      "displayName": "Steve Wood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/1e90c36e-1b64-464a-8371-c4bb4bad5925_woodsj[1].jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/94645c8f-f06c-485e-b5fa-797e3590ea30",
+      "email": "stephen.wood@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94645c8f-f06c-485e-b5fa-797e3590ea30"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/94645c8f-f06c-485e-b5fa-797e3590ea30",
+      "profileUrls": []
+    },
+    "ocd-person_4cd1a303-929b-43fe-b92c-1cca8a89d302": {
+      "displayName": "Steve Bishop",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4cd1a303-929b-43fe-b92c-1cca8a89d302",
+      "email": "steven.bishop@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4cd1a303-929b-43fe-b92c-1cca8a89d302"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4cd1a303-929b-43fe-b92c-1cca8a89d302",
+      "profileUrls": []
+    },
+    "ocd-person_fb8f35c6-65a4-42d0-9009-3def6dcc62cb": {
+      "displayName": "Steve Bunker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb8f35c6-65a4-42d0-9009-3def6dcc62cb",
+      "email": "stephan.bunker@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb8f35c6-65a4-42d0-9009-3def6dcc62cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb8f35c6-65a4-42d0-9009-3def6dcc62cb",
+      "profileUrls": []
+    },
+    "ocd-person_7d5a163c-a37a-48be-9a3f-2e4b54e3fdd6": {
+      "displayName": "Steven Foster",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d5a163c-a37a-48be-9a3f-2e4b54e3fdd6",
+      "email": "steven.foster@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d5a163c-a37a-48be-9a3f-2e4b54e3fdd6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d5a163c-a37a-48be-9a3f-2e4b54e3fdd6",
+      "profileUrls": []
+    },
+    "ocd-person_2c0651f3-bbea-49c8-9da3-a713953ff4d8": {
+      "displayName": "Sue Bernard",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/bernard-susan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c0651f3-bbea-49c8-9da3-a713953ff4d8",
+      "email": "susan.bernard@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c0651f3-bbea-49c8-9da3-a713953ff4d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2c0651f3-bbea-49c8-9da3-a713953ff4d8",
+      "profileUrls": []
+    },
+    "ocd-person_d43df0c7-0dfd-4640-9881-f37611c15830": {
+      "displayName": "Sue Salisbury",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "128",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/51e7366f-0985-40da-ad18-0933d15e2d99_SalisburyNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d43df0c7-0dfd-4640-9881-f37611c15830",
+      "email": "suzanne.salisbury@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d43df0c7-0dfd-4640-9881-f37611c15830"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d43df0c7-0dfd-4640-9881-f37611c15830",
+      "profileUrls": []
+    },
+    "ocd-person_444d3040-a7ee-4559-8d5f-bfc515617605": {
+      "displayName": "Tammy Schmersal-Burgess",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/c0bba107-42c6-442e-aea6-3cdc8e53c9eb_TBURGESS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/444d3040-a7ee-4559-8d5f-bfc515617605",
+      "email": "tammy.schmersal-burgess@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/444d3040-a7ee-4559-8d5f-bfc515617605"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/444d3040-a7ee-4559-8d5f-bfc515617605",
+      "profileUrls": []
+    },
+    "ocd-person_194ff967-ad0b-4f2d-8cb7-ef1e062b235c": {
+      "displayName": "Tavis Hasenfus",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/7caf9ecd-04e1-4e00-b772-b38616cac2ab_HasenfusNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/194ff967-ad0b-4f2d-8cb7-ef1e062b235c",
+      "email": "tavis.hasenfus@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/194ff967-ad0b-4f2d-8cb7-ef1e062b235c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/194ff967-ad0b-4f2d-8cb7-ef1e062b235c",
+      "profileUrls": []
+    },
+    "ocd-person_0d692e7b-535a-498b-8072-a258806fecb4": {
+      "displayName": "Teresa Pierce",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/pierce-web-748x1024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0d692e7b-535a-498b-8072-a258806fecb4",
+      "email": "teresa.pierce@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0d692e7b-535a-498b-8072-a258806fecb4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0d692e7b-535a-498b-8072-a258806fecb4",
+      "profileUrls": []
+    },
+    "ocd-person_be3df38c-150a-4e3c-8c16-6e97bdbeadc4": {
+      "displayName": "Thomas Lavigne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "148",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/fc7494df-6e51-45a2-9716-43f8d0f0b162_LAVIGNE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be3df38c-150a-4e3c-8c16-6e97bdbeadc4",
+      "email": "thomas.lavigne@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be3df38c-150a-4e3c-8c16-6e97bdbeadc4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be3df38c-150a-4e3c-8c16-6e97bdbeadc4",
+      "profileUrls": []
+    },
+    "ocd-person_524f6cce-8333-442a-aff3-2e92bd9df894": {
+      "displayName": "Tiffany Roberts",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "149",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/524ac892-9d68-4268-8883-b94a2e993161_Roberts.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/524f6cce-8333-442a-aff3-2e92bd9df894",
+      "email": "tiffany.roberts@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/524f6cce-8333-442a-aff3-2e92bd9df894"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/524f6cce-8333-442a-aff3-2e92bd9df894",
+      "profileUrls": []
+    },
+    "ocd-person_2ffd13d7-b22a-4bea-8bc0-eaa6c0a53c17": {
+      "displayName": "Tiffany Strout",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/0cea9b69-973d-411d-bbd7-b5c6e1e6d559_TSTROUT.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ffd13d7-b22a-4bea-8bc0-eaa6c0a53c17",
+      "email": "tiffany.strout@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ffd13d7-b22a-4bea-8bc0-eaa6c0a53c17"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ffd13d7-b22a-4bea-8bc0-eaa6c0a53c17",
+      "profileUrls": []
+    },
+    "ocd-person_2e5b6467-1014-4771-9aae-2c401029ed01": {
+      "displayName": "Timmy Guerrette",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/140ecd56-dda0-495a-8f55-a372f209dcea_TGUERRETTE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2e5b6467-1014-4771-9aae-2c401029ed01",
+      "email": "timothy.guerrette@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2e5b6467-1014-4771-9aae-2c401029ed01"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2e5b6467-1014-4771-9aae-2c401029ed01",
+      "profileUrls": []
+    },
+    "ocd-person_2715d740-16c6-49ec-9224-d3d9a24e47ee": {
+      "displayName": "Tim Nangle",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-me",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/uploads/visual_edit/nangle.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2715d740-16c6-49ec-9224-d3d9a24e47ee",
+      "email": "timothy.nangle@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2715d740-16c6-49ec-9224-d3d9a24e47ee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2715d740-16c6-49ec-9224-d3d9a24e47ee",
+      "profileUrls": []
+    },
+    "ocd-person_10c768fb-c5ef-448e-9759-d76f6c313909": {
+      "displayName": "Traci Gere",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "134",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/593607d8-2dcf-4adc-8351-ebf61eeda842_Gere2021.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10c768fb-c5ef-448e-9759-d76f6c313909",
+      "email": "traci.gere@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10c768fb-c5ef-448e-9759-d76f6c313909"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/10c768fb-c5ef-448e-9759-d76f6c313909",
+      "profileUrls": []
+    },
+    "ocd-person_3853d2fe-2580-4041-abb1-b4136172e9c0": {
+      "displayName": "Tracy Quint",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a2caf281-9523-418e-b5a2-1a0635438985_QuintNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3853d2fe-2580-4041-abb1-b4136172e9c0",
+      "email": "tracy.quint@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3853d2fe-2580-4041-abb1-b4136172e9c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3853d2fe-2580-4041-abb1-b4136172e9c0",
+      "profileUrls": []
+    },
+    "ocd-person_0842c8ba-66a3-4896-aede-def84a65605b": {
+      "displayName": "Valli Geiger",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/b7429307-4ee4-4919-b291-30007ac4f3d6_GeigerNEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0842c8ba-66a3-4896-aede-def84a65605b",
+      "email": "valli.geiger@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0842c8ba-66a3-4896-aede-def84a65605b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0842c8ba-66a3-4896-aede-def84a65605b",
+      "profileUrls": []
+    },
+    "ocd-person_6ec04f29-e02d-4c39-96e8-e9ed823437e7": {
+      "displayName": "Vicki Doudera",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ec04f29-e02d-4c39-96e8-e9ed823437e7",
+      "email": "vicki.doudera@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ec04f29-e02d-4c39-96e8-e9ed823437e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6ec04f29-e02d-4c39-96e8-e9ed823437e7",
+      "profileUrls": []
+    },
+    "ocd-person_3fbfa65e-661c-4b82-a754-9ae0c6956797": {
+      "displayName": "Ed Crockett",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3fbfa65e-661c-4b82-a754-9ae0c6956797",
+      "email": "ed.crockett@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3fbfa65e-661c-4b82-a754-9ae0c6956797"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3fbfa65e-661c-4b82-a754-9ae0c6956797",
+      "profileUrls": []
+    },
+    "ocd-person_7dea9101-48ec-4f1a-871e-a4f1c98b8914": {
+      "displayName": "Gerry Runte",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "146",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/a2caaeac-ae5a-4ffd-b7a6-45e1840bba4b_RUNTE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7dea9101-48ec-4f1a-871e-a4f1c98b8914",
+      "email": "gerry.runte@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7dea9101-48ec-4f1a-871e-a4f1c98b8914"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7dea9101-48ec-4f1a-871e-a4f1c98b8914",
+      "profileUrls": []
+    },
+    "ocd-person_674df0e4-1997-4d43-b377-274485c0cd42": {
+      "displayName": "Wayne Farrin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/674df0e4-1997-4d43-b377-274485c0cd42",
+      "email": "wayne.farrin@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/674df0e4-1997-4d43-b377-274485c0cd42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/674df0e4-1997-4d43-b377-274485c0cd42",
+      "profileUrls": []
+    },
+    "ocd-person_8a75e2da-2389-4052-9592-1e607ba2dfc1": {
+      "displayName": "Wayne Parry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "140",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/64b98aaf-c97d-41c4-88d7-3139d1d72339_Parry.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a75e2da-2389-4052-9592-1e607ba2dfc1",
+      "email": "wayne.parry@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8a75e2da-2389-4052-9592-1e607ba2dfc1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8a75e2da-2389-4052-9592-1e607ba2dfc1",
+      "profileUrls": []
+    },
+    "ocd-person_76a9907f-f257-4621-b176-8e911bb8cf35": {
+      "displayName": "Will Tuell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/Repository/MemberProfiles/359c0f24-8550-4e4a-b28d-6d2d0384c3db_tuelwr%5B1%5D.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/76a9907f-f257-4621-b176-8e911bb8cf35",
+      "email": "william.tuell@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/76a9907f-f257-4621-b176-8e911bb8cf35"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/76a9907f-f257-4621-b176-8e911bb8cf35",
+      "profileUrls": []
+    },
+    "ocd-person_30ae681d-e01b-4305-9c6e-60df2e62b49b": {
+      "displayName": "Bill Pluecker",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/30ae681d-e01b-4305-9c6e-60df2e62b49b",
+      "email": "bill.pluecker@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30ae681d-e01b-4305-9c6e-60df2e62b49b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/30ae681d-e01b-4305-9c6e-60df2e62b49b",
+      "profileUrls": []
+    },
+    "ocd-person_44cd2c44-aa58-4129-bc5f-eefc64bf836f": {
+      "displayName": "Bill Bridgeo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/3f618227-f773-43c5-9a0e-d081871faa0e_WBRIDGEO.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/44cd2c44-aa58-4129-bc5f-eefc64bf836f",
+      "email": "william.bridgeo@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/44cd2c44-aa58-4129-bc5f-eefc64bf836f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/44cd2c44-aa58-4129-bc5f-eefc64bf836f",
+      "profileUrls": []
+    },
+    "ocd-person_17a906a0-129a-46f8-b12e-22910db55dbf": {
+      "displayName": "Yusuf Yusuf",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-me",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/17a906a0-129a-46f8-b12e-22910db55dbf",
+      "email": "yusuf.yusuf@legislature.maine.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17a906a0-129a-46f8-b12e-22910db55dbf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/me.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/17a906a0-129a-46f8-b12e-22910db55dbf",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 188,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-me",
+      "enabled": false
+    }
+  }
+}

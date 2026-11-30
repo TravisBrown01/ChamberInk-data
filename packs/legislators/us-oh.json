@@ -1,0 +1,3266 @@
+{
+  "jurisdictionId": "us-oh",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 130,
+  "legislators": {
+    "ocd-person_0c6a7bcf-e990-41a0-b59c-923f05771880": {
+      "displayName": "Adam Bird",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/adam-c-bird/headshots/thumbnails/medium/adam-c-bird-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c6a7bcf-e990-41a0-b59c-923f05771880",
+      "email": "rep63@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c6a7bcf-e990-41a0-b59c-923f05771880"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0c6a7bcf-e990-41a0-b59c-923f05771880",
+      "profileUrls": []
+    },
+    "ocd-person_78912d95-3dac-4487-810a-74be41508ebb": {
+      "displayName": "Adam Holmes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/adam-holmes/headshots/thumbnails/medium/adam-holmes-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/78912d95-3dac-4487-810a-74be41508ebb",
+      "email": "rep97@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/78912d95-3dac-4487-810a-74be41508ebb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/78912d95-3dac-4487-810a-74be41508ebb",
+      "profileUrls": []
+    },
+    "ocd-person_b04e2962-e7c6-46b8-9a99-d7a6d3a32717": {
+      "displayName": "Adam Mathews",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/adam-mathews/headshots/thumbnails/medium/adam-mathews-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b04e2962-e7c6-46b8-9a99-d7a6d3a32717",
+      "email": "rep56@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b04e2962-e7c6-46b8-9a99-d7a6d3a32717"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b04e2962-e7c6-46b8-9a99-d7a6d3a32717",
+      "profileUrls": []
+    },
+    "ocd-person_6a1fc3b1-ebfd-47b7-adec-ddcd84d137c9": {
+      "displayName": "Al Cutrona",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/al-cutrona/headshots/thumbnails/medium/al-cutrona-february-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a1fc3b1-ebfd-47b7-adec-ddcd84d137c9",
+      "email": "sd33@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a1fc3b1-ebfd-47b7-adec-ddcd84d137c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6a1fc3b1-ebfd-47b7-adec-ddcd84d137c9",
+      "profileUrls": []
+    },
+    "ocd-person_debec71d-fcfb-4422-9c9e-c6a8709cbb3a": {
+      "displayName": "Al Landis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/al-landis/headshots/thumbnails/medium/al-landis-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/debec71d-fcfb-4422-9c9e-c6a8709cbb3a",
+      "email": "sd31@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/debec71d-fcfb-4422-9c9e-c6a8709cbb3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/debec71d-fcfb-4422-9c9e-c6a8709cbb3a",
+      "profileUrls": []
+    },
+    "ocd-person_07c054e9-9a51-41b2-994a-8f63b0148d07": {
+      "displayName": "Andrea White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/andrea-white/headshots/thumbnails/medium/andrea-white-march-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07c054e9-9a51-41b2-994a-8f63b0148d07",
+      "email": "rep36@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07c054e9-9a51-41b2-994a-8f63b0148d07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07c054e9-9a51-41b2-994a-8f63b0148d07",
+      "profileUrls": []
+    },
+    "ocd-person_c61c8eaf-1de9-419d-a5dc-c96787315578": {
+      "displayName": "Andrew Brenner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/andrew-o-brenner/headshots/thumbnails/medium/andrew-o-brenner-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c61c8eaf-1de9-419d-a5dc-c96787315578",
+      "email": "sd19@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c61c8eaf-1de9-419d-a5dc-c96787315578"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c61c8eaf-1de9-419d-a5dc-c96787315578",
+      "profileUrls": []
+    },
+    "ocd-person_4ed8184a-01ff-4bdc-a06c-cbf8b4c73fd6": {
+      "displayName": "Angie King",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/angela-n-king/headshots/thumbnails/medium/angela-n-king-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ed8184a-01ff-4bdc-a06c-cbf8b4c73fd6",
+      "email": "rep84@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ed8184a-01ff-4bdc-a06c-cbf8b4c73fd6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4ed8184a-01ff-4bdc-a06c-cbf8b4c73fd6",
+      "profileUrls": []
+    },
+    "ocd-person_3bfe0748-5423-4fcf-9962-905d2b747f23": {
+      "displayName": "Anita Somani",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/anita-somani/headshots/thumbnails/medium/anita-somani-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3bfe0748-5423-4fcf-9962-905d2b747f23",
+      "email": "rep08@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3bfe0748-5423-4fcf-9962-905d2b747f23"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3bfe0748-5423-4fcf-9962-905d2b747f23",
+      "profileUrls": []
+    },
+    "ocd-person_6d39391d-7068-4ad3-866d-4ee59890ce6e": {
+      "displayName": "Ashley Bryant Bailey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/ashley-bryant-bailey/headshots/thumbnails/medium/ashley-bryant-bailey-may-2026-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d39391d-7068-4ad3-866d-4ee59890ce6e",
+      "email": "rep26@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d39391d-7068-4ad3-866d-4ee59890ce6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d39391d-7068-4ad3-866d-4ee59890ce6e",
+      "profileUrls": []
+    },
+    "ocd-person_550986e6-b595-4fa8-9424-8e09327cf060": {
+      "displayName": "Bernie Willis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/bernard-willis/headshots/thumbnails/medium/bernard-willis-february-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/550986e6-b595-4fa8-9424-8e09327cf060",
+      "email": "rep74@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/550986e6-b595-4fa8-9424-8e09327cf060"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/550986e6-b595-4fa8-9424-8e09327cf060",
+      "profileUrls": []
+    },
+    "ocd-person_dc1a25bf-ebf6-4d5c-b5c3-32f9fdb8b2ed": {
+      "displayName": "Beryl Piccolantonio",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/beryl-brown-piccolantonio/headshots/thumbnails/medium/beryl-piccolantonio-march-2025-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc1a25bf-ebf6-4d5c-b5c3-32f9fdb8b2ed",
+      "email": "rep04@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc1a25bf-ebf6-4d5c-b5c3-32f9fdb8b2ed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dc1a25bf-ebf6-4d5c-b5c3-32f9fdb8b2ed",
+      "profileUrls": []
+    },
+    "ocd-person_de0a6483-7c16-43e1-a76b-c0cc98a9d7ed": {
+      "displayName": "Beth Lear",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/beth-lear/headshots/thumbnails/medium/beth-lear-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de0a6483-7c16-43e1-a76b-c0cc98a9d7ed",
+      "email": "rep61@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de0a6483-7c16-43e1-a76b-c0cc98a9d7ed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de0a6483-7c16-43e1-a76b-c0cc98a9d7ed",
+      "profileUrls": []
+    },
+    "ocd-person_2d01ff0c-25a8-49a2-b571-ab3a7866fcf2": {
+      "displayName": "Beth Liston",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/beth-liston/headshots/thumbnails/medium/beth-liston-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d01ff0c-25a8-49a2-b571-ab3a7866fcf2",
+      "email": "sd16@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d01ff0c-25a8-49a2-b571-ab3a7866fcf2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2d01ff0c-25a8-49a2-b571-ab3a7866fcf2",
+      "profileUrls": []
+    },
+    "ocd-person_10733ff7-ee19-4e86-9b5e-65619ddbf7bf": {
+      "displayName": "Bill Reineke",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/bill-reineke/headshots/thumbnails/medium/bill-reineke-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10733ff7-ee19-4e86-9b5e-65619ddbf7bf",
+      "email": "sd26@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10733ff7-ee19-4e86-9b5e-65619ddbf7bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/10733ff7-ee19-4e86-9b5e-65619ddbf7bf",
+      "profileUrls": []
+    },
+    "ocd-person_4cece9f3-e252-438b-8255-a2150a4ed599": {
+      "displayName": "Bill Roemer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/bill-roemer/headshots/thumbnails/medium/bill-roemer-january-2019-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4cece9f3-e252-438b-8255-a2150a4ed599",
+      "email": "rep31@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4cece9f3-e252-438b-8255-a2150a4ed599"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4cece9f3-e252-438b-8255-a2150a4ed599",
+      "profileUrls": []
+    },
+    "ocd-person_cdc9f705-514e-4445-ac17-9aeac8f67e97": {
+      "displayName": "Bob Peterson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/bob-peterson/headshots/thumbnails/medium/bob-peterson-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cdc9f705-514e-4445-ac17-9aeac8f67e97",
+      "email": "rep91@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cdc9f705-514e-4445-ac17-9aeac8f67e97"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cdc9f705-514e-4445-ac17-9aeac8f67e97",
+      "profileUrls": []
+    },
+    "ocd-person_1895e223-ba42-4e25-8cd0-915ca5cc2829": {
+      "displayName": "Brian Lampton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/brian-e-lampton/headshots/thumbnails/medium/brian-e-lampton-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1895e223-ba42-4e25-8cd0-915ca5cc2829",
+      "email": "rep70@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1895e223-ba42-4e25-8cd0-915ca5cc2829"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1895e223-ba42-4e25-8cd0-915ca5cc2829",
+      "profileUrls": []
+    },
+    "ocd-person_a3ccce64-ea28-47dc-8bab-3af6ed2dd860": {
+      "displayName": "Brian Lorenz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/brian-lorenz/headshots/thumbnails/medium/brian-lorenz-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3ccce64-ea28-47dc-8bab-3af6ed2dd860",
+      "email": "rep60@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3ccce64-ea28-47dc-8bab-3af6ed2dd860"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3ccce64-ea28-47dc-8bab-3af6ed2dd860",
+      "profileUrls": []
+    },
+    "ocd-person_eb5ff860-2126-4ac5-8267-9d2d924c3967": {
+      "displayName": "Brian Chavez",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/brian-m-chavez/headshots/thumbnails/medium/brian-m-chavez-december-2023-headshot-10001385_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb5ff860-2126-4ac5-8267-9d2d924c3967",
+      "email": "sd30@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb5ff860-2126-4ac5-8267-9d2d924c3967"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eb5ff860-2126-4ac5-8267-9d2d924c3967",
+      "profileUrls": []
+    },
+    "ocd-person_f4e6c51a-89bd-4841-848b-b1097fd3fc9d": {
+      "displayName": "Brian Stewart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/brian-stewart/headshots/thumbnails/medium/brian-stewart-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f4e6c51a-89bd-4841-848b-b1097fd3fc9d",
+      "email": "rep12@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f4e6c51a-89bd-4841-848b-b1097fd3fc9d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f4e6c51a-89bd-4841-848b-b1097fd3fc9d",
+      "profileUrls": []
+    },
+    "ocd-person_2481dfc7-d260-49c6-9461-9e6048ed27a2": {
+      "displayName": "Bride Sweeney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/bride-rose-sweeney/headshots/thumbnails/medium/bride-rose-sweeney-january-2019-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2481dfc7-d260-49c6-9461-9e6048ed27a2",
+      "email": "rep16@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2481dfc7-d260-49c6-9461-9e6048ed27a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2481dfc7-d260-49c6-9461-9e6048ed27a2",
+      "profileUrls": []
+    },
+    "ocd-person_c58b6767-730d-4486-a08e-462ea3af3bfe": {
+      "displayName": "Allison Russo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/c-allison-russo/headshots/thumbnails/medium/c-allison-russo-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c58b6767-730d-4486-a08e-462ea3af3bfe",
+      "email": "rep07@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c58b6767-730d-4486-a08e-462ea3af3bfe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c58b6767-730d-4486-a08e-462ea3af3bfe",
+      "profileUrls": []
+    },
+    "ocd-person_d7949531-f267-4e99-9611-87b3ec3e04ac": {
+      "displayName": "Casey Weinstein",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/casey-weinstein/headshots/thumbnails/medium/casey-weinstein-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7949531-f267-4e99-9611-87b3ec3e04ac",
+      "email": "sd28@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7949531-f267-4e99-9611-87b3ec3e04ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7949531-f267-4e99-9611-87b3ec3e04ac",
+      "profileUrls": []
+    },
+    "ocd-person_94ba65dd-57c5-4ab0-b607-5e310d50cae0": {
+      "displayName": "Catherine Ingram",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/catherine-d-ingram/headshots/thumbnails/medium/catherine-d-ingram-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/94ba65dd-57c5-4ab0-b607-5e310d50cae0",
+      "email": "sd09@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94ba65dd-57c5-4ab0-b607-5e310d50cae0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/94ba65dd-57c5-4ab0-b607-5e310d50cae0",
+      "profileUrls": []
+    },
+    "ocd-person_5ba7ae7d-2f10-42b7-8784-8e734507ce33": {
+      "displayName": "Cecil Thomas",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/cecil-thomas/headshots/thumbnails/medium/cecil-thomas-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ba7ae7d-2f10-42b7-8784-8e734507ce33",
+      "email": "rep25@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ba7ae7d-2f10-42b7-8784-8e734507ce33"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5ba7ae7d-2f10-42b7-8784-8e734507ce33",
+      "profileUrls": []
+    },
+    "ocd-person_80daf159-0742-4a3f-9575-e6492155c911": {
+      "displayName": "Chris Glassburn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/80daf159-0742-4a3f-9575-e6492155c911",
+      "email": "rep15@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80daf159-0742-4a3f-9575-e6492155c911"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80daf159-0742-4a3f-9575-e6492155c911",
+      "profileUrls": []
+    },
+    "ocd-person_b76c6e1e-8b9d-42bf-b615-73270b132773": {
+      "displayName": "Christine Cockley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b76c6e1e-8b9d-42bf-b615-73270b132773",
+      "email": "rep06@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b76c6e1e-8b9d-42bf-b615-73270b132773"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b76c6e1e-8b9d-42bf-b615-73270b132773",
+      "profileUrls": []
+    },
+    "ocd-person_9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61": {
+      "displayName": "Cindy Abrams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/cindy-abrams/headshots/thumbnails/medium/cindy-abrams-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61",
+      "email": "rep29@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61",
+      "profileUrls": []
+    },
+    "ocd-person_aede29b6-7798-45b7-8401-5004cf1c29f9": {
+      "displayName": "Crystal Lett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aede29b6-7798-45b7-8401-5004cf1c29f9",
+      "email": "rep11@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aede29b6-7798-45b7-8401-5004cf1c29f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aede29b6-7798-45b7-8401-5004cf1c29f9",
+      "profileUrls": []
+    },
+    "ocd-person_1cc15373-6101-48fb-9597-d731c115eb70": {
+      "displayName": "Dani Isaacsohn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/dani-isaacsohn/headshots/thumbnails/medium/dani-isaacsohn-april-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1cc15373-6101-48fb-9597-d731c115eb70",
+      "email": "rep24@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1cc15373-6101-48fb-9597-d731c115eb70"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1cc15373-6101-48fb-9597-d731c115eb70",
+      "profileUrls": []
+    },
+    "ocd-person_04d4dc4f-a38a-4d50-8962-ea961550b2ff": {
+      "displayName": "Dan Troy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/daniel-p-troy/headshots/thumbnails/medium/daniel-p-troy-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04d4dc4f-a38a-4d50-8962-ea961550b2ff",
+      "email": "rep23@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04d4dc4f-a38a-4d50-8962-ea961550b2ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04d4dc4f-a38a-4d50-8962-ea961550b2ff",
+      "profileUrls": []
+    },
+    "ocd-person_a75181f0-f0e8-4af3-aefd-6cc08543af1a": {
+      "displayName": "Darnell Brewer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/darnell-t-brewer/headshots/thumbnails/medium/darnell-t-brewer-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a75181f0-f0e8-4af3-aefd-6cc08543af1a",
+      "email": "rep22@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a75181f0-f0e8-4af3-aefd-6cc08543af1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a75181f0-f0e8-4af3-aefd-6cc08543af1a",
+      "profileUrls": []
+    },
+    "ocd-person_170299dd-f2e4-463e-8b8b-ea3b75946120": {
+      "displayName": "David Thomas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/170299dd-f2e4-463e-8b8b-ea3b75946120",
+      "email": "rep65@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/170299dd-f2e4-463e-8b8b-ea3b75946120"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/170299dd-f2e4-463e-8b8b-ea3b75946120",
+      "profileUrls": []
+    },
+    "ocd-person_826530cc-f105-42c8-96db-e5ff7d1a966d": {
+      "displayName": "Derrick Hall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/826530cc-f105-42c8-96db-e5ff7d1a966d",
+      "email": "rep34@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/826530cc-f105-42c8-96db-e5ff7d1a966d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/826530cc-f105-42c8-96db-e5ff7d1a966d",
+      "profileUrls": []
+    },
+    "ocd-person_86352961-5ebc-408a-9f16-8d801c7476dc": {
+      "displayName": "Desireè Tims",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/86352961-5ebc-408a-9f16-8d801c7476dc",
+      "email": "rep38@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86352961-5ebc-408a-9f16-8d801c7476dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86352961-5ebc-408a-9f16-8d801c7476dc",
+      "profileUrls": []
+    },
+    "ocd-person_deed175e-5c44-48f0-b2c0-baa342b2baf1": {
+      "displayName": "Diane Mullins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/deed175e-5c44-48f0-b2c0-baa342b2baf1",
+      "email": "rep47@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/deed175e-5c44-48f0-b2c0-baa342b2baf1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/deed175e-5c44-48f0-b2c0-baa342b2baf1",
+      "profileUrls": []
+    },
+    "ocd-person_74c1210d-fb56-4522-8d3a-0a2bb08c972b": {
+      "displayName": "Dontavius Jarrells",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/dontavius-l-jarrells/headshots/thumbnails/medium/dontavius-l-jarrells-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/74c1210d-fb56-4522-8d3a-0a2bb08c972b",
+      "email": "rep01@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74c1210d-fb56-4522-8d3a-0a2bb08c972b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/74c1210d-fb56-4522-8d3a-0a2bb08c972b",
+      "profileUrls": []
+    },
+    "ocd-person_bfe003c4-6a28-46d6-b831-07bfe8662926": {
+      "displayName": "Elgin Rogers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/elgin-rogers-jr/headshots/thumbnails/medium/elgin-rogers-jr-november-2022-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bfe003c4-6a28-46d6-b831-07bfe8662926",
+      "email": "rep42@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bfe003c4-6a28-46d6-b831-07bfe8662926"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bfe003c4-6a28-46d6-b831-07bfe8662926",
+      "profileUrls": []
+    },
+    "ocd-person_1ebfe182-1b49-4e69-b7f3-2fd528c70d73": {
+      "displayName": "Eric Synenberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ebfe182-1b49-4e69-b7f3-2fd528c70d73",
+      "email": "rep21@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ebfe182-1b49-4e69-b7f3-2fd528c70d73"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ebfe182-1b49-4e69-b7f3-2fd528c70d73",
+      "profileUrls": []
+    },
+    "ocd-person_ab851536-a9e6-45d7-b2fe-fad70f5acf07": {
+      "displayName": "Erika White",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab851536-a9e6-45d7-b2fe-fad70f5acf07",
+      "email": "rep41@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab851536-a9e6-45d7-b2fe-fad70f5acf07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab851536-a9e6-45d7-b2fe-fad70f5acf07",
+      "profileUrls": []
+    },
+    "ocd-person_04e3c98a-4ede-4501-b914-4fa13fbad194": {
+      "displayName": "Gary Click",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/gary-click/headshots/thumbnails/medium/gary-click-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04e3c98a-4ede-4501-b914-4fa13fbad194",
+      "email": "rep88@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04e3c98a-4ede-4501-b914-4fa13fbad194"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04e3c98a-4ede-4501-b914-4fa13fbad194",
+      "profileUrls": []
+    },
+    "ocd-person_b29aadca-f2da-4f09-8a1d-7aa328768507": {
+      "displayName": "Gayle Manning",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/gayle-manning/headshots/thumbnails/medium/gayle-manning-january-2019-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b29aadca-f2da-4f09-8a1d-7aa328768507",
+      "email": "rep52@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b29aadca-f2da-4f09-8a1d-7aa328768507"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b29aadca-f2da-4f09-8a1d-7aa328768507",
+      "profileUrls": []
+    },
+    "ocd-person_445d3fc7-d9a5-48d8-8869-f023aa274ae7": {
+      "displayName": "George Lang",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/george-f-lang/headshots/thumbnails/medium/george-f-lang-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/445d3fc7-d9a5-48d8-8869-f023aa274ae7",
+      "email": "sd04@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/445d3fc7-d9a5-48d8-8869-f023aa274ae7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/445d3fc7-d9a5-48d8-8869-f023aa274ae7",
+      "profileUrls": []
+    },
+    "ocd-person_82dd3548-078a-41a8-8c5b-6c652d88d0d2": {
+      "displayName": "Haraz Ghanbari",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/haraz-n-ghanbari/headshots/thumbnails/medium/haraz-n-ghanbari-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/82dd3548-078a-41a8-8c5b-6c652d88d0d2",
+      "email": "rep75@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82dd3548-078a-41a8-8c5b-6c652d88d0d2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/82dd3548-078a-41a8-8c5b-6c652d88d0d2",
+      "profileUrls": []
+    },
+    "ocd-person_ed858ef9-97dc-4be8-97ab-006ea96923ae": {
+      "displayName": "Hearcel Craig",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/hearcel-f-craig/headshots/thumbnails/medium/hearcel-f-craig-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed858ef9-97dc-4be8-97ab-006ea96923ae",
+      "email": "sd15@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed858ef9-97dc-4be8-97ab-006ea96923ae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed858ef9-97dc-4be8-97ab-006ea96923ae",
+      "profileUrls": []
+    },
+    "ocd-person_098614cd-1972-4b98-ade6-4f5fa7cefe5b": {
+      "displayName": "Heidi Workman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/098614cd-1972-4b98-ade6-4f5fa7cefe5b",
+      "email": "rep72@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/098614cd-1972-4b98-ade6-4f5fa7cefe5b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/098614cd-1972-4b98-ade6-4f5fa7cefe5b",
+      "profileUrls": []
+    },
+    "ocd-person_ed31c4e5-e835-4c4c-9352-217f5dcf1037": {
+      "displayName": "Ismail Mohamed",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/ismail-mohamed/headshots/thumbnails/medium/ismail-mohamed-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed31c4e5-e835-4c4c-9352-217f5dcf1037",
+      "email": "rep03@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed31c4e5-e835-4c4c-9352-217f5dcf1037"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed31c4e5-e835-4c4c-9352-217f5dcf1037",
+      "profileUrls": []
+    },
+    "ocd-person_9c459852-5ff7-4607-a09a-6ee2480dece1": {
+      "displayName": "Jack Daniels",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c459852-5ff7-4607-a09a-6ee2480dece1",
+      "email": "rep32@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c459852-5ff7-4607-a09a-6ee2480dece1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c459852-5ff7-4607-a09a-6ee2480dece1",
+      "profileUrls": []
+    },
+    "ocd-person_1a598246-01e8-44c8-beca-2c41e1bafb77": {
+      "displayName": "Jim Hoops",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/james-m-hoops/headshots/thumbnails/medium/james-m-hoops-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a598246-01e8-44c8-beca-2c41e1bafb77",
+      "email": "rep81@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a598246-01e8-44c8-beca-2c41e1bafb77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a598246-01e8-44c8-beca-2c41e1bafb77",
+      "profileUrls": []
+    },
+    "ocd-person_4b7cbc16-7a67-4a61-8fd5-77a857270774": {
+      "displayName": "Jamie Callender",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jamie-callender/headshots/thumbnails/medium/jamie-callender-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b7cbc16-7a67-4a61-8fd5-77a857270774",
+      "email": "rep57@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b7cbc16-7a67-4a61-8fd5-77a857270774"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b7cbc16-7a67-4a61-8fd5-77a857270774",
+      "profileUrls": []
+    },
+    "ocd-person_c3b1dc5e-4913-4e2f-b2a8-4db5b3faa1bd": {
+      "displayName": "Jane Timken",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jane-m-timken/headshots/thumbnails/medium/jane-m-timken-march-2025-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3b1dc5e-4913-4e2f-b2a8-4db5b3faa1bd",
+      "email": "sd29@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3b1dc5e-4913-4e2f-b2a8-4db5b3faa1bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3b1dc5e-4913-4e2f-b2a8-4db5b3faa1bd",
+      "profileUrls": []
+    },
+    "ocd-person_fbd5ca34-d2ed-41d0-a0f8-03ee8eca8a4d": {
+      "displayName": "Jason Stephens",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jason-stephens/headshots/thumbnails/medium/jason-stephens-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fbd5ca34-d2ed-41d0-a0f8-03ee8eca8a4d",
+      "email": "rep93@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fbd5ca34-d2ed-41d0-a0f8-03ee8eca8a4d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fbd5ca34-d2ed-41d0-a0f8-03ee8eca8a4d",
+      "profileUrls": []
+    },
+    "ocd-person_392629a2-7bb2-47df-8128-d4cd7d858324": {
+      "displayName": "Jean Schmidt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jean-schmidt/headshots/thumbnails/medium/jean-schmidt-june-2025-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/392629a2-7bb2-47df-8128-d4cd7d858324",
+      "email": "rep62@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/392629a2-7bb2-47df-8128-d4cd7d858324"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/392629a2-7bb2-47df-8128-d4cd7d858324",
+      "profileUrls": []
+    },
+    "ocd-person_60fdc824-a8ab-44fa-80ca-053d8698218e": {
+      "displayName": "Jeff LaRe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jeff-lare/headshots/thumbnails/medium/jeff-lare-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/60fdc824-a8ab-44fa-80ca-053d8698218e",
+      "email": "rep73@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60fdc824-a8ab-44fa-80ca-053d8698218e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60fdc824-a8ab-44fa-80ca-053d8698218e",
+      "profileUrls": []
+    },
+    "ocd-person_4817cf28-df1f-4ccc-bc09-25809222e530": {
+      "displayName": "Jennifer Gross",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jennifer-gross/headshots/thumbnails/medium/jennifer-gross-july-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4817cf28-df1f-4ccc-bc09-25809222e530",
+      "email": "rep45@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4817cf28-df1f-4ccc-bc09-25809222e530"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4817cf28-df1f-4ccc-bc09-25809222e530",
+      "profileUrls": []
+    },
+    "ocd-person_b27fdceb-e9c1-46b8-9fc2-323c3f6f784c": {
+      "displayName": "Jerry Cirino",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jerry-c-cirino/headshots/thumbnails/medium/jerry-c-cirino-march-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b27fdceb-e9c1-46b8-9fc2-323c3f6f784c",
+      "email": "sd18@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b27fdceb-e9c1-46b8-9fc2-323c3f6f784c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b27fdceb-e9c1-46b8-9fc2-323c3f6f784c",
+      "profileUrls": []
+    },
+    "ocd-person_ba95511f-3692-426c-bf85-c41ff737eeec": {
+      "displayName": "Jim Thomas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/jim-thomas/headshots/thumbnails/medium/jim-thomas-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba95511f-3692-426c-bf85-c41ff737eeec",
+      "email": "rep49@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba95511f-3692-426c-bf85-c41ff737eeec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba95511f-3692-426c-bf85-c41ff737eeec",
+      "profileUrls": []
+    },
+    "ocd-person_f1715f7b-6a29-4dd2-a34f-b94c87088890": {
+      "displayName": "Jodi Salvo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1715f7b-6a29-4dd2-a34f-b94c87088890",
+      "email": "rep51@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1715f7b-6a29-4dd2-a34f-b94c87088890"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1715f7b-6a29-4dd2-a34f-b94c87088890",
+      "profileUrls": []
+    },
+    "ocd-person_9d7cc971-9ed9-4918-b93f-39d41d35e565": {
+      "displayName": "Johnathan Newman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d7cc971-9ed9-4918-b93f-39d41d35e565",
+      "email": "rep80@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d7cc971-9ed9-4918-b93f-39d41d35e565"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9d7cc971-9ed9-4918-b93f-39d41d35e565",
+      "profileUrls": []
+    },
+    "ocd-person_9b5a9ff9-b35a-49aa-aa64-5d2bab574843": {
+      "displayName": "Joe Miller",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/joseph-a-miller-iii/headshots/thumbnails/medium/joseph-a-miller-iii-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b5a9ff9-b35a-49aa-aa64-5d2bab574843",
+      "email": "rep53@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b5a9ff9-b35a-49aa-aa64-5d2bab574843"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b5a9ff9-b35a-49aa-aa64-5d2bab574843",
+      "profileUrls": []
+    },
+    "ocd-person_1e52d1da-3e5c-442e-a460-d63b62709edf": {
+      "displayName": "Josh Williams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/josh-williams/headshots/thumbnails/medium/josh-williams-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e52d1da-3e5c-442e-a460-d63b62709edf",
+      "email": "rep44@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e52d1da-3e5c-442e-a460-d63b62709edf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e52d1da-3e5c-442e-a460-d63b62709edf",
+      "profileUrls": []
+    },
+    "ocd-person_ede2c8b0-9c35-4ebf-9a4a-4349fe4cc224": {
+      "displayName": "Juanita Brent",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/juanita-o-brent/headshots/thumbnails/medium/juanita-o-brent-january-2019-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ede2c8b0-9c35-4ebf-9a4a-4349fe4cc224",
+      "email": "rep18@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ede2c8b0-9c35-4ebf-9a4a-4349fe4cc224"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ede2c8b0-9c35-4ebf-9a4a-4349fe4cc224",
+      "profileUrls": []
+    },
+    "ocd-person_9892fcd7-9432-425f-85a6-7599fbe3177d": {
+      "displayName": "Justin Pizzulli",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/justin-pizzulli/headshots/thumbnails/medium/justin-pizzulli-july-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9892fcd7-9432-425f-85a6-7599fbe3177d",
+      "email": "rep90@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9892fcd7-9432-425f-85a6-7599fbe3177d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9892fcd7-9432-425f-85a6-7599fbe3177d",
+      "profileUrls": []
+    },
+    "ocd-person_a13af74a-5ade-4769-8a76-db942fe71002": {
+      "displayName": "Karen Brownlee",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a13af74a-5ade-4769-8a76-db942fe71002",
+      "email": "rep28@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a13af74a-5ade-4769-8a76-db942fe71002"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a13af74a-5ade-4769-8a76-db942fe71002",
+      "profileUrls": []
+    },
+    "ocd-person_97821235-4116-44d1-b58b-acf822bbdc58": {
+      "displayName": "Kellie Deeter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/97821235-4116-44d1-b58b-acf822bbdc58",
+      "email": "rep54@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97821235-4116-44d1-b58b-acf822bbdc58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/97821235-4116-44d1-b58b-acf822bbdc58",
+      "profileUrls": []
+    },
+    "ocd-person_d9c3dfce-8b7f-402f-9dec-5179e38b528f": {
+      "displayName": "Kent Smith",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/kent-smith/headshots/thumbnails/medium/kent-smith-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9c3dfce-8b7f-402f-9dec-5179e38b528f",
+      "email": "sd21@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9c3dfce-8b7f-402f-9dec-5179e38b528f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9c3dfce-8b7f-402f-9dec-5179e38b528f",
+      "profileUrls": []
+    },
+    "ocd-person_cefb7a31-f46c-4145-9f38-901be3b70e60": {
+      "displayName": "Kevin Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/kevin-d-miller/headshots/thumbnails/medium/kevin-d-miller-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cefb7a31-f46c-4145-9f38-901be3b70e60",
+      "email": "rep69@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cefb7a31-f46c-4145-9f38-901be3b70e60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cefb7a31-f46c-4145-9f38-901be3b70e60",
+      "profileUrls": []
+    },
+    "ocd-person_94df9e98-c52e-466a-ba6b-29cc21ee02ea": {
+      "displayName": "Kevin Ritter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/94df9e98-c52e-466a-ba6b-29cc21ee02ea",
+      "email": "rep94@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94df9e98-c52e-466a-ba6b-29cc21ee02ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/94df9e98-c52e-466a-ba6b-29cc21ee02ea",
+      "profileUrls": []
+    },
+    "ocd-person_936e5d50-e145-494b-a397-f56570530816": {
+      "displayName": "Kristina Roegner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/kristina-d-roegner/headshots/thumbnails/medium/kristina-d-roegner-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/936e5d50-e145-494b-a397-f56570530816",
+      "email": "sd27@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/936e5d50-e145-494b-a397-f56570530816"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/936e5d50-e145-494b-a397-f56570530816",
+      "profileUrls": []
+    },
+    "ocd-person_f2e79c7c-7e3a-496d-8f87-d43b62eb54a5": {
+      "displayName": "Kyle Koehler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
+      "email": "sd10@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2e79c7c-7e3a-496d-8f87-d43b62eb54a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
+      "profileUrls": []
+    },
+    "ocd-person_b2c76bf8-569f-4e80-bd3d-fa8273a8356c": {
+      "displayName": "Latyna Humphrey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/latyna-m-humphrey/headshots/thumbnails/medium/latyna-m-humphrey-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2c76bf8-569f-4e80-bd3d-fa8273a8356c",
+      "email": "rep02@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2c76bf8-569f-4e80-bd3d-fa8273a8356c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b2c76bf8-569f-4e80-bd3d-fa8273a8356c",
+      "profileUrls": []
+    },
+    "ocd-person_19cbe255-2cdb-47c4-b70a-693b6bf6665b": {
+      "displayName": "Lauren McNally",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/lauren-mcnally/headshots/thumbnails/medium/lauren-mcnally-february-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/19cbe255-2cdb-47c4-b70a-693b6bf6665b",
+      "email": "rep58@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/19cbe255-2cdb-47c4-b70a-693b6bf6665b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/19cbe255-2cdb-47c4-b70a-693b6bf6665b",
+      "profileUrls": []
+    },
+    "ocd-person_1dcb1bfa-861d-4d16-8d7d-02364e1b4def": {
+      "displayName": "Levi Dean",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1dcb1bfa-861d-4d16-8d7d-02364e1b4def",
+      "email": "rep71@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1dcb1bfa-861d-4d16-8d7d-02364e1b4def"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1dcb1bfa-861d-4d16-8d7d-02364e1b4def",
+      "profileUrls": []
+    },
+    "ocd-person_5a9b2a16-6827-4e00-961a-f3de39538749": {
+      "displayName": "Bill Blessing",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/louis-w-blessing-iii/headshots/thumbnails/medium/louis-w-blessing-iii-march-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a9b2a16-6827-4e00-961a-f3de39538749",
+      "email": "sd08@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a9b2a16-6827-4e00-961a-f3de39538749"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a9b2a16-6827-4e00-961a-f3de39538749",
+      "profileUrls": []
+    },
+    "ocd-person_e4f9416c-1043-4737-899e-31410e94af1d": {
+      "displayName": "Marilyn John",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/marilyn-s-john/headshots/thumbnails/medium/marilyn-s-john-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4f9416c-1043-4737-899e-31410e94af1d",
+      "email": "rep76@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4f9416c-1043-4737-899e-31410e94af1d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4f9416c-1043-4737-899e-31410e94af1d",
+      "profileUrls": []
+    },
+    "ocd-person_292d1329-8a45-402b-8d6e-8f3b4726187a": {
+      "displayName": "Mark Hiner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/292d1329-8a45-402b-8d6e-8f3b4726187a",
+      "email": "rep98@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/292d1329-8a45-402b-8d6e-8f3b4726187a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/292d1329-8a45-402b-8d6e-8f3b4726187a",
+      "profileUrls": []
+    },
+    "ocd-person_4af0e8db-ad18-424f-abfa-ce31e37c0b7d": {
+      "displayName": "Mark Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/mark-johnson/headshots/thumbnails/medium/mark-johnson-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4af0e8db-ad18-424f-abfa-ce31e37c0b7d",
+      "email": "rep92@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4af0e8db-ad18-424f-abfa-ce31e37c0b7d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4af0e8db-ad18-424f-abfa-ce31e37c0b7d",
+      "profileUrls": []
+    },
+    "ocd-person_2ae62dc8-e902-4a8e-99b7-182477c50bc3": {
+      "displayName": "Mark Romanchuk",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/mark-romanchuk/headshots/thumbnails/medium/mark-romanchuk-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ae62dc8-e902-4a8e-99b7-182477c50bc3",
+      "email": "sd22@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ae62dc8-e902-4a8e-99b7-182477c50bc3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ae62dc8-e902-4a8e-99b7-182477c50bc3",
+      "profileUrls": []
+    },
+    "ocd-person_8750be20-9a0c-41e4-bb32-4061c787a7e2": {
+      "displayName": "Mark Sigrist",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8750be20-9a0c-41e4-bb32-4061c787a7e2",
+      "email": "rep10@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8750be20-9a0c-41e4-bb32-4061c787a7e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8750be20-9a0c-41e4-bb32-4061c787a7e2",
+      "profileUrls": []
+    },
+    "ocd-person_23d51717-c6eb-4a2c-bd55-038c72593a61": {
+      "displayName": "Matt Huffman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/matt-huffman/headshots/thumbnails/medium/matt-huffman-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/23d51717-c6eb-4a2c-bd55-038c72593a61",
+      "email": "rep78@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23d51717-c6eb-4a2c-bd55-038c72593a61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/23d51717-c6eb-4a2c-bd55-038c72593a61",
+      "profileUrls": []
+    },
+    "ocd-person_7ab0cf86-d569-4a6e-8677-8cd7721a9475": {
+      "displayName": "Matt Kishman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ab0cf86-d569-4a6e-8677-8cd7721a9475",
+      "email": "rep50@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ab0cf86-d569-4a6e-8677-8cd7721a9475"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7ab0cf86-d569-4a6e-8677-8cd7721a9475",
+      "profileUrls": []
+    },
+    "ocd-person_fb957ddc-f41c-400d-ae32-47f7e729555b": {
+      "displayName": "Melanie Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/melanie-miller/headshots/thumbnails/medium/melanie-miller-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb957ddc-f41c-400d-ae32-47f7e729555b",
+      "email": "rep67@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb957ddc-f41c-400d-ae32-47f7e729555b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb957ddc-f41c-400d-ae32-47f7e729555b",
+      "profileUrls": []
+    },
+    "ocd-person_75257af6-5d83-4d3b-b127-744aaa377c9f": {
+      "displayName": "Meredith Craig",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/75257af6-5d83-4d3b-b127-744aaa377c9f",
+      "email": "rep77@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75257af6-5d83-4d3b-b127-744aaa377c9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/75257af6-5d83-4d3b-b127-744aaa377c9f",
+      "profileUrls": []
+    },
+    "ocd-person_4b1e7c00-c159-407e-83d8-2eb24ba175db": {
+      "displayName": "Meredith Lawson‐Rowe",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b1e7c00-c159-407e-83d8-2eb24ba175db",
+      "email": "rep05@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b1e7c00-c159-407e-83d8-2eb24ba175db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b1e7c00-c159-407e-83d8-2eb24ba175db",
+      "profileUrls": []
+    },
+    "ocd-person_100ae6b0-0c5d-4b97-9ac5-8ccb42b9168b": {
+      "displayName": "Michele Grim",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/michele-grim/headshots/thumbnails/medium/michele-grim-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/100ae6b0-0c5d-4b97-9ac5-8ccb42b9168b",
+      "email": "rep43@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/100ae6b0-0c5d-4b97-9ac5-8ccb42b9168b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/100ae6b0-0c5d-4b97-9ac5-8ccb42b9168b",
+      "profileUrls": []
+    },
+    "ocd-person_79af20c0-6eb6-44a2-ba79-9c7e5e10ea04": {
+      "displayName": "Michele Reynolds",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/michele-reynolds/headshots/thumbnails/medium/michele-reynolds-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/79af20c0-6eb6-44a2-ba79-9c7e5e10ea04",
+      "email": "reynolds@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79af20c0-6eb6-44a2-ba79-9c7e5e10ea04"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/79af20c0-6eb6-44a2-ba79-9c7e5e10ea04",
+      "profileUrls": []
+    },
+    "ocd-person_d06c06f8-2f63-4a29-8388-ed0747b97f48": {
+      "displayName": "Michelle Teska",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d06c06f8-2f63-4a29-8388-ed0747b97f48",
+      "email": "rep55@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d06c06f8-2f63-4a29-8388-ed0747b97f48"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d06c06f8-2f63-4a29-8388-ed0747b97f48",
+      "profileUrls": []
+    },
+    "ocd-person_cc85c295-299f-4de7-bb56-1de3a451951e": {
+      "displayName": "Mike Dovilla",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc85c295-299f-4de7-bb56-1de3a451951e",
+      "email": "rep17@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc85c295-299f-4de7-bb56-1de3a451951e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc85c295-299f-4de7-bb56-1de3a451951e",
+      "profileUrls": []
+    },
+    "ocd-person_72bb7360-10c1-42d9-8781-32ddf8fef5fd": {
+      "displayName": "Mike Odioso",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/72bb7360-10c1-42d9-8781-32ddf8fef5fd",
+      "email": "rep30@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72bb7360-10c1-42d9-8781-32ddf8fef5fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72bb7360-10c1-42d9-8781-32ddf8fef5fd",
+      "profileUrls": []
+    },
+    "ocd-person_062b9622-c2fa-4af2-bbea-704f0450dd47": {
+      "displayName": "Monica Blasdel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/monica-robb-blasdel/headshots/thumbnails/medium/monica-robb-blasdel-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/062b9622-c2fa-4af2-bbea-704f0450dd47",
+      "email": "rep79@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/062b9622-c2fa-4af2-bbea-704f0450dd47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/062b9622-c2fa-4af2-bbea-704f0450dd47",
+      "profileUrls": []
+    },
+    "ocd-person_538fefb8-d8ae-48f5-bb07-4161e2ccac55": {
+      "displayName": "Munira Abdullahi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/munira-abdullahi/headshots/thumbnails/medium/munira-yasin-abdullahi-february-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/538fefb8-d8ae-48f5-bb07-4161e2ccac55",
+      "email": "rep09@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/538fefb8-d8ae-48f5-bb07-4161e2ccac55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/538fefb8-d8ae-48f5-bb07-4161e2ccac55",
+      "profileUrls": []
+    },
+    "ocd-person_64305698-f25c-486e-b57f-00298cfbe15d": {
+      "displayName": "Nick Santucci",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/nick-santucci/headshots/thumbnails/medium/nick-santucci-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64305698-f25c-486e-b57f-00298cfbe15d",
+      "email": "rep64@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64305698-f25c-486e-b57f-00298cfbe15d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64305698-f25c-486e-b57f-00298cfbe15d",
+      "profileUrls": []
+    },
+    "ocd-person_df5c391c-65e8-4d61-a9b9-0249ff6eddb7": {
+      "displayName": "Nickie Antonio",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/nickie-j-antonio/headshots/thumbnails/medium/nickie-j-antonio-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df5c391c-65e8-4d61-a9b9-0249ff6eddb7",
+      "email": "sd23@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df5c391c-65e8-4d61-a9b9-0249ff6eddb7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df5c391c-65e8-4d61-a9b9-0249ff6eddb7",
+      "profileUrls": []
+    },
+    "ocd-person_3329274c-22b6-4b0a-b12a-e64c5733bef9": {
+      "displayName": "Paula Hicks-Hudson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/paula-hicks-hudson/headshots/thumbnails/medium/paula-hicks-hudson-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3329274c-22b6-4b0a-b12a-e64c5733bef9",
+      "email": "sd11@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3329274c-22b6-4b0a-b12a-e64c5733bef9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3329274c-22b6-4b0a-b12a-e64c5733bef9",
+      "profileUrls": []
+    },
+    "ocd-person_1e218942-95f6-43fe-b935-b19ab70fd5fc": {
+      "displayName": "Phil Plummer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/phil-plummer/headshots/thumbnails/medium/phil-plummer-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e218942-95f6-43fe-b935-b19ab70fd5fc",
+      "email": "rep39@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e218942-95f6-43fe-b935-b19ab70fd5fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e218942-95f6-43fe-b935-b19ab70fd5fc",
+      "profileUrls": []
+    },
+    "ocd-person_78d5adbb-ec6a-4212-9cc7-335f5d9ded8c": {
+      "displayName": "Phil Robinson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/phillip-m-robinson-jr/headshots/thumbnails/medium/phillip-m-robinson-jr-january-2019-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/78d5adbb-ec6a-4212-9cc7-335f5d9ded8c",
+      "email": "rep19@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/78d5adbb-ec6a-4212-9cc7-335f5d9ded8c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/78d5adbb-ec6a-4212-9cc7-335f5d9ded8c",
+      "profileUrls": []
+    },
+    "ocd-person_36f320a8-be34-43c2-ac73-ee87fbce6b0c": {
+      "displayName": "Rachel Baker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/rachel-b-baker/headshots/thumbnails/medium/rachel-b-baker-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/36f320a8-be34-43c2-ac73-ee87fbce6b0c",
+      "email": "rep27@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/36f320a8-be34-43c2-ac73-ee87fbce6b0c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/36f320a8-be34-43c2-ac73-ee87fbce6b0c",
+      "profileUrls": []
+    },
+    "ocd-person_d6ca7e4f-dcf2-4aad-a919-a2740bae649a": {
+      "displayName": "Riordan McClain",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/riordan-t-mcclain/headshots/thumbnails/medium/riordan-t-mcclain-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6ca7e4f-dcf2-4aad-a919-a2740bae649a",
+      "email": "rep87@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6ca7e4f-dcf2-4aad-a919-a2740bae649a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6ca7e4f-dcf2-4aad-a919-a2740bae649a",
+      "profileUrls": []
+    },
+    "ocd-person_e0d52f86-e997-4299-9e50-972a2c208c20": {
+      "displayName": "Rob McColley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/rob-mccolley/headshots/thumbnails/medium/rob-mccolley-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0d52f86-e997-4299-9e50-972a2c208c20",
+      "email": "sd01@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0d52f86-e997-4299-9e50-972a2c208c20"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0d52f86-e997-4299-9e50-972a2c208c20",
+      "profileUrls": []
+    },
+    "ocd-person_c34a852a-71fc-4b21-a594-bc4a75b799c8": {
+      "displayName": "Rodney Creech",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/rodney-creech/headshots/thumbnails/medium/rodney-creech-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c34a852a-71fc-4b21-a594-bc4a75b799c8",
+      "email": "rep40@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c34a852a-71fc-4b21-a594-bc4a75b799c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c34a852a-71fc-4b21-a594-bc4a75b799c8",
+      "profileUrls": []
+    },
+    "ocd-person_52608475-9678-45ce-823a-74f9c931682c": {
+      "displayName": "Ron Ferguson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/ron-ferguson/headshots/thumbnails/medium/ron-ferguson-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52608475-9678-45ce-823a-74f9c931682c",
+      "email": "rep96@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52608475-9678-45ce-823a-74f9c931682c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52608475-9678-45ce-823a-74f9c931682c",
+      "profileUrls": []
+    },
+    "ocd-person_73e72147-0d40-4478-bbf6-3419f0e00b46": {
+      "displayName": "Roy Klopfenstein",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/roy-klopfenstein/headshots/thumbnails/medium/roy-klopfenstein-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/73e72147-0d40-4478-bbf6-3419f0e00b46",
+      "email": "rep82@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73e72147-0d40-4478-bbf6-3419f0e00b46"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/73e72147-0d40-4478-bbf6-3419f0e00b46",
+      "profileUrls": []
+    },
+    "ocd-person_d665e333-f7e3-43e2-b440-17920f62c60b": {
+      "displayName": "Sandy O'Brien",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/sandra-obrien/headshots/thumbnails/medium/sandra-obrien-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d665e333-f7e3-43e2-b440-17920f62c60b",
+      "email": "sd32@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d665e333-f7e3-43e2-b440-17920f62c60b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d665e333-f7e3-43e2-b440-17920f62c60b",
+      "profileUrls": []
+    },
+    "ocd-person_5b3a7d10-e745-4985-ade9-d7fff6ae6af4": {
+      "displayName": "Sarah Fowler Arthur",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/sarah-fowler-arthur/headshots/thumbnails/medium/sarah-fowler-arthur-february-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5b3a7d10-e745-4985-ade9-d7fff6ae6af4",
+      "email": "rep99@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5b3a7d10-e745-4985-ade9-d7fff6ae6af4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5b3a7d10-e745-4985-ade9-d7fff6ae6af4",
+      "profileUrls": []
+    },
+    "ocd-person_52424e91-a002-4908-a205-4ea27cfe68da": {
+      "displayName": "Scott Oelslager",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/scott-oelslager/headshots/thumbnails/medium/scott-oelslager-february-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52424e91-a002-4908-a205-4ea27cfe68da",
+      "email": "rep48@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52424e91-a002-4908-a205-4ea27cfe68da"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52424e91-a002-4908-a205-4ea27cfe68da",
+      "profileUrls": []
+    },
+    "ocd-person_f578440a-e5ea-4775-bb41-94adad15fa73": {
+      "displayName": "Sean Hutson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://ohiohouse.gov/assets/people/headshots/medium/3053.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f578440a-e5ea-4775-bb41-94adad15fa73",
+      "email": "rep66@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f578440a-e5ea-4775-bb41-94adad15fa73"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f578440a-e5ea-4775-bb41-94adad15fa73",
+      "profileUrls": []
+    },
+    "ocd-person_993f089c-60bf-418d-9704-fa92e4f01c71": {
+      "displayName": "Sean Brennan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/sean-p-brennan/headshots/thumbnails/medium/sean-p-brennan-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/993f089c-60bf-418d-9704-fa92e4f01c71",
+      "email": "rep14@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/993f089c-60bf-418d-9704-fa92e4f01c71"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/993f089c-60bf-418d-9704-fa92e4f01c71",
+      "profileUrls": []
+    },
+    "ocd-person_bb1ae016-cdfe-48aa-8bc5-9e3636e430f3": {
+      "displayName": "Shane Wilkin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/shane-wilkin/headshots/thumbnails/medium/shane-wilkin-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
+      "email": "sd17@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb1ae016-cdfe-48aa-8bc5-9e3636e430f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
+      "profileUrls": []
+    },
+    "ocd-person_b21d9dcd-21e9-4071-936d-f89fc5d8f643": {
+      "displayName": "Steve Huffman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/stephen-a-huffman/headshots/thumbnails/medium/stephen-a-huffman-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b21d9dcd-21e9-4071-936d-f89fc5d8f643",
+      "email": "sd05@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b21d9dcd-21e9-4071-936d-f89fc5d8f643"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b21d9dcd-21e9-4071-936d-f89fc5d8f643",
+      "profileUrls": []
+    },
+    "ocd-person_854b6ce3-a4e1-46db-959a-aa286e4e8942": {
+      "displayName": "Steve Demetriou",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/steve-demetriou/headshots/thumbnails/medium/steve-demetriou-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/854b6ce3-a4e1-46db-959a-aa286e4e8942",
+      "email": "rep35@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/854b6ce3-a4e1-46db-959a-aa286e4e8942"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/854b6ce3-a4e1-46db-959a-aa286e4e8942",
+      "profileUrls": []
+    },
+    "ocd-person_26444e7e-72b2-4838-bc24-31899c90d504": {
+      "displayName": "Steve Wilson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/steve-wilson/headshots/thumbnails/medium/steve-wilson-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26444e7e-72b2-4838-bc24-31899c90d504",
+      "email": "sd07@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26444e7e-72b2-4838-bc24-31899c90d504"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/26444e7e-72b2-4838-bc24-31899c90d504",
+      "profileUrls": []
+    },
+    "ocd-person_0e44b586-f6a4-44ee-b6b7-37fa8dc2e8cd": {
+      "displayName": "Susan Manchester",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/susan-manchester/headshots/thumbnails/medium/susan-manchester-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e44b586-f6a4-44ee-b6b7-37fa8dc2e8cd",
+      "email": "sd12@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e44b586-f6a4-44ee-b6b7-37fa8dc2e8cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e44b586-f6a4-44ee-b6b7-37fa8dc2e8cd",
+      "profileUrls": []
+    },
+    "ocd-person_a4c53220-d4a7-4591-b2d8-109516dc9401": {
+      "displayName": "Terrence Upchurch",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/terrence-upchurch/headshots/thumbnails/medium/terrence-upchurch-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a4c53220-d4a7-4591-b2d8-109516dc9401",
+      "email": "rep20@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a4c53220-d4a7-4591-b2d8-109516dc9401"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a4c53220-d4a7-4591-b2d8-109516dc9401",
+      "profileUrls": []
+    },
+    "ocd-person_57300c34-0e2d-4e85-bdce-c4fb8c781541": {
+      "displayName": "Terry Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/terry-johnson/headshots/thumbnails/medium/terry-johnson-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57300c34-0e2d-4e85-bdce-c4fb8c781541",
+      "email": "sd14@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57300c34-0e2d-4e85-bdce-c4fb8c781541"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/57300c34-0e2d-4e85-bdce-c4fb8c781541",
+      "profileUrls": []
+    },
+    "ocd-person_16e469e4-8014-4ba2-8fc4-91804d6ef491": {
+      "displayName": "Tex Fischer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/16e469e4-8014-4ba2-8fc4-91804d6ef491",
+      "email": "rep59@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16e469e4-8014-4ba2-8fc4-91804d6ef491"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/16e469e4-8014-4ba2-8fc4-91804d6ef491",
+      "profileUrls": []
+    },
+    "ocd-person_081534e7-8952-47f0-a722-ed627fb32069": {
+      "displayName": "Thad Claggett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/thaddeus-j-claggett/headshots/thumbnails/medium/thaddeus-j-claggett-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/081534e7-8952-47f0-a722-ed627fb32069",
+      "email": "rep68@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/081534e7-8952-47f0-a722-ed627fb32069"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/081534e7-8952-47f0-a722-ed627fb32069",
+      "profileUrls": []
+    },
+    "ocd-person_0fe32749-fe89-4f96-87d3-3d831bea2459": {
+      "displayName": "Theresa Gavarone",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/theresa-gavarone/headshots/thumbnails/medium/theresa-gavarone-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0fe32749-fe89-4f96-87d3-3d831bea2459",
+      "email": "sd02@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0fe32749-fe89-4f96-87d3-3d831bea2459"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0fe32749-fe89-4f96-87d3-3d831bea2459",
+      "profileUrls": []
+    },
+    "ocd-person_a57f6c78-ac58-4f7d-870e-0d8052984cd9": {
+      "displayName": "Tom Patton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/thomas-f-patton/headshots/thumbnails/medium/thomas-f-patton-november-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a57f6c78-ac58-4f7d-870e-0d8052984cd9",
+      "email": "sd24@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a57f6c78-ac58-4f7d-870e-0d8052984cd9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a57f6c78-ac58-4f7d-870e-0d8052984cd9",
+      "profileUrls": []
+    },
+    "ocd-person_7948afad-ec3c-4e4c-a073-305fb8cd1b21": {
+      "displayName": "Thomas Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/thomas-hall/headshots/thumbnails/medium/thomas-hall-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7948afad-ec3c-4e4c-a073-305fb8cd1b21",
+      "email": "rep46@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7948afad-ec3c-4e4c-a073-305fb8cd1b21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7948afad-ec3c-4e4c-a073-305fb8cd1b21",
+      "profileUrls": []
+    },
+    "ocd-person_fa5ff978-34ff-49d1-958e-4e356a8ef9d4": {
+      "displayName": "Tim Barhorst",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/tim-barhorst/headshots/thumbnails/medium/tim-barhorst-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa5ff978-34ff-49d1-958e-4e356a8ef9d4",
+      "email": "rep85@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa5ff978-34ff-49d1-958e-4e356a8ef9d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa5ff978-34ff-49d1-958e-4e356a8ef9d4",
+      "profileUrls": []
+    },
+    "ocd-person_01a80305-a667-4dda-9676-1e678bddde12": {
+      "displayName": "Tim Schaffer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/tim-schaffer/headshots/thumbnails/medium/tim-schaffer-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/01a80305-a667-4dda-9676-1e678bddde12",
+      "email": "sd20@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01a80305-a667-4dda-9676-1e678bddde12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/01a80305-a667-4dda-9676-1e678bddde12",
+      "profileUrls": []
+    },
+    "ocd-person_d2ecec1d-db13-4a47-836b-9e75f3a31c78": {
+      "displayName": "Tom Young",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/tom-young/headshots/thumbnails/medium/tom-young-january-2021-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2ecec1d-db13-4a47-836b-9e75f3a31c78",
+      "email": "rep37@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2ecec1d-db13-4a47-836b-9e75f3a31c78"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d2ecec1d-db13-4a47-836b-9e75f3a31c78",
+      "profileUrls": []
+    },
+    "ocd-person_7bcb4dfa-e4d3-46cd-b158-057b1b4b9a0a": {
+      "displayName": "Tracy Richardson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/tracy-m-richardson/headshots/thumbnails/medium/tracy-m-richardson-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7bcb4dfa-e4d3-46cd-b158-057b1b4b9a0a",
+      "email": "rep86@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7bcb4dfa-e4d3-46cd-b158-057b1b4b9a0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7bcb4dfa-e4d3-46cd-b158-057b1b4b9a0a",
+      "profileUrls": []
+    },
+    "ocd-person_18864718-3e48-4236-9afb-b1a61e4c52e2": {
+      "displayName": "Tristan Rader",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/18864718-3e48-4236-9afb-b1a61e4c52e2",
+      "email": "rep13@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18864718-3e48-4236-9afb-b1a61e4c52e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/18864718-3e48-4236-9afb-b1a61e4c52e2",
+      "profileUrls": []
+    },
+    "ocd-person_09c752d1-59eb-4f43-b401-5092d801f4c1": {
+      "displayName": "Ty Mathews",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/09c752d1-59eb-4f43-b401-5092d801f4c1",
+      "email": "rep83@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/09c752d1-59eb-4f43-b401-5092d801f4c1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/09c752d1-59eb-4f43-b401-5092d801f4c1",
+      "profileUrls": []
+    },
+    "ocd-person_392b392f-7424-4826-9f65-6b84a805473b": {
+      "displayName": "Ty Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/392b392f-7424-4826-9f65-6b84a805473b",
+      "email": "rep95@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/392b392f-7424-4826-9f65-6b84a805473b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/392b392f-7424-4826-9f65-6b84a805473b",
+      "profileUrls": []
+    },
+    "ocd-person_8b367fce-9be2-4848-837a-a475c3d531e4": {
+      "displayName": "Veronica Sims",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-oh",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b367fce-9be2-4848-837a-a475c3d531e4",
+      "email": "rep33@ohiohouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b367fce-9be2-4848-837a-a475c3d531e4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b367fce-9be2-4848-837a-a475c3d531e4",
+      "profileUrls": []
+    },
+    "ocd-person_bdc3493a-a22f-4a6b-b50e-b590216d8cfd": {
+      "displayName": "Bill DeMora",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/william-p-demora/headshots/thumbnails/medium/william-p-demora-may-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdc3493a-a22f-4a6b-b50e-b590216d8cfd",
+      "email": "sd25@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdc3493a-a22f-4a6b-b50e-b590216d8cfd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bdc3493a-a22f-4a6b-b50e-b590216d8cfd",
+      "profileUrls": []
+    },
+    "ocd-person_23c443b0-e2f7-4c7a-af1e-d67d7aa366ce": {
+      "displayName": "Willis Blackshear",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-oh",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.ohio.gov/assets/people/willis-e-blackshear-jr/headshots/thumbnails/medium/willis-e-blackshear-jr-january-2023-headshot_medium.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/23c443b0-e2f7-4c7a-af1e-d67d7aa366ce",
+      "email": "sd06@ohiosenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23c443b0-e2f7-4c7a-af1e-d67d7aa366ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/oh.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/23c443b0-e2f7-4c7a-af1e-d67d7aa366ce",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 130,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-oh",
+      "enabled": false
+    }
+  }
+}

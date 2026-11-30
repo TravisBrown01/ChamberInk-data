@@ -1,0 +1,3541 @@
+{
+  "jurisdictionId": "us-nd",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 141,
+  "legislators": {
+    "ocd-person_3735ca02-1a6a-4f2f-b13b-1a5118d78ae2": {
+      "displayName": "Adam Goldwyn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3735ca02-1a6a-4f2f-b13b-1a5118d78ae2",
+      "email": "agoldwyn@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3735ca02-1a6a-4f2f-b13b-1a5118d78ae2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3735ca02-1a6a-4f2f-b13b-1a5118d78ae2",
+      "profileUrls": []
+    },
+    "ocd-person_9c0f35c1-03de-443e-97bd-5cdf77581897": {
+      "displayName": "Alisa Mitskog",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/amitskog2023_3.jpg?itok=vwMWQ-Ou",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c0f35c1-03de-443e-97bd-5cdf77581897",
+      "email": "amitskog@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c0f35c1-03de-443e-97bd-5cdf77581897"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c0f35c1-03de-443e-97bd-5cdf77581897",
+      "profileUrls": []
+    },
+    "ocd-person_6fbb2691-956f-4427-8927-66309b08ed68": {
+      "displayName": "Andrew Marschall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/amarschall2023.jpg?itok=hxGY-yV_",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6fbb2691-956f-4427-8927-66309b08ed68",
+      "email": "amarschall@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6fbb2691-956f-4427-8927-66309b08ed68"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6fbb2691-956f-4427-8927-66309b08ed68",
+      "profileUrls": []
+    },
+    "ocd-person_c40382fd-ce08-46af-8649-afd1f5e04091": {
+      "displayName": "Anna Novak",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/anovak2023.jpg?itok=EptvTScj",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c40382fd-ce08-46af-8649-afd1f5e04091",
+      "email": "anovak@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c40382fd-ce08-46af-8649-afd1f5e04091"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c40382fd-ce08-46af-8649-afd1f5e04091",
+      "profileUrls": []
+    },
+    "ocd-person_860892bd-92d1-4a30-a5e6-3b5f2359e9df": {
+      "displayName": "Austen Schauer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/aschauer2023.jpg?itok=nn6aFXan",
+      "bioguide": null,
+      "openstatesId": "ocd-person/860892bd-92d1-4a30-a5e6-3b5f2359e9df",
+      "email": "aschauer@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/860892bd-92d1-4a30-a5e6-3b5f2359e9df"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/860892bd-92d1-4a30-a5e6-3b5f2359e9df",
+      "profileUrls": []
+    },
+    "ocd-person_7b99ceee-cc27-4b30-96f9-b29845bacdf8": {
+      "displayName": "Austin Foss",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7b99ceee-cc27-4b30-96f9-b29845bacdf8",
+      "email": "afoss@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7b99ceee-cc27-4b30-96f9-b29845bacdf8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7b99ceee-cc27-4b30-96f9-b29845bacdf8",
+      "profileUrls": []
+    },
+    "ocd-person_9335be7e-11ff-4577-af89-e61195143354": {
+      "displayName": "Ben Koppelman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/bkoppelman2023.jpg?itok=esaQXglY",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9335be7e-11ff-4577-af89-e61195143354",
+      "email": "bkoppelman@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9335be7e-11ff-4577-af89-e61195143354"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9335be7e-11ff-4577-af89-e61195143354",
+      "profileUrls": []
+    },
+    "ocd-person_3f885f7e-14b0-4ee7-b1fd-71ddbd72c539": {
+      "displayName": "Bernie Satrom",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/blsatrom2023.jpg?itok=QdHtHBmZ",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f885f7e-14b0-4ee7-b1fd-71ddbd72c539",
+      "email": "blsatrom@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f885f7e-14b0-4ee7-b1fd-71ddbd72c539"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3f885f7e-14b0-4ee7-b1fd-71ddbd72c539",
+      "profileUrls": []
+    },
+    "ocd-person_7ba931d2-cba2-4913-92fa-f5b0c3a8baf0": {
+      "displayName": "Bert Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/bertanderson2.jpg?itok=VRfZY6e1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ba931d2-cba2-4913-92fa-f5b0c3a8baf0",
+      "email": "bertanderson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ba931d2-cba2-4913-92fa-f5b0c3a8baf0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7ba931d2-cba2-4913-92fa-f5b0c3a8baf0",
+      "profileUrls": []
+    },
+    "ocd-person_50e4864c-095a-43a6-9486-3b071e02ca09": {
+      "displayName": "Bill Tveit",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/btveit2023.jpg?itok=cI3qL4LC",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50e4864c-095a-43a6-9486-3b071e02ca09",
+      "email": "btveit@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50e4864c-095a-43a6-9486-3b071e02ca09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50e4864c-095a-43a6-9486-3b071e02ca09",
+      "profileUrls": []
+    },
+    "ocd-person_f8720088-51ae-4178-87f8-abbb73faf444": {
+      "displayName": "Bob Martinson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/bmartinson2023.jpg?itok=G3GoKXQJ",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8720088-51ae-4178-87f8-abbb73faf444",
+      "email": "bmartinson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8720088-51ae-4178-87f8-abbb73faf444"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f8720088-51ae-4178-87f8-abbb73faf444",
+      "profileUrls": []
+    },
+    "ocd-person_983f512c-6f3f-4243-b6c8-b83d9d4f3696": {
+      "displayName": "Bob Paulson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/bpaulson2023.jpg?itok=SDpdNURV",
+      "bioguide": null,
+      "openstatesId": "ocd-person/983f512c-6f3f-4243-b6c8-b83d9d4f3696",
+      "email": "bpaulson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/983f512c-6f3f-4243-b6c8-b83d9d4f3696"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/983f512c-6f3f-4243-b6c8-b83d9d4f3696",
+      "profileUrls": []
+    },
+    "ocd-person_86d15ce1-f1e9-40f8-894c-490f3d960e15": {
+      "displayName": "Brad Bekkedahl",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/bbekkedahl2023_0.jpg?itok=VB17jlNw",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86d15ce1-f1e9-40f8-894c-490f3d960e15",
+      "email": "bbekkedahl@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86d15ce1-f1e9-40f8-894c-490f3d960e15"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86d15ce1-f1e9-40f8-894c-490f3d960e15",
+      "profileUrls": []
+    },
+    "ocd-person_0bae2d8b-4e48-4f31-9e23-9f438ccac477": {
+      "displayName": "Brandy Pyle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/bpyle2023.jpg?itok=nzFe9KY1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bae2d8b-4e48-4f31-9e23-9f438ccac477",
+      "email": "bpyle@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bae2d8b-4e48-4f31-9e23-9f438ccac477"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0bae2d8b-4e48-4f31-9e23-9f438ccac477",
+      "profileUrls": []
+    },
+    "ocd-person_57dff80c-9579-411d-a55e-b76846f15fd8": {
+      "displayName": "Carrie McLeod",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/cmcleod2023-4.jpg?itok=suT75cwX",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57dff80c-9579-411d-a55e-b76846f15fd8",
+      "email": "cmcleod@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57dff80c-9579-411d-a55e-b76846f15fd8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/57dff80c-9579-411d-a55e-b76846f15fd8",
+      "profileUrls": []
+    },
+    "ocd-person_f503a00c-951e-43c6-a5e5-8aff9bda4a6a": {
+      "displayName": "Christina Wolff",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f503a00c-951e-43c6-a5e5-8aff9bda4a6a",
+      "email": "cwolff@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f503a00c-951e-43c6-a5e5-8aff9bda4a6a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f503a00c-951e-43c6-a5e5-8aff9bda4a6a",
+      "profileUrls": []
+    },
+    "ocd-person_43e25c66-8935-4938-8634-b8666bfdb876": {
+      "displayName": "Chuck Walen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/43e25c66-8935-4938-8634-b8666bfdb876",
+      "email": "cwalen@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43e25c66-8935-4938-8634-b8666bfdb876"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43e25c66-8935-4938-8634-b8666bfdb876",
+      "profileUrls": []
+    },
+    "ocd-person_00d22ac4-d0e4-4b26-a521-729b177b3a01": {
+      "displayName": "Claire Cory",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/clairecory2023.jpg?itok=iubraEWk",
+      "bioguide": null,
+      "openstatesId": "ocd-person/00d22ac4-d0e4-4b26-a521-729b177b3a01",
+      "email": "clairecory@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/00d22ac4-d0e4-4b26-a521-729b177b3a01"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/00d22ac4-d0e4-4b26-a521-729b177b3a01",
+      "profileUrls": []
+    },
+    "ocd-person_0e57f5ef-a6aa-4019-bce7-da50c23b3a7a": {
+      "displayName": "Clayton Fegley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "4B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/cfegley2023.jpg?itok=e3uEeF1h",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e57f5ef-a6aa-4019-bce7-da50c23b3a7a",
+      "email": "cfegley@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e57f5ef-a6aa-4019-bce7-da50c23b3a7a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e57f5ef-a6aa-4019-bce7-da50c23b3a7a",
+      "profileUrls": []
+    },
+    "ocd-person_3b75961c-1c9e-4150-84ee-965ffb59fafa": {
+      "displayName": "Cole Conley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/cconley2023.jpg?itok=BTF7DH8T",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b75961c-1c9e-4150-84ee-965ffb59fafa",
+      "email": "cconley@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b75961c-1c9e-4150-84ee-965ffb59fafa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b75961c-1c9e-4150-84ee-965ffb59fafa",
+      "profileUrls": []
+    },
+    "ocd-person_7c99cb12-9158-4ddc-8bff-8ecca64cc8fa": {
+      "displayName": "Collette Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c99cb12-9158-4ddc-8bff-8ecca64cc8fa",
+      "email": "cbrown@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c99cb12-9158-4ddc-8bff-8ecca64cc8fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7c99cb12-9158-4ddc-8bff-8ecca64cc8fa",
+      "profileUrls": []
+    },
+    "ocd-person_74e50305-a021-46bd-9d0d-dcd872645cfd": {
+      "displayName": "Craig Headland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/cheadland2023.jpg?itok=_qgWKQP8",
+      "bioguide": null,
+      "openstatesId": "ocd-person/74e50305-a021-46bd-9d0d-dcd872645cfd",
+      "email": "cheadland@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74e50305-a021-46bd-9d0d-dcd872645cfd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/74e50305-a021-46bd-9d0d-dcd872645cfd",
+      "profileUrls": []
+    },
+    "ocd-person_ffc100fb-2fbe-47d1-bfde-a2e4b0acae3c": {
+      "displayName": "Dale Patten",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dpatten2023.jpg?itok=wc6NP5DG",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ffc100fb-2fbe-47d1-bfde-a2e4b0acae3c",
+      "email": "dpatten@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ffc100fb-2fbe-47d1-bfde-a2e4b0acae3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ffc100fb-2fbe-47d1-bfde-a2e4b0acae3c",
+      "profileUrls": []
+    },
+    "ocd-person_47e7d979-3c08-4c17-bd54-d9cb06f31d9e": {
+      "displayName": "Dan Johnston",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/47e7d979-3c08-4c17-bd54-d9cb06f31d9e",
+      "email": "djohnston@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/47e7d979-3c08-4c17-bd54-d9cb06f31d9e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/47e7d979-3c08-4c17-bd54-d9cb06f31d9e",
+      "profileUrls": []
+    },
+    "ocd-person_a78a22ef-aefe-43ee-a40e-86026b341381": {
+      "displayName": "Dan Ruby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/druby2023.jpg?itok=71zc5cs6",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a78a22ef-aefe-43ee-a40e-86026b341381",
+      "email": "druby@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a78a22ef-aefe-43ee-a40e-86026b341381"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a78a22ef-aefe-43ee-a40e-86026b341381",
+      "profileUrls": []
+    },
+    "ocd-person_bd6e2ebb-5fc3-4a04-9def-d9e581c39783": {
+      "displayName": "Dan Vollmer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd6e2ebb-5fc3-4a04-9def-d9e581c39783",
+      "email": "dvollmer@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd6e2ebb-5fc3-4a04-9def-d9e581c39783"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd6e2ebb-5fc3-4a04-9def-d9e581c39783",
+      "profileUrls": []
+    },
+    "ocd-person_62c94736-93a5-43a9-af8d-5a37b65159c6": {
+      "displayName": "Dave Rustebakke",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://ndlegis.gov/sites/default/files/person/photo/rustebakke.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/62c94736-93a5-43a9-af8d-5a37b65159c6",
+      "email": "drustebakke@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/62c94736-93a5-43a9-af8d-5a37b65159c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/62c94736-93a5-43a9-af8d-5a37b65159c6",
+      "profileUrls": []
+    },
+    "ocd-person_e93f45b9-72c9-4e10-bc05-4896381f29f4": {
+      "displayName": "David Clemens",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dclemens2023.jpg?itok=suQ6Tlaw",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e93f45b9-72c9-4e10-bc05-4896381f29f4",
+      "email": "dclemens@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e93f45b9-72c9-4e10-bc05-4896381f29f4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e93f45b9-72c9-4e10-bc05-4896381f29f4",
+      "profileUrls": []
+    },
+    "ocd-person_e911d1c9-258a-47c6-acd4-d0f8a3befc2f": {
+      "displayName": "David Hogue",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dhogue2023.jpg?itok=aH-5nj6J",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e911d1c9-258a-47c6-acd4-d0f8a3befc2f",
+      "email": "dhogue@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e911d1c9-258a-47c6-acd4-d0f8a3befc2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e911d1c9-258a-47c6-acd4-d0f8a3befc2f",
+      "profileUrls": []
+    },
+    "ocd-person_5d387655-8234-48d2-a1dd-dd2f4a83ca6f": {
+      "displayName": "Dave Monson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dmonson2023.jpg?itok=k-ar-UCY",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d387655-8234-48d2-a1dd-dd2f4a83ca6f",
+      "email": "dmonson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d387655-8234-48d2-a1dd-dd2f4a83ca6f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5d387655-8234-48d2-a1dd-dd2f4a83ca6f",
+      "profileUrls": []
+    },
+    "ocd-person_633a61c8-9424-445f-b844-b0b40fc1781a": {
+      "displayName": "David Richter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dwrichter2023.jpg?itok=QhmK8RaZ",
+      "bioguide": null,
+      "openstatesId": "ocd-person/633a61c8-9424-445f-b844-b0b40fc1781a",
+      "email": "dwrichter@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/633a61c8-9424-445f-b844-b0b40fc1781a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/633a61c8-9424-445f-b844-b0b40fc1781a",
+      "profileUrls": []
+    },
+    "ocd-person_5938951d-3c45-4913-8612-aa70ba790f88": {
+      "displayName": "Dawson Holle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dholle2023.jpg?itok=RbaAfnjR",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5938951d-3c45-4913-8612-aa70ba790f88",
+      "email": "dholle@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5938951d-3c45-4913-8612-aa70ba790f88"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5938951d-3c45-4913-8612-aa70ba790f88",
+      "profileUrls": []
+    },
+    "ocd-person_cc65fd55-6d87-4ef9-95ff-b98592bebc8f": {
+      "displayName": "Dean Rummel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/drummel2023.jpg?itok=8NfcLHzU",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc65fd55-6d87-4ef9-95ff-b98592bebc8f",
+      "email": "drummel@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc65fd55-6d87-4ef9-95ff-b98592bebc8f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc65fd55-6d87-4ef9-95ff-b98592bebc8f",
+      "profileUrls": []
+    },
+    "ocd-person_4e998af9-35f0-457c-8f37-b2fdaa914dbd": {
+      "displayName": "Dennis Nehring",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://ndlegis.gov/sites/default/files/person/photo/denehring.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4e998af9-35f0-457c-8f37-b2fdaa914dbd",
+      "email": "denehring@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4e998af9-35f0-457c-8f37-b2fdaa914dbd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4e998af9-35f0-457c-8f37-b2fdaa914dbd",
+      "profileUrls": []
+    },
+    "ocd-person_6c9076a0-42ad-4045-81da-7f463d0e57b5": {
+      "displayName": "Desiree Morton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c9076a0-42ad-4045-81da-7f463d0e57b5",
+      "email": "dmorton@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c9076a0-42ad-4045-81da-7f463d0e57b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c9076a0-42ad-4045-81da-7f463d0e57b5",
+      "profileUrls": []
+    },
+    "ocd-person_4d0233df-e907-42eb-9682-fa31578f52b7": {
+      "displayName": "Desiree Van Oosting",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d0233df-e907-42eb-9682-fa31578f52b7",
+      "email": "dvanoosting@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d0233df-e907-42eb-9682-fa31578f52b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4d0233df-e907-42eb-9682-fa31578f52b7",
+      "profileUrls": []
+    },
+    "ocd-person_9844a188-809c-4711-8147-2c30206721ee": {
+      "displayName": "Diane Larson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dlarson2023.jpg?itok=Yi-S-Uyp",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9844a188-809c-4711-8147-2c30206721ee",
+      "email": "dlarson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9844a188-809c-4711-8147-2c30206721ee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9844a188-809c-4711-8147-2c30206721ee",
+      "profileUrls": []
+    },
+    "ocd-person_65381298-5fe3-49d8-9739-8678016f8383": {
+      "displayName": "Dick Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dickanderson2023.jpg?itok=5dz8kY0I",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65381298-5fe3-49d8-9739-8678016f8383",
+      "email": "dickanderson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65381298-5fe3-49d8-9739-8678016f8383"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65381298-5fe3-49d8-9739-8678016f8383",
+      "profileUrls": []
+    },
+    "ocd-person_afb1de56-a1cf-439a-8a9f-3fcaa73c691a": {
+      "displayName": "Dick Dever",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/ddever2023.jpg?itok=W1J0-NtI",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afb1de56-a1cf-439a-8a9f-3fcaa73c691a",
+      "email": "ddever@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afb1de56-a1cf-439a-8a9f-3fcaa73c691a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afb1de56-a1cf-439a-8a9f-3fcaa73c691a",
+      "profileUrls": []
+    },
+    "ocd-person_95e4c82b-ae91-4bc6-a3f1-14ad9b8758ce": {
+      "displayName": "Don Vigesaa",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dwvigesaa2023.jpg?itok=8zs60AtF",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95e4c82b-ae91-4bc6-a3f1-14ad9b8758ce",
+      "email": "dwvigesaa@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95e4c82b-ae91-4bc6-a3f1-14ad9b8758ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95e4c82b-ae91-4bc6-a3f1-14ad9b8758ce",
+      "profileUrls": []
+    },
+    "ocd-person_93c8011d-d8c2-4e7e-80ee-3b1cab991039": {
+      "displayName": "Don Schaible",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dgschaible2023.jpg?itok=Zjq3ZT4x",
+      "bioguide": null,
+      "openstatesId": "ocd-person/93c8011d-d8c2-4e7e-80ee-3b1cab991039",
+      "email": "dgschaible@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/93c8011d-d8c2-4e7e-80ee-3b1cab991039"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/93c8011d-d8c2-4e7e-80ee-3b1cab991039",
+      "profileUrls": []
+    },
+    "ocd-person_da7774ec-8498-4094-b7d7-87d301911015": {
+      "displayName": "Donald Longmuir",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dlongmuir2023.jpg?itok=p9sLxmtn",
+      "bioguide": null,
+      "openstatesId": "ocd-person/da7774ec-8498-4094-b7d7-87d301911015",
+      "email": "dlongmuir@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da7774ec-8498-4094-b7d7-87d301911015"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/da7774ec-8498-4094-b7d7-87d301911015",
+      "profileUrls": []
+    },
+    "ocd-person_56cc14e2-12cc-4d70-b37a-0aa0397bc841": {
+      "displayName": "Donna Henderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dhenderson2023.jpg?itok=1gm0QdP4",
+      "bioguide": null,
+      "openstatesId": "ocd-person/56cc14e2-12cc-4d70-b37a-0aa0397bc841",
+      "email": "dhenderson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56cc14e2-12cc-4d70-b37a-0aa0397bc841"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/56cc14e2-12cc-4d70-b37a-0aa0397bc841",
+      "profileUrls": []
+    },
+    "ocd-person_6035e38b-ec58-44f7-9b47-7c6672c575f8": {
+      "displayName": "Dori Hauck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dorihauck2023.jpg?itok=l1MjUhcA",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6035e38b-ec58-44f7-9b47-7c6672c575f8",
+      "email": "dorihauck@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6035e38b-ec58-44f7-9b47-7c6672c575f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6035e38b-ec58-44f7-9b47-7c6672c575f8",
+      "profileUrls": []
+    },
+    "ocd-person_bf1ee8a5-edf3-44c5-82bf-6be1beecd989": {
+      "displayName": "Doug Osowski",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf1ee8a5-edf3-44c5-82bf-6be1beecd989",
+      "email": "dosowski@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf1ee8a5-edf3-44c5-82bf-6be1beecd989"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bf1ee8a5-edf3-44c5-82bf-6be1beecd989",
+      "profileUrls": []
+    },
+    "ocd-person_a7b8cf9d-a22f-479f-ad25-07bd47aab2ba": {
+      "displayName": "Dustin McNally",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7b8cf9d-a22f-479f-ad25-07bd47aab2ba",
+      "email": "dmcnally@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7b8cf9d-a22f-479f-ad25-07bd47aab2ba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a7b8cf9d-a22f-479f-ad25-07bd47aab2ba",
+      "profileUrls": []
+    },
+    "ocd-person_7c89a861-f0cf-402f-97e1-70953440ee36": {
+      "displayName": "Dwight Kiefert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/dhkiefert2023.jpg?itok=zmoi5VTK",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c89a861-f0cf-402f-97e1-70953440ee36",
+      "email": "dhkiefert@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c89a861-f0cf-402f-97e1-70953440ee36"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7c89a861-f0cf-402f-97e1-70953440ee36",
+      "profileUrls": []
+    },
+    "ocd-person_1caabacc-b2df-41c9-a0ff-5719a1d9dea5": {
+      "displayName": "Eric Murphy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/emurphy2023.jpg?itok=lb4RhNX6",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1caabacc-b2df-41c9-a0ff-5719a1d9dea5",
+      "email": "emurphy@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1caabacc-b2df-41c9-a0ff-5719a1d9dea5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1caabacc-b2df-41c9-a0ff-5719a1d9dea5",
+      "profileUrls": []
+    },
+    "ocd-person_489ce19c-875b-49c9-aa02-d8c05c09b3f5": {
+      "displayName": "Glenn Bosch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/gdbosch2023.jpg?itok=v8w6sU_R",
+      "bioguide": null,
+      "openstatesId": "ocd-person/489ce19c-875b-49c9-aa02-d8c05c09b3f5",
+      "email": "gdbosch@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/489ce19c-875b-49c9-aa02-d8c05c09b3f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/489ce19c-875b-49c9-aa02-d8c05c09b3f5",
+      "profileUrls": []
+    },
+    "ocd-person_6c9671e4-274f-41cd-b1ba-d6b2dd55ba5e": {
+      "displayName": "Greg Kessel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/gkessel2023.jpg?itok=VVvSgZzs",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c9671e4-274f-41cd-b1ba-d6b2dd55ba5e",
+      "email": "gkessel@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c9671e4-274f-41cd-b1ba-d6b2dd55ba5e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c9671e4-274f-41cd-b1ba-d6b2dd55ba5e",
+      "profileUrls": []
+    },
+    "ocd-person_3ef34927-6fe8-4693-a818-20f654ae6b31": {
+      "displayName": "Greg Stemen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/gstemen2023.jpg?itok=YEl0RlY3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ef34927-6fe8-4693-a818-20f654ae6b31",
+      "email": "gstemen@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ef34927-6fe8-4693-a818-20f654ae6b31"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ef34927-6fe8-4693-a818-20f654ae6b31",
+      "profileUrls": []
+    },
+    "ocd-person_752ba791-ab73-4945-b632-64fcae50c118": {
+      "displayName": "Gretchen Dobervich",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/gdobervich2023.jpg?itok=zDWXbvGB",
+      "bioguide": null,
+      "openstatesId": "ocd-person/752ba791-ab73-4945-b632-64fcae50c118",
+      "email": "gdobervich@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/752ba791-ab73-4945-b632-64fcae50c118"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/752ba791-ab73-4945-b632-64fcae50c118",
+      "profileUrls": []
+    },
+    "ocd-person_b6b20b68-a6e2-4d3a-abf1-84a019c197d9": {
+      "displayName": "Jamie Selzler",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6b20b68-a6e2-4d3a-abf1-84a019c197d9",
+      "email": "jselzler@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6b20b68-a6e2-4d3a-abf1-84a019c197d9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6b20b68-a6e2-4d3a-abf1-84a019c197d9",
+      "profileUrls": []
+    },
+    "ocd-person_4a64529e-c299-4979-a564-909dc9f2edd2": {
+      "displayName": "Janne Myrdal",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jmyrdal.jpg?itok=w1QxJMzq",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a64529e-c299-4979-a564-909dc9f2edd2",
+      "email": "jmyrdal@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a64529e-c299-4979-a564-909dc9f2edd2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a64529e-c299-4979-a564-909dc9f2edd2",
+      "profileUrls": []
+    },
+    "ocd-person_fadbd16b-e02e-4448-889b-1072b7308710": {
+      "displayName": "Jared Hendrix",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fadbd16b-e02e-4448-889b-1072b7308710",
+      "email": "jhendrix@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fadbd16b-e02e-4448-889b-1072b7308710"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fadbd16b-e02e-4448-889b-1072b7308710",
+      "profileUrls": []
+    },
+    "ocd-person_0b48f460-f41c-4f21-8620-c64728604e4c": {
+      "displayName": "Jason Dockter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jddockter2023.jpg?itok=N9cIfPUY",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b48f460-f41c-4f21-8620-c64728604e4c",
+      "email": "jddockter@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b48f460-f41c-4f21-8620-c64728604e4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0b48f460-f41c-4f21-8620-c64728604e4c",
+      "profileUrls": []
+    },
+    "ocd-person_c141f4ae-fef0-4dfa-8746-81c116e313c1": {
+      "displayName": "Jay Fisher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jayfisher2023.jpg?itok=YRt8TPe_",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c141f4ae-fef0-4dfa-8746-81c116e313c1",
+      "email": "jayfisher@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c141f4ae-fef0-4dfa-8746-81c116e313c1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c141f4ae-fef0-4dfa-8746-81c116e313c1",
+      "profileUrls": []
+    },
+    "ocd-person_967219db-3714-49e4-8642-5fb444ef882c": {
+      "displayName": "Jayme Davis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jdavis2023.jpg?itok=u9HL5YrU",
+      "bioguide": null,
+      "openstatesId": "ocd-person/967219db-3714-49e4-8642-5fb444ef882c",
+      "email": "jdavis@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/967219db-3714-49e4-8642-5fb444ef882c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/967219db-3714-49e4-8642-5fb444ef882c",
+      "profileUrls": []
+    },
+    "ocd-person_4c53491d-adf0-4c18-a645-a63667f2c828": {
+      "displayName": "Jeff Hoverson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jahoverson2023.jpg?itok=MxnKpSrt",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4c53491d-adf0-4c18-a645-a63667f2c828",
+      "email": "jahoverson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4c53491d-adf0-4c18-a645-a63667f2c828"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4c53491d-adf0-4c18-a645-a63667f2c828",
+      "profileUrls": []
+    },
+    "ocd-person_49d467a4-d6ad-49bb-b498-445117bd1669": {
+      "displayName": "Jeff Barta",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jbarta2023.jpg?itok=vFRoqtiw",
+      "bioguide": null,
+      "openstatesId": "ocd-person/49d467a4-d6ad-49bb-b498-445117bd1669",
+      "email": "jbarta@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/49d467a4-d6ad-49bb-b498-445117bd1669"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/49d467a4-d6ad-49bb-b498-445117bd1669",
+      "profileUrls": []
+    },
+    "ocd-person_9c20611f-bea1-4176-b98f-3b20537e6818": {
+      "displayName": "Jeff Magrum",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jmagrum2023.jpg?itok=nshWDgsW",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c20611f-bea1-4176-b98f-3b20537e6818",
+      "email": "jmagrum@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c20611f-bea1-4176-b98f-3b20537e6818"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c20611f-bea1-4176-b98f-3b20537e6818",
+      "profileUrls": []
+    },
+    "ocd-person_714275ca-f81c-4fae-af2e-248a5ba4d697": {
+      "displayName": "Jerry Klein",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jklein2023.jpg?itok=tB7GzeMl",
+      "bioguide": null,
+      "openstatesId": "ocd-person/714275ca-f81c-4fae-af2e-248a5ba4d697",
+      "email": "jklein@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/714275ca-f81c-4fae-af2e-248a5ba4d697"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/714275ca-f81c-4fae-af2e-248a5ba4d697",
+      "profileUrls": []
+    },
+    "ocd-person_d9517a29-cf58-4538-953f-715eee39db16": {
+      "displayName": "Jim Grueneich",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jgrueneich2023.jpg?itok=DWgbvGCh",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9517a29-cf58-4538-953f-715eee39db16",
+      "email": "jgrueneich@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9517a29-cf58-4538-953f-715eee39db16"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9517a29-cf58-4538-953f-715eee39db16",
+      "profileUrls": []
+    },
+    "ocd-person_364ea7b0-8ff8-42b6-ac54-1453cc9d7785": {
+      "displayName": "Jim Jonas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jjonas2023.jpg?itok=Al-CmnoP",
+      "bioguide": null,
+      "openstatesId": "ocd-person/364ea7b0-8ff8-42b6-ac54-1453cc9d7785",
+      "email": "jjonas@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/364ea7b0-8ff8-42b6-ac54-1453cc9d7785"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/364ea7b0-8ff8-42b6-ac54-1453cc9d7785",
+      "profileUrls": []
+    },
+    "ocd-person_af2974f4-4889-4ea5-9cfd-93d68e2d39a2": {
+      "displayName": "Jim Kasper",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jkasper2023.jpg?itok=5NfOEcjQ",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af2974f4-4889-4ea5-9cfd-93d68e2d39a2",
+      "email": "jkasper@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af2974f4-4889-4ea5-9cfd-93d68e2d39a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af2974f4-4889-4ea5-9cfd-93d68e2d39a2",
+      "profileUrls": []
+    },
+    "ocd-person_b3f127cc-2ec4-434b-8258-b5b29a7690ca": {
+      "displayName": "Jon Nelson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jonelson2023.jpg?itok=z7iyfOlj",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b3f127cc-2ec4-434b-8258-b5b29a7690ca",
+      "email": "jonelson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b3f127cc-2ec4-434b-8258-b5b29a7690ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b3f127cc-2ec4-434b-8258-b5b29a7690ca",
+      "profileUrls": []
+    },
+    "ocd-person_e0da9b3a-45c3-4776-b6cc-eebd3d64d785": {
+      "displayName": "Jonathan Sickler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jlsickler2023.jpg?itok=fCgcmLaT",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0da9b3a-45c3-4776-b6cc-eebd3d64d785",
+      "email": "jlsickler@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0da9b3a-45c3-4776-b6cc-eebd3d64d785"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0da9b3a-45c3-4776-b6cc-eebd3d64d785",
+      "profileUrls": []
+    },
+    "ocd-person_35e63cc0-2313-4f4b-80f8-0d7356fa684a": {
+      "displayName": "Jonathan Warrey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jwarrey2023.jpg?itok=aMx3ZNaU",
+      "bioguide": null,
+      "openstatesId": "ocd-person/35e63cc0-2313-4f4b-80f8-0d7356fa684a",
+      "email": "jwarrey@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/35e63cc0-2313-4f4b-80f8-0d7356fa684a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/35e63cc0-2313-4f4b-80f8-0d7356fa684a",
+      "profileUrls": []
+    },
+    "ocd-person_230e88ef-7b8d-4229-b121-c1df2328c78a": {
+      "displayName": "Jorin Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jjohnson2023.jpg?itok=jpJuUDcr",
+      "bioguide": null,
+      "openstatesId": "ocd-person/230e88ef-7b8d-4229-b121-c1df2328c78a",
+      "email": "jjohnson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/230e88ef-7b8d-4229-b121-c1df2328c78a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/230e88ef-7b8d-4229-b121-c1df2328c78a",
+      "profileUrls": []
+    },
+    "ocd-person_2abbe0b0-fc8b-47f0-8b29-78e7c1315322": {
+      "displayName": "Jose Castaneda",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2abbe0b0-fc8b-47f0-8b29-78e7c1315322",
+      "email": "jcastaneda@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2abbe0b0-fc8b-47f0-8b29-78e7c1315322"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2abbe0b0-fc8b-47f0-8b29-78e7c1315322",
+      "profileUrls": []
+    },
+    "ocd-person_75e58364-853b-4b08-b902-7c84deb98e4a": {
+      "displayName": "Judy Lee",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jlee2023.jpg?itok=Om_GrVrc",
+      "bioguide": null,
+      "openstatesId": "ocd-person/75e58364-853b-4b08-b902-7c84deb98e4a",
+      "email": "jlee@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75e58364-853b-4b08-b902-7c84deb98e4a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/75e58364-853b-4b08-b902-7c84deb98e4a",
+      "profileUrls": []
+    },
+    "ocd-person_17f0bfb4-083b-460d-9b3f-483079df42c6": {
+      "displayName": "Justin Gerhardt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/jgerhardt2.jpg?itok=0hJ_0R_C",
+      "bioguide": null,
+      "openstatesId": "ocd-person/17f0bfb4-083b-460d-9b3f-483079df42c6",
+      "email": "jgerhardt@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17f0bfb4-083b-460d-9b3f-483079df42c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/17f0bfb4-083b-460d-9b3f-483079df42c6",
+      "profileUrls": []
+    },
+    "ocd-person_d0cd1bbe-d84e-49d8-bb5e-1ada10cf187d": {
+      "displayName": "Karen Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kanderson2023.jpg?itok=T9FfLnKE",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0cd1bbe-d84e-49d8-bb5e-1ada10cf187d",
+      "email": "kanderson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0cd1bbe-d84e-49d8-bb5e-1ada10cf187d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d0cd1bbe-d84e-49d8-bb5e-1ada10cf187d",
+      "profileUrls": []
+    },
+    "ocd-person_3e2f8712-9190-4c2d-887a-7e479e27dd81": {
+      "displayName": "Karen Grindberg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e2f8712-9190-4c2d-887a-7e479e27dd81",
+      "email": "kgrindberg@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e2f8712-9190-4c2d-887a-7e479e27dd81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e2f8712-9190-4c2d-887a-7e479e27dd81",
+      "profileUrls": []
+    },
+    "ocd-person_a1829243-52bf-4ade-9ed8-6955241120c3": {
+      "displayName": "Karen Karls",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kkarls2023.jpg?itok=gbGqbvNN",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1829243-52bf-4ade-9ed8-6955241120c3",
+      "email": "kkarls@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1829243-52bf-4ade-9ed8-6955241120c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1829243-52bf-4ade-9ed8-6955241120c3",
+      "profileUrls": []
+    },
+    "ocd-person_af21927a-d2f9-454d-93fc-04ec9d585b1e": {
+      "displayName": "Karen Rohr",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kmrohr2023.jpg?itok=fAV4fbCk",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af21927a-d2f9-454d-93fc-04ec9d585b1e",
+      "email": "kmrohr@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af21927a-d2f9-454d-93fc-04ec9d585b1e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af21927a-d2f9-454d-93fc-04ec9d585b1e",
+      "profileUrls": []
+    },
+    "ocd-person_84b51f7f-dbd2-4d17-b698-4650964514cd": {
+      "displayName": "Karla Rose Hanson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/krhanson2023.jpg?itok=0UyDXXUY",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84b51f7f-dbd2-4d17-b698-4650964514cd",
+      "email": "krhanson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84b51f7f-dbd2-4d17-b698-4650964514cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84b51f7f-dbd2-4d17-b698-4650964514cd",
+      "profileUrls": []
+    },
+    "ocd-person_2674934f-59c0-4caa-8ff4-be3deecc31b3": {
+      "displayName": "Kathy Frelich",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kfrelich2023.jpg?itok=RkRwD-64",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2674934f-59c0-4caa-8ff4-be3deecc31b3",
+      "email": "kfrelich@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2674934f-59c0-4caa-8ff4-be3deecc31b3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2674934f-59c0-4caa-8ff4-be3deecc31b3",
+      "profileUrls": []
+    },
+    "ocd-person_03924b26-a081-4722-947b-2738200f9063": {
+      "displayName": "Kathy Hogan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/khogan2023.jpg?itok=kb5LgV9d",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03924b26-a081-4722-947b-2738200f9063",
+      "email": "khogan@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03924b26-a081-4722-947b-2738200f9063"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03924b26-a081-4722-947b-2738200f9063",
+      "profileUrls": []
+    },
+    "ocd-person_d9bd764d-f08a-4056-ba7d-82bad9e9d17b": {
+      "displayName": "Kathy Skroch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9bd764d-f08a-4056-ba7d-82bad9e9d17b",
+      "email": "kskroch@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9bd764d-f08a-4056-ba7d-82bad9e9d17b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9bd764d-f08a-4056-ba7d-82bad9e9d17b",
+      "profileUrls": []
+    },
+    "ocd-person_61200f69-4501-4cfb-a9cf-a37e86d6604c": {
+      "displayName": "Keith Boehm",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kboehm2023.jpg?itok=U-O9r8u7",
+      "bioguide": null,
+      "openstatesId": "ocd-person/61200f69-4501-4cfb-a9cf-a37e86d6604c",
+      "email": "kboehm@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/61200f69-4501-4cfb-a9cf-a37e86d6604c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/61200f69-4501-4cfb-a9cf-a37e86d6604c",
+      "profileUrls": []
+    },
+    "ocd-person_3075343c-75ba-4957-a1a2-411eb1708c6b": {
+      "displayName": "Keith Kempenich",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kkempenich2023.jpg?itok=yAuv-phX",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3075343c-75ba-4957-a1a2-411eb1708c6b",
+      "email": "kkempenich@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3075343c-75ba-4957-a1a2-411eb1708c6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3075343c-75ba-4957-a1a2-411eb1708c6b",
+      "profileUrls": []
+    },
+    "ocd-person_ed4f6720-01ed-42c3-9e33-8fa6ca237b49": {
+      "displayName": "Kelby Timmons",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/ktimmons2023.jpg?itok=NPPJqbct",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed4f6720-01ed-42c3-9e33-8fa6ca237b49",
+      "email": "ktimmons@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed4f6720-01ed-42c3-9e33-8fa6ca237b49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed4f6720-01ed-42c3-9e33-8fa6ca237b49",
+      "profileUrls": []
+    },
+    "ocd-person_f1041f2b-2e6e-41b0-9313-9767f7c03dbe": {
+      "displayName": "Kent Weston",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kweston2023.jpg?itok=uNPsAGmo",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1041f2b-2e6e-41b0-9313-9767f7c03dbe",
+      "email": "kweston@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1041f2b-2e6e-41b0-9313-9767f7c03dbe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1041f2b-2e6e-41b0-9313-9767f7c03dbe",
+      "profileUrls": []
+    },
+    "ocd-person_dd6fc6e2-9b7f-405a-9121-28afd911ecdd": {
+      "displayName": "Kristin Roers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kroers2023_2.jpg?itok=aijums9Q",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd6fc6e2-9b7f-405a-9121-28afd911ecdd",
+      "email": "kroers@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd6fc6e2-9b7f-405a-9121-28afd911ecdd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dd6fc6e2-9b7f-405a-9121-28afd911ecdd",
+      "profileUrls": []
+    },
+    "ocd-person_4412269d-782d-4ea2-a649-e62a30cd1739": {
+      "displayName": "Kyle Davison",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/kdavison2023.jpg?itok=dKldTmD0",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4412269d-782d-4ea2-a649-e62a30cd1739",
+      "email": "kdavison@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4412269d-782d-4ea2-a649-e62a30cd1739"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4412269d-782d-4ea2-a649-e62a30cd1739",
+      "profileUrls": []
+    },
+    "ocd-person_a7fba7c3-b0ee-4b95-976e-4b38c0b8fa53": {
+      "displayName": "Landon Bahl",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/lbahl2023.jpg?itok=DZdPabxt",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7fba7c3-b0ee-4b95-976e-4b38c0b8fa53",
+      "email": "lbahl@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7fba7c3-b0ee-4b95-976e-4b38c0b8fa53"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a7fba7c3-b0ee-4b95-976e-4b38c0b8fa53",
+      "profileUrls": []
+    },
+    "ocd-person_bbce3e80-9e27-4dfe-a7db-0c2b3bcc0b94": {
+      "displayName": "Larry Luick",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/lluick2023.jpg?itok=JQtt6TTF",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bbce3e80-9e27-4dfe-a7db-0c2b3bcc0b94",
+      "email": "lluick@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bbce3e80-9e27-4dfe-a7db-0c2b3bcc0b94"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bbce3e80-9e27-4dfe-a7db-0c2b3bcc0b94",
+      "profileUrls": []
+    },
+    "ocd-person_f233c739-2bfe-4a96-ba9b-f3c4cbff539c": {
+      "displayName": "LaurieBeth Hager",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/lbhager2023.jpg?itok=A5Qsur4Z",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f233c739-2bfe-4a96-ba9b-f3c4cbff539c",
+      "email": "lbhager@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f233c739-2bfe-4a96-ba9b-f3c4cbff539c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f233c739-2bfe-4a96-ba9b-f3c4cbff539c",
+      "profileUrls": []
+    },
+    "ocd-person_3de00ea0-0ad8-4875-8f7f-445b7e67a6d6": {
+      "displayName": "Larry Klemin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/lklemin2023.jpg?itok=TpyVKyyr",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3de00ea0-0ad8-4875-8f7f-445b7e67a6d6",
+      "email": "lklemin@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3de00ea0-0ad8-4875-8f7f-445b7e67a6d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3de00ea0-0ad8-4875-8f7f-445b7e67a6d6",
+      "profileUrls": []
+    },
+    "ocd-person_bf09d70e-a605-43f0-bcca-57ece9c06214": {
+      "displayName": "Lisa Finley-DeVille",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "4A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/lfinleydeville2023.jpg?itok=__y0zred",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf09d70e-a605-43f0-bcca-57ece9c06214",
+      "email": "lfinleydeville@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf09d70e-a605-43f0-bcca-57ece9c06214"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bf09d70e-a605-43f0-bcca-57ece9c06214",
+      "profileUrls": []
+    },
+    "ocd-person_39e75205-fa1e-45d4-a04a-2ccee0a83a07": {
+      "displayName": "Lisa Meier",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/lmeier2023.jpg?itok=8-dZt4eW",
+      "bioguide": null,
+      "openstatesId": "ocd-person/39e75205-fa1e-45d4-a04a-2ccee0a83a07",
+      "email": "lmeier@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/39e75205-fa1e-45d4-a04a-2ccee0a83a07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/39e75205-fa1e-45d4-a04a-2ccee0a83a07",
+      "profileUrls": []
+    },
+    "ocd-person_f1c4c314-4fe7-4aa1-b243-d075dce4444d": {
+      "displayName": "Lori VanWinkle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/lvanwinkle2023.jpg?itok=hakf2K65",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1c4c314-4fe7-4aa1-b243-d075dce4444d",
+      "email": "lvanwinkle@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1c4c314-4fe7-4aa1-b243-d075dce4444d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1c4c314-4fe7-4aa1-b243-d075dce4444d",
+      "profileUrls": []
+    },
+    "ocd-person_be77ffd0-b287-4585-8409-5189885d180a": {
+      "displayName": "Macy Bolinske",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/be77ffd0-b287-4585-8409-5189885d180a",
+      "email": "mbolinske@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be77ffd0-b287-4585-8409-5189885d180a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be77ffd0-b287-4585-8409-5189885d180a",
+      "profileUrls": []
+    },
+    "ocd-person_157a41fd-5329-42f2-a5c7-d0cc81336f07": {
+      "displayName": "Mark Enget",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/157a41fd-5329-42f2-a5c7-d0cc81336f07",
+      "email": "menget@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/157a41fd-5329-42f2-a5c7-d0cc81336f07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/157a41fd-5329-42f2-a5c7-d0cc81336f07",
+      "profileUrls": []
+    },
+    "ocd-person_450cf40c-eb15-4f0d-843f-3a3e071d54fc": {
+      "displayName": "Mark Weber",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/markweber2023.jpg?itok=ae8Xlskt",
+      "bioguide": null,
+      "openstatesId": "ocd-person/450cf40c-eb15-4f0d-843f-3a3e071d54fc",
+      "email": "markweber@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/450cf40c-eb15-4f0d-843f-3a3e071d54fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/450cf40c-eb15-4f0d-843f-3a3e071d54fc",
+      "profileUrls": []
+    },
+    "ocd-person_fdaab7d3-77b8-4cf4-bda2-1cb927f675a9": {
+      "displayName": "Mark Sanford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/masanford2023.jpg?itok=krQ5n8A5",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fdaab7d3-77b8-4cf4-bda2-1cb927f675a9",
+      "email": "masanford@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fdaab7d3-77b8-4cf4-bda2-1cb927f675a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fdaab7d3-77b8-4cf4-bda2-1cb927f675a9",
+      "profileUrls": []
+    },
+    "ocd-person_891c379b-f866-4029-9f52-a416b5005272": {
+      "displayName": "Mary Schneider",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mschneider2023.jpg?itok=2DAOpzXC",
+      "bioguide": null,
+      "openstatesId": "ocd-person/891c379b-f866-4029-9f52-a416b5005272",
+      "email": "mschneider@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/891c379b-f866-4029-9f52-a416b5005272"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/891c379b-f866-4029-9f52-a416b5005272",
+      "profileUrls": []
+    },
+    "ocd-person_27436563-29f4-4508-be92-0adf91ea442a": {
+      "displayName": "Matt Heilman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mheilman2023.jpg?itok=f63CHk7-",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27436563-29f4-4508-be92-0adf91ea442a",
+      "email": "mheilman@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27436563-29f4-4508-be92-0adf91ea442a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/27436563-29f4-4508-be92-0adf91ea442a",
+      "profileUrls": []
+    },
+    "ocd-person_11d3d315-2e0d-4824-8ad2-6fd81962c9d1": {
+      "displayName": "Matt Ruby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mruby2023.jpg?itok=2-zeJhg7",
+      "bioguide": null,
+      "openstatesId": "ocd-person/11d3d315-2e0d-4824-8ad2-6fd81962c9d1",
+      "email": "mruby@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/11d3d315-2e0d-4824-8ad2-6fd81962c9d1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/11d3d315-2e0d-4824-8ad2-6fd81962c9d1",
+      "profileUrls": []
+    },
+    "ocd-person_a5665c05-d239-4297-a3dc-08557280d5f8": {
+      "displayName": "Mike Wobbema",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mwobbema2023.jpg?itok=-RzV9t-2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5665c05-d239-4297-a3dc-08557280d5f8",
+      "email": "mwobbema@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5665c05-d239-4297-a3dc-08557280d5f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5665c05-d239-4297-a3dc-08557280d5f8",
+      "profileUrls": []
+    },
+    "ocd-person_704150b0-5d7f-43ea-afd5-b6f059463575": {
+      "displayName": "Mike Dwyer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mdwyer2023.jpg?itok=8BekhLxi",
+      "bioguide": null,
+      "openstatesId": "ocd-person/704150b0-5d7f-43ea-afd5-b6f059463575",
+      "email": "mdwyer@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/704150b0-5d7f-43ea-afd5-b6f059463575"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/704150b0-5d7f-43ea-afd5-b6f059463575",
+      "profileUrls": []
+    },
+    "ocd-person_281253e2-e075-4cde-92dd-20d097bc2b3b": {
+      "displayName": "Michelle Axtman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/maxtman2023.jpg?itok=RtENCCkC",
+      "bioguide": null,
+      "openstatesId": "ocd-person/281253e2-e075-4cde-92dd-20d097bc2b3b",
+      "email": "maxtman@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/281253e2-e075-4cde-92dd-20d097bc2b3b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/281253e2-e075-4cde-92dd-20d097bc2b3b",
+      "profileUrls": []
+    },
+    "ocd-person_3f38bb4c-1371-4b8c-851f-cc441b5c853b": {
+      "displayName": "Michelle Powers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f38bb4c-1371-4b8c-851f-cc441b5c853b",
+      "email": "mpowers@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f38bb4c-1371-4b8c-851f-cc441b5c853b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3f38bb4c-1371-4b8c-851f-cc441b5c853b",
+      "profileUrls": []
+    },
+    "ocd-person_2e1bbdc9-a4e1-4ab2-953f-2e51910b7b58": {
+      "displayName": "Mike Beltz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mbeltz2023.jpg?itok=VV6jACpR",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2e1bbdc9-a4e1-4ab2-953f-2e51910b7b58",
+      "email": "mbeltz@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2e1bbdc9-a4e1-4ab2-953f-2e51910b7b58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2e1bbdc9-a4e1-4ab2-953f-2e51910b7b58",
+      "profileUrls": []
+    },
+    "ocd-person_00959142-f06a-4e5d-aab2-21abfd9aa261": {
+      "displayName": "Mike Berg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/00959142-f06a-4e5d-aab2-21abfd9aa261",
+      "email": "mberg@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/00959142-f06a-4e5d-aab2-21abfd9aa261"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/00959142-f06a-4e5d-aab2-21abfd9aa261",
+      "profileUrls": []
+    },
+    "ocd-person_52538b14-697a-4632-854b-badf925cbfe6": {
+      "displayName": "Mike Brandenburg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mbrandenburg2023.jpg?itok=bLtWJCpq",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52538b14-697a-4632-854b-badf925cbfe6",
+      "email": "mbrandenburg@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52538b14-697a-4632-854b-badf925cbfe6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52538b14-697a-4632-854b-badf925cbfe6",
+      "profileUrls": []
+    },
+    "ocd-person_813e59ee-0d23-43d7-b6a9-82ff79cf8f4f": {
+      "displayName": "Mike Lefor",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mlefor2023.jpg?itok=jHFXKlg8",
+      "bioguide": null,
+      "openstatesId": "ocd-person/813e59ee-0d23-43d7-b6a9-82ff79cf8f4f",
+      "email": "mlefor@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/813e59ee-0d23-43d7-b6a9-82ff79cf8f4f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/813e59ee-0d23-43d7-b6a9-82ff79cf8f4f",
+      "profileUrls": []
+    },
+    "ocd-person_a8e7843d-466a-4112-9238-707dbbac2696": {
+      "displayName": "Mike Motschenbacher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mmotschenbacher2023.jpg?itok=v3_JopNp",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8e7843d-466a-4112-9238-707dbbac2696",
+      "email": "mmotschenbacher@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8e7843d-466a-4112-9238-707dbbac2696"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8e7843d-466a-4112-9238-707dbbac2696",
+      "profileUrls": []
+    },
+    "ocd-person_981c4da0-4ab9-46cb-aa42-397253399cba": {
+      "displayName": "Mike Nathe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mrnathe2023.jpg?itok=1k0AbKZs",
+      "bioguide": null,
+      "openstatesId": "ocd-person/981c4da0-4ab9-46cb-aa42-397253399cba",
+      "email": "mrnathe@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/981c4da0-4ab9-46cb-aa42-397253399cba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/981c4da0-4ab9-46cb-aa42-397253399cba",
+      "profileUrls": []
+    },
+    "ocd-person_a8e9d4c9-c6fa-41cf-8440-30ba429d4c63": {
+      "displayName": "Mike Schatz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mischatz2023.jpg?itok=uu_Ize75",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8e9d4c9-c6fa-41cf-8440-30ba429d4c63",
+      "email": "mischatz@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8e9d4c9-c6fa-41cf-8440-30ba429d4c63"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8e9d4c9-c6fa-41cf-8440-30ba429d4c63",
+      "profileUrls": []
+    },
+    "ocd-person_a9b3e13f-b522-4383-b775-45afc7636520": {
+      "displayName": "Mitch Ostlie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/mostlie2023.jpg?itok=1fWaBlwg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9b3e13f-b522-4383-b775-45afc7636520",
+      "email": "mostlie@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9b3e13f-b522-4383-b775-45afc7636520"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a9b3e13f-b522-4383-b775-45afc7636520",
+      "profileUrls": []
+    },
+    "ocd-person_bf16c102-641d-4296-96c4-eccab1c1d43f": {
+      "displayName": "Nathan Toman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/nptoman2023.jpg?itok=585ikeOa",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf16c102-641d-4296-96c4-eccab1c1d43f",
+      "email": "nptoman@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf16c102-641d-4296-96c4-eccab1c1d43f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bf16c102-641d-4296-96c4-eccab1c1d43f",
+      "profileUrls": []
+    },
+    "ocd-person_1db300de-726b-44fc-b3fe-f4c918a55ea1": {
+      "displayName": "Nels Christianson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1db300de-726b-44fc-b3fe-f4c918a55ea1",
+      "email": "nchristianson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1db300de-726b-44fc-b3fe-f4c918a55ea1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1db300de-726b-44fc-b3fe-f4c918a55ea1",
+      "profileUrls": []
+    },
+    "ocd-person_1a0c2ca8-e9ab-4698-a75b-4f40e65a413d": {
+      "displayName": "Nico Rios",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/nrios2023_2.jpg?itok=87de-j4E",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a0c2ca8-e9ab-4698-a75b-4f40e65a413d",
+      "email": "nrios@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a0c2ca8-e9ab-4698-a75b-4f40e65a413d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a0c2ca8-e9ab-4698-a75b-4f40e65a413d",
+      "profileUrls": []
+    },
+    "ocd-person_1f5bad71-f1e2-4729-896b-293137ed6a84": {
+      "displayName": "Pat Heinert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/pdheinert2023.jpg?itok=NyBAAtQe",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f5bad71-f1e2-4729-896b-293137ed6a84",
+      "email": "pdheinert@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f5bad71-f1e2-4729-896b-293137ed6a84"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f5bad71-f1e2-4729-896b-293137ed6a84",
+      "profileUrls": []
+    },
+    "ocd-person_8fd64fab-cbe4-4ad3-bd63-447cc527e567": {
+      "displayName": "Patrick Hatlestad",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/phatlestad2023.jpg?itok=InESB1Wt",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8fd64fab-cbe4-4ad3-bd63-447cc527e567",
+      "email": "phatlestad@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8fd64fab-cbe4-4ad3-bd63-447cc527e567"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8fd64fab-cbe4-4ad3-bd63-447cc527e567",
+      "profileUrls": []
+    },
+    "ocd-person_960f301d-59c2-4047-96ca-8f026c7cc096": {
+      "displayName": "Paul Thomas",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/paulthomas2023.jpg?itok=B81Ruz_Z",
+      "bioguide": null,
+      "openstatesId": "ocd-person/960f301d-59c2-4047-96ca-8f026c7cc096",
+      "email": "paulthomas@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/960f301d-59c2-4047-96ca-8f026c7cc096"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/960f301d-59c2-4047-96ca-8f026c7cc096",
+      "profileUrls": []
+    },
+    "ocd-person_c7d25cc2-0a28-4001-b046-df3e3a996f21": {
+      "displayName": "Randy Burckhard",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/raburckhard2023_2.jpg?itok=-URLZovB",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c7d25cc2-0a28-4001-b046-df3e3a996f21",
+      "email": "raburckhard@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c7d25cc2-0a28-4001-b046-df3e3a996f21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c7d25cc2-0a28-4001-b046-df3e3a996f21",
+      "profileUrls": []
+    },
+    "ocd-person_c8e63920-e054-4bb3-aff3-e9caeb012d2c": {
+      "displayName": "Randy Lemm",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/rlemm2023.jpg?itok=7pnwdctH",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8e63920-e054-4bb3-aff3-e9caeb012d2c",
+      "email": "rlemm@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8e63920-e054-4bb3-aff3-e9caeb012d2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8e63920-e054-4bb3-aff3-e9caeb012d2c",
+      "profileUrls": []
+    },
+    "ocd-person_d87ed27e-35a2-4272-aa04-edf0a2893004": {
+      "displayName": "Richard Marcellais",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d87ed27e-35a2-4272-aa04-edf0a2893004",
+      "email": "rmarcellais@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d87ed27e-35a2-4272-aa04-edf0a2893004"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d87ed27e-35a2-4272-aa04-edf0a2893004",
+      "profileUrls": []
+    },
+    "ocd-person_e3f498cc-b127-4f43-be89-1ad84b3b4e78": {
+      "displayName": "Robert Erbele",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/rerbele2023.jpg?itok=o4UUUAGp",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e3f498cc-b127-4f43-be89-1ad84b3b4e78",
+      "email": "rerbele@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e3f498cc-b127-4f43-be89-1ad84b3b4e78"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e3f498cc-b127-4f43-be89-1ad84b3b4e78",
+      "profileUrls": []
+    },
+    "ocd-person_f96d48d1-23a3-4516-a3a5-5bf873f05eda": {
+      "displayName": "Robin Weisz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/rweisz2023_3.jpg?itok=_m-no8ZP",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f96d48d1-23a3-4516-a3a5-5bf873f05eda",
+      "email": "rweisz@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f96d48d1-23a3-4516-a3a5-5bf873f05eda"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f96d48d1-23a3-4516-a3a5-5bf873f05eda",
+      "profileUrls": []
+    },
+    "ocd-person_3bf442fa-fe42-48c3-b10a-6e94bc20e23d": {
+      "displayName": "Roger Maki",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3bf442fa-fe42-48c3-b10a-6e94bc20e23d",
+      "email": "rmaki@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3bf442fa-fe42-48c3-b10a-6e94bc20e23d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3bf442fa-fe42-48c3-b10a-6e94bc20e23d",
+      "profileUrls": []
+    },
+    "ocd-person_d313121d-2b0d-41e9-94a2-fe819a6e82b4": {
+      "displayName": "Ron Sorvaag",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/rsorvaag2023.jpg?itok=NY_Nca8x",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d313121d-2b0d-41e9-94a2-fe819a6e82b4",
+      "email": "rsorvaag@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d313121d-2b0d-41e9-94a2-fe819a6e82b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d313121d-2b0d-41e9-94a2-fe819a6e82b4",
+      "profileUrls": []
+    },
+    "ocd-person_66b053e6-9766-40f0-8da3-2a40f517d9e1": {
+      "displayName": "Ryan Braunberger",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/rbraunberger2023.jpg?itok=jt9B_X6q",
+      "bioguide": null,
+      "openstatesId": "ocd-person/66b053e6-9766-40f0-8da3-2a40f517d9e1",
+      "email": "rbraunberger@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/66b053e6-9766-40f0-8da3-2a40f517d9e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/66b053e6-9766-40f0-8da3-2a40f517d9e1",
+      "profileUrls": []
+    },
+    "ocd-person_3a13b8c4-9366-4af8-b137-d3f959572a2a": {
+      "displayName": "Scott Louser",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/slouser2023.jpg?itok=8ryzbmHB",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a13b8c4-9366-4af8-b137-d3f959572a2a",
+      "email": "slouser@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a13b8c4-9366-4af8-b137-d3f959572a2a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3a13b8c4-9366-4af8-b137-d3f959572a2a",
+      "profileUrls": []
+    },
+    "ocd-person_5bcd9ecd-d547-4336-aa69-b4b258085802": {
+      "displayName": "Scott Meyer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/scottmeyer2023.jpg?itok=1CtjZ6FW",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5bcd9ecd-d547-4336-aa69-b4b258085802",
+      "email": "scottmeyer@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5bcd9ecd-d547-4336-aa69-b4b258085802"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5bcd9ecd-d547-4336-aa69-b4b258085802",
+      "profileUrls": []
+    },
+    "ocd-person_29d5158e-c93e-4d69-9da5-70972c26c896": {
+      "displayName": "Scott Wagner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/swagner2023.jpg?itok=qmmuUQ1o",
+      "bioguide": null,
+      "openstatesId": "ocd-person/29d5158e-c93e-4d69-9da5-70972c26c896",
+      "email": "swagner@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/29d5158e-c93e-4d69-9da5-70972c26c896"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/29d5158e-c93e-4d69-9da5-70972c26c896",
+      "profileUrls": []
+    },
+    "ocd-person_ee32295a-16ef-45df-b47e-f74ac5f1765b": {
+      "displayName": "Sean Cleary",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/scleary2023.jpg?itok=iooji8l4",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ee32295a-16ef-45df-b47e-f74ac5f1765b",
+      "email": "scleary@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ee32295a-16ef-45df-b47e-f74ac5f1765b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ee32295a-16ef-45df-b47e-f74ac5f1765b",
+      "profileUrls": []
+    },
+    "ocd-person_705643fb-7605-4c42-9d55-6e774edf9fc6": {
+      "displayName": "Steve Swiontek",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/sswiontek2023.jpg?itok=yRicbbMk",
+      "bioguide": null,
+      "openstatesId": "ocd-person/705643fb-7605-4c42-9d55-6e774edf9fc6",
+      "email": "sswiontek@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/705643fb-7605-4c42-9d55-6e774edf9fc6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/705643fb-7605-4c42-9d55-6e774edf9fc6",
+      "profileUrls": []
+    },
+    "ocd-person_9d903288-c374-46e7-8665-d9ba4ba377b5": {
+      "displayName": "Steve Vetter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/smvetter2023.jpg?itok=Wpd0aojC",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d903288-c374-46e7-8665-d9ba4ba377b5",
+      "email": "smvetter@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d903288-c374-46e7-8665-d9ba4ba377b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9d903288-c374-46e7-8665-d9ba4ba377b5",
+      "profileUrls": []
+    },
+    "ocd-person_e3f46d13-b49b-4fd9-a604-16ad12393a71": {
+      "displayName": "SuAnn Olson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/solson2023.jpg?itok=DQSnHPuC",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e3f46d13-b49b-4fd9-a604-16ad12393a71",
+      "email": "solson@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e3f46d13-b49b-4fd9-a604-16ad12393a71"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e3f46d13-b49b-4fd9-a604-16ad12393a71",
+      "profileUrls": []
+    },
+    "ocd-person_1e04adce-2d55-4b2a-bf7b-8a2977cd05f9": {
+      "displayName": "T.J. Brown",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://ndlegis.gov/sites/default/files/person/photo/tbrown.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e04adce-2d55-4b2a-bf7b-8a2977cd05f9",
+      "email": "tbrown@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e04adce-2d55-4b2a-bf7b-8a2977cd05f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e04adce-2d55-4b2a-bf7b-8a2977cd05f9",
+      "profileUrls": []
+    },
+    "ocd-person_b40f2559-d9ae-41c2-b539-bd9c673cd90d": {
+      "displayName": "Terry Wanzek",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/tmwanzek2023.jpg?itok=LOr-WCkO",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b40f2559-d9ae-41c2-b539-bd9c673cd90d",
+      "email": "tmwanzek@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b40f2559-d9ae-41c2-b539-bd9c673cd90d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b40f2559-d9ae-41c2-b539-bd9c673cd90d",
+      "profileUrls": []
+    },
+    "ocd-person_f715b93a-dcf7-4a67-b466-10c2cfad8a60": {
+      "displayName": "Tim Mathern",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/tmathern2023.jpg?itok=pMFcb5S4",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f715b93a-dcf7-4a67-b466-10c2cfad8a60",
+      "email": "tmathern@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f715b93a-dcf7-4a67-b466-10c2cfad8a60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f715b93a-dcf7-4a67-b466-10c2cfad8a60",
+      "profileUrls": []
+    },
+    "ocd-person_f01e3e40-01d3-4290-a85b-760683d4292e": {
+      "displayName": "Todd Beard",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nd",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/tbeard2023.jpg?itok=tC5PWQQL",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f01e3e40-01d3-4290-a85b-760683d4292e",
+      "email": "tbeard@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f01e3e40-01d3-4290-a85b-760683d4292e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f01e3e40-01d3-4290-a85b-760683d4292e",
+      "profileUrls": []
+    },
+    "ocd-person_94b03c1b-39a3-495a-8a11-0c21a5f30f08": {
+      "displayName": "Todd Porter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/tkporter2023.jpg?itok=7kkm9IJN",
+      "bioguide": null,
+      "openstatesId": "ocd-person/94b03c1b-39a3-495a-8a11-0c21a5f30f08",
+      "email": "tkporter@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94b03c1b-39a3-495a-8a11-0c21a5f30f08"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/94b03c1b-39a3-495a-8a11-0c21a5f30f08",
+      "profileUrls": []
+    },
+    "ocd-person_573043a9-0df8-41f8-a3e3-18a72c38aac6": {
+      "displayName": "Ty Dressler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://ndlegis.gov/sites/default/files/person/photo/tdressler.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/573043a9-0df8-41f8-a3e3-18a72c38aac6",
+      "email": "tdressler@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/573043a9-0df8-41f8-a3e3-18a72c38aac6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/573043a9-0df8-41f8-a3e3-18a72c38aac6",
+      "profileUrls": []
+    },
+    "ocd-person_6408b9c3-3e70-4e47-a2c1-d31c11012f4c": {
+      "displayName": "Vicky Steiner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/vsteiner2023.jpg?itok=MjR49cPZ",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6408b9c3-3e70-4e47-a2c1-d31c11012f4c",
+      "email": "vsteiner@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6408b9c3-3e70-4e47-a2c1-d31c11012f4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6408b9c3-3e70-4e47-a2c1-d31c11012f4c",
+      "profileUrls": []
+    },
+    "ocd-person_edf5f43d-33f6-4b77-a7c1-0b0e05a6b0be": {
+      "displayName": "Zac Ista",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nd",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/public/person/photo/zmista2023.jpg?itok=KMVwRW52",
+      "bioguide": null,
+      "openstatesId": "ocd-person/edf5f43d-33f6-4b77-a7c1-0b0e05a6b0be",
+      "email": "zmista@ndlegis.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/edf5f43d-33f6-4b77-a7c1-0b0e05a6b0be"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nd.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/edf5f43d-33f6-4b77-a7c1-0b0e05a6b0be",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 141,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-nd",
+      "enabled": false
+    }
+  }
+}

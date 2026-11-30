@@ -1,0 +1,4266 @@
+{
+  "jurisdictionId": "us-sc",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 170,
+  "legislators": {
+    "ocd-person_340b7b78-4f07-49ef-8872-dab35cf48c5c": {
+      "displayName": "Shane Massey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1185227131.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/340b7b78-4f07-49ef-8872-dab35cf48c5c",
+      "email": "shanemassey@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/340b7b78-4f07-49ef-8872-dab35cf48c5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/340b7b78-4f07-49ef-8872-dab35cf48c5c",
+      "profileUrls": []
+    },
+    "ocd-person_0970c995-247f-4cc0-b0a3-8ee4a0e4ebcb": {
+      "displayName": "Adam Duncan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0970c995-247f-4cc0-b0a3-8ee4a0e4ebcb",
+      "email": "adamduncan@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0970c995-247f-4cc0-b0a3-8ee4a0e4ebcb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0970c995-247f-4cc0-b0a3-8ee4a0e4ebcb",
+      "profileUrls": []
+    },
+    "ocd-person_52d28efd-d83d-4825-8572-c9e30b8d7c77": {
+      "displayName": "Allen Blackmon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/52d28efd-d83d-4825-8572-c9e30b8d7c77",
+      "email": "allenblackmon@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52d28efd-d83d-4825-8572-c9e30b8d7c77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52d28efd-d83d-4825-8572-c9e30b8d7c77",
+      "profileUrls": []
+    },
+    "ocd-person_86e53967-3383-4df1-b3b6-49aa2b327110": {
+      "displayName": "Annie McDaniel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1221590763.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86e53967-3383-4df1-b3b6-49aa2b327110",
+      "email": "anniemcdaniel@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86e53967-3383-4df1-b3b6-49aa2b327110"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86e53967-3383-4df1-b3b6-49aa2b327110",
+      "profileUrls": []
+    },
+    "ocd-person_dbb8fc98-5116-44c4-8009-8c91e514dec1": {
+      "displayName": "April Cromer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0434090857.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dbb8fc98-5116-44c4-8009-8c91e514dec1",
+      "email": "aprilcromer@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dbb8fc98-5116-44c4-8009-8c91e514dec1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dbb8fc98-5116-44c4-8009-8c91e514dec1",
+      "profileUrls": []
+    },
+    "ocd-person_a45d8c37-372d-4d32-b9a5-cce96299ea3d": {
+      "displayName": "Beth Bernstein",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0141477256.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a45d8c37-372d-4d32-b9a5-cce96299ea3d",
+      "email": "bethbernstein@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a45d8c37-372d-4d32-b9a5-cce96299ea3d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a45d8c37-372d-4d32-b9a5-cce96299ea3d",
+      "profileUrls": []
+    },
+    "ocd-person_010940bd-8041-4f17-b425-5f42c8c07526": {
+      "displayName": "Bill Taylor",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1811363419.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/010940bd-8041-4f17-b425-5f42c8c07526",
+      "email": "billtaylor@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/010940bd-8041-4f17-b425-5f42c8c07526"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/010940bd-8041-4f17-b425-5f42c8c07526",
+      "profileUrls": []
+    },
+    "ocd-person_898bb0dc-8dd1-4c29-b7a6-04f87c7cbd2d": {
+      "displayName": "Billy Garrett",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0638636287.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/898bb0dc-8dd1-4c29-b7a6-04f87c7cbd2d",
+      "email": "billygarrett@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/898bb0dc-8dd1-4c29-b7a6-04f87c7cbd2d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/898bb0dc-8dd1-4c29-b7a6-04f87c7cbd2d",
+      "profileUrls": []
+    },
+    "ocd-person_ddb2ac02-4d91-4379-8c8b-da2353f2163a": {
+      "displayName": "Blake Sanders",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ddb2ac02-4d91-4379-8c8b-da2353f2163a",
+      "email": "blakesanders@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ddb2ac02-4d91-4379-8c8b-da2353f2163a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ddb2ac02-4d91-4379-8c8b-da2353f2163a",
+      "profileUrls": []
+    },
+    "ocd-person_16ba6021-423d-4b0d-b899-d2fe18778c12": {
+      "displayName": "Brad Hutto",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0912499891.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/16ba6021-423d-4b0d-b899-d2fe18778c12",
+      "email": "bradhutto@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16ba6021-423d-4b0d-b899-d2fe18778c12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/16ba6021-423d-4b0d-b899-d2fe18778c12",
+      "profileUrls": []
+    },
+    "ocd-person_f89d05de-1f18-466c-bd51-f718a208407b": {
+      "displayName": "Brandon Guffey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0730681731.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f89d05de-1f18-466c-bd51-f718a208407b",
+      "email": "brandonguffey@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f89d05de-1f18-466c-bd51-f718a208407b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f89d05de-1f18-466c-bd51-f718a208407b",
+      "profileUrls": []
+    },
+    "ocd-person_d09020dc-87bc-49b4-a039-2a2809ab88cc": {
+      "displayName": "Brandon Cox",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0428124949.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d09020dc-87bc-49b4-a039-2a2809ab88cc",
+      "email": "brandoncox@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d09020dc-87bc-49b4-a039-2a2809ab88cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d09020dc-87bc-49b4-a039-2a2809ab88cc",
+      "profileUrls": []
+    },
+    "ocd-person_aa158d61-1373-4c4a-9ad3-ea74bf422cc3": {
+      "displayName": "Brandon Newton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1418607785.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa158d61-1373-4c4a-9ad3-ea74bf422cc3",
+      "email": "brandonnewton@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa158d61-1373-4c4a-9ad3-ea74bf422cc3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aa158d61-1373-4c4a-9ad3-ea74bf422cc3",
+      "profileUrls": []
+    },
+    "ocd-person_9f665ce8-ed4c-4bef-841f-3036ac03a181": {
+      "displayName": "Brian Adams",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0002272727.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f665ce8-ed4c-4bef-841f-3036ac03a181",
+      "email": "brianadams@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f665ce8-ed4c-4bef-841f-3036ac03a181"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9f665ce8-ed4c-4bef-841f-3036ac03a181",
+      "profileUrls": []
+    },
+    "ocd-person_d4974849-0939-472c-9862-4d760889125e": {
+      "displayName": "Bruce Bannister",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0103409079.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4974849-0939-472c-9862-4d760889125e",
+      "email": "brucebannister@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4974849-0939-472c-9862-4d760889125e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4974849-0939-472c-9862-4d760889125e",
+      "profileUrls": []
+    },
+    "ocd-person_bbff9a4c-7b59-4538-b869-64ba0c8431ff": {
+      "displayName": "Cal Forrest",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0608238564.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bbff9a4c-7b59-4538-b869-64ba0c8431ff",
+      "email": "calforrest@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bbff9a4c-7b59-4538-b869-64ba0c8431ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bbff9a4c-7b59-4538-b869-64ba0c8431ff",
+      "profileUrls": []
+    },
+    "ocd-person_c3b55867-85d7-4bf2-b1a0-30dd924ae734": {
+      "displayName": "Carl Anderson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0021590907.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3b55867-85d7-4bf2-b1a0-30dd924ae734",
+      "email": "carlanderson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3b55867-85d7-4bf2-b1a0-30dd924ae734"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3b55867-85d7-4bf2-b1a0-30dd924ae734",
+      "profileUrls": []
+    },
+    "ocd-person_b082de67-acd5-42db-bdfc-643650ad7e34": {
+      "displayName": "Carla Schuessler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1635227077.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b082de67-acd5-42db-bdfc-643650ad7e34",
+      "email": "carlaschuessler@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b082de67-acd5-42db-bdfc-643650ad7e34"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b082de67-acd5-42db-bdfc-643650ad7e34",
+      "profileUrls": []
+    },
+    "ocd-person_31de54c6-a271-4c9e-a109-35de035197ce": {
+      "displayName": "Carlisle Kennedy",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/31de54c6-a271-4c9e-a109-35de035197ce",
+      "email": "carlislekennedy@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/31de54c6-a271-4c9e-a109-35de035197ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/31de54c6-a271-4c9e-a109-35de035197ce",
+      "profileUrls": []
+    },
+    "ocd-person_2432a9be-a476-4dae-966c-74f01e24fdbb": {
+      "displayName": "Chandra Dillard",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0479545397.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2432a9be-a476-4dae-966c-74f01e24fdbb",
+      "email": "chandra@chandradillard.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2432a9be-a476-4dae-966c-74f01e24fdbb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2432a9be-a476-4dae-966c-74f01e24fdbb",
+      "profileUrls": []
+    },
+    "ocd-person_08342d93-85d9-498e-a602-85ef9715ebf6": {
+      "displayName": "Charlie Hartz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/08342d93-85d9-498e-a602-85ef9715ebf6",
+      "email": "charleshartz@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08342d93-85d9-498e-a602-85ef9715ebf6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08342d93-85d9-498e-a602-85ef9715ebf6",
+      "profileUrls": []
+    },
+    "ocd-person_77bd81c9-3436-4635-a945-11f1cf37ead7": {
+      "displayName": "Chris Huff",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/77bd81c9-3436-4635-a945-11f1cf37ead7",
+      "email": "chrishuff@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77bd81c9-3436-4635-a945-11f1cf37ead7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77bd81c9-3436-4635-a945-11f1cf37ead7",
+      "profileUrls": []
+    },
+    "ocd-person_728e5331-d2ec-4c21-a271-be37ae8843ff": {
+      "displayName": "Chris Wooten",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1978408854.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/728e5331-d2ec-4c21-a271-be37ae8843ff",
+      "email": "chriswooten@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/728e5331-d2ec-4c21-a271-be37ae8843ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/728e5331-d2ec-4c21-a271-be37ae8843ff",
+      "profileUrls": []
+    },
+    "ocd-person_f9925f2e-d43e-47ff-ba74-f670b65d96e7": {
+      "displayName": "Chris Hart",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0770454453.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f9925f2e-d43e-47ff-ba74-f670b65d96e7",
+      "email": "chrishart@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f9925f2e-d43e-47ff-ba74-f670b65d96e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f9925f2e-d43e-47ff-ba74-f670b65d96e7",
+      "profileUrls": []
+    },
+    "ocd-person_16726551-937d-43ca-a13b-c94c608d1ba3": {
+      "displayName": "Cody Mitchell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1344033930.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/16726551-937d-43ca-a13b-c94c608d1ba3",
+      "email": "codymitchell@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16726551-937d-43ca-a13b-c94c608d1ba3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/16726551-937d-43ca-a13b-c94c608d1ba3",
+      "profileUrls": []
+    },
+    "ocd-person_0a87faa3-3d88-4fd6-a29f-583102f8c89f": {
+      "displayName": "Courtney Waters",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "113",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0a87faa3-3d88-4fd6-a29f-583102f8c89f",
+      "email": null,
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0a87faa3-3d88-4fd6-a29f-583102f8c89f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0a87faa3-3d88-4fd6-a29f-583102f8c89f",
+      "profileUrls": []
+    },
+    "ocd-person_52ab3f52-ec8b-4268-bfb2-16322df47839": {
+      "displayName": "Craig Gagnon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0632954470.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52ab3f52-ec8b-4268-bfb2-16322df47839",
+      "email": "craiggagnon@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52ab3f52-ec8b-4268-bfb2-16322df47839"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52ab3f52-ec8b-4268-bfb2-16322df47839",
+      "profileUrls": []
+    },
+    "ocd-person_0ed8d824-c5b2-47c6-9970-2c475cbfd9ac": {
+      "displayName": "Danny Verdin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1874999775.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ed8d824-c5b2-47c6-9970-2c475cbfd9ac",
+      "email": "dannyverdin@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ed8d824-c5b2-47c6-9970-2c475cbfd9ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ed8d824-c5b2-47c6-9970-2c475cbfd9ac",
+      "profileUrls": []
+    },
+    "ocd-person_fd827c3d-df23-4497-b39e-7c7ab43138fd": {
+      "displayName": "Daniel Gibson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0667045375.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd827c3d-df23-4497-b39e-7c7ab43138fd",
+      "email": "danielgibson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd827c3d-df23-4497-b39e-7c7ab43138fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fd827c3d-df23-4497-b39e-7c7ab43138fd",
+      "profileUrls": []
+    },
+    "ocd-person_4eca904a-5153-440d-8e5c-4c9e056a1dd1": {
+      "displayName": "Darrell Jackson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0920454435.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4eca904a-5153-440d-8e5c-4c9e056a1dd1",
+      "email": "darrelljackson@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4eca904a-5153-440d-8e5c-4c9e056a1dd1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4eca904a-5153-440d-8e5c-4c9e056a1dd1",
+      "profileUrls": []
+    },
+    "ocd-person_0187a0b8-b72e-42f1-82ea-8fdac9b9c484": {
+      "displayName": "David Martin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0187a0b8-b72e-42f1-82ea-8fdac9b9c484",
+      "email": "davidmartin@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0187a0b8-b72e-42f1-82ea-8fdac9b9c484"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0187a0b8-b72e-42f1-82ea-8fdac9b9c484",
+      "profileUrls": []
+    },
+    "ocd-person_14b0abeb-70fd-404b-9f55-ff2e75e2c7ef": {
+      "displayName": "Davey Hiott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0848863535.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/14b0abeb-70fd-404b-9f55-ff2e75e2c7ef",
+      "email": "daveyhiott@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/14b0abeb-70fd-404b-9f55-ff2e75e2c7ef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/14b0abeb-70fd-404b-9f55-ff2e75e2c7ef",
+      "profileUrls": []
+    },
+    "ocd-person_96fcbf84-e1e8-4e69-bc26-eeced30abaf4": {
+      "displayName": "David Vaughan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1865908867.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96fcbf84-e1e8-4e69-bc26-eeced30abaf4",
+      "email": "davidvaughan@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96fcbf84-e1e8-4e69-bc26-eeced30abaf4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/96fcbf84-e1e8-4e69-bc26-eeced30abaf4",
+      "profileUrls": []
+    },
+    "ocd-person_08cc0e0f-26e0-4117-8591-2ac463f6fbe6": {
+      "displayName": "Dennis Moss",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1379545289.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08cc0e0f-26e0-4117-8591-2ac463f6fbe6",
+      "email": "dennismoss@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08cc0e0f-26e0-4117-8591-2ac463f6fbe6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08cc0e0f-26e0-4117-8591-2ac463f6fbe6",
+      "profileUrls": []
+    },
+    "ocd-person_4f07a054-384b-4fc7-b60a-f5848ea514d4": {
+      "displayName": "Deon Tedder",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1811931601.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f07a054-384b-4fc7-b60a-f5848ea514d4",
+      "email": "deontedder@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f07a054-384b-4fc7-b60a-f5848ea514d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f07a054-384b-4fc7-b60a-f5848ea514d4",
+      "profileUrls": []
+    },
+    "ocd-person_65b53c25-26eb-4478-9ddc-b46e29c20543": {
+      "displayName": "Dianne Mitchell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.scstatehouse.gov/images/members/1344175976.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65b53c25-26eb-4478-9ddc-b46e29c20543",
+      "email": "diannemitchell@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65b53c25-26eb-4478-9ddc-b46e29c20543"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65b53c25-26eb-4478-9ddc-b46e29c20543",
+      "profileUrls": []
+    },
+    "ocd-person_7a7a6119-3a67-4b02-9313-d8454421494e": {
+      "displayName": "Don Chapman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0347727231.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a7a6119-3a67-4b02-9313-d8454421494e",
+      "email": "donchapman@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a7a6119-3a67-4b02-9313-d8454421494e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7a7a6119-3a67-4b02-9313-d8454421494e",
+      "profileUrls": []
+    },
+    "ocd-person_68934441-84b3-48c7-b8a5-a694744f9e3b": {
+      "displayName": "Ryan McCabe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1206818037.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/68934441-84b3-48c7-b8a5-a694744f9e3b",
+      "email": "ryanmccabe@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/68934441-84b3-48c7-b8a5-a694744f9e3b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/68934441-84b3-48c7-b8a5-a694744f9e3b",
+      "profileUrls": []
+    },
+    "ocd-person_6cabdb85-c770-42ce-9eaf-68326c9dc0aa": {
+      "displayName": "Ed Sutton",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6cabdb85-c770-42ce-9eaf-68326c9dc0aa",
+      "email": "edsutton@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6cabdb85-c770-42ce-9eaf-68326c9dc0aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6cabdb85-c770-42ce-9eaf-68326c9dc0aa",
+      "profileUrls": []
+    },
+    "ocd-person_a0512457-cf73-4c3a-8190-d381a90af2d8": {
+      "displayName": "Spencer Wetmore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1905681590.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0512457-cf73-4c3a-8190-d381a90af2d8",
+      "email": "spencerwetmore@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0512457-cf73-4c3a-8190-d381a90af2d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a0512457-cf73-4c3a-8190-d381a90af2d8",
+      "profileUrls": []
+    },
+    "ocd-person_c699e1e2-e3f4-4b78-8aeb-7bef9374518f": {
+      "displayName": "Everett Stubbs",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c699e1e2-e3f4-4b78-8aeb-7bef9374518f",
+      "email": "everettstubbs@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c699e1e2-e3f4-4b78-8aeb-7bef9374518f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c699e1e2-e3f4-4b78-8aeb-7bef9374518f",
+      "profileUrls": []
+    },
+    "ocd-person_5861846a-d293-416f-b5ab-227f8fd12b94": {
+      "displayName": "Fawn Pedalino",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1453408917.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5861846a-d293-416f-b5ab-227f8fd12b94",
+      "email": "fawnpedalino@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5861846a-d293-416f-b5ab-227f8fd12b94"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5861846a-d293-416f-b5ab-227f8fd12b94",
+      "profileUrls": []
+    },
+    "ocd-person_bc549137-780f-4b77-9438-61a92d3dce48": {
+      "displayName": "Murrell Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1703408887.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc549137-780f-4b77-9438-61a92d3dce48",
+      "email": "murrellsmith@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc549137-780f-4b77-9438-61a92d3dce48"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bc549137-780f-4b77-9438-61a92d3dce48",
+      "profileUrls": []
+    },
+    "ocd-person_774393b0-877d-4c4b-81cf-daf0494328f9": {
+      "displayName": "Gary Brewer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0192045432.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/774393b0-877d-4c4b-81cf-daf0494328f9",
+      "email": "garybrewer@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/774393b0-877d-4c4b-81cf-daf0494328f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/774393b0-877d-4c4b-81cf-daf0494328f9",
+      "profileUrls": []
+    },
+    "ocd-person_2ff21c9e-e03e-4f5c-ac4e-7b1e5633969d": {
+      "displayName": "Chip Campsen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0302272691.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ff21c9e-e03e-4f5c-ac4e-7b1e5633969d",
+      "email": "chipcampsen@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ff21c9e-e03e-4f5c-ac4e-7b1e5633969d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ff21c9e-e03e-4f5c-ac4e-7b1e5633969d",
+      "profileUrls": []
+    },
+    "ocd-person_21d2b4a4-f5fa-415b-8394-02e9b63c4ba0": {
+      "displayName": "Gil Gatch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0658522648.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/21d2b4a4-f5fa-415b-8394-02e9b63c4ba0",
+      "email": "gilgatch@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/21d2b4a4-f5fa-415b-8394-02e9b63c4ba0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/21d2b4a4-f5fa-415b-8394-02e9b63c4ba0",
+      "profileUrls": []
+    },
+    "ocd-person_b494d1f6-d98e-4a8c-895c-6cb73ec892b8": {
+      "displayName": "Gilda Cobb-Hunter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0372727228.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b494d1f6-d98e-4a8c-895c-6cb73ec892b8",
+      "email": "gildacobbhunter@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b494d1f6-d98e-4a8c-895c-6cb73ec892b8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b494d1f6-d98e-4a8c-895c-6cb73ec892b8",
+      "profileUrls": []
+    },
+    "ocd-person_ef3c638d-4ad1-4d9d-abbb-1a87b5513a66": {
+      "displayName": "Greg Ford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0605681746.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef3c638d-4ad1-4d9d-abbb-1a87b5513a66",
+      "email": "gregford@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef3c638d-4ad1-4d9d-abbb-1a87b5513a66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef3c638d-4ad1-4d9d-abbb-1a87b5513a66",
+      "profileUrls": []
+    },
+    "ocd-person_d09cb270-bb44-44e7-86d6-a880ce40d93d": {
+      "displayName": "Greg Hembree",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0819318084.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d09cb270-bb44-44e7-86d6-a880ce40d93d",
+      "email": "greghembree@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d09cb270-bb44-44e7-86d6-a880ce40d93d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d09cb270-bb44-44e7-86d6-a880ce40d93d",
+      "profileUrls": []
+    },
+    "ocd-person_c7b115f3-0fa8-4a8b-b01f-9b222f44018f": {
+      "displayName": "Hamilton Grant",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c7b115f3-0fa8-4a8b-b01f-9b222f44018f",
+      "email": "hamiltongrant@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c7b115f3-0fa8-4a8b-b01f-9b222f44018f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c7b115f3-0fa8-4a8b-b01f-9b222f44018f",
+      "profileUrls": []
+    },
+    "ocd-person_7f424e9d-ce81-4413-9438-c5aeee1ec079": {
+      "displayName": "Harriet Holman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f424e9d-ce81-4413-9438-c5aeee1ec079",
+      "email": "harrietholman@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f424e9d-ce81-4413-9438-c5aeee1ec079"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f424e9d-ce81-4413-9438-c5aeee1ec079",
+      "profileUrls": []
+    },
+    "ocd-person_8b81073b-87da-4f5c-aacb-f387b69456cc": {
+      "displayName": "Harvey Peeler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1454545280.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b81073b-87da-4f5c-aacb-f387b69456cc",
+      "email": "harveypeeler@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b81073b-87da-4f5c-aacb-f387b69456cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b81073b-87da-4f5c-aacb-f387b69456cc",
+      "profileUrls": []
+    },
+    "ocd-person_dbc0a5ad-b105-4cd9-8849-e2a7c77d23f0": {
+      "displayName": "Heath Sessions",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1649715712.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dbc0a5ad-b105-4cd9-8849-e2a7c77d23f0",
+      "email": "heathsessions@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dbc0a5ad-b105-4cd9-8849-e2a7c77d23f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dbc0a5ad-b105-4cd9-8849-e2a7c77d23f0",
+      "profileUrls": []
+    },
+    "ocd-person_814c55e9-568f-403e-9e8a-ee3859c07300": {
+      "displayName": "Heather Crawford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0428977222.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/814c55e9-568f-403e-9e8a-ee3859c07300",
+      "email": "heathercrawford@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/814c55e9-568f-403e-9e8a-ee3859c07300"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/814c55e9-568f-403e-9e8a-ee3859c07300",
+      "profileUrls": []
+    },
+    "ocd-person_573c5456-8b53-4a00-9538-1013f0fc12c5": {
+      "displayName": "Heather Bauer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0125568167.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/573c5456-8b53-4a00-9538-1013f0fc12c5",
+      "email": "heatherbauer@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/573c5456-8b53-4a00-9538-1013f0fc12c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/573c5456-8b53-4a00-9538-1013f0fc12c5",
+      "profileUrls": []
+    },
+    "ocd-person_10d7814d-009b-4d21-a048-2672f48fe130": {
+      "displayName": "David Weeks",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1898863409.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10d7814d-009b-4d21-a048-2672f48fe130",
+      "email": "davidweeks@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10d7814d-009b-4d21-a048-2672f48fe130"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/10d7814d-009b-4d21-a048-2672f48fe130",
+      "profileUrls": []
+    },
+    "ocd-person_ad25d5ef-8d4f-425f-9dbd-0b018f1771cc": {
+      "displayName": "Todd Rutherford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1614772534.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad25d5ef-8d4f-425f-9dbd-0b018f1771cc",
+      "email": "toddrutherford@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad25d5ef-8d4f-425f-9dbd-0b018f1771cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad25d5ef-8d4f-425f-9dbd-0b018f1771cc",
+      "profileUrls": []
+    },
+    "ocd-person_6f92ad6a-95c7-4e74-aa91-05fd5448c99a": {
+      "displayName": "J.A. Moore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1356818019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f92ad6a-95c7-4e74-aa91-05fd5448c99a",
+      "email": "jamoore@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f92ad6a-95c7-4e74-aa91-05fd5448c99a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6f92ad6a-95c7-4e74-aa91-05fd5448c99a",
+      "profileUrls": []
+    },
+    "ocd-person_a34e27e4-59ab-41a6-89ee-1b5d82fcbcf6": {
+      "displayName": "J.D. Chaplin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a34e27e4-59ab-41a6-89ee-1b5d82fcbcf6",
+      "email": "jdchaplin@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a34e27e4-59ab-41a6-89ee-1b5d82fcbcf6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a34e27e4-59ab-41a6-89ee-1b5d82fcbcf6",
+      "profileUrls": []
+    },
+    "ocd-person_0193ab02-383a-4b92-a810-00fd0bf0fb98": {
+      "displayName": "Jackie Hayes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0802272631.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0193ab02-383a-4b92-a810-00fd0bf0fb98",
+      "email": "jackiehayes@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0193ab02-383a-4b92-a810-00fd0bf0fb98"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0193ab02-383a-4b92-a810-00fd0bf0fb98",
+      "profileUrls": []
+    },
+    "ocd-person_d5713eed-0ae5-4bf4-9dc8-7c3efdfae317": {
+      "displayName": "Jackie Terribile",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d5713eed-0ae5-4bf4-9dc8-7c3efdfae317",
+      "email": "jackieterribile@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d5713eed-0ae5-4bf4-9dc8-7c3efdfae317"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d5713eed-0ae5-4bf4-9dc8-7c3efdfae317",
+      "profileUrls": []
+    },
+    "ocd-person_31e694fa-e3e1-4df4-8ca7-4977dbf6e321": {
+      "displayName": "Mike Neese",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1403977105.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/31e694fa-e3e1-4df4-8ca7-4977dbf6e321",
+      "email": "mikeneese@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/31e694fa-e3e1-4df4-8ca7-4977dbf6e321"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/31e694fa-e3e1-4df4-8ca7-4977dbf6e321",
+      "profileUrls": []
+    },
+    "ocd-person_6ffe4e57-021a-4424-bc36-b933c8e18477": {
+      "displayName": "Mike Burns",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0257954515.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ffe4e57-021a-4424-bc36-b933c8e18477",
+      "email": "mikeburns@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ffe4e57-021a-4424-bc36-b933c8e18477"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6ffe4e57-021a-4424-bc36-b933c8e18477",
+      "profileUrls": []
+    },
+    "ocd-person_4b8dd070-0114-4788-9d4c-21eab54496c0": {
+      "displayName": "James Teeple",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "116",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b8dd070-0114-4788-9d4c-21eab54496c0",
+      "email": "jamesteeple@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b8dd070-0114-4788-9d4c-21eab54496c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b8dd070-0114-4788-9d4c-21eab54496c0",
+      "profileUrls": []
+    },
+    "ocd-person_3d40ff3f-ddbf-4611-a366-9be7d55b9247": {
+      "displayName": "Jason Elliott",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0529545391.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d40ff3f-ddbf-4611-a366-9be7d55b9247",
+      "email": "jasonelliott@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d40ff3f-ddbf-4611-a366-9be7d55b9247"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3d40ff3f-ddbf-4611-a366-9be7d55b9247",
+      "profileUrls": []
+    },
+    "ocd-person_8c2d9f43-2498-4961-a046-bc5c3f8d7fa6": {
+      "displayName": "Jason Luck",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c2d9f43-2498-4961-a046-bc5c3f8d7fa6",
+      "email": "jasonluck@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c2d9f43-2498-4961-a046-bc5c3f8d7fa6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c2d9f43-2498-4961-a046-bc5c3f8d7fa6",
+      "profileUrls": []
+    },
+    "ocd-person_236892d9-be31-4afa-9c3c-e68dff8bf480": {
+      "displayName": "Jeff Zell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/236892d9-be31-4afa-9c3c-e68dff8bf480",
+      "email": "jeffzell@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/236892d9-be31-4afa-9c3c-e68dff8bf480"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/236892d9-be31-4afa-9c3c-e68dff8bf480",
+      "profileUrls": []
+    },
+    "ocd-person_99dd735b-3ab4-4362-a2c5-f1b5c9257e52": {
+      "displayName": "Jeff Bradley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "123",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0171590889.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/99dd735b-3ab4-4362-a2c5-f1b5c9257e52",
+      "email": "jeffbradley@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/99dd735b-3ab4-4362-a2c5-f1b5c9257e52"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/99dd735b-3ab4-4362-a2c5-f1b5c9257e52",
+      "profileUrls": []
+    },
+    "ocd-person_7b2dc589-67e0-4286-9a21-73a69a299ef7": {
+      "displayName": "Jeff Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0938636251.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7b2dc589-67e0-4286-9a21-73a69a299ef7",
+      "email": "jeffjohnson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7b2dc589-67e0-4286-9a21-73a69a299ef7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7b2dc589-67e0-4286-9a21-73a69a299ef7",
+      "profileUrls": []
+    },
+    "ocd-person_2a153d17-d828-4285-a361-fb9f736dd388": {
+      "displayName": "Jeffrey Graham",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a153d17-d828-4285-a361-fb9f736dd388",
+      "email": "jeffreygraham@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a153d17-d828-4285-a361-fb9f736dd388"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2a153d17-d828-4285-a361-fb9f736dd388",
+      "profileUrls": []
+    },
+    "ocd-person_4ae40a76-8a57-40b1-b4cd-0218170e3ff8": {
+      "displayName": "Jermaine Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0943181705.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ae40a76-8a57-40b1-b4cd-0218170e3ff8",
+      "email": "jermainejohnson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ae40a76-8a57-40b1-b4cd-0218170e3ff8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4ae40a76-8a57-40b1-b4cd-0218170e3ff8",
+      "profileUrls": []
+    },
+    "ocd-person_56f713aa-3887-4e45-996d-ca60006edd99": {
+      "displayName": "Jerry Govan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.scstatehouse.gov/images/members/0702272643.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/56f713aa-3887-4e45-996d-ca60006edd99",
+      "email": "jerrygovan@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56f713aa-3887-4e45-996d-ca60006edd99"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/56f713aa-3887-4e45-996d-ca60006edd99",
+      "profileUrls": []
+    },
+    "ocd-person_5a7a2735-d539-4aa0-b1a9-2f0e3828a02b": {
+      "displayName": "Jay Kilmartin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0993323745.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a7a2735-d539-4aa0-b1a9-2f0e3828a02b",
+      "email": "jaykilmartin@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a7a2735-d539-4aa0-b1a9-2f0e3828a02b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a7a2735-d539-4aa0-b1a9-2f0e3828a02b",
+      "profileUrls": []
+    },
+    "ocd-person_708261ba-00bd-4cef-bd7e-bd80de59b101": {
+      "displayName": "John Lastinger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.scstatehouse.gov/images/members/1066761236.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/708261ba-00bd-4cef-bd7e-bd80de59b101",
+      "email": "johnlastinger@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/708261ba-00bd-4cef-bd7e-bd80de59b101"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/708261ba-00bd-4cef-bd7e-bd80de59b101",
+      "profileUrls": []
+    },
+    "ocd-person_f946b369-cfbd-4cc5-84f2-4cc343beb03a": {
+      "displayName": "John McCravy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1217045309.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f946b369-cfbd-4cc5-84f2-4cc343beb03a",
+      "email": "johnmccravy@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f946b369-cfbd-4cc5-84f2-4cc343beb03a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f946b369-cfbd-4cc5-84f2-4cc343beb03a",
+      "profileUrls": []
+    },
+    "ocd-person_12f4e61d-b847-4a7d-8029-613580ebfd9f": {
+      "displayName": "John King",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1002272607.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/12f4e61d-b847-4a7d-8029-613580ebfd9f",
+      "email": "johnking@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/12f4e61d-b847-4a7d-8029-613580ebfd9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/12f4e61d-b847-4a7d-8029-613580ebfd9f",
+      "profileUrls": []
+    },
+    "ocd-person_ec3b270f-6396-440c-89c1-e42262d02477": {
+      "displayName": "Jordan Pace",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1433984204.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec3b270f-6396-440c-89c1-e42262d02477",
+      "email": "jordanpace@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec3b270f-6396-440c-89c1-e42262d02477"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ec3b270f-6396-440c-89c1-e42262d02477",
+      "profileUrls": []
+    },
+    "ocd-person_35125937-cf55-4408-883f-6f81e45b0063": {
+      "displayName": "Joe Bustos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0278409057.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/35125937-cf55-4408-883f-6f81e45b0063",
+      "email": "joebustos@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/35125937-cf55-4408-883f-6f81e45b0063"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/35125937-cf55-4408-883f-6f81e45b0063",
+      "profileUrls": []
+    },
+    "ocd-person_e6db7b68-2d69-4585-816a-ad2c7ee9b1cc": {
+      "displayName": "Joe White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1912499771.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e6db7b68-2d69-4585-816a-ad2c7ee9b1cc",
+      "email": "joewhite@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e6db7b68-2d69-4585-816a-ad2c7ee9b1cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e6db7b68-2d69-4585-816a-ad2c7ee9b1cc",
+      "profileUrls": []
+    },
+    "ocd-person_abab175f-5281-4f94-9550-09131ee156ad": {
+      "displayName": "Josh Kimbrell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0993465790.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/abab175f-5281-4f94-9550-09131ee156ad",
+      "email": "joshkimbrell@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/abab175f-5281-4f94-9550-09131ee156ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/abab175f-5281-4f94-9550-09131ee156ad",
+      "profileUrls": []
+    },
+    "ocd-person_6db09ea1-fe89-497a-8502-dce892c13fe8": {
+      "displayName": "Josiah Magnuson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1130965774.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6db09ea1-fe89-497a-8502-dce892c13fe8",
+      "email": "josiahmagnuson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6db09ea1-fe89-497a-8502-dce892c13fe8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6db09ea1-fe89-497a-8502-dce892c13fe8",
+      "profileUrls": []
+    },
+    "ocd-person_88861a7f-ca46-4ed7-a053-0d463cca48e0": {
+      "displayName": "Justin Bamberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0102840897.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/88861a7f-ca46-4ed7-a053-0d463cca48e0",
+      "email": "justinbamberg@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/88861a7f-ca46-4ed7-a053-0d463cca48e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/88861a7f-ca46-4ed7-a053-0d463cca48e0",
+      "profileUrls": []
+    },
+    "ocd-person_904331e5-36ae-43d5-8e3e-62a845c7965e": {
+      "displayName": "Kambrell Garvin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0657954467.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/904331e5-36ae-43d5-8e3e-62a845c7965e",
+      "email": "kambrellgarvin@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/904331e5-36ae-43d5-8e3e-62a845c7965e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/904331e5-36ae-43d5-8e3e-62a845c7965e",
+      "profileUrls": []
+    },
+    "ocd-person_946afea5-c89c-4a8f-a80e-a841bf7e899a": {
+      "displayName": "Karl Allen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0015340908.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/946afea5-c89c-4a8f-a80e-a841bf7e899a",
+      "email": "karlallen@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/946afea5-c89c-4a8f-a80e-a841bf7e899a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/946afea5-c89c-4a8f-a80e-a841bf7e899a",
+      "profileUrls": []
+    },
+    "ocd-person_07274f31-3348-491d-af78-4eefad9d39c8": {
+      "displayName": "Kathy Landing",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1066477145.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07274f31-3348-491d-af78-4eefad9d39c8",
+      "email": "kathylanding@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07274f31-3348-491d-af78-4eefad9d39c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07274f31-3348-491d-af78-4eefad9d39c8",
+      "profileUrls": []
+    },
+    "ocd-person_d38909c5-fdcb-4230-8380-498f6f8cc510": {
+      "displayName": "Keishan Scott",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.scstatehouse.gov/images/members/1645738439.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d38909c5-fdcb-4230-8380-498f6f8cc510",
+      "email": null,
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d38909c5-fdcb-4230-8380-498f6f8cc510"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d38909c5-fdcb-4230-8380-498f6f8cc510",
+      "profileUrls": []
+    },
+    "ocd-person_0fdf2e22-badf-4b5c-be34-969781dc40a3": {
+      "displayName": "Kent Williams",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1938636131.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0fdf2e22-badf-4b5c-be34-969781dc40a3",
+      "email": "kentwilliams@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0fdf2e22-badf-4b5c-be34-969781dc40a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0fdf2e22-badf-4b5c-be34-969781dc40a3",
+      "profileUrls": []
+    },
+    "ocd-person_ad6c27e9-3571-477c-9d94-92127d0020e7": {
+      "displayName": "Kevin Hardee",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0743749911.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad6c27e9-3571-477c-9d94-92127d0020e7",
+      "email": "kevinhardee@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad6c27e9-3571-477c-9d94-92127d0020e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad6c27e9-3571-477c-9d94-92127d0020e7",
+      "profileUrls": []
+    },
+    "ocd-person_cc6f617e-1af7-4aa5-a9cc-a2214b2c21e2": {
+      "displayName": "Larry Grooms",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0729545367.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc6f617e-1af7-4aa5-a9cc-a2214b2c21e2",
+      "email": "stranscomm@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc6f617e-1af7-4aa5-a9cc-a2214b2c21e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc6f617e-1af7-4aa5-a9cc-a2214b2c21e2",
+      "profileUrls": []
+    },
+    "ocd-person_3ebbdeb2-9bbf-41d3-8175-2d4e901cb9d1": {
+      "displayName": "Lee Bright",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.scstatehouse.gov/images/members/0193181795.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ebbdeb2-9bbf-41d3-8175-2d4e901cb9d1",
+      "email": "leebright@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ebbdeb2-9bbf-41d3-8175-2d4e901cb9d1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ebbdeb2-9bbf-41d3-8175-2d4e901cb9d1",
+      "profileUrls": []
+    },
+    "ocd-person_16296fb0-76bf-4e65-b7e6-5dc6abceb7b4": {
+      "displayName": "Lee Gilreath",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/16296fb0-76bf-4e65-b7e6-5dc6abceb7b4",
+      "email": "leegilreath@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16296fb0-76bf-4e65-b7e6-5dc6abceb7b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/16296fb0-76bf-4e65-b7e6-5dc6abceb7b4",
+      "profileUrls": []
+    },
+    "ocd-person_eba98c82-1f71-45c1-951f-40076eb34a8b": {
+      "displayName": "Lee Hewitt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0834658991.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eba98c82-1f71-45c1-951f-40076eb34a8b",
+      "email": "leehewitt@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eba98c82-1f71-45c1-951f-40076eb34a8b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eba98c82-1f71-45c1-951f-40076eb34a8b",
+      "profileUrls": []
+    },
+    "ocd-person_3a09cbd2-aa21-4fa8-9511-d1f842816e49": {
+      "displayName": "Doug Gilliam",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0675426055.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a09cbd2-aa21-4fa8-9511-d1f842816e49",
+      "email": "douggilliam@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a09cbd2-aa21-4fa8-9511-d1f842816e49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3a09cbd2-aa21-4fa8-9511-d1f842816e49",
+      "profileUrls": []
+    },
+    "ocd-person_a7665bc0-b03c-419e-976c-b3a25ebf358e": {
+      "displayName": "Leon Howard",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0879545349.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7665bc0-b03c-419e-976c-b3a25ebf358e",
+      "email": "leonhoward@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7665bc0-b03c-419e-976c-b3a25ebf358e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a7665bc0-b03c-419e-976c-b3a25ebf358e",
+      "profileUrls": []
+    },
+    "ocd-person_3faa0b04-4277-4a07-ae78-bc9cb0d20e07": {
+      "displayName": "Leon Stavrinakis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "119",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1747727063.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3faa0b04-4277-4a07-ae78-bc9cb0d20e07",
+      "email": "leonstavrinakis@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3faa0b04-4277-4a07-ae78-bc9cb0d20e07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3faa0b04-4277-4a07-ae78-bc9cb0d20e07",
+      "profileUrls": []
+    },
+    "ocd-person_a02e7674-1693-446b-8863-3d7df87a20fa": {
+      "displayName": "Lonnie Hosey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0874999895.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a02e7674-1693-446b-8863-3d7df87a20fa",
+      "email": "onniehosey@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a02e7674-1693-446b-8863-3d7df87a20fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a02e7674-1693-446b-8863-3d7df87a20fa",
+      "profileUrls": []
+    },
+    "ocd-person_e3d0a679-af6a-4861-aac2-be366fda3210": {
+      "displayName": "Lucas Atkinson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0066477265.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e3d0a679-af6a-4861-aac2-be366fda3210",
+      "email": "lucasatkinson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e3d0a679-af6a-4861-aac2-be366fda3210"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e3d0a679-af6a-4861-aac2-be366fda3210",
+      "profileUrls": []
+    },
+    "ocd-person_27fb6caf-f757-44a3-8973-6ce72aacd7e2": {
+      "displayName": "Luke Rankin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1511363455.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27fb6caf-f757-44a3-8973-6ce72aacd7e2",
+      "email": "lukerankin@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27fb6caf-f757-44a3-8973-6ce72aacd7e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/27fb6caf-f757-44a3-8973-6ce72aacd7e2",
+      "profileUrls": []
+    },
+    "ocd-person_94b1b04a-1be7-4128-b7ac-0c3b299b7d53": {
+      "displayName": "Luke Rankin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/94b1b04a-1be7-4128-b7ac-0c3b299b7d53",
+      "email": "lukerankin@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94b1b04a-1be7-4128-b7ac-0c3b299b7d53"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/94b1b04a-1be7-4128-b7ac-0c3b299b7d53",
+      "profileUrls": []
+    },
+    "ocd-person_d2019dc3-160d-4229-b681-280c52561435": {
+      "displayName": "Brian Lawson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1067613508.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2019dc3-160d-4229-b681-280c52561435",
+      "email": "brianlawson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2019dc3-160d-4229-b681-280c52561435"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d2019dc3-160d-4229-b681-280c52561435",
+      "profileUrls": []
+    },
+    "ocd-person_829bd3ab-d117-43fd-b274-f9ff8177c789": {
+      "displayName": "Margie Bright Matthews",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0194318159.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/829bd3ab-d117-43fd-b274-f9ff8177c789",
+      "email": "margiebrightmatthews@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/829bd3ab-d117-43fd-b274-f9ff8177c789"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/829bd3ab-d117-43fd-b274-f9ff8177c789",
+      "profileUrls": []
+    },
+    "ocd-person_45f11431-96b7-4bfe-85f5-ce986002a233": {
+      "displayName": "Mark Willis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1942613404.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/45f11431-96b7-4bfe-85f5-ce986002a233",
+      "email": "markwillis@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45f11431-96b7-4bfe-85f5-ce986002a233"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/45f11431-96b7-4bfe-85f5-ce986002a233",
+      "profileUrls": []
+    },
+    "ocd-person_9d1ecabb-7f76-4f2e-9951-03599223ca4c": {
+      "displayName": "Mark Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1724999793.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d1ecabb-7f76-4f2e-9951-03599223ca4c",
+      "email": "marksmith@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d1ecabb-7f76-4f2e-9951-03599223ca4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9d1ecabb-7f76-4f2e-9951-03599223ca4c",
+      "profileUrls": []
+    },
+    "ocd-person_1bf0b19d-9fa1-474a-99f2-16e7835064cf": {
+      "displayName": "Matt Leber",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1074431690.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1bf0b19d-9fa1-474a-99f2-16e7835064cf",
+      "email": "matthewleber@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1bf0b19d-9fa1-474a-99f2-16e7835064cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1bf0b19d-9fa1-474a-99f2-16e7835064cf",
+      "profileUrls": []
+    },
+    "ocd-person_b3dcafed-7f7a-4b8b-8a5e-a517d768ed42": {
+      "displayName": "Melissa Oremus",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1432386192.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b3dcafed-7f7a-4b8b-8a5e-a517d768ed42",
+      "email": "melissaoremus@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b3dcafed-7f7a-4b8b-8a5e-a517d768ed42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b3dcafed-7f7a-4b8b-8a5e-a517d768ed42",
+      "profileUrls": []
+    },
+    "ocd-person_32c6ccd9-4b56-4075-a99b-1882f4dd176d": {
+      "displayName": "Micah Caskey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0329545415.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32c6ccd9-4b56-4075-a99b-1882f4dd176d",
+      "email": "micahcaskey@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32c6ccd9-4b56-4075-a99b-1882f4dd176d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32c6ccd9-4b56-4075-a99b-1882f4dd176d",
+      "profileUrls": []
+    },
+    "ocd-person_ebf046cf-233e-4c98-b78e-4cefbb07615b": {
+      "displayName": "Michael Rivers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "121",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1564346404.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ebf046cf-233e-4c98-b78e-4cefbb07615b",
+      "email": "michaelrivers@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ebf046cf-233e-4c98-b78e-4cefbb07615b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ebf046cf-233e-4c98-b78e-4cefbb07615b",
+      "profileUrls": []
+    },
+    "ocd-person_ef901990-e178-4836-b40c-1b5822227650": {
+      "displayName": "Michael Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0949431704.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef901990-e178-4836-b40c-1b5822227650",
+      "email": "michaeljohnson@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef901990-e178-4836-b40c-1b5822227650"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef901990-e178-4836-b40c-1b5822227650",
+      "profileUrls": []
+    },
+    "ocd-person_52d745c3-ccb7-41db-9b4a-624c757b678a": {
+      "displayName": "Mike Gambrell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0635227197.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52d745c3-ccb7-41db-9b4a-624c757b678a",
+      "email": "mwgambrell@bellsouth.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52d745c3-ccb7-41db-9b4a-624c757b678a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52d745c3-ccb7-41db-9b4a-624c757b678a",
+      "profileUrls": []
+    },
+    "ocd-person_c2a237ba-67b6-4280-9cf2-430f1d10d28e": {
+      "displayName": "Mike Reichenbach",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1528408908.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2a237ba-67b6-4280-9cf2-430f1d10d28e",
+      "email": "mikereichenbach@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2a237ba-67b6-4280-9cf2-430f1d10d28e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c2a237ba-67b6-4280-9cf2-430f1d10d28e",
+      "profileUrls": []
+    },
+    "ocd-person_129fde97-b4fa-4004-bfb9-f96169a7c0a5": {
+      "displayName": "Nathan Ballentine",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0102272715.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/129fde97-b4fa-4004-bfb9-f96169a7c0a5",
+      "email": "nathanballentine@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/129fde97-b4fa-4004-bfb9-f96169a7c0a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/129fde97-b4fa-4004-bfb9-f96169a7c0a5",
+      "profileUrls": []
+    },
+    "ocd-person_73b7f73e-705e-409a-b582-51060e573fd5": {
+      "displayName": "Neal Collins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0388636317.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/73b7f73e-705e-409a-b582-51060e573fd5",
+      "email": "nealcollins@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73b7f73e-705e-409a-b582-51060e573fd5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/73b7f73e-705e-409a-b582-51060e573fd5",
+      "profileUrls": []
+    },
+    "ocd-person_3e43cada-6457-40bf-9f6d-ed024f737177": {
+      "displayName": "Overture Walker",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://overture4scsenate.com/wp-content/uploads/2024/05/Screenshot-2024-05-09-at-12.12.03%E2%80%AFPM-813x1024.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e43cada-6457-40bf-9f6d-ed024f737177",
+      "email": "overturewalker@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e43cada-6457-40bf-9f6d-ed024f737177"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e43cada-6457-40bf-9f6d-ed024f737177",
+      "profileUrls": []
+    },
+    "ocd-person_08f0816c-5d19-47df-90fb-1249e3f50fae": {
+      "displayName": "Patrick Haddon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0733806731.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08f0816c-5d19-47df-90fb-1249e3f50fae",
+      "email": "patrick@patrickhaddon.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08f0816c-5d19-47df-90fb-1249e3f50fae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08f0816c-5d19-47df-90fb-1249e3f50fae",
+      "profileUrls": []
+    },
+    "ocd-person_4774fe34-b398-48bb-98b8-4ce344781e6c": {
+      "displayName": "Paul Wickensimer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4774fe34-b398-48bb-98b8-4ce344781e6c",
+      "email": "paulwickensimer@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4774fe34-b398-48bb-98b8-4ce344781e6c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4774fe34-b398-48bb-98b8-4ce344781e6c",
+      "profileUrls": []
+    },
+    "ocd-person_ee278d2b-ce89-40bf-af2c-42ede04e3afd": {
+      "displayName": "Paula Calhoon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0293181783.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ee278d2b-ce89-40bf-af2c-42ede04e3afd",
+      "email": "paulacalhoon@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ee278d2b-ce89-40bf-af2c-42ede04e3afd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ee278d2b-ce89-40bf-af2c-42ede04e3afd",
+      "profileUrls": []
+    },
+    "ocd-person_30bbaf18-f705-40eb-a035-be01314f1b44": {
+      "displayName": "Phillip Bowers",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/30bbaf18-f705-40eb-a035-be01314f1b44",
+      "email": "phillipbowers@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30bbaf18-f705-40eb-a035-be01314f1b44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/30bbaf18-f705-40eb-a035-be01314f1b44",
+      "profileUrls": []
+    },
+    "ocd-person_92bc68c6-b20b-4eec-a315-b0d5495db8ec": {
+      "displayName": "Phillip Lowe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1125568047.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92bc68c6-b20b-4eec-a315-b0d5495db8ec",
+      "email": "philliplowe@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92bc68c6-b20b-4eec-a315-b0d5495db8ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92bc68c6-b20b-4eec-a315-b0d5495db8ec",
+      "profileUrls": []
+    },
+    "ocd-person_bfea6436-5d17-4d26-bc37-15f1a975575e": {
+      "displayName": "Rex Rice",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1547727087.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bfea6436-5d17-4d26-bc37-15f1a975575e",
+      "email": "rexrice@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bfea6436-5d17-4d26-bc37-15f1a975575e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bfea6436-5d17-4d26-bc37-15f1a975575e",
+      "profileUrls": []
+    },
+    "ocd-person_69162972-6151-4fe2-b5fe-dee599d86ad3": {
+      "displayName": "Richard Cash",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0328409052.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/69162972-6151-4fe2-b5fe-dee599d86ad3",
+      "email": "richardcash@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69162972-6151-4fe2-b5fe-dee599d86ad3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/69162972-6151-4fe2-b5fe-dee599d86ad3",
+      "profileUrls": []
+    },
+    "ocd-person_ebfb814e-0b47-4d8f-be94-63718f71a96c": {
+      "displayName": "Richie Yow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1998863577.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ebfb814e-0b47-4d8f-be94-63718f71a96c",
+      "email": "richieyow@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ebfb814e-0b47-4d8f-be94-63718f71a96c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ebfb814e-0b47-4d8f-be94-63718f71a96c",
+      "profileUrls": []
+    },
+    "ocd-person_ea7da5ce-c132-44b0-8b3c-33745f9d3e4b": {
+      "displayName": "Robby Robbins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1565340722.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea7da5ce-c132-44b0-8b3c-33745f9d3e4b",
+      "email": "robertrobbins@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea7da5ce-c132-44b0-8b3c-33745f9d3e4b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea7da5ce-c132-44b0-8b3c-33745f9d3e4b",
+      "profileUrls": []
+    },
+    "ocd-person_5bc3db4e-8055-4952-a217-1520e26c8929": {
+      "displayName": "Rob Harris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0764772636.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5bc3db4e-8055-4952-a217-1520e26c8929",
+      "email": "robharris@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5bc3db4e-8055-4952-a217-1520e26c8929"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5bc3db4e-8055-4952-a217-1520e26c8929",
+      "profileUrls": []
+    },
+    "ocd-person_1b83cb36-84ea-44b1-b234-14ca1151c7a4": {
+      "displayName": "Robert Williams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1942045222.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b83cb36-84ea-44b1-b234-14ca1151c7a4",
+      "email": "robertwilliams@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b83cb36-84ea-44b1-b234-14ca1151c7a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1b83cb36-84ea-44b1-b234-14ca1151c7a4",
+      "profileUrls": []
+    },
+    "ocd-person_82c25564-6f95-4fbc-96b8-2ab8a5954a4b": {
+      "displayName": "Robert Reese",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/82c25564-6f95-4fbc-96b8-2ab8a5954a4b",
+      "email": "robertreese@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82c25564-6f95-4fbc-96b8-2ab8a5954a4b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/82c25564-6f95-4fbc-96b8-2ab8a5954a4b",
+      "profileUrls": []
+    },
+    "ocd-person_9aa18702-15a2-4281-926b-4e980f2e8aa0": {
+      "displayName": "Roger Kirby",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1006818061.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9aa18702-15a2-4281-926b-4e980f2e8aa0",
+      "email": "rogerkirby@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9aa18702-15a2-4281-926b-4e980f2e8aa0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9aa18702-15a2-4281-926b-4e980f2e8aa0",
+      "profileUrls": []
+    },
+    "ocd-person_92a0b883-789a-4291-b2f1-330ec804ba12": {
+      "displayName": "Ronnie Sabb",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1617045261.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92a0b883-789a-4291-b2f1-330ec804ba12",
+      "email": "ronniesabb@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92a0b883-789a-4291-b2f1-330ec804ba12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92a0b883-789a-4291-b2f1-330ec804ba12",
+      "profileUrls": []
+    },
+    "ocd-person_a8c8738a-88f3-4a32-a61e-96004425b2c3": {
+      "displayName": "Ronnie Cromer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0438636311.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8c8738a-88f3-4a32-a61e-96004425b2c3",
+      "email": "ronniecromer@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8c8738a-88f3-4a32-a61e-96004425b2c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8c8738a-88f3-4a32-a61e-96004425b2c3",
+      "profileUrls": []
+    },
+    "ocd-person_6a6c75f2-f3be-4764-9b7d-04b13c28b4aa": {
+      "displayName": "Rosalyn Henderson-Myers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0824999901.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a6c75f2-f3be-4764-9b7d-04b13c28b4aa",
+      "email": "rosalynhenderson-myers@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a6c75f2-f3be-4764-9b7d-04b13c28b4aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6a6c75f2-f3be-4764-9b7d-04b13c28b4aa",
+      "profileUrls": []
+    },
+    "ocd-person_bf0e5259-d4e3-472c-a3a0-384eab1e8ae2": {
+      "displayName": "Ross Turner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1847727051.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf0e5259-d4e3-472c-a3a0-384eab1e8ae2",
+      "email": "rossturner@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf0e5259-d4e3-472c-a3a0-384eab1e8ae2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bf0e5259-d4e3-472c-a3a0-384eab1e8ae2",
+      "profileUrls": []
+    },
+    "ocd-person_458d191f-6584-4548-b464-a3a24cda3cf3": {
+      "displayName": "Russell Ott",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1433096420.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/458d191f-6584-4548-b464-a3a24cda3cf3",
+      "email": "russellott@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/458d191f-6584-4548-b464-a3a24cda3cf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/458d191f-6584-4548-b464-a3a24cda3cf3",
+      "profileUrls": []
+    },
+    "ocd-person_60078bba-44b1-4606-9943-470d3b3ffbb2": {
+      "displayName": "Sarita Edgerton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/60078bba-44b1-4606-9943-470d3b3ffbb2",
+      "email": "saritaedgerton@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60078bba-44b1-4606-9943-470d3b3ffbb2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60078bba-44b1-4606-9943-470d3b3ffbb2",
+      "profileUrls": []
+    },
+    "ocd-person_afbbce75-a054-458a-ad5f-95ac385510f2": {
+      "displayName": "Scott Montgomery",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/afbbce75-a054-458a-ad5f-95ac385510f2",
+      "email": "scottmontgomery@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afbbce75-a054-458a-ad5f-95ac385510f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afbbce75-a054-458a-ad5f-95ac385510f2",
+      "profileUrls": []
+    },
+    "ocd-person_3265c6c1-e300-4fd3-9d61-1cef57279d67": {
+      "displayName": "Sean Bennett",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0141193165.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3265c6c1-e300-4fd3-9d61-1cef57279d67",
+      "email": "seanbennett@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3265c6c1-e300-4fd3-9d61-1cef57279d67"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3265c6c1-e300-4fd3-9d61-1cef57279d67",
+      "profileUrls": []
+    },
+    "ocd-person_6f3e5d6a-0e85-4af0-9711-1eaa7e3da981": {
+      "displayName": "Seth Rose",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1584090719.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f3e5d6a-0e85-4af0-9711-1eaa7e3da981",
+      "email": "sethrose@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f3e5d6a-0e85-4af0-9711-1eaa7e3da981"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6f3e5d6a-0e85-4af0-9711-1eaa7e3da981",
+      "profileUrls": []
+    },
+    "ocd-person_6409590b-b759-47e0-ba61-cfe5aee94228": {
+      "displayName": "Shane Martin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1179545313.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6409590b-b759-47e0-ba61-cfe5aee94228",
+      "email": "shanemartin@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6409590b-b759-47e0-ba61-cfe5aee94228"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6409590b-b759-47e0-ba61-cfe5aee94228",
+      "profileUrls": []
+    },
+    "ocd-person_2bc4de0d-45ee-4cb7-8fda-f0a54a9a7492": {
+      "displayName": "Shannon Erickson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "124",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0539772663.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2bc4de0d-45ee-4cb7-8fda-f0a54a9a7492",
+      "email": "shannonerickson@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2bc4de0d-45ee-4cb7-8fda-f0a54a9a7492"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2bc4de0d-45ee-4cb7-8fda-f0a54a9a7492",
+      "profileUrls": []
+    },
+    "ocd-person_c706a635-007e-45fa-90c1-0961d0e4cd2f": {
+      "displayName": "Stephen Frank",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c706a635-007e-45fa-90c1-0961d0e4cd2f",
+      "email": "stephenfrank@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c706a635-007e-45fa-90c1-0961d0e4cd2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c706a635-007e-45fa-90c1-0961d0e4cd2f",
+      "profileUrls": []
+    },
+    "ocd-person_9837e1c5-5014-4306-9f78-1550b1a9a2c2": {
+      "displayName": "Stephen Goldfinch",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0682386282.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9837e1c5-5014-4306-9f78-1550b1a9a2c2",
+      "email": "stephen@stephengoldfinch.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9837e1c5-5014-4306-9f78-1550b1a9a2c2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9837e1c5-5014-4306-9f78-1550b1a9a2c2",
+      "profileUrls": []
+    },
+    "ocd-person_72f330b5-9ae0-40e6-b1d2-0ab6725cccf2": {
+      "displayName": "Steven Long",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1120454411.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72f330b5-9ae0-40e6-b1d2-0ab6725cccf2",
+      "email": "stevenlong@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72f330b5-9ae0-40e6-b1d2-0ab6725cccf2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72f330b5-9ae0-40e6-b1d2-0ab6725cccf2",
+      "profileUrls": []
+    },
+    "ocd-person_36dea3e2-2ea8-47e8-84df-cfc4a28073e7": {
+      "displayName": "Sylleste Davis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0456249946.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/36dea3e2-2ea8-47e8-84df-cfc4a28073e7",
+      "email": "syllestedavis@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/36dea3e2-2ea8-47e8-84df-cfc4a28073e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/36dea3e2-2ea8-47e8-84df-cfc4a28073e7",
+      "profileUrls": []
+    },
+    "ocd-person_10d51991-3dec-499f-8ed2-9c5685de9b00": {
+      "displayName": "Alan Morgan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1374999835.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10d51991-3dec-499f-8ed2-9c5685de9b00",
+      "email": "alanmorgan@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10d51991-3dec-499f-8ed2-9c5685de9b00"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/10d51991-3dec-499f-8ed2-9c5685de9b00",
+      "profileUrls": []
+    },
+    "ocd-person_51410bac-c642-4cd8-9935-dd87b16a6972": {
+      "displayName": "Tameika Isaac Devine",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.scstatehouse.gov/images/members/0477840852.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51410bac-c642-4cd8-9935-dd87b16a6972",
+      "email": "tameikaisaacdevine@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51410bac-c642-4cd8-9935-dd87b16a6972"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51410bac-c642-4cd8-9935-dd87b16a6972",
+      "profileUrls": []
+    },
+    "ocd-person_ae65876e-c27c-49ff-a49f-d58bcbbd4bd5": {
+      "displayName": "Terry Alexander",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0011363635.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ae65876e-c27c-49ff-a49f-d58bcbbd4bd5",
+      "email": "terryalexander@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ae65876e-c27c-49ff-a49f-d58bcbbd4bd5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ae65876e-c27c-49ff-a49f-d58bcbbd4bd5",
+      "profileUrls": []
+    },
+    "ocd-person_2ac35060-d236-438e-a3ec-6ad2be0f53c6": {
+      "displayName": "Thomas Beach",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0129545439.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ac35060-d236-438e-a3ec-6ad2be0f53c6",
+      "email": "thomasbeach@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ac35060-d236-438e-a3ec-6ad2be0f53c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ac35060-d236-438e-a3ec-6ad2be0f53c6",
+      "profileUrls": []
+    },
+    "ocd-person_06c7c886-4087-499e-855c-f36b0fa75195": {
+      "displayName": "Tom Alexander",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0013636362.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/06c7c886-4087-499e-855c-f36b0fa75195",
+      "email": "thomasalexander@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/06c7c886-4087-499e-855c-f36b0fa75195"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/06c7c886-4087-499e-855c-f36b0fa75195",
+      "profileUrls": []
+    },
+    "ocd-person_30329193-5519-45c5-a7de-f841e62b91ac": {
+      "displayName": "Case Brittain",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0202272703.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/30329193-5519-45c5-a7de-f841e62b91ac",
+      "email": "casebrittain@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30329193-5519-45c5-a7de-f841e62b91ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/30329193-5519-45c5-a7de-f841e62b91ac",
+      "profileUrls": []
+    },
+    "ocd-person_25450820-f565-4644-95aa-885948c253c3": {
+      "displayName": "Tom Corbin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0402272679.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25450820-f565-4644-95aa-885948c253c3",
+      "email": "tomcorbin@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25450820-f565-4644-95aa-885948c253c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25450820-f565-4644-95aa-885948c253c3",
+      "profileUrls": []
+    },
+    "ocd-person_f8956197-cf73-4a14-927d-c3a0f62cff4c": {
+      "displayName": "Val Guest",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0730113549.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8956197-cf73-4a14-927d-c3a0f62cff4c",
+      "email": "valguest@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8956197-cf73-4a14-927d-c3a0f62cff4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f8956197-cf73-4a14-927d-c3a0f62cff4c",
+      "profileUrls": []
+    },
+    "ocd-person_7a31b7ee-6b6c-487b-bc69-c3c323357c05": {
+      "displayName": "Tommy Pope",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1484090731.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a31b7ee-6b6c-487b-bc69-c3c323357c05",
+      "email": "tommypope@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a31b7ee-6b6c-487b-bc69-c3c323357c05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7a31b7ee-6b6c-487b-bc69-c3c323357c05",
+      "profileUrls": []
+    },
+    "ocd-person_3635c44f-6b49-4e42-bbd7-10dac688f92f": {
+      "displayName": "Tom Hartnett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0774999907.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3635c44f-6b49-4e42-bbd7-10dac688f92f",
+      "email": "tomhartnett@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3635c44f-6b49-4e42-bbd7-10dac688f92f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3635c44f-6b49-4e42-bbd7-10dac688f92f",
+      "profileUrls": []
+    },
+    "ocd-person_e4ab57f5-cf10-42ea-9c31-a6a4cc1a8c29": {
+      "displayName": "Randy Ligon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1087499870.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4ab57f5-cf10-42ea-9c31-a6a4cc1a8c29",
+      "email": "randyligon@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4ab57f5-cf10-42ea-9c31-a6a4cc1a8c29"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4ab57f5-cf10-42ea-9c31-a6a4cc1a8c29",
+      "profileUrls": []
+    },
+    "ocd-person_e7352f8b-8faf-42e3-8216-b480056968c0": {
+      "displayName": "Tiffany Spann-Wilder",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.scstatehouse.gov/images/members/1742897519.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7352f8b-8faf-42e3-8216-b480056968c0",
+      "email": "tiffanyspannwilder@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7352f8b-8faf-42e3-8216-b480056968c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e7352f8b-8faf-42e3-8216-b480056968c0",
+      "profileUrls": []
+    },
+    "ocd-person_023895b1-aeb4-410a-84d0-0059b3f10ee3": {
+      "displayName": "Tim McGinnis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1256818031.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/023895b1-aeb4-410a-84d0-0059b3f10ee3",
+      "email": "timmcginnis@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/023895b1-aeb4-410a-84d0-0059b3f10ee3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/023895b1-aeb4-410a-84d0-0059b3f10ee3",
+      "profileUrls": []
+    },
+    "ocd-person_33fe6bed-f8b0-4002-90fa-870813b72caf": {
+      "displayName": "Tom Davis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0456818127.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/33fe6bed-f8b0-4002-90fa-870813b72caf",
+      "email": "tomdavis@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33fe6bed-f8b0-4002-90fa-870813b72caf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/33fe6bed-f8b0-4002-90fa-870813b72caf",
+      "profileUrls": []
+    },
+    "ocd-person_74b41634-f393-47b4-807b-124c14277ecb": {
+      "displayName": "Tom Fernandez",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://tomfernandezforsenate.com/wp-content/uploads/2023/03/tom-fernandez-headshot-2-957x1024.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/74b41634-f393-47b4-807b-124c14277ecb",
+      "email": "tomfernandez@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74b41634-f393-47b4-807b-124c14277ecb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/74b41634-f393-47b4-807b-124c14277ecb",
+      "profileUrls": []
+    },
+    "ocd-person_b01d47f8-2131-4fe5-a611-d1b571696346": {
+      "displayName": "Tom Young",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1996590730.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b01d47f8-2131-4fe5-a611-d1b571696346",
+      "email": "tomyoung@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b01d47f8-2131-4fe5-a611-d1b571696346"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b01d47f8-2131-4fe5-a611-d1b571696346",
+      "profileUrls": []
+    },
+    "ocd-person_3b778652-2293-4f1d-ae0c-7d2308cbe9af": {
+      "displayName": "Travis Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1365908927.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b778652-2293-4f1d-ae0c-7d2308cbe9af",
+      "email": "travismoore@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b778652-2293-4f1d-ae0c-7d2308cbe9af"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b778652-2293-4f1d-ae0c-7d2308cbe9af",
+      "profileUrls": []
+    },
+    "ocd-person_00d450b3-f427-4e64-b0bd-45609b0a433b": {
+      "displayName": "Jay Jordan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0957954431.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/00d450b3-f427-4e64-b0bd-45609b0a433b",
+      "email": "jayjordan@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/00d450b3-f427-4e64-b0bd-45609b0a433b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/00d450b3-f427-4e64-b0bd-45609b0a433b",
+      "profileUrls": []
+    },
+    "ocd-person_7d11e90b-a028-4947-89d1-ac0788530446": {
+      "displayName": "Wendell Gilliard",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0675568101.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d11e90b-a028-4947-89d1-ac0788530446",
+      "email": "wendellgilliard@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d11e90b-a028-4947-89d1-ac0788530446"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d11e90b-a028-4947-89d1-ac0788530446",
+      "profileUrls": []
+    },
+    "ocd-person_7a7e6769-eee4-4bb5-8246-a6463457f342": {
+      "displayName": "Wendell Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0953408977.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a7e6769-eee4-4bb5-8246-a6463457f342",
+      "email": "wendelljones@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a7e6769-eee4-4bb5-8246-a6463457f342"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7a7e6769-eee4-4bb5-8246-a6463457f342",
+      "profileUrls": []
+    },
+    "ocd-person_cccdb27c-0ed3-4d26-b2e1-5dd7c94e79ab": {
+      "displayName": "Wes Climer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sc",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0356818139.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cccdb27c-0ed3-4d26-b2e1-5dd7c94e79ab",
+      "email": "wesclimer@scsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cccdb27c-0ed3-4d26-b2e1-5dd7c94e79ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cccdb27c-0ed3-4d26-b2e1-5dd7c94e79ab",
+      "profileUrls": []
+    },
+    "ocd-person_58d2072a-c96a-49b2-8591-a4e186dc28eb": {
+      "displayName": "Bill Clyburn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0363636320.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/58d2072a-c96a-49b2-8591-a4e186dc28eb",
+      "email": "billclyburn@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58d2072a-c96a-49b2-8591-a4e186dc28eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/58d2072a-c96a-49b2-8591-a4e186dc28eb",
+      "profileUrls": []
+    },
+    "ocd-person_e27051a1-60e8-4ad9-b1d2-55360e09ea8c": {
+      "displayName": "Bill Herbkersman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0832954446.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e27051a1-60e8-4ad9-b1d2-55360e09ea8c",
+      "email": "billherbkerman@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e27051a1-60e8-4ad9-b1d2-55360e09ea8c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e27051a1-60e8-4ad9-b1d2-55360e09ea8c",
+      "profileUrls": []
+    },
+    "ocd-person_40032da4-e72a-445f-b2df-7975724e64bb": {
+      "displayName": "William Bailey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0088636353.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/40032da4-e72a-445f-b2df-7975724e64bb",
+      "email": "williambailey@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/40032da4-e72a-445f-b2df-7975724e64bb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/40032da4-e72a-445f-b2df-7975724e64bb",
+      "profileUrls": []
+    },
+    "ocd-person_20240c0c-69e5-445f-b8ca-d33dd377e086": {
+      "displayName": "Bill Chumley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0351704504.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20240c0c-69e5-445f-b8ca-d33dd377e086",
+      "email": "billchumley@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20240c0c-69e5-445f-b8ca-d33dd377e086"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20240c0c-69e5-445f-b8ca-d33dd377e086",
+      "profileUrls": []
+    },
+    "ocd-person_d1f25d1c-bd0e-4d0d-be0e-f8f3edad8a3d": {
+      "displayName": "Bill Hixon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0849715808.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1f25d1c-bd0e-4d0d-be0e-f8f3edad8a3d",
+      "email": "billhixon@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1f25d1c-bd0e-4d0d-be0e-f8f3edad8a3d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1f25d1c-bd0e-4d0d-be0e-f8f3edad8a3d",
+      "profileUrls": []
+    },
+    "ocd-person_ae3ba290-90f6-4121-874d-ba80e16ccbe7": {
+      "displayName": "Bill Whitmire",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1914204316.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ae3ba290-90f6-4121-874d-ba80e16ccbe7",
+      "email": "billwhitmire@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ae3ba290-90f6-4121-874d-ba80e16ccbe7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ae3ba290-90f6-4121-874d-ba80e16ccbe7",
+      "profileUrls": []
+    },
+    "ocd-person_066a2879-ab95-4082-803d-9c4dd582f04e": {
+      "displayName": "Bill Hager",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "122",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/0733948776.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/066a2879-ab95-4082-803d-9c4dd582f04e",
+      "email": "billhager@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/066a2879-ab95-4082-803d-9c4dd582f04e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/066a2879-ab95-4082-803d-9c4dd582f04e",
+      "profileUrls": []
+    },
+    "ocd-person_eba4b1a4-14ca-44dd-93ab-25cdd3cbd5fd": {
+      "displayName": "Weston Newton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sc",
+      "district": "120",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://scstatehouse.gov/images/members/1418749830.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eba4b1a4-14ca-44dd-93ab-25cdd3cbd5fd",
+      "email": "westonnewton@schouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eba4b1a4-14ca-44dd-93ab-25cdd3cbd5fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eba4b1a4-14ca-44dd-93ab-25cdd3cbd5fd",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 170,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-sc",
+      "enabled": false
+    }
+  }
+}

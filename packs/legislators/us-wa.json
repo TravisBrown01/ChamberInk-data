@@ -1,0 +1,3691 @@
+{
+  "jurisdictionId": "us-wa",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 147,
+  "legislators": {
+    "ocd-person_9eddb3cd-868e-42ba-831a-b415fd7ed445": {
+      "displayName": "Adam Bernbaum",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34240.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9eddb3cd-868e-42ba-831a-b415fd7ed445",
+      "email": "adam.bernbaum@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9eddb3cd-868e-42ba-831a-b415fd7ed445"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9eddb3cd-868e-42ba-831a-b415fd7ed445",
+      "profileUrls": []
+    },
+    "ocd-person_bae1dc2d-8fd6-48cb-b1d8-afa86f205a3c": {
+      "displayName": "Adison Richards",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20893.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bae1dc2d-8fd6-48cb-b1d8-afa86f205a3c",
+      "email": "adison.richards@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bae1dc2d-8fd6-48cb-b1d8-afa86f205a3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bae1dc2d-8fd6-48cb-b1d8-afa86f205a3c",
+      "profileUrls": []
+    },
+    "ocd-person_3f71f11c-c231-4661-af2a-629d2eb32580": {
+      "displayName": "Adrian Cortes",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35473.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f71f11c-c231-4661-af2a-629d2eb32580",
+      "email": "adrian.cortes@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f71f11c-c231-4661-af2a-629d2eb32580"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3f71f11c-c231-4661-af2a-629d2eb32580",
+      "profileUrls": []
+    },
+    "ocd-person_193dce49-ab25-4608-b4d2-65d80fd3d46c": {
+      "displayName": "Alex Ramel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/30127.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/193dce49-ab25-4608-b4d2-65d80fd3d46c",
+      "email": "alex.ramel@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/193dce49-ab25-4608-b4d2-65d80fd3d46c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/193dce49-ab25-4608-b4d2-65d80fd3d46c",
+      "profileUrls": []
+    },
+    "ocd-person_ad28df67-a1bf-4580-b55f-f0917c6e69b2": {
+      "displayName": "Alex Ybarra",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29318.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad28df67-a1bf-4580-b55f-f0917c6e69b2",
+      "email": "alex.ybarra@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad28df67-a1bf-4580-b55f-f0917c6e69b2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad28df67-a1bf-4580-b55f-f0917c6e69b2",
+      "profileUrls": []
+    },
+    "ocd-person_b735531c-ec99-4e19-9f43-967d951f8010": {
+      "displayName": "Alicia Rule",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31533.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b735531c-ec99-4e19-9f43-967d951f8010",
+      "email": "alicia.rule@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b735531c-ec99-4e19-9f43-967d951f8010"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b735531c-ec99-4e19-9f43-967d951f8010",
+      "profileUrls": []
+    },
+    "ocd-person_80548fd7-06a0-44f1-b121-7caae4819ed6": {
+      "displayName": "Amy Walen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29109.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80548fd7-06a0-44f1-b121-7caae4819ed6",
+      "email": "amy.walen@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80548fd7-06a0-44f1-b121-7caae4819ed6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80548fd7-06a0-44f1-b121-7caae4819ed6",
+      "profileUrls": []
+    },
+    "ocd-person_9c1fefff-fa5a-49aa-90ca-a9ca80b6f669": {
+      "displayName": "Andrew Barkis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://andrewbarkis.houserepublicans.wa.gov/wp-content/uploads/2025/01/Rep-Barkis_Andrew-2025_900x1200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c1fefff-fa5a-49aa-90ca-a9ca80b6f669",
+      "email": "andrew.barkis@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c1fefff-fa5a-49aa-90ca-a9ca80b6f669"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c1fefff-fa5a-49aa-90ca-a9ca80b6f669",
+      "profileUrls": []
+    },
+    "ocd-person_9a2a700c-9c13-4cc5-ab56-7e62327f0c19": {
+      "displayName": "Andrew Engell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35409.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9a2a700c-9c13-4cc5-ab56-7e62327f0c19",
+      "email": "andrew.engell@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9a2a700c-9c13-4cc5-ab56-7e62327f0c19"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9a2a700c-9c13-4cc5-ab56-7e62327f0c19",
+      "profileUrls": []
+    },
+    "ocd-person_50c73eec-2f66-450b-b8b4-b8bce995e221": {
+      "displayName": "Annette Cleveland",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "49",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/17294.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50c73eec-2f66-450b-b8b4-b8bce995e221",
+      "email": "annette.cleveland@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50c73eec-2f66-450b-b8b4-b8bce995e221"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50c73eec-2f66-450b-b8b4-b8bce995e221",
+      "profileUrls": []
+    },
+    "ocd-person_aebe068c-accc-4740-9e0d-97d20404ee95": {
+      "displayName": "April Berg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedemocrats.wa.gov/tmp/2021/01/Rep-Berg_April-2021_150x200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aebe068c-accc-4740-9e0d-97d20404ee95",
+      "email": "april.berg@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aebe068c-accc-4740-9e0d-97d20404ee95"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aebe068c-accc-4740-9e0d-97d20404ee95",
+      "profileUrls": []
+    },
+    "ocd-person_ee68f6b7-3cb2-4269-90df-ce11e4027c52": {
+      "displayName": "April Connors",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34027.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ee68f6b7-3cb2-4269-90df-ce11e4027c52",
+      "email": "april.connors@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ee68f6b7-3cb2-4269-90df-ce11e4027c52"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ee68f6b7-3cb2-4269-90df-ce11e4027c52",
+      "profileUrls": []
+    },
+    "ocd-person_0bbe7652-d8a7-46aa-bdbc-90b411347343": {
+      "displayName": "Beth Doglio",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/26175.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bbe7652-d8a7-46aa-bdbc-90b411347343",
+      "email": "beth.doglio@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bbe7652-d8a7-46aa-bdbc-90b411347343"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0bbe7652-d8a7-46aa-bdbc-90b411347343",
+      "profileUrls": []
+    },
+    "ocd-person_86f82668-8d68-45c5-bbcd-a5557b4dad54": {
+      "displayName": "Bob Hasegawa",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/10030.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86f82668-8d68-45c5-bbcd-a5557b4dad54",
+      "email": "bob.hasegawa@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86f82668-8d68-45c5-bbcd-a5557b4dad54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86f82668-8d68-45c5-bbcd-a5557b4dad54",
+      "profileUrls": []
+    },
+    "ocd-person_0f60580f-c121-4661-ae02-5acdfb3923d8": {
+      "displayName": "Brandy Donaghy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/33818.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f60580f-c121-4661-ae02-5acdfb3923d8",
+      "email": "brandy.donaghy@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f60580f-c121-4661-ae02-5acdfb3923d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f60580f-c121-4661-ae02-5acdfb3923d8",
+      "profileUrls": []
+    },
+    "ocd-person_0bf66a0a-3341-406f-83b8-000c9f4e0176": {
+      "displayName": "Brian Burnett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://brianburnett.houserepublicans.wa.gov/wp-content/uploads/2025/01/Rep-Burnett_Brian-2025_900x1200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bf66a0a-3341-406f-83b8-000c9f4e0176",
+      "email": "brian.burnett@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bf66a0a-3341-406f-83b8-000c9f4e0176"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0bf66a0a-3341-406f-83b8-000c9f4e0176",
+      "profileUrls": []
+    },
+    "ocd-person_d3e64eee-6a6f-45e4-b47a-bf22e8279670": {
+      "displayName": "Brianna Thomas",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/15410.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3e64eee-6a6f-45e4-b47a-bf22e8279670",
+      "email": "brianna.thomas@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3e64eee-6a6f-45e4-b47a-bf22e8279670"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d3e64eee-6a6f-45e4-b47a-bf22e8279670",
+      "profileUrls": []
+    },
+    "ocd-person_b8603b1c-5df7-4c4d-a785-ed3f5b2284e4": {
+      "displayName": "Carolyn Eslick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27988.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b8603b1c-5df7-4c4d-a785-ed3f5b2284e4",
+      "email": "carolyn.eslick@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b8603b1c-5df7-4c4d-a785-ed3f5b2284e4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b8603b1c-5df7-4c4d-a785-ed3f5b2284e4",
+      "profileUrls": []
+    },
+    "ocd-person_84aaed1c-e50a-4bbc-8f63-afd22e825ec2": {
+      "displayName": "Chipalo Street",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34036.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84aaed1c-e50a-4bbc-8f63-afd22e825ec2",
+      "email": "chipalo.street@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84aaed1c-e50a-4bbc-8f63-afd22e825ec2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84aaed1c-e50a-4bbc-8f63-afd22e825ec2",
+      "profileUrls": []
+    },
+    "ocd-person_a0a48572-259f-4a6c-b035-a85b80e187d6": {
+      "displayName": "Chris Corry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29097.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0a48572-259f-4a6c-b035-a85b80e187d6",
+      "email": "chris.corry@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0a48572-259f-4a6c-b035-a85b80e187d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a0a48572-259f-4a6c-b035-a85b80e187d6",
+      "profileUrls": []
+    },
+    "ocd-person_1e20aaf3-ffbb-4666-82c2-374b232b41ac": {
+      "displayName": "Chris Gildon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29101.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e20aaf3-ffbb-4666-82c2-374b232b41ac",
+      "email": "chris.gildon@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e20aaf3-ffbb-4666-82c2-374b232b41ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e20aaf3-ffbb-4666-82c2-374b232b41ac",
+      "profileUrls": []
+    },
+    "ocd-person_248654b7-4166-4d2d-8578-cbb6d9210e06": {
+      "displayName": "Chris Stearns",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/248654b7-4166-4d2d-8578-cbb6d9210e06",
+      "email": "chris.stearns@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/248654b7-4166-4d2d-8578-cbb6d9210e06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/248654b7-4166-4d2d-8578-cbb6d9210e06",
+      "profileUrls": []
+    },
+    "ocd-person_c7438b67-c6a5-4048-8a13-a8bc2d99cba6": {
+      "displayName": "Cindy Ryu",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/15736.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c7438b67-c6a5-4048-8a13-a8bc2d99cba6",
+      "email": "cindy.ryu@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c7438b67-c6a5-4048-8a13-a8bc2d99cba6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c7438b67-c6a5-4048-8a13-a8bc2d99cba6",
+      "profileUrls": []
+    },
+    "ocd-person_d2d282e4-8f73-46f9-8cb1-3beadd003b44": {
+      "displayName": "Claire Wilson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29090.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2d282e4-8f73-46f9-8cb1-3beadd003b44",
+      "email": "claire.wilson@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2d282e4-8f73-46f9-8cb1-3beadd003b44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d2d282e4-8f73-46f9-8cb1-3beadd003b44",
+      "profileUrls": []
+    },
+    "ocd-person_04ed2bc3-648f-4924-8183-1e593572e894": {
+      "displayName": "Claudia Kauffman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/12073.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04ed2bc3-648f-4924-8183-1e593572e894",
+      "email": "claudia.kauffman@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04ed2bc3-648f-4924-8183-1e593572e894"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04ed2bc3-648f-4924-8183-1e593572e894",
+      "profileUrls": []
+    },
+    "ocd-person_9fd9a839-0414-46a4-84b8-7ee0d2f2f09a": {
+      "displayName": "Clyde Shavers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34050.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9fd9a839-0414-46a4-84b8-7ee0d2f2f09a",
+      "email": "clyde.shavers@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9fd9a839-0414-46a4-84b8-7ee0d2f2f09a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9fd9a839-0414-46a4-84b8-7ee0d2f2f09a",
+      "profileUrls": []
+    },
+    "ocd-person_a8e7617c-7cbb-45ed-a577-3dd7341a3bd7": {
+      "displayName": "Curtis King",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/13199.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8e7617c-7cbb-45ed-a577-3dd7341a3bd7",
+      "email": "curtis.king@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8e7617c-7cbb-45ed-a577-3dd7341a3bd7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8e7617c-7cbb-45ed-a577-3dd7341a3bd7",
+      "profileUrls": []
+    },
+    "ocd-person_faa48cee-18ae-434e-8079-c8137dfd4acf": {
+      "displayName": "Cyndy Jacobsen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31528.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/faa48cee-18ae-434e-8079-c8137dfd4acf",
+      "email": "cyndy.jacobsen@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/faa48cee-18ae-434e-8079-c8137dfd4acf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/faa48cee-18ae-434e-8079-c8137dfd4acf",
+      "profileUrls": []
+    },
+    "ocd-person_ff625fe2-be44-459e-8361-73af49b48fbc": {
+      "displayName": "Dan Bronoske",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedemocrats.wa.gov/tmp/sites/68/2021/12/20211005_154818cr_crop.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff625fe2-be44-459e-8361-73af49b48fbc",
+      "email": "dan.bronoske@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff625fe2-be44-459e-8361-73af49b48fbc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ff625fe2-be44-459e-8361-73af49b48fbc",
+      "profileUrls": []
+    },
+    "ocd-person_6a94e7b0-0c19-4377-ac1d-468d2bd3e892": {
+      "displayName": "Dan Griffey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20752.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a94e7b0-0c19-4377-ac1d-468d2bd3e892",
+      "email": "dan.griffey@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a94e7b0-0c19-4377-ac1d-468d2bd3e892"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6a94e7b0-0c19-4377-ac1d-468d2bd3e892",
+      "profileUrls": []
+    },
+    "ocd-person_1effdaf6-73b9-413e-8161-8d2e7080d8df": {
+      "displayName": "Darya Farivar",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34030.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1effdaf6-73b9-413e-8161-8d2e7080d8df",
+      "email": "darya.farivar@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1effdaf6-73b9-413e-8161-8d2e7080d8df"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1effdaf6-73b9-413e-8161-8d2e7080d8df",
+      "profileUrls": []
+    },
+    "ocd-person_7ab5a10d-3d4a-4187-ac98-9afa60e34b61": {
+      "displayName": "Dave Paul",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29095.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ab5a10d-3d4a-4187-ac98-9afa60e34b61",
+      "email": "dave.paul@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ab5a10d-3d4a-4187-ac98-9afa60e34b61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7ab5a10d-3d4a-4187-ac98-9afa60e34b61",
+      "profileUrls": []
+    },
+    "ocd-person_962ff818-cdb3-4874-9918-9bd4c6da84a9": {
+      "displayName": "Dave Stuebe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35431.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/962ff818-cdb3-4874-9918-9bd4c6da84a9",
+      "email": "david.stuebe@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/962ff818-cdb3-4874-9918-9bd4c6da84a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/962ff818-cdb3-4874-9918-9bd4c6da84a9",
+      "profileUrls": []
+    },
+    "ocd-person_c6f2fa42-706f-41eb-a9bd-b664b593f5a2": {
+      "displayName": "David Hackney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31523.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6f2fa42-706f-41eb-a9bd-b664b593f5a2",
+      "email": "david.hackney@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6f2fa42-706f-41eb-a9bd-b664b593f5a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c6f2fa42-706f-41eb-a9bd-b664b593f5a2",
+      "profileUrls": []
+    },
+    "ocd-person_5fd91c2d-1223-47e4-8133-ef0da7ef1898": {
+      "displayName": "Davina Duerr",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29877.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5fd91c2d-1223-47e4-8133-ef0da7ef1898",
+      "email": "davina.duerr@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5fd91c2d-1223-47e4-8133-ef0da7ef1898"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5fd91c2d-1223-47e4-8133-ef0da7ef1898",
+      "profileUrls": []
+    },
+    "ocd-person_acfe43e5-6535-4c75-b38b-66322c90f54f": {
+      "displayName": "Deb Krishnadasan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35470.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/acfe43e5-6535-4c75-b38b-66322c90f54f",
+      "email": "deborah.krishnadasan@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/acfe43e5-6535-4c75-b38b-66322c90f54f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/acfe43e5-6535-4c75-b38b-66322c90f54f",
+      "profileUrls": []
+    },
+    "ocd-person_ec21159d-30a2-4a4c-9053-c0a5f446258d": {
+      "displayName": "Deb Manjarrez",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35412.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec21159d-30a2-4a4c-9053-c0a5f446258d",
+      "email": "deb.manjarrez@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec21159d-30a2-4a4c-9053-c0a5f446258d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ec21159d-30a2-4a4c-9053-c0a5f446258d",
+      "profileUrls": []
+    },
+    "ocd-person_76f7fe2c-a48e-4f55-9607-29c89fe3d203": {
+      "displayName": "Debra Entenman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/11403.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/76f7fe2c-a48e-4f55-9607-29c89fe3d203",
+      "email": "debra.entenman@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/76f7fe2c-a48e-4f55-9607-29c89fe3d203"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/76f7fe2c-a48e-4f55-9607-29c89fe3d203",
+      "profileUrls": []
+    },
+    "ocd-person_5f974a76-f712-4412-89c9-a35919dcc11e": {
+      "displayName": "Debra Lekanoff",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29106.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f974a76-f712-4412-89c9-a35919dcc11e",
+      "email": "debra.lekanoff@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f974a76-f712-4412-89c9-a35919dcc11e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5f974a76-f712-4412-89c9-a35919dcc11e",
+      "profileUrls": []
+    },
+    "ocd-person_25ac8674-b208-4d11-a579-c58c004f825e": {
+      "displayName": "Derek Stanford",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/15809.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25ac8674-b208-4d11-a579-c58c004f825e",
+      "email": "derek.stanford@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25ac8674-b208-4d11-a579-c58c004f825e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25ac8674-b208-4d11-a579-c58c004f825e",
+      "profileUrls": []
+    },
+    "ocd-person_25a5746b-d7c3-425c-a5b4-a942f86576f2": {
+      "displayName": "Drew Hansen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/16499.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25a5746b-d7c3-425c-a5b4-a942f86576f2",
+      "email": "drew.hansen@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25a5746b-d7c3-425c-a5b4-a942f86576f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25a5746b-d7c3-425c-a5b4-a942f86576f2",
+      "profileUrls": []
+    },
+    "ocd-person_908379de-8759-4a6f-97ee-7dbcf2f32fcc": {
+      "displayName": "Drew MacEwen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/17221.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/908379de-8759-4a6f-97ee-7dbcf2f32fcc",
+      "email": "drew.macewen@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/908379de-8759-4a6f-97ee-7dbcf2f32fcc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/908379de-8759-4a6f-97ee-7dbcf2f32fcc",
+      "profileUrls": []
+    },
+    "ocd-person_d6399a90-9938-429f-a433-1dd9755de1f6": {
+      "displayName": "Drew Stokesbary",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20756.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6399a90-9938-429f-a433-1dd9755de1f6",
+      "email": "drew.stokesbary@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6399a90-9938-429f-a433-1dd9755de1f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6399a90-9938-429f-a433-1dd9755de1f6",
+      "profileUrls": []
+    },
+    "ocd-person_afd768fd-c4fc-4ee9-a845-2183793ebe0e": {
+      "displayName": "Ed Orcutt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/7635.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afd768fd-c4fc-4ee9-a845-2183793ebe0e",
+      "email": "ed.orcutt@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afd768fd-c4fc-4ee9-a845-2183793ebe0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afd768fd-c4fc-4ee9-a845-2183793ebe0e",
+      "profileUrls": []
+    },
+    "ocd-person_1080a635-b37e-459b-89ed-8137d4c8f2dc": {
+      "displayName": "Edwin Obras",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35464.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1080a635-b37e-459b-89ed-8137d4c8f2dc",
+      "email": "edwin.obras@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1080a635-b37e-459b-89ed-8137d4c8f2dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1080a635-b37e-459b-89ed-8137d4c8f2dc",
+      "profileUrls": []
+    },
+    "ocd-person_950b27fd-99cb-43a2-b594-9f721e1b1844": {
+      "displayName": "Emily Alvarado",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedemocrats.wa.gov/alvarado/wp-content/uploads/sites/23/2025/03/Rep-Alvarado_Emily-2023_900x1200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/950b27fd-99cb-43a2-b594-9f721e1b1844",
+      "email": "emily.alvarado@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/950b27fd-99cb-43a2-b594-9f721e1b1844"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/950b27fd-99cb-43a2-b594-9f721e1b1844",
+      "profileUrls": []
+    },
+    "ocd-person_7f883cd5-f6d1-499c-b14f-0fa2774a0c5c": {
+      "displayName": "Gerry Pollet",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/16596.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f883cd5-f6d1-499c-b14f-0fa2774a0c5c",
+      "email": "gerry.pollet@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f883cd5-f6d1-499c-b14f-0fa2774a0c5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f883cd5-f6d1-499c-b14f-0fa2774a0c5c",
+      "profileUrls": []
+    },
+    "ocd-person_6dbc3b79-02db-49cf-af23-b9a01ee86c7c": {
+      "displayName": "Gloria Mendoza",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35414.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6dbc3b79-02db-49cf-af23-b9a01ee86c7c",
+      "email": "gloria.mendoza@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6dbc3b79-02db-49cf-af23-b9a01ee86c7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6dbc3b79-02db-49cf-af23-b9a01ee86c7c",
+      "profileUrls": []
+    },
+    "ocd-person_e7caacff-8129-4f34-805a-abc2265e868d": {
+      "displayName": "Greg Nance",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34760.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7caacff-8129-4f34-805a-abc2265e868d",
+      "email": "greg.nance@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7caacff-8129-4f34-805a-abc2265e868d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e7caacff-8129-4f34-805a-abc2265e868d",
+      "profileUrls": []
+    },
+    "ocd-person_ea5ab101-aa06-49f0-95b7-81bf9f96967f": {
+      "displayName": "Hunter Abell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://hunterabell.houserepublicans.wa.gov/wp-content/uploads/2025/01/Rep-Abell_Hunter-2025_900x1200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea5ab101-aa06-49f0-95b7-81bf9f96967f",
+      "email": "hunter.abell@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea5ab101-aa06-49f0-95b7-81bf9f96967f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea5ab101-aa06-49f0-95b7-81bf9f96967f",
+      "profileUrls": []
+    },
+    "ocd-person_4ed1ee96-ea0f-4fc6-9c74-14cea6328716": {
+      "displayName": "Jake Fey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/17241.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ed1ee96-ea0f-4fc6-9c74-14cea6328716",
+      "email": "jake.fey@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ed1ee96-ea0f-4fc6-9c74-14cea6328716"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4ed1ee96-ea0f-4fc6-9c74-14cea6328716",
+      "profileUrls": []
+    },
+    "ocd-person_f6d8dcb4-c212-4f2b-a043-a541e47dede0": {
+      "displayName": "Jamie Pedersen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/12002.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6d8dcb4-c212-4f2b-a043-a541e47dede0",
+      "email": "jamie.pedersen@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6d8dcb4-c212-4f2b-a043-a541e47dede0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f6d8dcb4-c212-4f2b-a043-a541e47dede0",
+      "profileUrls": []
+    },
+    "ocd-person_9ed4e759-d24a-48f1-a691-635984357174": {
+      "displayName": "Jamila Taylor",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31530.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ed4e759-d24a-48f1-a691-635984357174",
+      "email": "jamila.taylor@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ed4e759-d24a-48f1-a691-635984357174"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9ed4e759-d24a-48f1-a691-635984357174",
+      "profileUrls": []
+    },
+    "ocd-person_25b3a4f1-c767-49db-9d8a-217592e5b3a0": {
+      "displayName": "Janice Zahn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35736.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25b3a4f1-c767-49db-9d8a-217592e5b3a0",
+      "email": "janice.zahn@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25b3a4f1-c767-49db-9d8a-217592e5b3a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25b3a4f1-c767-49db-9d8a-217592e5b3a0",
+      "profileUrls": []
+    },
+    "ocd-person_aba2c522-236c-4553-bda2-c02d72e79981": {
+      "displayName": "Javier Valdez",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27975.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aba2c522-236c-4553-bda2-c02d72e79981",
+      "email": "javier.valdez@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aba2c522-236c-4553-bda2-c02d72e79981"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aba2c522-236c-4553-bda2-c02d72e79981",
+      "profileUrls": []
+    },
+    "ocd-person_0396b4de-01b1-4784-a604-aafc516f5e39": {
+      "displayName": "Jeff Holy",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/17223.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0396b4de-01b1-4784-a604-aafc516f5e39",
+      "email": "jeff.holy@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0396b4de-01b1-4784-a604-aafc516f5e39"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0396b4de-01b1-4784-a604-aafc516f5e39",
+      "profileUrls": []
+    },
+    "ocd-person_7f7dab20-f60b-494e-a8b1-6527165777fb": {
+      "displayName": "Jeff Wilson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31537.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f7dab20-f60b-494e-a8b1-6527165777fb",
+      "email": "jeff.wilson@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f7dab20-f60b-494e-a8b1-6527165777fb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f7dab20-f60b-494e-a8b1-6527165777fb",
+      "profileUrls": []
+    },
+    "ocd-person_591e8fb8-a660-4769-a9b1-3c085281b5c5": {
+      "displayName": "Jenny Graham",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29093.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/591e8fb8-a660-4769-a9b1-3c085281b5c5",
+      "email": "jenny.graham@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/591e8fb8-a660-4769-a9b1-3c085281b5c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/591e8fb8-a660-4769-a9b1-3c085281b5c5",
+      "profileUrls": []
+    },
+    "ocd-person_2dce9967-a2fc-4211-9b1a-bce3b4f32a09": {
+      "displayName": "Jeremie Dufault",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29098.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2dce9967-a2fc-4211-9b1a-bce3b4f32a09",
+      "email": "jeremie.dufault@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2dce9967-a2fc-4211-9b1a-bce3b4f32a09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2dce9967-a2fc-4211-9b1a-bce3b4f32a09",
+      "profileUrls": []
+    },
+    "ocd-person_f2eae839-31f5-4f33-be94-b532774da896": {
+      "displayName": "Jesse Salomon",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29089.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2eae839-31f5-4f33-be94-b532774da896",
+      "email": "jesse.salomon@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2eae839-31f5-4f33-be94-b532774da896"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2eae839-31f5-4f33-be94-b532774da896",
+      "profileUrls": []
+    },
+    "ocd-person_ea4e5e77-aa55-421f-8ac5-48c65fbc2ab0": {
+      "displayName": "Jess Bateman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://housedemocrats.wa.gov/tmp/2021/01/Rep-Bateman_Jessica-2021_150x200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea4e5e77-aa55-421f-8ac5-48c65fbc2ab0",
+      "email": "jessica.bateman@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea4e5e77-aa55-421f-8ac5-48c65fbc2ab0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea4e5e77-aa55-421f-8ac5-48c65fbc2ab0",
+      "profileUrls": []
+    },
+    "ocd-person_fc68fcd2-66ca-481a-b699-7a4ba113d4d7": {
+      "displayName": "Jim McCune",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/2584.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc68fcd2-66ca-481a-b699-7a4ba113d4d7",
+      "email": "jim.mccune@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc68fcd2-66ca-481a-b699-7a4ba113d4d7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc68fcd2-66ca-481a-b699-7a4ba113d4d7",
+      "profileUrls": []
+    },
+    "ocd-person_3c66c8e4-ae7a-4297-99e9-618336e215ea": {
+      "displayName": "Jim Walsh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27181.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3c66c8e4-ae7a-4297-99e9-618336e215ea",
+      "email": "jim.walsh@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3c66c8e4-ae7a-4297-99e9-618336e215ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3c66c8e4-ae7a-4297-99e9-618336e215ea",
+      "profileUrls": []
+    },
+    "ocd-person_c9f41cc2-815d-4a97-b354-b6ef3383c1e1": {
+      "displayName": "Joe Fitzgibbon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/13198.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9f41cc2-815d-4a97-b354-b6ef3383c1e1",
+      "email": "joe.fitzgibbon@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9f41cc2-815d-4a97-b354-b6ef3383c1e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c9f41cc2-815d-4a97-b354-b6ef3383c1e1",
+      "profileUrls": []
+    },
+    "ocd-person_eedeb2a4-a7f1-414c-b9d0-504c4450f3f6": {
+      "displayName": "Joe Schmick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/13209.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eedeb2a4-a7f1-414c-b9d0-504c4450f3f6",
+      "email": "joe.schmick@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eedeb2a4-a7f1-414c-b9d0-504c4450f3f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eedeb2a4-a7f1-414c-b9d0-504c4450f3f6",
+      "profileUrls": []
+    },
+    "ocd-person_ea2c1a95-5b70-4068-8135-8166147bafa9": {
+      "displayName": "Joe Timmons",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34037.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea2c1a95-5b70-4068-8135-8166147bafa9",
+      "email": "joe.timmons@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea2c1a95-5b70-4068-8135-8166147bafa9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea2c1a95-5b70-4068-8135-8166147bafa9",
+      "profileUrls": []
+    },
+    "ocd-person_dcc383e0-945d-4580-b8fd-e0914e1af1f0": {
+      "displayName": "Joel McEntire",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31525.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcc383e0-945d-4580-b8fd-e0914e1af1f0",
+      "email": "joel.mcentire@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcc383e0-945d-4580-b8fd-e0914e1af1f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dcc383e0-945d-4580-b8fd-e0914e1af1f0",
+      "profileUrls": []
+    },
+    "ocd-person_b4856c5b-d3e0-4227-a4c0-ff6abe81fda7": {
+      "displayName": "John Braun",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/17289.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b4856c5b-d3e0-4227-a4c0-ff6abe81fda7",
+      "email": "john.braun@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b4856c5b-d3e0-4227-a4c0-ff6abe81fda7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b4856c5b-d3e0-4227-a4c0-ff6abe81fda7",
+      "profileUrls": []
+    },
+    "ocd-person_24366911-f15b-48a4-a8e8-b1e30a3d0d24": {
+      "displayName": "John Ley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35422.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/24366911-f15b-48a4-a8e8-b1e30a3d0d24",
+      "email": "john.ley@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/24366911-f15b-48a4-a8e8-b1e30a3d0d24"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/24366911-f15b-48a4-a8e8-b1e30a3d0d24",
+      "profileUrls": []
+    },
+    "ocd-person_9849a792-2307-40c8-97ae-388d731fa89b": {
+      "displayName": "John Lovick",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/3476.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9849a792-2307-40c8-97ae-388d731fa89b",
+      "email": "john.lovick@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9849a792-2307-40c8-97ae-388d731fa89b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9849a792-2307-40c8-97ae-388d731fa89b",
+      "profileUrls": []
+    },
+    "ocd-person_e42edd00-010a-4144-8df0-5da6088095d7": {
+      "displayName": "Josh Penner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35416.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e42edd00-010a-4144-8df0-5da6088095d7",
+      "email": "joshua.penner@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e42edd00-010a-4144-8df0-5da6088095d7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e42edd00-010a-4144-8df0-5da6088095d7",
+      "profileUrls": []
+    },
+    "ocd-person_cce36d0b-a3d8-4375-bf70-06760a2eebc3": {
+      "displayName": "Judy Warnick",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/12084.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cce36d0b-a3d8-4375-bf70-06760a2eebc3",
+      "email": "judy.warnick@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cce36d0b-a3d8-4375-bf70-06760a2eebc3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cce36d0b-a3d8-4375-bf70-06760a2eebc3",
+      "profileUrls": []
+    },
+    "ocd-person_f99df1f1-a5ee-4fba-b497-e04ac6e4972d": {
+      "displayName": "Julia Reed",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34033.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f99df1f1-a5ee-4fba-b497-e04ac6e4972d",
+      "email": "julia.reed@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f99df1f1-a5ee-4fba-b497-e04ac6e4972d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f99df1f1-a5ee-4fba-b497-e04ac6e4972d",
+      "profileUrls": []
+    },
+    "ocd-person_0805e7bc-f274-4f20-81b4-e8e86951eaba": {
+      "displayName": "Julio Cortes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34028.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0805e7bc-f274-4f20-81b4-e8e86951eaba",
+      "email": "julio.cortes@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0805e7bc-f274-4f20-81b4-e8e86951eaba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0805e7bc-f274-4f20-81b4-e8e86951eaba",
+      "profileUrls": []
+    },
+    "ocd-person_4f14e499-9199-43c4-a4c0-9d7320b9d769": {
+      "displayName": "June Robinson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/18265.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f14e499-9199-43c4-a4c0-9d7320b9d769",
+      "email": "june.robinson@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f14e499-9199-43c4-a4c0-9d7320b9d769"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f14e499-9199-43c4-a4c0-9d7320b9d769",
+      "profileUrls": []
+    },
+    "ocd-person_f1d29afa-f381-46f2-a6e4-17ab801b3fdb": {
+      "displayName": "Keith Goehner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29096.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1d29afa-f381-46f2-a6e4-17ab801b3fdb",
+      "email": "keith.goehner@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1d29afa-f381-46f2-a6e4-17ab801b3fdb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1d29afa-f381-46f2-a6e4-17ab801b3fdb",
+      "profileUrls": []
+    },
+    "ocd-person_71e64843-6301-40ba-bafc-633ee347c482": {
+      "displayName": "Keith Wagoner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/28317.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/71e64843-6301-40ba-bafc-633ee347c482",
+      "email": "keith.wagoner@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71e64843-6301-40ba-bafc-633ee347c482"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/71e64843-6301-40ba-bafc-633ee347c482",
+      "profileUrls": []
+    },
+    "ocd-person_8310a7ed-ce79-4b0e-b13a-7857230bfcde": {
+      "displayName": "Kevin Waters",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34038.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8310a7ed-ce79-4b0e-b13a-7857230bfcde",
+      "email": "kevin.waters@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8310a7ed-ce79-4b0e-b13a-7857230bfcde"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8310a7ed-ce79-4b0e-b13a-7857230bfcde",
+      "profileUrls": []
+    },
+    "ocd-person_93110c28-de58-4b9c-8681-85ee5ad9c339": {
+      "displayName": "Kristine Reeves",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27182.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/93110c28-de58-4b9c-8681-85ee5ad9c339",
+      "email": "kristine.reeves@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/93110c28-de58-4b9c-8681-85ee5ad9c339"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/93110c28-de58-4b9c-8681-85ee5ad9c339",
+      "profileUrls": []
+    },
+    "ocd-person_a677ddb3-2d16-479d-aeaf-7d90e7c17509": {
+      "displayName": "Larry Springer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/10039.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a677ddb3-2d16-479d-aeaf-7d90e7c17509",
+      "email": "larry.springer@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a677ddb3-2d16-479d-aeaf-7d90e7c17509"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a677ddb3-2d16-479d-aeaf-7d90e7c17509",
+      "profileUrls": []
+    },
+    "ocd-person_f972f883-deca-43fb-9367-52d8878d6234": {
+      "displayName": "Lauren Davis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29104.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f972f883-deca-43fb-9367-52d8878d6234",
+      "email": "lauren.davis@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f972f883-deca-43fb-9367-52d8878d6234"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f972f883-deca-43fb-9367-52d8878d6234",
+      "profileUrls": []
+    },
+    "ocd-person_072af7b6-1fdb-44c5-a6b9-3e3383873231": {
+      "displayName": "Laurie Jinkins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/15817.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/072af7b6-1fdb-44c5-a6b9-3e3383873231",
+      "email": "laurie.jinkins@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/072af7b6-1fdb-44c5-a6b9-3e3383873231"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/072af7b6-1fdb-44c5-a6b9-3e3383873231",
+      "profileUrls": []
+    },
+    "ocd-person_4d01a3aa-64e5-439d-9574-c1b749c1d52a": {
+      "displayName": "Leonard Christian",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/18458.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d01a3aa-64e5-439d-9574-c1b749c1d52a",
+      "email": "leonard.christian@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d01a3aa-64e5-439d-9574-c1b749c1d52a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4d01a3aa-64e5-439d-9574-c1b749c1d52a",
+      "profileUrls": []
+    },
+    "ocd-person_09d83bae-b84b-436e-8d7f-5cebc05e74a3": {
+      "displayName": "Lillian Ortiz-Self",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/18546.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/09d83bae-b84b-436e-8d7f-5cebc05e74a3",
+      "email": "lillian.ortiz-self@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/09d83bae-b84b-436e-8d7f-5cebc05e74a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/09d83bae-b84b-436e-8d7f-5cebc05e74a3",
+      "profileUrls": []
+    },
+    "ocd-person_c1457fe8-6e6a-4fc8-96e9-63b23fc90ef8": {
+      "displayName": "Lisa Callan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29092.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1457fe8-6e6a-4fc8-96e9-63b23fc90ef8",
+      "email": "lisa.callan@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1457fe8-6e6a-4fc8-96e9-63b23fc90ef8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1457fe8-6e6a-4fc8-96e9-63b23fc90ef8",
+      "profileUrls": []
+    },
+    "ocd-person_dddbc05c-06fa-4e62-9c7b-96d58cf73aa1": {
+      "displayName": "Lisa Parshley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35415.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dddbc05c-06fa-4e62-9c7b-96d58cf73aa1",
+      "email": "lisa.parshley@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dddbc05c-06fa-4e62-9c7b-96d58cf73aa1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dddbc05c-06fa-4e62-9c7b-96d58cf73aa1",
+      "profileUrls": []
+    },
+    "ocd-person_0c274c6c-6813-4a77-b7ed-5576e9989493": {
+      "displayName": "Lisa Wellman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27211.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c274c6c-6813-4a77-b7ed-5576e9989493",
+      "email": "lisa.wellman@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c274c6c-6813-4a77-b7ed-5576e9989493"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0c274c6c-6813-4a77-b7ed-5576e9989493",
+      "profileUrls": []
+    },
+    "ocd-person_1c9235d6-a9c2-420e-991c-94281108df59": {
+      "displayName": "Liz Berry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31531.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c9235d6-a9c2-420e-991c-94281108df59",
+      "email": "liz.berry@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c9235d6-a9c2-420e-991c-94281108df59"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c9235d6-a9c2-420e-991c-94281108df59",
+      "profileUrls": []
+    },
+    "ocd-person_f82a6162-120e-4bf2-90c4-02e22278d96e": {
+      "displayName": "Liz Lovelett",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29548.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f82a6162-120e-4bf2-90c4-02e22278d96e",
+      "email": "liz.lovelett@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f82a6162-120e-4bf2-90c4-02e22278d96e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f82a6162-120e-4bf2-90c4-02e22278d96e",
+      "profileUrls": []
+    },
+    "ocd-person_92192e1a-e86f-4605-9d7d-ce4a922681f0": {
+      "displayName": "Manka Dhingra",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/28022.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92192e1a-e86f-4605-9d7d-ce4a922681f0",
+      "email": "manka.dhingra@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92192e1a-e86f-4605-9d7d-ce4a922681f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92192e1a-e86f-4605-9d7d-ce4a922681f0",
+      "profileUrls": []
+    },
+    "ocd-person_1ecc75cc-95c9-4ae6-a8a4-1a0f87a10d0e": {
+      "displayName": "Marcus Riccelli",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/15706.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ecc75cc-95c9-4ae6-a8a4-1a0f87a10d0e",
+      "email": "marcus.riccelli@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ecc75cc-95c9-4ae6-a8a4-1a0f87a10d0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ecc75cc-95c9-4ae6-a8a4-1a0f87a10d0e",
+      "profileUrls": []
+    },
+    "ocd-person_a203698b-5fe6-4a54-b939-5341937c57ec": {
+      "displayName": "Mari Leavitt",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29102.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a203698b-5fe6-4a54-b939-5341937c57ec",
+      "email": "mari.leavitt@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a203698b-5fe6-4a54-b939-5341937c57ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a203698b-5fe6-4a54-b939-5341937c57ec",
+      "profileUrls": []
+    },
+    "ocd-person_db28a021-1409-4f8f-8d2b-4a2f8c2243ef": {
+      "displayName": "Mark Klicker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31524.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/db28a021-1409-4f8f-8d2b-4a2f8c2243ef",
+      "email": "mark.klicker@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/db28a021-1409-4f8f-8d2b-4a2f8c2243ef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/db28a021-1409-4f8f-8d2b-4a2f8c2243ef",
+      "profileUrls": []
+    },
+    "ocd-person_1f837050-2dca-48fa-b429-a562d1c858f8": {
+      "displayName": "Mark Schoesler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/652.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f837050-2dca-48fa-b429-a562d1c858f8",
+      "email": "mark.schoesler@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f837050-2dca-48fa-b429-a562d1c858f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f837050-2dca-48fa-b429-a562d1c858f8",
+      "profileUrls": []
+    },
+    "ocd-person_3aa56ec5-a087-40b1-960a-acb9426ccb2a": {
+      "displayName": "Marko Liias",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/13546.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3aa56ec5-a087-40b1-960a-acb9426ccb2a",
+      "email": "marko.liias@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3aa56ec5-a087-40b1-960a-acb9426ccb2a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3aa56ec5-a087-40b1-960a-acb9426ccb2a",
+      "profileUrls": []
+    },
+    "ocd-person_69c32c6a-707c-4789-823c-30462b054bcf": {
+      "displayName": "Mary Dye",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/21490.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/69c32c6a-707c-4789-823c-30462b054bcf",
+      "email": "mary.dye@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69c32c6a-707c-4789-823c-30462b054bcf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/69c32c6a-707c-4789-823c-30462b054bcf",
+      "profileUrls": []
+    },
+    "ocd-person_0f013ac8-914a-4ade-acbd-de309228f174": {
+      "displayName": "Mary Fosse",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31542.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f013ac8-914a-4ade-acbd-de309228f174",
+      "email": "mary.fosse@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f013ac8-914a-4ade-acbd-de309228f174"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f013ac8-914a-4ade-acbd-de309228f174",
+      "profileUrls": []
+    },
+    "ocd-person_bfbe4a83-bf2f-45da-83c6-5ac1225ff0b8": {
+      "displayName": "Matt Boehnke",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29094.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bfbe4a83-bf2f-45da-83c6-5ac1225ff0b8",
+      "email": "matt.boehnke@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bfbe4a83-bf2f-45da-83c6-5ac1225ff0b8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bfbe4a83-bf2f-45da-83c6-5ac1225ff0b8",
+      "profileUrls": []
+    },
+    "ocd-person_fc46a3d0-79cc-4e93-a205-71c79f3d07ef": {
+      "displayName": "Matt Marshall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35413.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc46a3d0-79cc-4e93-a205-71c79f3d07ef",
+      "email": "matt.marshall@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc46a3d0-79cc-4e93-a205-71c79f3d07ef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc46a3d0-79cc-4e93-a205-71c79f3d07ef",
+      "profileUrls": []
+    },
+    "ocd-person_4929d403-f712-4fe4-9e99-ed62ad22b44f": {
+      "displayName": "Melanie Morgan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29103.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4929d403-f712-4fe4-9e99-ed62ad22b44f",
+      "email": "melanie.morgan@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4929d403-f712-4fe4-9e99-ed62ad22b44f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4929d403-f712-4fe4-9e99-ed62ad22b44f",
+      "profileUrls": []
+    },
+    "ocd-person_e9244579-d4da-4320-bbae-a1c604a17c75": {
+      "displayName": "Mia Gregerson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/18264.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9244579-d4da-4320-bbae-a1c604a17c75",
+      "email": "mia.gregerson@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9244579-d4da-4320-bbae-a1c604a17c75"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e9244579-d4da-4320-bbae-a1c604a17c75",
+      "profileUrls": []
+    },
+    "ocd-person_cfdb1888-6cdb-459d-bc1a-e8eac9c9c680": {
+      "displayName": "Michael Keaton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35411.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cfdb1888-6cdb-459d-bc1a-e8eac9c9c680",
+      "email": "michael.keaton@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cfdb1888-6cdb-459d-bc1a-e8eac9c9c680"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cfdb1888-6cdb-459d-bc1a-e8eac9c9c680",
+      "profileUrls": []
+    },
+    "ocd-person_fdd79a57-f6f9-4435-84f6-92708c65b716": {
+      "displayName": "Michelle Valdez",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20760.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fdd79a57-f6f9-4435-84f6-92708c65b716",
+      "email": "michelle.valdez@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fdd79a57-f6f9-4435-84f6-92708c65b716"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fdd79a57-f6f9-4435-84f6-92708c65b716",
+      "profileUrls": []
+    },
+    "ocd-person_ea005988-0e0d-4fd2-9960-91083ae8ab25": {
+      "displayName": "Mike Chapman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/26176.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea005988-0e0d-4fd2-9960-91083ae8ab25",
+      "email": "mike.chapman@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea005988-0e0d-4fd2-9960-91083ae8ab25"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea005988-0e0d-4fd2-9960-91083ae8ab25",
+      "profileUrls": []
+    },
+    "ocd-person_816e7215-dcff-46c3-b1a5-f3c3387b14be": {
+      "displayName": "Mike Steele",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/10546.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/816e7215-dcff-46c3-b1a5-f3c3387b14be",
+      "email": "mike.steele@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/816e7215-dcff-46c3-b1a5-f3c3387b14be"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/816e7215-dcff-46c3-b1a5-f3c3387b14be",
+      "profileUrls": []
+    },
+    "ocd-person_54f84d93-982c-4028-8c94-ccd250ae6896": {
+      "displayName": "Mike Volz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/26170.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/54f84d93-982c-4028-8c94-ccd250ae6896",
+      "email": "mike.volz@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/54f84d93-982c-4028-8c94-ccd250ae6896"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/54f84d93-982c-4028-8c94-ccd250ae6896",
+      "profileUrls": []
+    },
+    "ocd-person_fabb9834-0e6d-476b-ba0f-50d4ecf74a43": {
+      "displayName": "Monica Stonier",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/17279.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fabb9834-0e6d-476b-ba0f-50d4ecf74a43",
+      "email": "monica.stonier@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fabb9834-0e6d-476b-ba0f-50d4ecf74a43"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fabb9834-0e6d-476b-ba0f-50d4ecf74a43",
+      "profileUrls": []
+    },
+    "ocd-person_581f4e17-5947-4df8-8440-6f267ef7b528": {
+      "displayName": "My-Linh Thai",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29107.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/581f4e17-5947-4df8-8440-6f267ef7b528",
+      "email": "my-linh.thai@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/581f4e17-5947-4df8-8440-6f267ef7b528"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/581f4e17-5947-4df8-8440-6f267ef7b528",
+      "profileUrls": []
+    },
+    "ocd-person_80b680f5-3fef-4c62-9064-4a8b516deb0f": {
+      "displayName": "Natasha Hill",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35429.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80b680f5-3fef-4c62-9064-4a8b516deb0f",
+      "email": "natasha.hill@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80b680f5-3fef-4c62-9064-4a8b516deb0f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80b680f5-3fef-4c62-9064-4a8b516deb0f",
+      "profileUrls": []
+    },
+    "ocd-person_989733b9-6846-465f-9ed6-44b1b823e7c4": {
+      "displayName": "Nicole Macri",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/26178.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/989733b9-6846-465f-9ed6-44b1b823e7c4",
+      "email": "nicole.macri@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/989733b9-6846-465f-9ed6-44b1b823e7c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/989733b9-6846-465f-9ed6-44b1b823e7c4",
+      "profileUrls": []
+    },
+    "ocd-person_10ad8a88-bd96-4a0d-9b8f-099b8cdfa35b": {
+      "displayName": "Nikki Torres",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34047.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10ad8a88-bd96-4a0d-9b8f-099b8cdfa35b",
+      "email": "nikki.torres@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10ad8a88-bd96-4a0d-9b8f-099b8cdfa35b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/10ad8a88-bd96-4a0d-9b8f-099b8cdfa35b",
+      "profileUrls": []
+    },
+    "ocd-person_e9b85600-e33e-4a0a-af9f-bbcb98c0153f": {
+      "displayName": "Noel Frame",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/23902.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9b85600-e33e-4a0a-af9f-bbcb98c0153f",
+      "email": "noel.frame@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9b85600-e33e-4a0a-af9f-bbcb98c0153f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e9b85600-e33e-4a0a-af9f-bbcb98c0153f",
+      "profileUrls": []
+    },
+    "ocd-person_428b31d6-ada0-4312-827a-61eab8a622f5": {
+      "displayName": "Osman Salahuddin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35655.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/428b31d6-ada0-4312-827a-61eab8a622f5",
+      "email": "osman.salahuddin@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/428b31d6-ada0-4312-827a-61eab8a622f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/428b31d6-ada0-4312-827a-61eab8a622f5",
+      "profileUrls": []
+    },
+    "ocd-person_053234a7-c97e-41f7-8b71-c96cf19c80d7": {
+      "displayName": "Paul Harris",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/15813.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/053234a7-c97e-41f7-8b71-c96cf19c80d7",
+      "email": "paul.harris@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/053234a7-c97e-41f7-8b71-c96cf19c80d7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/053234a7-c97e-41f7-8b71-c96cf19c80d7",
+      "profileUrls": []
+    },
+    "ocd-person_b7caabda-31e5-48b5-a4b1-82d2bffae0ae": {
+      "displayName": "Perry Dozier",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31535.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b7caabda-31e5-48b5-a4b1-82d2bffae0ae",
+      "email": "perry.dozier@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b7caabda-31e5-48b5-a4b1-82d2bffae0ae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b7caabda-31e5-48b5-a4b1-82d2bffae0ae",
+      "profileUrls": []
+    },
+    "ocd-person_e227d7d6-49f5-4c75-a754-e54f2447e664": {
+      "displayName": "Peter Abbarno",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://peterabbarno.houserepublicans.wa.gov/wp-content/uploads/sites/83/2021/01/Rep-Abbarno_Peter-2021_465x754.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e227d7d6-49f5-4c75-a754-e54f2447e664",
+      "email": "peter.abbarno@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e227d7d6-49f5-4c75-a754-e54f2447e664"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e227d7d6-49f5-4c75-a754-e54f2447e664",
+      "profileUrls": []
+    },
+    "ocd-person_2d0faef3-45a8-489c-84bd-9491c8ce0315": {
+      "displayName": "Phil Fortunato",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/3474.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d0faef3-45a8-489c-84bd-9491c8ce0315",
+      "email": "phil.fortunato@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d0faef3-45a8-489c-84bd-9491c8ce0315"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2d0faef3-45a8-489c-84bd-9491c8ce0315",
+      "profileUrls": []
+    },
+    "ocd-person_1d4a95b2-4a4f-4acb-b5c6-64850b8e34b9": {
+      "displayName": "Rebecca Saldaña",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27290.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d4a95b2-4a4f-4acb-b5c6-64850b8e34b9",
+      "email": "rebecca.saldana@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1d4a95b2-4a4f-4acb-b5c6-64850b8e34b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1d4a95b2-4a4f-4acb-b5c6-64850b8e34b9",
+      "profileUrls": []
+    },
+    "ocd-person_359ededd-b78a-4d25-98f7-6bc5b01876bc": {
+      "displayName": "Rob Chase",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://robchase.houserepublicans.wa.gov/wp-content/uploads/2025/01/Rep-Chase_Rob-2025_900x1200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/359ededd-b78a-4d25-98f7-6bc5b01876bc",
+      "email": "rob.chase@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/359ededd-b78a-4d25-98f7-6bc5b01876bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/359ededd-b78a-4d25-98f7-6bc5b01876bc",
+      "profileUrls": []
+    },
+    "ocd-person_c9908a1e-4d33-45e2-9caa-ace8a8232d7e": {
+      "displayName": "Roger Goodman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/11999.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9908a1e-4d33-45e2-9caa-ace8a8232d7e",
+      "email": "roger.goodman@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9908a1e-4d33-45e2-9caa-ace8a8232d7e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c9908a1e-4d33-45e2-9caa-ace8a8232d7e",
+      "profileUrls": []
+    },
+    "ocd-person_57efa2de-d8dc-4d0b-92a3-7ca12549c339": {
+      "displayName": "Ron Muzzall",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29908.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57efa2de-d8dc-4d0b-92a3-7ca12549c339",
+      "email": "ron.muzzall@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57efa2de-d8dc-4d0b-92a3-7ca12549c339"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/57efa2de-d8dc-4d0b-92a3-7ca12549c339",
+      "profileUrls": []
+    },
+    "ocd-person_d3783097-d29a-46e1-a0da-ed7d8cab5a04": {
+      "displayName": "Sam Low",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34031.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3783097-d29a-46e1-a0da-ed7d8cab5a04",
+      "email": "sam.low@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3783097-d29a-46e1-a0da-ed7d8cab5a04"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d3783097-d29a-46e1-a0da-ed7d8cab5a04",
+      "profileUrls": []
+    },
+    "ocd-person_bae8eb88-3355-400e-82d6-f60101b8daed": {
+      "displayName": "Sharlett Mena",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27494.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bae8eb88-3355-400e-82d6-f60101b8daed",
+      "email": "sharlett.mena@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bae8eb88-3355-400e-82d6-f60101b8daed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bae8eb88-3355-400e-82d6-f60101b8daed",
+      "profileUrls": []
+    },
+    "ocd-person_d95d04c7-e3d0-4120-91c6-2bbeba4c8acb": {
+      "displayName": "Sharon Shewmake",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/29108.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d95d04c7-e3d0-4120-91c6-2bbeba4c8acb",
+      "email": "sharon.shewmake@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d95d04c7-e3d0-4120-91c6-2bbeba4c8acb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d95d04c7-e3d0-4120-91c6-2bbeba4c8acb",
+      "profileUrls": []
+    },
+    "ocd-person_50800e36-5c44-43d0-b786-7828523e92cd": {
+      "displayName": "Sharon Tomiko Santos",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/3483.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50800e36-5c44-43d0-b786-7828523e92cd",
+      "email": "sharontomiko.santos@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50800e36-5c44-43d0-b786-7828523e92cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50800e36-5c44-43d0-b786-7828523e92cd",
+      "profileUrls": []
+    },
+    "ocd-person_6f15e225-ea56-4f95-90c6-64627f367424": {
+      "displayName": "Sharon Wylie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/16462.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f15e225-ea56-4f95-90c6-64627f367424",
+      "email": "sharon.wylie@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f15e225-ea56-4f95-90c6-64627f367424"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6f15e225-ea56-4f95-90c6-64627f367424",
+      "profileUrls": []
+    },
+    "ocd-person_a9d8dd35-6335-42b6-a93b-66be8bd92a56": {
+      "displayName": "Shaun Scott",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35430.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9d8dd35-6335-42b6-a93b-66be8bd92a56",
+      "email": "shaun.scott@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9d8dd35-6335-42b6-a93b-66be8bd92a56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a9d8dd35-6335-42b6-a93b-66be8bd92a56",
+      "profileUrls": []
+    },
+    "ocd-person_e802bd51-458a-4976-b7ad-25ba4ceb0581": {
+      "displayName": "Shelley Kloba",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/26168.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e802bd51-458a-4976-b7ad-25ba4ceb0581",
+      "email": "shelley.kloba@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e802bd51-458a-4976-b7ad-25ba4ceb0581"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e802bd51-458a-4976-b7ad-25ba4ceb0581",
+      "profileUrls": []
+    },
+    "ocd-person_a45d8fe7-d052-4d18-bc5f-b5911948d42c": {
+      "displayName": "Shelly Short",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/11952.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a45d8fe7-d052-4d18-bc5f-b5911948d42c",
+      "email": "shelly.short@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a45d8fe7-d052-4d18-bc5f-b5911948d42c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a45d8fe7-d052-4d18-bc5f-b5911948d42c",
+      "profileUrls": []
+    },
+    "ocd-person_43c0e02f-19f5-4c29-bcb7-e9975baa0e61": {
+      "displayName": "Skyler Rude",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20837.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43c0e02f-19f5-4c29-bcb7-e9975baa0e61",
+      "email": "skyler.rude@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43c0e02f-19f5-4c29-bcb7-e9975baa0e61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43c0e02f-19f5-4c29-bcb7-e9975baa0e61",
+      "profileUrls": []
+    },
+    "ocd-person_fed97a36-088f-46e6-9b96-ca2d679c955b": {
+      "displayName": "Stephanie Barnard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://stephaniebarnard.houserepublicans.wa.gov/wp-content/uploads/2025/01/Rep-Barnard_Stephanie-2025_900x1200.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fed97a36-088f-46e6-9b96-ca2d679c955b",
+      "email": "stephanie.barnard@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fed97a36-088f-46e6-9b96-ca2d679c955b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fed97a36-088f-46e6-9b96-ca2d679c955b",
+      "profileUrls": []
+    },
+    "ocd-person_4b9b64c6-60eb-4d41-8b52-2f0b3f1ce2a8": {
+      "displayName": "Stephanie McClintock",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34032.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b9b64c6-60eb-4d41-8b52-2f0b3f1ce2a8",
+      "email": "stephanie.mcclintock@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b9b64c6-60eb-4d41-8b52-2f0b3f1ce2a8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b9b64c6-60eb-4d41-8b52-2f0b3f1ce2a8",
+      "profileUrls": []
+    },
+    "ocd-person_89960b3d-2697-4941-8682-9a4888b70ff0": {
+      "displayName": "Steve Bergquist",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/17227.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/89960b3d-2697-4941-8682-9a4888b70ff0",
+      "email": "steve.bergquist@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89960b3d-2697-4941-8682-9a4888b70ff0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/89960b3d-2697-4941-8682-9a4888b70ff0",
+      "profileUrls": []
+    },
+    "ocd-person_0999a0d6-1c62-47cf-aa0d-8250967d3a10": {
+      "displayName": "Steve Conway",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/972.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0999a0d6-1c62-47cf-aa0d-8250967d3a10",
+      "email": "steve.conway@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0999a0d6-1c62-47cf-aa0d-8250967d3a10"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0999a0d6-1c62-47cf-aa0d-8250967d3a10",
+      "profileUrls": []
+    },
+    "ocd-person_a7654dc1-5240-437e-9579-48640c8564d8": {
+      "displayName": "Steve Tharinger",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/15816.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7654dc1-5240-437e-9579-48640c8564d8",
+      "email": "steve.tharinger@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7654dc1-5240-437e-9579-48640c8564d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a7654dc1-5240-437e-9579-48640c8564d8",
+      "profileUrls": []
+    },
+    "ocd-person_361c95de-b7b2-434f-bdea-89fbb3896fea": {
+      "displayName": "Strom Peterson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20755.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/361c95de-b7b2-434f-bdea-89fbb3896fea",
+      "email": "strom.peterson@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/361c95de-b7b2-434f-bdea-89fbb3896fea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/361c95de-b7b2-434f-bdea-89fbb3896fea",
+      "profileUrls": []
+    },
+    "ocd-person_31197273-764c-4520-b5dc-bc85695bf36f": {
+      "displayName": "Suzanne Schmidt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34035.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/31197273-764c-4520-b5dc-bc85695bf36f",
+      "email": "suzanne.schmidt@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/31197273-764c-4520-b5dc-bc85695bf36f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/31197273-764c-4520-b5dc-bc85695bf36f",
+      "profileUrls": []
+    },
+    "ocd-person_b6b3538a-d8ce-409f-a0e8-8f517037d748": {
+      "displayName": "Tarra Simmons",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31527.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6b3538a-d8ce-409f-a0e8-8f517037d748",
+      "email": "tarra.simmons@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6b3538a-d8ce-409f-a0e8-8f517037d748"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6b3538a-d8ce-409f-a0e8-8f517037d748",
+      "profileUrls": []
+    },
+    "ocd-person_77fe53b5-3ed7-48b2-9c9a-1b59d5faf50f": {
+      "displayName": "Timm Ormsby",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/9207.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77fe53b5-3ed7-48b2-9c9a-1b59d5faf50f",
+      "email": "timm.ormsby@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77fe53b5-3ed7-48b2-9c9a-1b59d5faf50f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77fe53b5-3ed7-48b2-9c9a-1b59d5faf50f",
+      "profileUrls": []
+    },
+    "ocd-person_ef711ad1-b4e6-44c9-a971-7d57e8140f04": {
+      "displayName": "Tina Orwall",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/14205.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef711ad1-b4e6-44c9-a971-7d57e8140f04",
+      "email": "tina.orwall@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef711ad1-b4e6-44c9-a971-7d57e8140f04"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef711ad1-b4e6-44c9-a971-7d57e8140f04",
+      "profileUrls": []
+    },
+    "ocd-person_a954dff9-39d6-4340-8070-5ef437438cda": {
+      "displayName": "Tom Dent",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20761.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a954dff9-39d6-4340-8070-5ef437438cda",
+      "email": "tom.dent@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a954dff9-39d6-4340-8070-5ef437438cda"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a954dff9-39d6-4340-8070-5ef437438cda",
+      "profileUrls": []
+    },
+    "ocd-person_d1fd0f7b-a1d2-4af6-a9b7-3212e9fadc72": {
+      "displayName": "Travis Couture",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/34029.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1fd0f7b-a1d2-4af6-a9b7-3212e9fadc72",
+      "email": "travis.couture@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1fd0f7b-a1d2-4af6-a9b7-3212e9fadc72"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1fd0f7b-a1d2-4af6-a9b7-3212e9fadc72",
+      "profileUrls": []
+    },
+    "ocd-person_dd5d76ce-7efe-4c95-aae3-a59a4676fe78": {
+      "displayName": "T'wina Nobles",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/31536.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd5d76ce-7efe-4c95-aae3-a59a4676fe78",
+      "email": "t'wina.nobles@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd5d76ce-7efe-4c95-aae3-a59a4676fe78"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dd5d76ce-7efe-4c95-aae3-a59a4676fe78",
+      "profileUrls": []
+    },
+    "ocd-person_22583293-d377-4c51-84ca-d00ba4d7e944": {
+      "displayName": "Vandana Slatter",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "48",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27504.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/22583293-d377-4c51-84ca-d00ba4d7e944",
+      "email": "vandana.slatter@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/22583293-d377-4c51-84ca-d00ba4d7e944"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/22583293-d377-4c51-84ca-d00ba4d7e944",
+      "profileUrls": []
+    },
+    "ocd-person_74dcb0ee-cec8-4a8f-be68-954b2c0fa5f7": {
+      "displayName": "Victoria Hunt",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/35410.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/74dcb0ee-cec8-4a8f-be68-954b2c0fa5f7",
+      "email": "victoria.hunt@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74dcb0ee-cec8-4a8f-be68-954b2c0fa5f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/74dcb0ee-cec8-4a8f-be68-954b2c0fa5f7",
+      "profileUrls": []
+    },
+    "ocd-person_28de7c48-9b66-4597-a15f-ce7b132fba5a": {
+      "displayName": "Yasmin Trudeau",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wa",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/20732.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/28de7c48-9b66-4597-a15f-ce7b132fba5a",
+      "email": "yasmin.trudeau@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28de7c48-9b66-4597-a15f-ce7b132fba5a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/28de7c48-9b66-4597-a15f-ce7b132fba5a",
+      "profileUrls": []
+    },
+    "ocd-person_f3102335-786a-43e1-a941-af86138a9fd1": {
+      "displayName": "Zach Hall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wa",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://leg.wa.gov/memberphoto/27391.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f3102335-786a-43e1-a941-af86138a9fd1",
+      "email": "zach.hall@leg.wa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f3102335-786a-43e1-a941-af86138a9fd1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wa.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f3102335-786a-43e1-a941-af86138a9fd1",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 147,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-wa",
+      "enabled": false
+    }
+  }
+}

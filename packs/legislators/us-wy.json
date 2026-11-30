@@ -1,0 +1,2341 @@
+{
+  "jurisdictionId": "us-wy",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 93,
+  "legislators": {
+    "ocd-person_9995703e-90eb-4d20-a2f6-bfd9542102bd": {
+      "displayName": "Abby Angelos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-AngelosAbby.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9995703e-90eb-4d20-a2f6-bfd9542102bd",
+      "email": "abby.angelos@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9995703e-90eb-4d20-a2f6-bfd9542102bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9995703e-90eb-4d20-a2f6-bfd9542102bd",
+      "profileUrls": []
+    },
+    "ocd-person_3198aa67-829e-4827-8b26-8955cbf36f4a": {
+      "displayName": "Andrew Byron",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-ByronAndrew.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3198aa67-829e-4827-8b26-8955cbf36f4a",
+      "email": "andrew.byron@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3198aa67-829e-4827-8b26-8955cbf36f4a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3198aa67-829e-4827-8b26-8955cbf36f4a",
+      "profileUrls": []
+    },
+    "ocd-person_4665c34f-70f5-4bc0-af49-0239e0e907a1": {
+      "displayName": "Ann Lucas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LucasAnn.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4665c34f-70f5-4bc0-af49-0239e0e907a1",
+      "email": "ann.lucas@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4665c34f-70f5-4bc0-af49-0239e0e907a1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4665c34f-70f5-4bc0-af49-0239e0e907a1",
+      "profileUrls": []
+    },
+    "ocd-person_394ba273-63d7-409d-90cd-5d183e750ea4": {
+      "displayName": "Art Washut",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-WashutArt.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/394ba273-63d7-409d-90cd-5d183e750ea4",
+      "email": "art.washut@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/394ba273-63d7-409d-90cd-5d183e750ea4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/394ba273-63d7-409d-90cd-5d183e750ea4",
+      "profileUrls": []
+    },
+    "ocd-person_c6578593-1ca0-4b7d-8635-67249df87c36": {
+      "displayName": "Barry Crago",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-CragoBarry.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6578593-1ca0-4b7d-8635-67249df87c36",
+      "email": "barry.crago@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6578593-1ca0-4b7d-8635-67249df87c36"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c6578593-1ca0-4b7d-8635-67249df87c36",
+      "profileUrls": []
+    },
+    "ocd-person_2f0d84dc-df29-4c3d-83ea-aa56beca9839": {
+      "displayName": "Bill Allemand",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-AllemandBill.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f0d84dc-df29-4c3d-83ea-aa56beca9839",
+      "email": "bill.allemand@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f0d84dc-df29-4c3d-83ea-aa56beca9839"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f0d84dc-df29-4c3d-83ea-aa56beca9839",
+      "profileUrls": []
+    },
+    "ocd-person_e0c25487-a7fb-406b-b637-c3a4de3c6770": {
+      "displayName": "Bill Landen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LandenBill.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0c25487-a7fb-406b-b637-c3a4de3c6770",
+      "email": "bill.landen@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0c25487-a7fb-406b-b637-c3a4de3c6770"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0c25487-a7fb-406b-b637-c3a4de3c6770",
+      "profileUrls": []
+    },
+    "ocd-person_016465da-4d49-4ffc-8bb0-cf9528bc6d0e": {
+      "displayName": "Bo Biteman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BitemanBo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/016465da-4d49-4ffc-8bb0-cf9528bc6d0e",
+      "email": "bo.biteman@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/016465da-4d49-4ffc-8bb0-cf9528bc6d0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/016465da-4d49-4ffc-8bb0-cf9528bc6d0e",
+      "profileUrls": []
+    },
+    "ocd-person_8ddb8078-482c-4df5-983d-ece9e5825cc2": {
+      "displayName": "Bob Davis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-DavisBob.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ddb8078-482c-4df5-983d-ece9e5825cc2",
+      "email": "bob.davis@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ddb8078-482c-4df5-983d-ece9e5825cc2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ddb8078-482c-4df5-983d-ece9e5825cc2",
+      "profileUrls": []
+    },
+    "ocd-person_6d1c2665-46ea-444d-b88b-b22e2623e660": {
+      "displayName": "Bob Ide",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/67th-IdeBob.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d1c2665-46ea-444d-b88b-b22e2623e660",
+      "email": "bob.ide@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d1c2665-46ea-444d-b88b-b22e2623e660"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d1c2665-46ea-444d-b88b-b22e2623e660",
+      "profileUrls": []
+    },
+    "ocd-person_6ff4eff9-e68c-42a1-9aa5-b964daa37a89": {
+      "displayName": "Bob Nicholas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-NicholasBob.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ff4eff9-e68c-42a1-9aa5-b964daa37a89",
+      "email": "bob.nicholas@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ff4eff9-e68c-42a1-9aa5-b964daa37a89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6ff4eff9-e68c-42a1-9aa5-b964daa37a89",
+      "profileUrls": []
+    },
+    "ocd-person_cfed8eb6-ad00-4414-9ceb-bd5d46c5974f": {
+      "displayName": "Brian Boner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BonerBrian.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cfed8eb6-ad00-4414-9ceb-bd5d46c5974f",
+      "email": "brian.boner@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cfed8eb6-ad00-4414-9ceb-bd5d46c5974f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cfed8eb6-ad00-4414-9ceb-bd5d46c5974f",
+      "profileUrls": []
+    },
+    "ocd-person_0b07cbe8-73ba-4371-9acb-95cb7ecf6251": {
+      "displayName": "Cale Case",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-CaseCale.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b07cbe8-73ba-4371-9acb-95cb7ecf6251",
+      "email": "cale.case@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b07cbe8-73ba-4371-9acb-95cb7ecf6251"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0b07cbe8-73ba-4371-9acb-95cb7ecf6251",
+      "profileUrls": []
+    },
+    "ocd-person_a3ddc445-efa1-4c0c-809a-d21fc383fa59": {
+      "displayName": "Charles Scott",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-ScottCharles.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3ddc445-efa1-4c0c-809a-d21fc383fa59",
+      "email": "charles.scott@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3ddc445-efa1-4c0c-809a-d21fc383fa59"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3ddc445-efa1-4c0c-809a-d21fc383fa59",
+      "profileUrls": []
+    },
+    "ocd-person_9fe08ab5-b31c-4f7b-bb23-c7aff3cd3e4d": {
+      "displayName": "Cheri Steinmetz",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-SteinmetzCheri.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9fe08ab5-b31c-4f7b-bb23-c7aff3cd3e4d",
+      "email": "cheri.steinmetz@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9fe08ab5-b31c-4f7b-bb23-c7aff3cd3e4d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9fe08ab5-b31c-4f7b-bb23-c7aff3cd3e4d",
+      "profileUrls": []
+    },
+    "ocd-person_b9414bc4-f900-474b-b99c-8f2716419683": {
+      "displayName": "Chip Neiman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-NeimanChip.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b9414bc4-f900-474b-b99c-8f2716419683",
+      "email": "chip.neiman@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b9414bc4-f900-474b-b99c-8f2716419683"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b9414bc4-f900-474b-b99c-8f2716419683",
+      "profileUrls": []
+    },
+    "ocd-person_510546dd-c3ca-4ce4-9342-f77e05712f2e": {
+      "displayName": "Chris Rothfuss",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-RothfussChris.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/510546dd-c3ca-4ce4-9342-f77e05712f2e",
+      "email": "chris.rothfuss@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/510546dd-c3ca-4ce4-9342-f77e05712f2e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/510546dd-c3ca-4ce4-9342-f77e05712f2e",
+      "profileUrls": []
+    },
+    "ocd-person_ffe52a1f-bc33-424a-bd8c-a2df967ac83a": {
+      "displayName": "Chris Knapp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-KnappChristopher.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ffe52a1f-bc33-424a-bd8c-a2df967ac83a",
+      "email": "chris.knapp@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ffe52a1f-bc33-424a-bd8c-a2df967ac83a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ffe52a1f-bc33-424a-bd8c-a2df967ac83a",
+      "profileUrls": []
+    },
+    "ocd-person_0df4327b-df46-4886-ab09-0c8a55639548": {
+      "displayName": "Clarence Styvar",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-StyvarClarence.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0df4327b-df46-4886-ab09-0c8a55639548",
+      "email": "clarence.styvar@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0df4327b-df46-4886-ab09-0c8a55639548"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0df4327b-df46-4886-ab09-0c8a55639548",
+      "profileUrls": []
+    },
+    "ocd-person_9b6e58cd-4dbc-4554-a677-b362c913c069": {
+      "displayName": "Cody Wylie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/67th-WylieCody.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b6e58cd-4dbc-4554-a677-b362c913c069",
+      "email": "cody.wylie@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b6e58cd-4dbc-4554-a677-b362c913c069"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b6e58cd-4dbc-4554-a677-b362c913c069",
+      "profileUrls": []
+    },
+    "ocd-person_416ee113-2983-43ab-bf24-3d7134767b41": {
+      "displayName": "Dalton Banks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BanksDalton.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/416ee113-2983-43ab-bf24-3d7134767b41",
+      "email": "dalton.banks@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/416ee113-2983-43ab-bf24-3d7134767b41"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/416ee113-2983-43ab-bf24-3d7134767b41",
+      "profileUrls": []
+    },
+    "ocd-person_5395223c-9b56-410d-b18f-978d9e2a07a9": {
+      "displayName": "Dan Dockstader",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-DockstaderDan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5395223c-9b56-410d-b18f-978d9e2a07a9",
+      "email": "dan.dockstader@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5395223c-9b56-410d-b18f-978d9e2a07a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5395223c-9b56-410d-b18f-978d9e2a07a9",
+      "profileUrls": []
+    },
+    "ocd-person_982cdb50-2a81-47b4-97e8-cf80b92d1412": {
+      "displayName": "Dan Laursen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LaursenDan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/982cdb50-2a81-47b4-97e8-cf80b92d1412",
+      "email": "dan.laursen@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/982cdb50-2a81-47b4-97e8-cf80b92d1412"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/982cdb50-2a81-47b4-97e8-cf80b92d1412",
+      "profileUrls": []
+    },
+    "ocd-person_0a177e23-5f49-46dd-bc32-b2403ea7124c": {
+      "displayName": "Daniel Singh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-SinghDaniel.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0a177e23-5f49-46dd-bc32-b2403ea7124c",
+      "email": "daniel.singh@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0a177e23-5f49-46dd-bc32-b2403ea7124c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0a177e23-5f49-46dd-bc32-b2403ea7124c",
+      "profileUrls": []
+    },
+    "ocd-person_ff389664-aac3-4241-abc7-3a8e781e5989": {
+      "displayName": "Darin McCann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-McCannDarin.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff389664-aac3-4241-abc7-3a8e781e5989",
+      "email": "darin.mccann@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff389664-aac3-4241-abc7-3a8e781e5989"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ff389664-aac3-4241-abc7-3a8e781e5989",
+      "profileUrls": []
+    },
+    "ocd-person_13022d64-c748-4603-b60e-bd176383b8f1": {
+      "displayName": "Ed Cooper",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-CooperEd.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/13022d64-c748-4603-b60e-bd176383b8f1",
+      "email": "ed.cooper@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/13022d64-c748-4603-b60e-bd176383b8f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/13022d64-c748-4603-b60e-bd176383b8f1",
+      "profileUrls": []
+    },
+    "ocd-person_c0c75f8e-6d58-4197-9076-154528191d47": {
+      "displayName": "Elissa Campbell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-CampbellElissa.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0c75f8e-6d58-4197-9076-154528191d47",
+      "email": "elissa.campbell@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0c75f8e-6d58-4197-9076-154528191d47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0c75f8e-6d58-4197-9076-154528191d47",
+      "profileUrls": []
+    },
+    "ocd-person_afa67bb0-3191-4dce-94ab-ddb3a9e7475c": {
+      "displayName": "Eric Barlow",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BarlowEric.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afa67bb0-3191-4dce-94ab-ddb3a9e7475c",
+      "email": "eric.barlow@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afa67bb0-3191-4dce-94ab-ddb3a9e7475c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afa67bb0-3191-4dce-94ab-ddb3a9e7475c",
+      "profileUrls": []
+    },
+    "ocd-person_7f287d7d-8f05-4116-8bcf-33174ecf1e9c": {
+      "displayName": "Evie Brennan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BrennanEvie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f287d7d-8f05-4116-8bcf-33174ecf1e9c",
+      "email": "evie.brennan@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f287d7d-8f05-4116-8bcf-33174ecf1e9c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f287d7d-8f05-4116-8bcf-33174ecf1e9c",
+      "profileUrls": []
+    },
+    "ocd-person_472c50ea-da65-42c3-a9b3-3639a9881a7f": {
+      "displayName": "Gary Brown",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BrownGary.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/472c50ea-da65-42c3-a9b3-3639a9881a7f",
+      "email": "gary.brown@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/472c50ea-da65-42c3-a9b3-3639a9881a7f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/472c50ea-da65-42c3-a9b3-3639a9881a7f",
+      "profileUrls": []
+    },
+    "ocd-person_84464d31-bdbb-4687-9757-27794e64d319": {
+      "displayName": "Gary Crum",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-CrumGary.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84464d31-bdbb-4687-9757-27794e64d319",
+      "email": "gary.crum@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84464d31-bdbb-4687-9757-27794e64d319"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84464d31-bdbb-4687-9757-27794e64d319",
+      "profileUrls": []
+    },
+    "ocd-person_df82de40-cf5b-4197-b276-5e5982146849": {
+      "displayName": "Ivan Posey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-PoseyIvan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df82de40-cf5b-4197-b276-5e5982146849",
+      "email": "ivan.posey@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df82de40-cf5b-4197-b276-5e5982146849"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df82de40-cf5b-4197-b276-5e5982146849",
+      "profileUrls": []
+    },
+    "ocd-person_fc63a597-e32a-4c94-a2f2-7420f7836aeb": {
+      "displayName": "J.D. Williams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-WilliamsJD.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc63a597-e32a-4c94-a2f2-7420f7836aeb",
+      "email": "jd.williams@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc63a597-e32a-4c94-a2f2-7420f7836aeb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc63a597-e32a-4c94-a2f2-7420f7836aeb",
+      "profileUrls": []
+    },
+    "ocd-person_25e8e592-1425-4e8d-bcce-97ec84ef66c3": {
+      "displayName": "J.R. Riggins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-RigginsJR.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25e8e592-1425-4e8d-bcce-97ec84ef66c3",
+      "email": "jr.riggins@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25e8e592-1425-4e8d-bcce-97ec84ef66c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25e8e592-1425-4e8d-bcce-97ec84ef66c3",
+      "profileUrls": []
+    },
+    "ocd-person_2a0be03f-4f0a-4b2e-850b-50b4d0dade13": {
+      "displayName": "J.T. Larson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LarsonJT.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a0be03f-4f0a-4b2e-850b-50b4d0dade13",
+      "email": "jt.larson@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a0be03f-4f0a-4b2e-850b-50b4d0dade13"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2a0be03f-4f0a-4b2e-850b-50b4d0dade13",
+      "profileUrls": []
+    },
+    "ocd-person_b598ad4e-6124-4863-ac74-dbb13630e7db": {
+      "displayName": "Jacob Wasserburger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-WasserburgerJacob.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b598ad4e-6124-4863-ac74-dbb13630e7db",
+      "email": "jacob.wasserburger@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b598ad4e-6124-4863-ac74-dbb13630e7db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b598ad4e-6124-4863-ac74-dbb13630e7db",
+      "profileUrls": []
+    },
+    "ocd-person_63e25ff3-1832-45c8-a9af-669bb74a3aa4": {
+      "displayName": "Jared Olsen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-OlsenJared.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63e25ff3-1832-45c8-a9af-669bb74a3aa4",
+      "email": "jared.olsen@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63e25ff3-1832-45c8-a9af-669bb74a3aa4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63e25ff3-1832-45c8-a9af-669bb74a3aa4",
+      "profileUrls": []
+    },
+    "ocd-person_89408a3a-ae27-4a8d-aa93-0050a48cf93d": {
+      "displayName": "Jayme Lien",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LienJayme.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/89408a3a-ae27-4a8d-aa93-0050a48cf93d",
+      "email": "jayme.lien@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89408a3a-ae27-4a8d-aa93-0050a48cf93d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/89408a3a-ae27-4a8d-aa93-0050a48cf93d",
+      "profileUrls": []
+    },
+    "ocd-person_b9bbea38-a84b-4173-a599-cd9f5500b181": {
+      "displayName": "Jeremy Haroldson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-HaroldsonJeremy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b9bbea38-a84b-4173-a599-cd9f5500b181",
+      "email": "jeremy.haroldson@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b9bbea38-a84b-4173-a599-cd9f5500b181"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b9bbea38-a84b-4173-a599-cd9f5500b181",
+      "profileUrls": []
+    },
+    "ocd-person_f40c41d5-b371-49c5-a597-db8435e613a0": {
+      "displayName": "Jim Anderson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-AndersonJim.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f40c41d5-b371-49c5-a597-db8435e613a0",
+      "email": "jim.anderson@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f40c41d5-b371-49c5-a597-db8435e613a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f40c41d5-b371-49c5-a597-db8435e613a0",
+      "profileUrls": []
+    },
+    "ocd-person_19e421d2-03a4-4a0a-86e8-b18b63d13822": {
+      "displayName": "Joe Webb",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-WebbJoe.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/19e421d2-03a4-4a0a-86e8-b18b63d13822",
+      "email": "joe.webb@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/19e421d2-03a4-4a0a-86e8-b18b63d13822"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/19e421d2-03a4-4a0a-86e8-b18b63d13822",
+      "profileUrls": []
+    },
+    "ocd-person_39076643-ca3a-47d2-888e-d944eb4f5de9": {
+      "displayName": "Joel Guggenmos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-GuggenmosJoel.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/39076643-ca3a-47d2-888e-d944eb4f5de9",
+      "email": "joel.guggenmos@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/39076643-ca3a-47d2-888e-d944eb4f5de9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/39076643-ca3a-47d2-888e-d944eb4f5de9",
+      "profileUrls": []
+    },
+    "ocd-person_931a9e71-33a6-4e65-be91-703ad612447e": {
+      "displayName": "John Bear",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BearJohn.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/931a9e71-33a6-4e65-be91-703ad612447e",
+      "email": "john.bear@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/931a9e71-33a6-4e65-be91-703ad612447e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/931a9e71-33a6-4e65-be91-703ad612447e",
+      "profileUrls": []
+    },
+    "ocd-person_a8a05d47-8306-4f20-a848-02c92db1fffe": {
+      "displayName": "John Kolb",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-KolbJohn.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8a05d47-8306-4f20-a848-02c92db1fffe",
+      "email": "john.kolb@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8a05d47-8306-4f20-a848-02c92db1fffe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8a05d47-8306-4f20-a848-02c92db1fffe",
+      "profileUrls": []
+    },
+    "ocd-person_e79049b8-a6d9-4356-a190-fc1e90837d5d": {
+      "displayName": "John Winter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-WinterJohn.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e79049b8-a6d9-4356-a190-fc1e90837d5d",
+      "email": "john.winter@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e79049b8-a6d9-4356-a190-fc1e90837d5d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e79049b8-a6d9-4356-a190-fc1e90837d5d",
+      "profileUrls": []
+    },
+    "ocd-person_64428f70-4a9b-453d-b2f5-bbbdcdb370e5": {
+      "displayName": "Julie Jarvis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-JarvisJulie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64428f70-4a9b-453d-b2f5-bbbdcdb370e5",
+      "email": "julie.jarvis@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64428f70-4a9b-453d-b2f5-bbbdcdb370e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64428f70-4a9b-453d-b2f5-bbbdcdb370e5",
+      "profileUrls": []
+    },
+    "ocd-person_970ff542-b60c-4a3b-bd63-492a38a0a878": {
+      "displayName": "Justin Fornstrom",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-FornstromJustin.JPG",
+      "bioguide": null,
+      "openstatesId": "ocd-person/970ff542-b60c-4a3b-bd63-492a38a0a878",
+      "email": "justin.fornstrom@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/970ff542-b60c-4a3b-bd63-492a38a0a878"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/970ff542-b60c-4a3b-bd63-492a38a0a878",
+      "profileUrls": []
+    },
+    "ocd-person_588c810c-0a65-475b-9593-46fa556cb962": {
+      "displayName": "Karlee Provenza",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-ProvenzaKarlee.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/588c810c-0a65-475b-9593-46fa556cb962",
+      "email": "karlee.provenza@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/588c810c-0a65-475b-9593-46fa556cb962"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/588c810c-0a65-475b-9593-46fa556cb962",
+      "profileUrls": []
+    },
+    "ocd-person_dcc60e43-41b3-44ef-976c-0604a295b9cd": {
+      "displayName": "Ken Chestek",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-ChestekKen.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcc60e43-41b3-44ef-976c-0604a295b9cd",
+      "email": "ken.chestek@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcc60e43-41b3-44ef-976c-0604a295b9cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dcc60e43-41b3-44ef-976c-0604a295b9cd",
+      "profileUrls": []
+    },
+    "ocd-person_15ae95ba-274d-4b7b-a2c7-a5cfb5e2b089": {
+      "displayName": "Ken Clouston",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-CloustonKen.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15ae95ba-274d-4b7b-a2c7-a5cfb5e2b089",
+      "email": "ken.clouston@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15ae95ba-274d-4b7b-a2c7-a5cfb5e2b089"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15ae95ba-274d-4b7b-a2c7-a5cfb5e2b089",
+      "profileUrls": []
+    },
+    "ocd-person_b7a5cb78-6473-4b7b-9c27-90c8ab2130a5": {
+      "displayName": "Ken Pendergraft",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-PendergraftKen.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b7a5cb78-6473-4b7b-9c27-90c8ab2130a5",
+      "email": "ken.pendergraft@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b7a5cb78-6473-4b7b-9c27-90c8ab2130a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b7a5cb78-6473-4b7b-9c27-90c8ab2130a5",
+      "profileUrls": []
+    },
+    "ocd-person_e6242790-9cdf-48ec-a5d3-aae3e5439733": {
+      "displayName": "Kevin Campbell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-CampbellKevin.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e6242790-9cdf-48ec-a5d3-aae3e5439733",
+      "email": "kevin.campbell@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e6242790-9cdf-48ec-a5d3-aae3e5439733"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e6242790-9cdf-48ec-a5d3-aae3e5439733",
+      "profileUrls": []
+    },
+    "ocd-person_7052600a-c1b3-484d-80a3-232fc9815d7c": {
+      "displayName": "Landon Brown",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BrownLandon.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7052600a-c1b3-484d-80a3-232fc9815d7c",
+      "email": "landon.brown@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7052600a-c1b3-484d-80a3-232fc9815d7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7052600a-c1b3-484d-80a3-232fc9815d7c",
+      "profileUrls": []
+    },
+    "ocd-person_286af01e-ace3-4de2-b1c3-44756370d932": {
+      "displayName": "Larry Hicks",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-HicksLarry.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/286af01e-ace3-4de2-b1c3-44756370d932",
+      "email": "larry.hicks@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/286af01e-ace3-4de2-b1c3-44756370d932"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/286af01e-ace3-4de2-b1c3-44756370d932",
+      "profileUrls": []
+    },
+    "ocd-person_c6b78357-5a9d-41e9-b947-1d81227b0f15": {
+      "displayName": "Laura Pearson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-PearsonLaura.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6b78357-5a9d-41e9-b947-1d81227b0f15",
+      "email": "laura.pearson@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6b78357-5a9d-41e9-b947-1d81227b0f15"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c6b78357-5a9d-41e9-b947-1d81227b0f15",
+      "profileUrls": []
+    },
+    "ocd-person_5eabff67-a57e-4fd5-b62c-3072d0374d56": {
+      "displayName": "Laurie Bratten",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BrattenLaurie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5eabff67-a57e-4fd5-b62c-3072d0374d56",
+      "email": "laurie.bratten@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5eabff67-a57e-4fd5-b62c-3072d0374d56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5eabff67-a57e-4fd5-b62c-3072d0374d56",
+      "profileUrls": []
+    },
+    "ocd-person_be3b0a04-4e00-42e4-9202-5c8f68aacedd": {
+      "displayName": "Lee Filer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-FilerLee.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be3b0a04-4e00-42e4-9202-5c8f68aacedd",
+      "email": "lee.filer@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be3b0a04-4e00-42e4-9202-5c8f68aacedd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be3b0a04-4e00-42e4-9202-5c8f68aacedd",
+      "profileUrls": []
+    },
+    "ocd-person_7d3ea3c1-de6a-433f-83e2-c53dde09be61": {
+      "displayName": "Liz Storer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-StorerLiz.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d3ea3c1-de6a-433f-83e2-c53dde09be61",
+      "email": "liz.storer@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d3ea3c1-de6a-433f-83e2-c53dde09be61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d3ea3c1-de6a-433f-83e2-c53dde09be61",
+      "profileUrls": []
+    },
+    "ocd-person_6466bd0e-d531-4ac0-8667-3e7f34a32f9a": {
+      "displayName": "Lloyd Larsen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LarsenLloyd.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6466bd0e-d531-4ac0-8667-3e7f34a32f9a",
+      "email": "lloyd.larsen@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6466bd0e-d531-4ac0-8667-3e7f34a32f9a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6466bd0e-d531-4ac0-8667-3e7f34a32f9a",
+      "profileUrls": []
+    },
+    "ocd-person_b91459e7-2049-4cf9-8b0b-f769ce373613": {
+      "displayName": "Lynn Hutchings",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-HutchingsLynn.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b91459e7-2049-4cf9-8b0b-f769ce373613",
+      "email": "lynn.hutchings@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b91459e7-2049-4cf9-8b0b-f769ce373613"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b91459e7-2049-4cf9-8b0b-f769ce373613",
+      "profileUrls": []
+    },
+    "ocd-person_65ae499e-9549-42e2-ab16-65b56eb0f8ab": {
+      "displayName": "Marilyn Connolly",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-ConnollyMarilyn.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65ae499e-9549-42e2-ab16-65b56eb0f8ab",
+      "email": "marilyn.connolly@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65ae499e-9549-42e2-ab16-65b56eb0f8ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65ae499e-9549-42e2-ab16-65b56eb0f8ab",
+      "profileUrls": []
+    },
+    "ocd-person_b2d0dc89-4104-4f6e-a1eb-bbc9dafbefa9": {
+      "displayName": "Marlene Brady",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BradyMarlene.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2d0dc89-4104-4f6e-a1eb-bbc9dafbefa9",
+      "email": "marlene.brady@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2d0dc89-4104-4f6e-a1eb-bbc9dafbefa9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b2d0dc89-4104-4f6e-a1eb-bbc9dafbefa9",
+      "profileUrls": []
+    },
+    "ocd-person_c954b74f-1933-4be4-801d-cc93f7f37ac0": {
+      "displayName": "Martha Lawley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LawleyMartha.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c954b74f-1933-4be4-801d-cc93f7f37ac0",
+      "email": "martha.lawley@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c954b74f-1933-4be4-801d-cc93f7f37ac0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c954b74f-1933-4be4-801d-cc93f7f37ac0",
+      "profileUrls": []
+    },
+    "ocd-person_f3fe63a7-b938-41c4-b2f5-b4069949a163": {
+      "displayName": "McKay Erickson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-EricksonMcKay.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f3fe63a7-b938-41c4-b2f5-b4069949a163",
+      "email": "mckay.erickson@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f3fe63a7-b938-41c4-b2f5-b4069949a163"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f3fe63a7-b938-41c4-b2f5-b4069949a163",
+      "profileUrls": []
+    },
+    "ocd-person_587874e4-f0c9-4679-aa08-a2442b7d33b1": {
+      "displayName": "Mike Gierau",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-GierauMike.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/587874e4-f0c9-4679-aa08-a2442b7d33b1",
+      "email": "mike.gierau@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/587874e4-f0c9-4679-aa08-a2442b7d33b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/587874e4-f0c9-4679-aa08-a2442b7d33b1",
+      "profileUrls": []
+    },
+    "ocd-person_4c9350f0-084c-4ba2-be0d-9ee0b5f6c629": {
+      "displayName": "Mike Schmid",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-SchmidMike.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4c9350f0-084c-4ba2-be0d-9ee0b5f6c629",
+      "email": "mike.schmid@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4c9350f0-084c-4ba2-be0d-9ee0b5f6c629"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4c9350f0-084c-4ba2-be0d-9ee0b5f6c629",
+      "profileUrls": []
+    },
+    "ocd-person_28649646-1108-4954-9381-4aa2d3b6f31b": {
+      "displayName": "Mike Yin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-YinMike.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/28649646-1108-4954-9381-4aa2d3b6f31b",
+      "email": "mike.yin@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28649646-1108-4954-9381-4aa2d3b6f31b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/28649646-1108-4954-9381-4aa2d3b6f31b",
+      "profileUrls": []
+    },
+    "ocd-person_86d51e65-7fef-49ff-a19a-60984fe2fab2": {
+      "displayName": "Nina Webber",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-WebberNina.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86d51e65-7fef-49ff-a19a-60984fe2fab2",
+      "email": "nina.webber@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86d51e65-7fef-49ff-a19a-60984fe2fab2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86d51e65-7fef-49ff-a19a-60984fe2fab2",
+      "profileUrls": []
+    },
+    "ocd-person_d811f813-1093-449a-a4dc-5d02c704ee49": {
+      "displayName": "Ocean Andrew",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/66th-AndrewOcean.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d811f813-1093-449a-a4dc-5d02c704ee49",
+      "email": "ocean.andrew@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d811f813-1093-449a-a4dc-5d02c704ee49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d811f813-1093-449a-a4dc-5d02c704ee49",
+      "profileUrls": []
+    },
+    "ocd-person_e72a31cf-cefd-42c1-9620-967af32a2f48": {
+      "displayName": "Ogden Driskill",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-DriskillOgden.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e72a31cf-cefd-42c1-9620-967af32a2f48",
+      "email": "ogden.driskill@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e72a31cf-cefd-42c1-9620-967af32a2f48"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e72a31cf-cefd-42c1-9620-967af32a2f48",
+      "profileUrls": []
+    },
+    "ocd-person_4e09e885-4101-4e95-8560-17d35caad18c": {
+      "displayName": "Pam Thayer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-ThayerPamela.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4e09e885-4101-4e95-8560-17d35caad18c",
+      "email": "pam.thayer@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4e09e885-4101-4e95-8560-17d35caad18c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4e09e885-4101-4e95-8560-17d35caad18c",
+      "profileUrls": []
+    },
+    "ocd-person_d110d38a-8f1f-4056-b89d-d7d46613c72a": {
+      "displayName": "Paul Hoeft",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-HoeftPaul.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d110d38a-8f1f-4056-b89d-d7d46613c72a",
+      "email": "paul.hoeft@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d110d38a-8f1f-4056-b89d-d7d46613c72a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d110d38a-8f1f-4056-b89d-d7d46613c72a",
+      "profileUrls": []
+    },
+    "ocd-person_9c9a9e1b-8107-40ac-b667-a8e75c5f806d": {
+      "displayName": "Pepper Ottman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-OttmanPepper.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c9a9e1b-8107-40ac-b667-a8e75c5f806d",
+      "email": "pepper.ottman@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c9a9e1b-8107-40ac-b667-a8e75c5f806d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c9a9e1b-8107-40ac-b667-a8e75c5f806d",
+      "profileUrls": []
+    },
+    "ocd-person_2fc47a70-0bf7-4d7c-bda2-5cdbf75a99ea": {
+      "displayName": "Rachel Rodriguez-Williams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-Rodriguez-WilliamsRachel.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2fc47a70-0bf7-4d7c-bda2-5cdbf75a99ea",
+      "email": "rachel.rodriguez-williams@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2fc47a70-0bf7-4d7c-bda2-5cdbf75a99ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2fc47a70-0bf7-4d7c-bda2-5cdbf75a99ea",
+      "profileUrls": []
+    },
+    "ocd-person_8b636fd9-d6e2-4369-9764-c56803244076": {
+      "displayName": "Reuben Tarver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-TarverReuben.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b636fd9-d6e2-4369-9764-c56803244076",
+      "email": "reuben.tarver@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b636fd9-d6e2-4369-9764-c56803244076"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b636fd9-d6e2-4369-9764-c56803244076",
+      "profileUrls": []
+    },
+    "ocd-person_219dcec3-8f83-401b-91df-1a79ac725889": {
+      "displayName": "Rob Geringer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-GeringerRob.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/219dcec3-8f83-401b-91df-1a79ac725889",
+      "email": "rob.geringer@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/219dcec3-8f83-401b-91df-1a79ac725889"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/219dcec3-8f83-401b-91df-1a79ac725889",
+      "profileUrls": []
+    },
+    "ocd-person_bc53e98d-bd3c-4a67-9822-68e609f45251": {
+      "displayName": "Bob Wharff",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-WharffRobert.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc53e98d-bd3c-4a67-9822-68e609f45251",
+      "email": "robert.wharff@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc53e98d-bd3c-4a67-9822-68e609f45251"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bc53e98d-bd3c-4a67-9822-68e609f45251",
+      "profileUrls": []
+    },
+    "ocd-person_232d6600-4cfd-40a1-abb9-8a1eecd84768": {
+      "displayName": "Scott Heiner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-HeinerScott.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/232d6600-4cfd-40a1-abb9-8a1eecd84768",
+      "email": "scott.heiner@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/232d6600-4cfd-40a1-abb9-8a1eecd84768"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/232d6600-4cfd-40a1-abb9-8a1eecd84768",
+      "profileUrls": []
+    },
+    "ocd-person_201b5fe9-4060-4dfa-ae2c-c59a3a3120ff": {
+      "displayName": "Scott Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/67th-SmithScott.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/201b5fe9-4060-4dfa-ae2c-c59a3a3120ff",
+      "email": "scott.smith@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/201b5fe9-4060-4dfa-ae2c-c59a3a3120ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/201b5fe9-4060-4dfa-ae2c-c59a3a3120ff",
+      "profileUrls": []
+    },
+    "ocd-person_343a76eb-5672-433a-9d39-f34b6f683cab": {
+      "displayName": "Stacy Jones",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-JonesStacy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/343a76eb-5672-433a-9d39-f34b6f683cab",
+      "email": "stacy.jones@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/343a76eb-5672-433a-9d39-f34b6f683cab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/343a76eb-5672-433a-9d39-f34b6f683cab",
+      "profileUrls": []
+    },
+    "ocd-person_f46abbfe-3a0a-4657-a4ac-fbc418adfcc7": {
+      "displayName": "Stephan Pappas",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-PappasStephan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f46abbfe-3a0a-4657-a4ac-fbc418adfcc7",
+      "email": "stephan.pappas@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f46abbfe-3a0a-4657-a4ac-fbc418adfcc7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f46abbfe-3a0a-4657-a4ac-fbc418adfcc7",
+      "profileUrls": []
+    },
+    "ocd-person_1f6a3489-e152-487f-852a-23fc40a22185": {
+      "displayName": "Steve Harshman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-HarshmanSteve.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f6a3489-e152-487f-852a-23fc40a22185",
+      "email": "steve.harshman@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f6a3489-e152-487f-852a-23fc40a22185"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f6a3489-e152-487f-852a-23fc40a22185",
+      "profileUrls": []
+    },
+    "ocd-person_51b4d190-c5b4-4860-acb9-a6569f26e064": {
+      "displayName": "Steve Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-JohnsonSteve.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51b4d190-c5b4-4860-acb9-a6569f26e064",
+      "email": "steve.johnson@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51b4d190-c5b4-4860-acb9-a6569f26e064"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51b4d190-c5b4-4860-acb9-a6569f26e064",
+      "profileUrls": []
+    },
+    "ocd-person_e6276406-b441-4265-a110-7e3f9b8b0e3f": {
+      "displayName": "Taft Love",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LoveTaft.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e6276406-b441-4265-a110-7e3f9b8b0e3f",
+      "email": "taft.love@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e6276406-b441-4265-a110-7e3f9b8b0e3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e6276406-b441-4265-a110-7e3f9b8b0e3f",
+      "profileUrls": []
+    },
+    "ocd-person_f20c9c17-f2bd-4c88-9f6f-208af6a61f26": {
+      "displayName": "Tara Nethercott",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-NethercottTara.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f20c9c17-f2bd-4c88-9f6f-208af6a61f26",
+      "email": "tara.nethercott@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f20c9c17-f2bd-4c88-9f6f-208af6a61f26"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f20c9c17-f2bd-4c88-9f6f-208af6a61f26",
+      "profileUrls": []
+    },
+    "ocd-person_057afdb5-3c0e-4503-b6cd-50ba6df1aaab": {
+      "displayName": "Tim French",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-FrenchTim.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/057afdb5-3c0e-4503-b6cd-50ba6df1aaab",
+      "email": "tim.french@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/057afdb5-3c0e-4503-b6cd-50ba6df1aaab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/057afdb5-3c0e-4503-b6cd-50ba6df1aaab",
+      "profileUrls": []
+    },
+    "ocd-person_4f702d02-54ad-4143-837a-09be9a03ee6e": {
+      "displayName": "Tim Salazar",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-SalazarTim.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f702d02-54ad-4143-837a-09be9a03ee6e",
+      "email": "tim.salazar@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f702d02-54ad-4143-837a-09be9a03ee6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f702d02-54ad-4143-837a-09be9a03ee6e",
+      "profileUrls": []
+    },
+    "ocd-person_312edf5d-1dad-475a-b3bd-4b58f5f98ad4": {
+      "displayName": "Tom Kelly",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-KellyTom.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/312edf5d-1dad-475a-b3bd-4b58f5f98ad4",
+      "email": "tom.kelly@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/312edf5d-1dad-475a-b3bd-4b58f5f98ad4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/312edf5d-1dad-475a-b3bd-4b58f5f98ad4",
+      "profileUrls": []
+    },
+    "ocd-person_d1ac363d-41ed-4c2c-a661-6e400d0b7d57": {
+      "displayName": "Tomi Strock",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-StrockTomi.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1ac363d-41ed-4c2c-a661-6e400d0b7d57",
+      "email": "tomi.strock@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1ac363d-41ed-4c2c-a661-6e400d0b7d57"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1ac363d-41ed-4c2c-a661-6e400d0b7d57",
+      "profileUrls": []
+    },
+    "ocd-person_0cd9d0d3-09eb-4cf1-8e5b-bfc15a71b337": {
+      "displayName": "Tony Locke",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-LockeTony.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0cd9d0d3-09eb-4cf1-8e5b-bfc15a71b337",
+      "email": "tony.locke@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0cd9d0d3-09eb-4cf1-8e5b-bfc15a71b337"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0cd9d0d3-09eb-4cf1-8e5b-bfc15a71b337",
+      "profileUrls": []
+    },
+    "ocd-person_b2265fcb-f768-4617-ad03-15f5b65af79f": {
+      "displayName": "Trey Sherwood",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wy",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-SherwoodTrey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2265fcb-f768-4617-ad03-15f5b65af79f",
+      "email": "trey.sherwood@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2265fcb-f768-4617-ad03-15f5b65af79f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b2265fcb-f768-4617-ad03-15f5b65af79f",
+      "profileUrls": []
+    },
+    "ocd-person_c1525bf9-8a43-4807-b72a-e42f94267b09": {
+      "displayName": "Troy McKeown",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-McKeownTroy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1525bf9-8a43-4807-b72a-e42f94267b09",
+      "email": "troy.mckeown@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1525bf9-8a43-4807-b72a-e42f94267b09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1525bf9-8a43-4807-b72a-e42f94267b09",
+      "profileUrls": []
+    },
+    "ocd-person_6dd13000-c423-47d8-9fbb-3cbcf730d7fe": {
+      "displayName": "Wendy Schuler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wy",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://wyoleg.gov/LegislatorSummary/Photos/68th-SchulerWendy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6dd13000-c423-47d8-9fbb-3cbcf730d7fe",
+      "email": "wendy.schuler@wyoleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6dd13000-c423-47d8-9fbb-3cbcf730d7fe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wy.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6dd13000-c423-47d8-9fbb-3cbcf730d7fe",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 93,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-wy",
+      "enabled": false
+    }
+  }
+}

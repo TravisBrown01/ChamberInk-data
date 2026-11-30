@@ -1,0 +1,3316 @@
+{
+  "jurisdictionId": "us-ar",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 132,
+  "legislators": {
+    "ocd-person_7dff69f1-609b-4230-9937-b8bbc239f5b5": {
+      "displayName": "Aaron Pilkington",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/533_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7dff69f1-609b-4230-9937-b8bbc239f5b5",
+      "email": "aaron.pilkington@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7dff69f1-609b-4230-9937-b8bbc239f5b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7dff69f1-609b-4230-9937-b8bbc239f5b5",
+      "profileUrls": []
+    },
+    "ocd-person_6448d3df-2802-44a1-a142-7c3cc136d0a5": {
+      "displayName": "Alan Clark",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/401_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6448d3df-2802-44a1-a142-7c3cc136d0a5",
+      "email": "alan.clark@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6448d3df-2802-44a1-a142-7c3cc136d0a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6448d3df-2802-44a1-a142-7c3cc136d0a5",
+      "profileUrls": []
+    },
+    "ocd-person_54b2621c-cc79-4a5b-95bf-d9113525624e": {
+      "displayName": "Alex Holladay",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/54b2621c-cc79-4a5b-95bf-d9113525624e",
+      "email": "alex.holladay@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/54b2621c-cc79-4a5b-95bf-d9113525624e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/54b2621c-cc79-4a5b-95bf-d9113525624e",
+      "profileUrls": []
+    },
+    "ocd-person_4dc31c5c-a5a5-417f-bbaa-d99442259b4f": {
+      "displayName": "Alyssa Brown",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4dc31c5c-a5a5-417f-bbaa-d99442259b4f",
+      "email": "alyssa.brown@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4dc31c5c-a5a5-417f-bbaa-d99442259b4f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4dc31c5c-a5a5-417f-bbaa-d99442259b4f",
+      "profileUrls": []
+    },
+    "ocd-person_5143965d-c539-411e-8a15-74ebbcbb7cd7": {
+      "displayName": "Andrew Collins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/566_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5143965d-c539-411e-8a15-74ebbcbb7cd7",
+      "email": "andrew.collins@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5143965d-c539-411e-8a15-74ebbcbb7cd7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5143965d-c539-411e-8a15-74ebbcbb7cd7",
+      "profileUrls": []
+    },
+    "ocd-person_0e0e799b-70de-4472-b289-4a0c2aba3a26": {
+      "displayName": "Ashley Hudson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/566_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e0e799b-70de-4472-b289-4a0c2aba3a26",
+      "email": "ashley.hudson@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e0e799b-70de-4472-b289-4a0c2aba3a26"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e0e799b-70de-4472-b289-4a0c2aba3a26",
+      "profileUrls": []
+    },
+    "ocd-person_0dee8795-58dd-48a8-980e-044d8d2ac646": {
+      "displayName": "Bart Hester",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/396_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0dee8795-58dd-48a8-980e-044d8d2ac646",
+      "email": "bart.hester@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0dee8795-58dd-48a8-980e-044d8d2ac646"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0dee8795-58dd-48a8-980e-044d8d2ac646",
+      "profileUrls": []
+    },
+    "ocd-person_4f5cafe6-850c-42b3-8a75-cd13c8871baf": {
+      "displayName": "Bart Schulz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/614_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f5cafe6-850c-42b3-8a75-cd13c8871baf",
+      "email": "bart.schulz@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f5cafe6-850c-42b3-8a75-cd13c8871baf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f5cafe6-850c-42b3-8a75-cd13c8871baf",
+      "profileUrls": []
+    },
+    "ocd-person_a9eb9004-ed2b-41b1-a51a-81e59790718f": {
+      "displayName": "Bill Teeter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9eb9004-ed2b-41b1-a51a-81e59790718f",
+      "email": "bill.teeter@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9eb9004-ed2b-41b1-a51a-81e59790718f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a9eb9004-ed2b-41b1-a51a-81e59790718f",
+      "profileUrls": []
+    },
+    "ocd-person_6bbe436a-67bc-4003-80eb-1ce79c52413f": {
+      "displayName": "Blake Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/509_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6bbe436a-67bc-4003-80eb-1ce79c52413f",
+      "email": "blake.johnson@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6bbe436a-67bc-4003-80eb-1ce79c52413f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6bbe436a-67bc-4003-80eb-1ce79c52413f",
+      "profileUrls": []
+    },
+    "ocd-person_d1286114-790d-404b-ac09-ef86b7fa6556": {
+      "displayName": "Brad Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1286114-790d-404b-ac09-ef86b7fa6556",
+      "email": "brad.hall@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1286114-790d-404b-ac09-ef86b7fa6556"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1286114-790d-404b-ac09-ef86b7fa6556",
+      "profileUrls": []
+    },
+    "ocd-person_24a8e487-fca2-4d84-999c-4877ab721136": {
+      "displayName": "Brad Simon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/24a8e487-fca2-4d84-999c-4877ab721136",
+      "email": "brad.simon@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/24a8e487-fca2-4d84-999c-4877ab721136"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/24a8e487-fca2-4d84-999c-4877ab721136",
+      "profileUrls": []
+    },
+    "ocd-person_9bce7e7f-cd90-4b10-a557-c37d82923be2": {
+      "displayName": "Brandon Achor",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/623_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9bce7e7f-cd90-4b10-a557-c37d82923be2",
+      "email": "brandon.achor@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9bce7e7f-cd90-4b10-a557-c37d82923be2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9bce7e7f-cd90-4b10-a557-c37d82923be2",
+      "profileUrls": []
+    },
+    "ocd-person_2eebf3d3-1e64-4c5b-b5fc-62924bc324fd": {
+      "displayName": "Breanne Davis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/544_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2eebf3d3-1e64-4c5b-b5fc-62924bc324fd",
+      "email": "breanne.davis@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2eebf3d3-1e64-4c5b-b5fc-62924bc324fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2eebf3d3-1e64-4c5b-b5fc-62924bc324fd",
+      "profileUrls": []
+    },
+    "ocd-person_a1614a7c-f5f0-4fe1-a2b1-c8390e4bf106": {
+      "displayName": "Brian Evans",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/568_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1614a7c-f5f0-4fe1-a2b1-c8390e4bf106",
+      "email": "brian.evans@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1614a7c-f5f0-4fe1-a2b1-c8390e4bf106"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1614a7c-f5f0-4fe1-a2b1-c8390e4bf106",
+      "profileUrls": []
+    },
+    "ocd-person_0fc23ae8-f37f-4684-b8f5-083c8e36e19d": {
+      "displayName": "Brit McKenzie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/604_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0fc23ae8-f37f-4684-b8f5-083c8e36e19d",
+      "email": "brit.mckenzie@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0fc23ae8-f37f-4684-b8f5-083c8e36e19d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0fc23ae8-f37f-4684-b8f5-083c8e36e19d",
+      "profileUrls": []
+    },
+    "ocd-person_49608f14-5f53-40fc-b662-0d48a2aa1340": {
+      "displayName": "Bruce Cozart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/392_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/49608f14-5f53-40fc-b662-0d48a2aa1340",
+      "email": "bruce.cozart@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/49608f14-5f53-40fc-b662-0d48a2aa1340"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/49608f14-5f53-40fc-b662-0d48a2aa1340",
+      "profileUrls": []
+    },
+    "ocd-person_ac9a90a0-dfba-4bf0-a07d-ca2232b21a90": {
+      "displayName": "Bryan King",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/629_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ac9a90a0-dfba-4bf0-a07d-ca2232b21a90",
+      "email": "bryan.king@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ac9a90a0-dfba-4bf0-a07d-ca2232b21a90"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ac9a90a0-dfba-4bf0-a07d-ca2232b21a90",
+      "profileUrls": []
+    },
+    "ocd-person_8b544682-2d9b-4759-bdc1-e560cced87fa": {
+      "displayName": "Cameron Cooper",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/561_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b544682-2d9b-4759-bdc1-e560cced87fa",
+      "email": "cameron.cooper@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b544682-2d9b-4759-bdc1-e560cced87fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b544682-2d9b-4759-bdc1-e560cced87fa",
+      "profileUrls": []
+    },
+    "ocd-person_247b430e-d46a-474a-87bc-24d03c636fd8": {
+      "displayName": "Carol Dalby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/525_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/247b430e-d46a-474a-87bc-24d03c636fd8",
+      "email": "carol.dalby@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/247b430e-d46a-474a-87bc-24d03c636fd8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/247b430e-d46a-474a-87bc-24d03c636fd8",
+      "profileUrls": []
+    },
+    "ocd-person_53cecb4b-96b5-4cbe-bc72-6eab07cbdeea": {
+      "displayName": "Chad Puryear",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/612_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53cecb4b-96b5-4cbe-bc72-6eab07cbdeea",
+      "email": "chad.puryear@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53cecb4b-96b5-4cbe-bc72-6eab07cbdeea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/53cecb4b-96b5-4cbe-bc72-6eab07cbdeea",
+      "profileUrls": []
+    },
+    "ocd-person_c0936ba9-d863-4262-8fd1-3e08fb1013c8": {
+      "displayName": "Cindy Crawford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/551_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0936ba9-d863-4262-8fd1-3e08fb1013c8",
+      "email": "cindy.crawford@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0936ba9-d863-4262-8fd1-3e08fb1013c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0936ba9-d863-4262-8fd1-3e08fb1013c8",
+      "profileUrls": []
+    },
+    "ocd-person_cdb599f1-f956-430d-9ba2-87ce18d3fd53": {
+      "displayName": "Clarke Tucker",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/582_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cdb599f1-f956-430d-9ba2-87ce18d3fd53",
+      "email": "clarke.tucker@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cdb599f1-f956-430d-9ba2-87ce18d3fd53"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cdb599f1-f956-430d-9ba2-87ce18d3fd53",
+      "profileUrls": []
+    },
+    "ocd-person_6c773215-c5d7-4039-bcb2-d2abe9053e39": {
+      "displayName": "Clint Penzo",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/637_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c773215-c5d7-4039-bcb2-d2abe9053e39",
+      "email": "clint.penzo@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c773215-c5d7-4039-bcb2-d2abe9053e39"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c773215-c5d7-4039-bcb2-d2abe9053e39",
+      "profileUrls": []
+    },
+    "ocd-person_fea1d80a-0cfb-4b26-9123-2a6c2e951d60": {
+      "displayName": "Dan Sullivan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/581_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fea1d80a-0cfb-4b26-9123-2a6c2e951d60",
+      "email": "dan.sullivan@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fea1d80a-0cfb-4b26-9123-2a6c2e951d60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fea1d80a-0cfb-4b26-9123-2a6c2e951d60",
+      "profileUrls": []
+    },
+    "ocd-person_4b6071ae-58c1-4400-a49f-416579c6371e": {
+      "displayName": "David Ray",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/589_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b6071ae-58c1-4400-a49f-416579c6371e",
+      "email": "david.ray@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b6071ae-58c1-4400-a49f-416579c6371e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b6071ae-58c1-4400-a49f-416579c6371e",
+      "profileUrls": []
+    },
+    "ocd-person_f009d442-b840-4308-b48e-f38591e5d0d4": {
+      "displayName": "Dave Wallace",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/518_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f009d442-b840-4308-b48e-f38591e5d0d4",
+      "email": "dave.wallace@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f009d442-b840-4308-b48e-f38591e5d0d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f009d442-b840-4308-b48e-f38591e5d0d4",
+      "profileUrls": []
+    },
+    "ocd-person_7c229d62-dd8f-491c-8aab-15118335cfe9": {
+      "displayName": "David Whitaker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/440_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c229d62-dd8f-491c-8aab-15118335cfe9",
+      "email": "david.whitaker@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c229d62-dd8f-491c-8aab-15118335cfe9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7c229d62-dd8f-491c-8aab-15118335cfe9",
+      "profileUrls": []
+    },
+    "ocd-person_b165a0c6-fe5a-4505-9f6f-aaafce582b6a": {
+      "displayName": "DeAnn Vaught",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/505_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b165a0c6-fe5a-4505-9f6f-aaafce582b6a",
+      "email": "deann.vaught@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b165a0c6-fe5a-4505-9f6f-aaafce582b6a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b165a0c6-fe5a-4505-9f6f-aaafce582b6a",
+      "profileUrls": []
+    },
+    "ocd-person_44cca040-d890-4cf3-9a00-bc8f6f3ac3fc": {
+      "displayName": "Denise Ennett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/577_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/44cca040-d890-4cf3-9a00-bc8f6f3ac3fc",
+      "email": "denise.ennett@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/44cca040-d890-4cf3-9a00-bc8f6f3ac3fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/44cca040-d890-4cf3-9a00-bc8f6f3ac3fc",
+      "profileUrls": []
+    },
+    "ocd-person_e8e66020-d749-42e0-9e4e-35962d7f31f4": {
+      "displayName": "Denise Garner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/555_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8e66020-d749-42e0-9e4e-35962d7f31f4",
+      "email": "denise.garner@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8e66020-d749-42e0-9e4e-35962d7f31f4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e8e66020-d749-42e0-9e4e-35962d7f31f4",
+      "profileUrls": []
+    },
+    "ocd-person_4afdc38b-6ea9-4aa9-a8a1-0975c1147cfc": {
+      "displayName": "Diana Gonzales Worthen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4afdc38b-6ea9-4aa9-a8a1-0975c1147cfc",
+      "email": "diana.gonzalesworthen@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4afdc38b-6ea9-4aa9-a8a1-0975c1147cfc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4afdc38b-6ea9-4aa9-a8a1-0975c1147cfc",
+      "profileUrls": []
+    },
+    "ocd-person_50cdb325-0c04-483e-87cb-d6a9037d9bc9": {
+      "displayName": "Dolly Henley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/50cdb325-0c04-483e-87cb-d6a9037d9bc9",
+      "email": "dolly.henley@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50cdb325-0c04-483e-87cb-d6a9037d9bc9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50cdb325-0c04-483e-87cb-d6a9037d9bc9",
+      "profileUrls": []
+    },
+    "ocd-person_38a8f4c9-1138-461c-a8a1-ac853c79d3ca": {
+      "displayName": "Dwight Tosh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/503_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38a8f4c9-1138-461c-a8a1-ac853c79d3ca",
+      "email": "dwight.tosh@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38a8f4c9-1138-461c-a8a1-ac853c79d3ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38a8f4c9-1138-461c-a8a1-ac853c79d3ca",
+      "profileUrls": []
+    },
+    "ocd-person_f3fd86cb-bfa0-47e0-8318-d53b2958c19c": {
+      "displayName": "Fran Cavenaugh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/522_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f3fd86cb-bfa0-47e0-8318-d53b2958c19c",
+      "email": "frances.cavenaugh@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f3fd86cb-bfa0-47e0-8318-d53b2958c19c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f3fd86cb-bfa0-47e0-8318-d53b2958c19c",
+      "profileUrls": []
+    },
+    "ocd-person_b325559c-79b9-4ce3-a548-4c0c4116815e": {
+      "displayName": "Fred Allen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/519_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b325559c-79b9-4ce3-a548-4c0c4116815e",
+      "email": "allenfred@me.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b325559c-79b9-4ce3-a548-4c0c4116815e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b325559c-79b9-4ce3-a548-4c0c4116815e",
+      "profileUrls": []
+    },
+    "ocd-person_b35d0a49-a7f2-4013-83f0-a2feb42adba3": {
+      "displayName": "Fred Love",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/640_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b35d0a49-a7f2-4013-83f0-a2feb42adba3",
+      "email": "fred.love@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b35d0a49-a7f2-4013-83f0-a2feb42adba3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b35d0a49-a7f2-4013-83f0-a2feb42adba3",
+      "profileUrls": []
+    },
+    "ocd-person_192e3368-5acb-4ace-9909-fdc02ff2c3d3": {
+      "displayName": "Glenn Barnes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/192e3368-5acb-4ace-9909-fdc02ff2c3d3",
+      "email": "pinehillmbc111@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/192e3368-5acb-4ace-9909-fdc02ff2c3d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/192e3368-5acb-4ace-9909-fdc02ff2c3d3",
+      "profileUrls": []
+    },
+    "ocd-person_afd73d93-f65e-480d-ba40-3bc65f4fe95b": {
+      "displayName": "Greg Leding",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/572_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afd73d93-f65e-480d-ba40-3bc65f4fe95b",
+      "email": "greg.leding@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afd73d93-f65e-480d-ba40-3bc65f4fe95b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afd73d93-f65e-480d-ba40-3bc65f4fe95b",
+      "profileUrls": []
+    },
+    "ocd-person_72ce8f2a-95f2-4c1c-8e91-203653d0610a": {
+      "displayName": "Harlan Breaux",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/567_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72ce8f2a-95f2-4c1c-8e91-203653d0610a",
+      "email": "harlan.breaux@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72ce8f2a-95f2-4c1c-8e91-203653d0610a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72ce8f2a-95f2-4c1c-8e91-203653d0610a",
+      "profileUrls": []
+    },
+    "ocd-person_8f4c182b-d257-45b7-8c34-c4c1f12bb4f6": {
+      "displayName": "Hope Duke",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/607_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f4c182b-d257-45b7-8c34-c4c1f12bb4f6",
+      "email": "hope.duke@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f4c182b-d257-45b7-8c34-c4c1f12bb4f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8f4c182b-d257-45b7-8c34-c4c1f12bb4f6",
+      "profileUrls": []
+    },
+    "ocd-person_95d21faa-0431-4285-8cee-36fc918959b6": {
+      "displayName": "Howard Beaty",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/584_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95d21faa-0431-4285-8cee-36fc918959b6",
+      "email": "howard.beaty@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95d21faa-0431-4285-8cee-36fc918959b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95d21faa-0431-4285-8cee-36fc918959b6",
+      "profileUrls": []
+    },
+    "ocd-person_acc25f3e-2151-45ae-8c48-26e598718a47": {
+      "displayName": "Jack Ladyman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/488_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/acc25f3e-2151-45ae-8c48-26e598718a47",
+      "email": "jackladyman@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/acc25f3e-2151-45ae-8c48-26e598718a47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/acc25f3e-2151-45ae-8c48-26e598718a47",
+      "profileUrls": []
+    },
+    "ocd-person_43843e57-ce6c-45a5-877c-eca55b1c14e6": {
+      "displayName": "James Eaton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/43843e57-ce6c-45a5-877c-eca55b1c14e6",
+      "email": "james.eaton@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43843e57-ce6c-45a5-877c-eca55b1c14e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43843e57-ce6c-45a5-877c-eca55b1c14e6",
+      "profileUrls": []
+    },
+    "ocd-person_71affd8a-77ef-45b1-96ab-c5724f34dfa5": {
+      "displayName": "Jamie Scott",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/552_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/71affd8a-77ef-45b1-96ab-c5724f34dfa5",
+      "email": "jamie.scott@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71affd8a-77ef-45b1-96ab-c5724f34dfa5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/71affd8a-77ef-45b1-96ab-c5724f34dfa5",
+      "profileUrls": []
+    },
+    "ocd-person_627a5f2e-efc6-4084-982e-b165a79c8e21": {
+      "displayName": "Jane English",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/405_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/627a5f2e-efc6-4084-982e-b165a79c8e21",
+      "email": "jane.english@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/627a5f2e-efc6-4084-982e-b165a79c8e21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/627a5f2e-efc6-4084-982e-b165a79c8e21",
+      "profileUrls": []
+    },
+    "ocd-person_8a728485-a8bf-4bf8-9197-710ee37eb5e1": {
+      "displayName": "Jason Nazarenko",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a728485-a8bf-4bf8-9197-710ee37eb5e1",
+      "email": "jason.nazarenko@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8a728485-a8bf-4bf8-9197-710ee37eb5e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8a728485-a8bf-4bf8-9197-710ee37eb5e1",
+      "profileUrls": []
+    },
+    "ocd-person_65961429-87cb-4c8c-b9c9-006622ea63c7": {
+      "displayName": "Jay Richardson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/562_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65961429-87cb-4c8c-b9c9-006622ea63c7",
+      "email": "jay.richardson@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65961429-87cb-4c8c-b9c9-006622ea63c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65961429-87cb-4c8c-b9c9-006622ea63c7",
+      "profileUrls": []
+    },
+    "ocd-person_80a1486d-1661-4409-adf4-63aacf4df148": {
+      "displayName": "Jeff Wardlaw",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/387_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80a1486d-1661-4409-adf4-63aacf4df148",
+      "email": "jeff@jeffwardlaw.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80a1486d-1661-4409-adf4-63aacf4df148"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80a1486d-1661-4409-adf4-63aacf4df148",
+      "profileUrls": []
+    },
+    "ocd-person_982babbb-33e1-48ad-a199-10a86e6db5e6": {
+      "displayName": "Jeremiah Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/622_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/982babbb-33e1-48ad-a199-10a86e6db5e6",
+      "email": "jeremiah.moore@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/982babbb-33e1-48ad-a199-10a86e6db5e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/982babbb-33e1-48ad-a199-10a86e6db5e6",
+      "profileUrls": []
+    },
+    "ocd-person_bbb656fb-9de4-4ee7-aad5-dd713cba2e1c": {
+      "displayName": "Jeremy Wooldridge",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/601_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bbb656fb-9de4-4ee7-aad5-dd713cba2e1c",
+      "email": "jeremy.wooldridge@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bbb656fb-9de4-4ee7-aad5-dd713cba2e1c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bbb656fb-9de4-4ee7-aad5-dd713cba2e1c",
+      "profileUrls": []
+    },
+    "ocd-person_f81fdd7f-aa3e-4678-bc4f-870114f8b0ce": {
+      "displayName": "Jessie McGruder",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f81fdd7f-aa3e-4678-bc4f-870114f8b0ce",
+      "email": "mcgruder4arkansashouse@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f81fdd7f-aa3e-4678-bc4f-870114f8b0ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f81fdd7f-aa3e-4678-bc4f-870114f8b0ce",
+      "profileUrls": []
+    },
+    "ocd-person_f2259c7e-4c43-41c3-ae29-3aedd5b88eef": {
+      "displayName": "Jim Dotson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/636_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2259c7e-4c43-41c3-ae29-3aedd5b88eef",
+      "email": "jim.dotson@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2259c7e-4c43-41c3-ae29-3aedd5b88eef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2259c7e-4c43-41c3-ae29-3aedd5b88eef",
+      "profileUrls": []
+    },
+    "ocd-person_6b90e69a-b1af-402f-a219-daacb99f3926": {
+      "displayName": "Jim Petty",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/631_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6b90e69a-b1af-402f-a219-daacb99f3926",
+      "email": "jim.petty@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6b90e69a-b1af-402f-a219-daacb99f3926"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6b90e69a-b1af-402f-a219-daacb99f3926",
+      "profileUrls": []
+    },
+    "ocd-person_3016494b-fa9f-4f79-8530-7bd26120a31e": {
+      "displayName": "Jim Wooten",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/547_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3016494b-fa9f-4f79-8530-7bd26120a31e",
+      "email": "wjewooten@aol.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3016494b-fa9f-4f79-8530-7bd26120a31e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3016494b-fa9f-4f79-8530-7bd26120a31e",
+      "profileUrls": []
+    },
+    "ocd-person_5b260e70-f46b-4d1f-83d9-bd242c11a645": {
+      "displayName": "Jimmy Gazaway",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/526_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5b260e70-f46b-4d1f-83d9-bd242c11a645",
+      "email": "jimmy.gazaway@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5b260e70-f46b-4d1f-83d9-bd242c11a645"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5b260e70-f46b-4d1f-83d9-bd242c11a645",
+      "profileUrls": []
+    },
+    "ocd-person_c083823a-b0f6-43dd-87b9-f1f398b84a00": {
+      "displayName": "Jimmy Hickey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/409_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c083823a-b0f6-43dd-87b9-f1f398b84a00",
+      "email": "jimmy.hickey@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c083823a-b0f6-43dd-87b9-f1f398b84a00"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c083823a-b0f6-43dd-87b9-f1f398b84a00",
+      "profileUrls": []
+    },
+    "ocd-person_99d5591e-13f9-40af-90f4-97c5f958031a": {
+      "displayName": "Joey Carr",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/615_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/99d5591e-13f9-40af-90f4-97c5f958031a",
+      "email": "joey.carr@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/99d5591e-13f9-40af-90f4-97c5f958031a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/99d5591e-13f9-40af-90f4-97c5f958031a",
+      "profileUrls": []
+    },
+    "ocd-person_240d9f6e-15f1-41eb-acbb-733861936e5b": {
+      "displayName": "John Maddox",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/529_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/240d9f6e-15f1-41eb-acbb-733861936e5b",
+      "email": "john.maddox@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/240d9f6e-15f1-41eb-acbb-733861936e5b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/240d9f6e-15f1-41eb-acbb-733861936e5b",
+      "profileUrls": []
+    },
+    "ocd-person_dfa1d0ff-842e-49d2-baa7-41525816070e": {
+      "displayName": "John Carr",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/594_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dfa1d0ff-842e-49d2-baa7-41525816070e",
+      "email": "john.carr@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dfa1d0ff-842e-49d2-baa7-41525816070e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dfa1d0ff-842e-49d2-baa7-41525816070e",
+      "profileUrls": []
+    },
+    "ocd-person_2f040802-82dc-4ca8-959f-f1b66cf53b16": {
+      "displayName": "John Payton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/638_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f040802-82dc-4ca8-959f-f1b66cf53b16",
+      "email": "john.payton@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f040802-82dc-4ca8-959f-f1b66cf53b16"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f040802-82dc-4ca8-959f-f1b66cf53b16",
+      "profileUrls": []
+    },
+    "ocd-person_3ce18467-b330-4d64-98d6-79c31414e7ca": {
+      "displayName": "Johnny Rye",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/534_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ce18467-b330-4d64-98d6-79c31414e7ca",
+      "email": "johnny.rye@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ce18467-b330-4d64-98d6-79c31414e7ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ce18467-b330-4d64-98d6-79c31414e7ca",
+      "profileUrls": []
+    },
+    "ocd-person_2920db4d-9f68-411a-bd01-9ca6e9089ef7": {
+      "displayName": "Jon Milligan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/590_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2920db4d-9f68-411a-bd01-9ca6e9089ef7",
+      "email": "jonmilligan@ymail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2920db4d-9f68-411a-bd01-9ca6e9089ef7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2920db4d-9f68-411a-bd01-9ca6e9089ef7",
+      "profileUrls": []
+    },
+    "ocd-person_3220c1b9-f133-47fa-8ef9-9944493fbb2c": {
+      "displayName": "Jon Eubanks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/357_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3220c1b9-f133-47fa-8ef9-9944493fbb2c",
+      "email": "jon.eubanks@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3220c1b9-f133-47fa-8ef9-9944493fbb2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3220c1b9-f133-47fa-8ef9-9944493fbb2c",
+      "profileUrls": []
+    },
+    "ocd-person_e0045c85-0471-4128-ba41-0454ff1470e6": {
+      "displayName": "Josh Bryant",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/633_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0045c85-0471-4128-ba41-0454ff1470e6",
+      "email": "joshua.bryant@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0045c85-0471-4128-ba41-0454ff1470e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0045c85-0471-4128-ba41-0454ff1470e6",
+      "profileUrls": []
+    },
+    "ocd-person_e5cf38cc-b933-4bbb-928a-8089d83a6d56": {
+      "displayName": "Joy Springer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/579_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e5cf38cc-b933-4bbb-928a-8089d83a6d56",
+      "email": "joy.springer@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e5cf38cc-b933-4bbb-928a-8089d83a6d56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e5cf38cc-b933-4bbb-928a-8089d83a6d56",
+      "profileUrls": []
+    },
+    "ocd-person_1621cc3a-d18c-486f-96fb-57c6a2890da1": {
+      "displayName": "Julie Mayberry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/491_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1621cc3a-d18c-486f-96fb-57c6a2890da1",
+      "email": "julie.mayberry@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1621cc3a-d18c-486f-96fb-57c6a2890da1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1621cc3a-d18c-486f-96fb-57c6a2890da1",
+      "profileUrls": []
+    },
+    "ocd-person_fb2fcf8c-ed42-46f0-b473-4940692f8e40": {
+      "displayName": "Justin Boyd",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/634_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb2fcf8c-ed42-46f0-b473-4940692f8e40",
+      "email": "justin.boyd@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb2fcf8c-ed42-46f0-b473-4940692f8e40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb2fcf8c-ed42-46f0-b473-4940692f8e40",
+      "profileUrls": []
+    },
+    "ocd-person_96dbbbb4-8a04-42bc-a553-e178d47ce838": {
+      "displayName": "Justin Gonzales",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/481_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96dbbbb4-8a04-42bc-a553-e178d47ce838",
+      "email": "justinrory@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96dbbbb4-8a04-42bc-a553-e178d47ce838"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/96dbbbb4-8a04-42bc-a553-e178d47ce838",
+      "profileUrls": []
+    },
+    "ocd-person_dfbad34c-8e78-4a93-9029-9e50cb0ccb51": {
+      "displayName": "Karilyn Brown",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/466_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dfbad34c-8e78-4a93-9029-9e50cb0ccb51",
+      "email": "karilyn.brown@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dfbad34c-8e78-4a93-9029-9e50cb0ccb51"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dfbad34c-8e78-4a93-9029-9e50cb0ccb51",
+      "profileUrls": []
+    },
+    "ocd-person_d4c881c3-3d11-4cc4-a40d-64d3d0e11c60": {
+      "displayName": "Keith Brooks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/588_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4c881c3-3d11-4cc4-a40d-64d3d0e11c60",
+      "email": "keith.brooks@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4c881c3-3d11-4cc4-a40d-64d3d0e11c60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4c881c3-3d11-4cc4-a40d-64d3d0e11c60",
+      "profileUrls": []
+    },
+    "ocd-person_42e0cedc-8165-45c0-988a-d3a414a521c6": {
+      "displayName": "Kendon Underwood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/592_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/42e0cedc-8165-45c0-988a-d3a414a521c6",
+      "email": "kendon.underwood@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/42e0cedc-8165-45c0-988a-d3a414a521c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/42e0cedc-8165-45c0-988a-d3a414a521c6",
+      "profileUrls": []
+    },
+    "ocd-person_46a1908a-c372-4f84-8ee2-361d767b982a": {
+      "displayName": "Kendra Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/611_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/46a1908a-c372-4f84-8ee2-361d767b982a",
+      "email": "kendra.moore@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/46a1908a-c372-4f84-8ee2-361d767b982a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/46a1908a-c372-4f84-8ee2-361d767b982a",
+      "profileUrls": []
+    },
+    "ocd-person_58b100fe-13ff-4b17-a210-88c13cbd3217": {
+      "displayName": "Ken Ferguson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/477_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/58b100fe-13ff-4b17-a210-88c13cbd3217",
+      "email": "kenneth.ferguson@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58b100fe-13ff-4b17-a210-88c13cbd3217"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/58b100fe-13ff-4b17-a210-88c13cbd3217",
+      "profileUrls": []
+    },
+    "ocd-person_29e74f04-ceb4-45e1-a803-049e57699923": {
+      "displayName": "Kim Hammer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/576_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/29e74f04-ceb4-45e1-a803-049e57699923",
+      "email": "kim.hammer@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/29e74f04-ceb4-45e1-a803-049e57699923"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/29e74f04-ceb4-45e1-a803-049e57699923",
+      "profileUrls": []
+    },
+    "ocd-person_e04b2e49-1a8c-46e5-b9fc-c23d35e10393": {
+      "displayName": "Lane Jean",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/364_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e04b2e49-1a8c-46e5-b9fc-c23d35e10393",
+      "email": "l_jean@sbcglobal.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e04b2e49-1a8c-46e5-b9fc-c23d35e10393"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e04b2e49-1a8c-46e5-b9fc-c23d35e10393",
+      "profileUrls": []
+    },
+    "ocd-person_4a794d08-4a71-424a-a17d-d35af3c979ae": {
+      "displayName": "Lee Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/556_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a794d08-4a71-424a-a17d-d35af3c979ae",
+      "email": "lee.johnson@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a794d08-4a71-424a-a17d-d35af3c979ae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a794d08-4a71-424a-a17d-d35af3c979ae",
+      "profileUrls": []
+    },
+    "ocd-person_7d85c10d-346f-4c4f-a4e5-470799f7b21c": {
+      "displayName": "Les Eaves",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/476_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d85c10d-346f-4c4f-a4e5-470799f7b21c",
+      "email": "les.eaves@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d85c10d-346f-4c4f-a4e5-470799f7b21c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d85c10d-346f-4c4f-a4e5-470799f7b21c",
+      "profileUrls": []
+    },
+    "ocd-person_5e063acb-6720-4bb0-8f6e-1df169c856e7": {
+      "displayName": "Les Warren",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/535_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e063acb-6720-4bb0-8f6e-1df169c856e7",
+      "email": "les.warren@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e063acb-6720-4bb0-8f6e-1df169c856e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5e063acb-6720-4bb0-8f6e-1df169c856e7",
+      "profileUrls": []
+    },
+    "ocd-person_6e3a7643-abe7-4d0f-8d03-47b514558a67": {
+      "displayName": "Lincoln Barnett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e3a7643-abe7-4d0f-8d03-47b514558a67",
+      "email": "lincoln.barnett@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e3a7643-abe7-4d0f-8d03-47b514558a67"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e3a7643-abe7-4d0f-8d03-47b514558a67",
+      "profileUrls": []
+    },
+    "ocd-person_41f3a186-d3b7-4b46-b3dc-2da6f89c902e": {
+      "displayName": "Marcus Richmond",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/496_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/41f3a186-d3b7-4b46-b3dc-2da6f89c902e",
+      "email": "richmond4staterep@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/41f3a186-d3b7-4b46-b3dc-2da6f89c902e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/41f3a186-d3b7-4b46-b3dc-2da6f89c902e",
+      "profileUrls": []
+    },
+    "ocd-person_fc30e79a-ee65-4e5b-9cb8-f27ef06c951d": {
+      "displayName": "Mark McElroy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/585_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc30e79a-ee65-4e5b-9cb8-f27ef06c951d",
+      "email": "mdmcelroy1@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc30e79a-ee65-4e5b-9cb8-f27ef06c951d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc30e79a-ee65-4e5b-9cb8-f27ef06c951d",
+      "profileUrls": []
+    },
+    "ocd-person_927a87ee-64b3-49b8-8794-9b0857581d1c": {
+      "displayName": "Mark Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/574_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/927a87ee-64b3-49b8-8794-9b0857581d1c",
+      "email": "mark.johnson@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/927a87ee-64b3-49b8-8794-9b0857581d1c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/927a87ee-64b3-49b8-8794-9b0857581d1c",
+      "profileUrls": []
+    },
+    "ocd-person_4b44cfe9-fb9b-4c18-ba6e-34cf679ac3ef": {
+      "displayName": "Mark Perry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/548_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b44cfe9-fb9b-4c18-ba6e-34cf679ac3ef",
+      "email": "mark.perry@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b44cfe9-fb9b-4c18-ba6e-34cf679ac3ef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b44cfe9-fb9b-4c18-ba6e-34cf679ac3ef",
+      "profileUrls": []
+    },
+    "ocd-person_7e778aa7-3d02-4d6c-9373-42470990fdea": {
+      "displayName": "Mary Bentley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/469_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e778aa7-3d02-4d6c-9373-42470990fdea",
+      "email": "mary.bentley@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e778aa7-3d02-4d6c-9373-42470990fdea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e778aa7-3d02-4d6c-9373-42470990fdea",
+      "profileUrls": []
+    },
+    "ocd-person_d1b32d51-8ec6-4493-afd2-1bc5feb44034": {
+      "displayName": "Matt Brown",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/621_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1b32d51-8ec6-4493-afd2-1bc5feb44034",
+      "email": "brownmk@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1b32d51-8ec6-4493-afd2-1bc5feb44034"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1b32d51-8ec6-4493-afd2-1bc5feb44034",
+      "profileUrls": []
+    },
+    "ocd-person_487bf09e-e78f-467c-b671-3b4c881f4341": {
+      "displayName": "Matt Duffield",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/620_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/487bf09e-e78f-467c-b671-3b4c881f4341",
+      "email": "matt.duffield@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/487bf09e-e78f-467c-b671-3b4c881f4341"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/487bf09e-e78f-467c-b671-3b4c881f4341",
+      "profileUrls": []
+    },
+    "ocd-person_dfe71972-1012-4330-af2a-98482d9aa3bc": {
+      "displayName": "Matt McKee",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/630_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dfe71972-1012-4330-af2a-98482d9aa3bc",
+      "email": "matt.mckee@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dfe71972-1012-4330-af2a-98482d9aa3bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dfe71972-1012-4330-af2a-98482d9aa3bc",
+      "profileUrls": []
+    },
+    "ocd-person_2b67c2a6-d80e-48f4-9bc7-a40d7e5bc2bc": {
+      "displayName": "Matt Stone",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/632_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2b67c2a6-d80e-48f4-9bc7-a40d7e5bc2bc",
+      "email": "matt.stone@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2b67c2a6-d80e-48f4-9bc7-a40d7e5bc2bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2b67c2a6-d80e-48f4-9bc7-a40d7e5bc2bc",
+      "profileUrls": []
+    },
+    "ocd-person_2774b34a-6b89-4ee9-b8af-32b7a7d8e174": {
+      "displayName": "Matthew Shepherd",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/380_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2774b34a-6b89-4ee9-b8af-32b7a7d8e174",
+      "email": "matthew.shepherd@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2774b34a-6b89-4ee9-b8af-32b7a7d8e174"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2774b34a-6b89-4ee9-b8af-32b7a7d8e174",
+      "profileUrls": []
+    },
+    "ocd-person_1bf7a3a7-5871-4777-af71-dbdfd358e41b": {
+      "displayName": "Mike Holcomb",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/434_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1bf7a3a7-5871-4777-af71-dbdfd358e41b",
+      "email": "mike.holcomb@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1bf7a3a7-5871-4777-af71-dbdfd358e41b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1bf7a3a7-5871-4777-af71-dbdfd358e41b",
+      "profileUrls": []
+    },
+    "ocd-person_5f09e022-f775-4da8-aaad-224793aa2230": {
+      "displayName": "Mindy McAlindon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/605_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f09e022-f775-4da8-aaad-224793aa2230",
+      "email": "mindy.mcalindon@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f09e022-f775-4da8-aaad-224793aa2230"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5f09e022-f775-4da8-aaad-224793aa2230",
+      "profileUrls": []
+    },
+    "ocd-person_d7dbf486-9ad6-411a-a2ad-a599d0606f2b": {
+      "displayName": "Missy Irvin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/343_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7dbf486-9ad6-411a-a2ad-a599d0606f2b",
+      "email": "missy.irvin@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7dbf486-9ad6-411a-a2ad-a599d0606f2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7dbf486-9ad6-411a-a2ad-a599d0606f2b",
+      "profileUrls": []
+    },
+    "ocd-person_4b82405d-205f-47f7-8d9c-a7af23e9bada": {
+      "displayName": "Nick Burkes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b82405d-205f-47f7-8d9c-a7af23e9bada",
+      "email": "nick.burkes@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b82405d-205f-47f7-8d9c-a7af23e9bada"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b82405d-205f-47f7-8d9c-a7af23e9bada",
+      "profileUrls": []
+    },
+    "ocd-person_c3be3a52-2646-4ea6-9aef-e4ff36a16762": {
+      "displayName": "Nicole Clowney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/559_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3be3a52-2646-4ea6-9aef-e4ff36a16762",
+      "email": "nicole.clowney@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3be3a52-2646-4ea6-9aef-e4ff36a16762"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3be3a52-2646-4ea6-9aef-e4ff36a16762",
+      "profileUrls": []
+    },
+    "ocd-person_bd307080-d45f-4c7b-8365-2c7386e0fc3a": {
+      "displayName": "Paul Childress",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd307080-d45f-4c7b-8365-2c7386e0fc3a",
+      "email": "paul.childress@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd307080-d45f-4c7b-8365-2c7386e0fc3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd307080-d45f-4c7b-8365-2c7386e0fc3a",
+      "profileUrls": []
+    },
+    "ocd-person_1bbfdd71-5072-4978-89bb-6aa19558c3f7": {
+      "displayName": "R.J. Hawk",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/625_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1bbfdd71-5072-4978-89bb-6aa19558c3f7",
+      "email": "rj.hawk@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1bbfdd71-5072-4978-89bb-6aa19558c3f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1bbfdd71-5072-4978-89bb-6aa19558c3f7",
+      "profileUrls": []
+    },
+    "ocd-person_aaa584ee-c86a-4631-a37d-8d006ecb8a7b": {
+      "displayName": "Randy Torres",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aaa584ee-c86a-4631-a37d-8d006ecb8a7b",
+      "email": "randy.torres@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aaa584ee-c86a-4631-a37d-8d006ecb8a7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aaa584ee-c86a-4631-a37d-8d006ecb8a7b",
+      "profileUrls": []
+    },
+    "ocd-person_8f012092-5f3f-4047-8047-f2520efe0fad": {
+      "displayName": "Rebecca Burkes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/606_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f012092-5f3f-4047-8047-f2520efe0fad",
+      "email": "rebecca.burkes@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f012092-5f3f-4047-8047-f2520efe0fad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8f012092-5f3f-4047-8047-f2520efe0fad",
+      "profileUrls": []
+    },
+    "ocd-person_f148aa6d-abfe-4577-9c15-44f2ea79c707": {
+      "displayName": "Reginald Murdock",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/639_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f148aa6d-abfe-4577-9c15-44f2ea79c707",
+      "email": "rkm_72360@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f148aa6d-abfe-4577-9c15-44f2ea79c707"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f148aa6d-abfe-4577-9c15-44f2ea79c707",
+      "profileUrls": []
+    },
+    "ocd-person_7f9f1a8b-47a7-456d-bc5d-1e6ec32e8572": {
+      "displayName": "Richard McGrew",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/578_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f9f1a8b-47a7-456d-bc5d-1e6ec32e8572",
+      "email": "mcgrewrep22@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f9f1a8b-47a7-456d-bc5d-1e6ec32e8572"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f9f1a8b-47a7-456d-bc5d-1e6ec32e8572",
+      "profileUrls": []
+    },
+    "ocd-person_f2b10588-1d21-4f8f-b313-d668bf58d967": {
+      "displayName": "Richard Womack",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/436_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2b10588-1d21-4f8f-b313-d668bf58d967",
+      "email": "richard.womack@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2b10588-1d21-4f8f-b313-d668bf58d967"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2b10588-1d21-4f8f-b313-d668bf58d967",
+      "profileUrls": []
+    },
+    "ocd-person_5559a783-5b5f-4dc5-b800-4b9493b7148b": {
+      "displayName": "Rick Beck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/467_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5559a783-5b5f-4dc5-b800-4b9493b7148b",
+      "email": "rick.beck@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5559a783-5b5f-4dc5-b800-4b9493b7148b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5559a783-5b5f-4dc5-b800-4b9493b7148b",
+      "profileUrls": []
+    },
+    "ocd-person_9b76655d-a7c5-474d-8a35-5a30e8bf9d3a": {
+      "displayName": "Rick McClure",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/586_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b76655d-a7c5-474d-8a35-5a30e8bf9d3a",
+      "email": "rick.mcclure@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b76655d-a7c5-474d-8a35-5a30e8bf9d3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b76655d-a7c5-474d-8a35-5a30e8bf9d3a",
+      "profileUrls": []
+    },
+    "ocd-person_faf89935-181a-4d19-9e4b-dce4657d4d3a": {
+      "displayName": "Ricky Hill",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/545_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/faf89935-181a-4d19-9e4b-dce4657d4d3a",
+      "email": "ricky.hill@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/faf89935-181a-4d19-9e4b-dce4657d4d3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/faf89935-181a-4d19-9e4b-dce4657d4d3a",
+      "profileUrls": []
+    },
+    "ocd-person_c26f1f0e-232e-4bf2-99f8-be3e80bfcdcc": {
+      "displayName": "Robin Lundstrum",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/490_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c26f1f0e-232e-4bf2-99f8-be3e80bfcdcc",
+      "email": "robin.lundstrum@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c26f1f0e-232e-4bf2-99f8-be3e80bfcdcc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c26f1f0e-232e-4bf2-99f8-be3e80bfcdcc",
+      "profileUrls": []
+    },
+    "ocd-person_de934263-fe58-4281-bd70-1291fcbd0e25": {
+      "displayName": "Roger Lynch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/528_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de934263-fe58-4281-bd70-1291fcbd0e25",
+      "email": "roger.lynch@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de934263-fe58-4281-bd70-1291fcbd0e25"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de934263-fe58-4281-bd70-1291fcbd0e25",
+      "profileUrls": []
+    },
+    "ocd-person_c45493e9-afbd-4f5e-bb69-e6caed58936a": {
+      "displayName": "Ron McNair",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/492_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c45493e9-afbd-4f5e-bb69-e6caed58936a",
+      "email": "rmcnair1950@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c45493e9-afbd-4f5e-bb69-e6caed58936a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c45493e9-afbd-4f5e-bb69-e6caed58936a",
+      "profileUrls": []
+    },
+    "ocd-person_a7626d1d-fcc7-4c01-ad87-48a28faf7245": {
+      "displayName": "Ron Caldwell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/397_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7626d1d-fcc7-4c01-ad87-48a28faf7245",
+      "email": "ronald.caldwell@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7626d1d-fcc7-4c01-ad87-48a28faf7245"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a7626d1d-fcc7-4c01-ad87-48a28faf7245",
+      "profileUrls": []
+    },
+    "ocd-person_91123b36-1cbd-4696-b6d1-b9973c9d920f": {
+      "displayName": "Ryan Rose",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/618_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/91123b36-1cbd-4696-b6d1-b9973c9d920f",
+      "email": "ryan.rose@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91123b36-1cbd-4696-b6d1-b9973c9d920f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/91123b36-1cbd-4696-b6d1-b9973c9d920f",
+      "profileUrls": []
+    },
+    "ocd-person_b61d9a4f-d5d1-43b4-84b2-91cb5741b153": {
+      "displayName": "Scott Flippo",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/508_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b61d9a4f-d5d1-43b4-84b2-91cb5741b153",
+      "email": "scott.flippo@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b61d9a4f-d5d1-43b4-84b2-91cb5741b153"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b61d9a4f-d5d1-43b4-84b2-91cb5741b153",
+      "profileUrls": []
+    },
+    "ocd-person_302953f6-213a-4bca-94a6-08a36b801d6c": {
+      "displayName": "Scott Richardson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/608_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/302953f6-213a-4bca-94a6-08a36b801d6c",
+      "email": "scott.richardson@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/302953f6-213a-4bca-94a6-08a36b801d6c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/302953f6-213a-4bca-94a6-08a36b801d6c",
+      "profileUrls": []
+    },
+    "ocd-person_4f64d1ad-6e2b-443d-b8cb-64164febff31": {
+      "displayName": "Shad Pearce",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/617_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f64d1ad-6e2b-443d-b8cb-64164febff31",
+      "email": "shad.pearce@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f64d1ad-6e2b-443d-b8cb-64164febff31"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f64d1ad-6e2b-443d-b8cb-64164febff31",
+      "profileUrls": []
+    },
+    "ocd-person_bd3c22f6-b1b5-4089-b03b-f8198ca843a2": {
+      "displayName": "Sonia Barker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/520_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd3c22f6-b1b5-4089-b03b-f8198ca843a2",
+      "email": "sonia.barker@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd3c22f6-b1b5-4089-b03b-f8198ca843a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd3c22f6-b1b5-4089-b03b-f8198ca843a2",
+      "profileUrls": []
+    },
+    "ocd-person_536c6536-294f-499b-a261-120a685297f0": {
+      "displayName": "Stephanie Flowers",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/339_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/536c6536-294f-499b-a261-120a685297f0",
+      "email": "stephanie.flowers@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/536c6536-294f-499b-a261-120a685297f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/536c6536-294f-499b-a261-120a685297f0",
+      "profileUrls": []
+    },
+    "ocd-person_d7828297-0ad0-491b-88a6-93369de7acca": {
+      "displayName": "Steve Magie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/421_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7828297-0ad0-491b-88a6-93369de7acca",
+      "email": "stephen.magie@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7828297-0ad0-491b-88a6-93369de7acca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7828297-0ad0-491b-88a6-93369de7acca",
+      "profileUrls": []
+    },
+    "ocd-person_8b64758a-b71a-4bb4-ad5d-d4ea812ebf58": {
+      "displayName": "Stephen Meeks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/374_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b64758a-b71a-4bb4-ad5d-d4ea812ebf58",
+      "email": "stephen.meeks@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b64758a-b71a-4bb4-ad5d-d4ea812ebf58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b64758a-b71a-4bb4-ad5d-d4ea812ebf58",
+      "profileUrls": []
+    },
+    "ocd-person_120ce349-5d8a-4fa6-902e-4fa39945d7d7": {
+      "displayName": "Stetson Painter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/603_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/120ce349-5d8a-4fa6-902e-4fa39945d7d7",
+      "email": "stetson.painter@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/120ce349-5d8a-4fa6-902e-4fa39945d7d7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/120ce349-5d8a-4fa6-902e-4fa39945d7d7",
+      "profileUrls": []
+    },
+    "ocd-person_33b10c1d-6f19-44fe-83e7-827fdb1c4e78": {
+      "displayName": "Steve Crowell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/627_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/33b10c1d-6f19-44fe-83e7-827fdb1c4e78",
+      "email": "steve.crowell@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33b10c1d-6f19-44fe-83e7-827fdb1c4e78"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/33b10c1d-6f19-44fe-83e7-827fdb1c4e78",
+      "profileUrls": []
+    },
+    "ocd-person_6eae19da-9b27-462c-af4b-28615d8d2f54": {
+      "displayName": "Steve Hollowell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/527_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6eae19da-9b27-462c-af4b-28615d8d2f54",
+      "email": "steve.hollowell@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6eae19da-9b27-462c-af4b-28615d8d2f54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6eae19da-9b27-462c-af4b-28615d8d2f54",
+      "profileUrls": []
+    },
+    "ocd-person_1d522f48-2a04-40ed-860f-3c580d9c87fa": {
+      "displayName": "Steve Unger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/610_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d522f48-2a04-40ed-860f-3c580d9c87fa",
+      "email": "steve.unger@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1d522f48-2a04-40ed-860f-3c580d9c87fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1d522f48-2a04-40ed-860f-3c580d9c87fa",
+      "profileUrls": []
+    },
+    "ocd-person_155853e2-b93f-442f-b551-5084b5c2105f": {
+      "displayName": "Steven Walker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/613_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/155853e2-b93f-442f-b551-5084b5c2105f",
+      "email": "steven.walker@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/155853e2-b93f-442f-b551-5084b5c2105f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/155853e2-b93f-442f-b551-5084b5c2105f",
+      "profileUrls": []
+    },
+    "ocd-person_18f06e22-dd2c-4247-81c8-a40938de3ea1": {
+      "displayName": "Tara Shephard",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/624_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/18f06e22-dd2c-4247-81c8-a40938de3ea1",
+      "email": "tara.shephard@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18f06e22-dd2c-4247-81c8-a40938de3ea1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/18f06e22-dd2c-4247-81c8-a40938de3ea1",
+      "profileUrls": []
+    },
+    "ocd-person_65d8b209-ce03-403c-8437-7c4d7a2e7185": {
+      "displayName": "Terry Rice",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/510_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65d8b209-ce03-403c-8437-7c4d7a2e7185",
+      "email": "terry.rice@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65d8b209-ce03-403c-8437-7c4d7a2e7185"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65d8b209-ce03-403c-8437-7c4d7a2e7185",
+      "profileUrls": []
+    },
+    "ocd-person_03241c54-792d-42c6-ba4c-7b81d02b24a9": {
+      "displayName": "Tippi McCullough",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/570_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03241c54-792d-42c6-ba4c-7b81d02b24a9",
+      "email": "tippi.mccullough@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03241c54-792d-42c6-ba4c-7b81d02b24a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03241c54-792d-42c6-ba4c-7b81d02b24a9",
+      "profileUrls": []
+    },
+    "ocd-person_55779b79-fd86-4991-882f-05819d80a87d": {
+      "displayName": "Tony Furman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/587_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/55779b79-fd86-4991-882f-05819d80a87d",
+      "email": "tony.furman@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55779b79-fd86-4991-882f-05819d80a87d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55779b79-fd86-4991-882f-05819d80a87d",
+      "profileUrls": []
+    },
+    "ocd-person_be626067-db01-4481-b096-d2792ff189c8": {
+      "displayName": "Tracy Steele",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/assembly/2011/Member%20Pictures/Steele_t.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be626067-db01-4481-b096-d2792ff189c8",
+      "email": "sensteele@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be626067-db01-4481-b096-d2792ff189c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be626067-db01-4481-b096-d2792ff189c8",
+      "profileUrls": []
+    },
+    "ocd-person_9d4e09cb-8d9f-4c8c-a8df-481af146436d": {
+      "displayName": "Trey Steimel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/602_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d4e09cb-8d9f-4c8c-a8df-481af146436d",
+      "email": "trey.steimel@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d4e09cb-8d9f-4c8c-a8df-481af146436d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9d4e09cb-8d9f-4c8c-a8df-481af146436d",
+      "profileUrls": []
+    },
+    "ocd-person_11d34a89-689c-4b2f-b953-670ce11ae3bb": {
+      "displayName": "Tyler Dees",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ar",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/Senate/628_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/11d34a89-689c-4b2f-b953-670ce11ae3bb",
+      "email": "tyler.dees@senate.ar.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/11d34a89-689c-4b2f-b953-670ce11ae3bb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/11d34a89-689c-4b2f-b953-670ce11ae3bb",
+      "profileUrls": []
+    },
+    "ocd-person_9762816a-27bf-4209-864b-d15e2e39212a": {
+      "displayName": "Wade Andrews",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/626_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9762816a-27bf-4209-864b-d15e2e39212a",
+      "email": "wade.andrews@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9762816a-27bf-4209-864b-d15e2e39212a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9762816a-27bf-4209-864b-d15e2e39212a",
+      "profileUrls": []
+    },
+    "ocd-person_e8865ad0-46d2-49a0-8273-da14fe929f3e": {
+      "displayName": "Wayne Long",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/616_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8865ad0-46d2-49a0-8273-da14fe929f3e",
+      "email": "wayne.long@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8865ad0-46d2-49a0-8273-da14fe929f3e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e8865ad0-46d2-49a0-8273-da14fe929f3e",
+      "profileUrls": []
+    },
+    "ocd-person_417afb72-31e7-4152-bf79-0ba67e3cb63f": {
+      "displayName": "Zack Gramlich",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ar",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.arkleg.state.ar.us/Content/photos/2023/House/619_sm.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/417afb72-31e7-4152-bf79-0ba67e3cb63f",
+      "email": "zack.gramlich@arkansashouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/417afb72-31e7-4152-bf79-0ba67e3cb63f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ar.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/417afb72-31e7-4152-bf79-0ba67e3cb63f",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 132,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-ar",
+      "enabled": false
+    }
+  }
+}

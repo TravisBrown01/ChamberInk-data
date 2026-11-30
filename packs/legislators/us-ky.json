@@ -1,0 +1,3466 @@
+{
+  "jurisdictionId": "us-ky",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 138,
+  "legislators": {
+    "ocd-person_e46eb488-2e34-4f33-840f-917496473c64": {
+      "displayName": "Aaron Reed",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e46eb488-2e34-4f33-840f-917496473c64",
+      "email": "aaron.reed@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e46eb488-2e34-4f33-840f-917496473c64"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e46eb488-2e34-4f33-840f-917496473c64",
+      "profileUrls": []
+    },
+    "ocd-person_1439bad2-f18b-49e2-94ca-21f2b563dfdd": {
+      "displayName": "Aaron Thompson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1439bad2-f18b-49e2-94ca-21f2b563dfdd",
+      "email": "aaron.thompson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1439bad2-f18b-49e2-94ca-21f2b563dfdd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1439bad2-f18b-49e2-94ca-21f2b563dfdd",
+      "profileUrls": []
+    },
+    "ocd-person_e7f7a316-4eb0-4be9-adf9-e7067b20dcfc": {
+      "displayName": "Adam Bowling",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house87.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7f7a316-4eb0-4be9-adf9-e7067b20dcfc",
+      "email": "adam.bowling@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7f7a316-4eb0-4be9-adf9-e7067b20dcfc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e7f7a316-4eb0-4be9-adf9-e7067b20dcfc",
+      "profileUrls": []
+    },
+    "ocd-person_1ce736fd-c1ca-4366-a235-9509fdb2dcaf": {
+      "displayName": "Adam Moore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ce736fd-c1ca-4366-a235-9509fdb2dcaf",
+      "email": "adam.moore@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ce736fd-c1ca-4366-a235-9509fdb2dcaf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ce736fd-c1ca-4366-a235-9509fdb2dcaf",
+      "profileUrls": []
+    },
+    "ocd-person_943724d5-5e02-4d0f-bd79-a74e30f18d1a": {
+      "displayName": "Adrielle Camuel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house93.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/943724d5-5e02-4d0f-bd79-a74e30f18d1a",
+      "email": "adrielle.camuel@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/943724d5-5e02-4d0f-bd79-a74e30f18d1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/943724d5-5e02-4d0f-bd79-a74e30f18d1a",
+      "profileUrls": []
+    },
+    "ocd-person_dfaa3769-decc-4c1c-9c0b-7195153ab6c8": {
+      "displayName": "Al Gentry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house46.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dfaa3769-decc-4c1c-9c0b-7195153ab6c8",
+      "email": "al.gentry@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dfaa3769-decc-4c1c-9c0b-7195153ab6c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dfaa3769-decc-4c1c-9c0b-7195153ab6c8",
+      "profileUrls": []
+    },
+    "ocd-person_7c03bd44-8541-49b0-9794-a9e606c292ce": {
+      "displayName": "Amanda Bledsoe",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate112.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c03bd44-8541-49b0-9794-a9e606c292ce",
+      "email": "amanda.maysbledsoe@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c03bd44-8541-49b0-9794-a9e606c292ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7c03bd44-8541-49b0-9794-a9e606c292ce",
+      "profileUrls": []
+    },
+    "ocd-person_f7bb262c-026f-4af2-9e17-939692c96e89": {
+      "displayName": "Amy Neighbors",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house21.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f7bb262c-026f-4af2-9e17-939692c96e89",
+      "email": "amy.neighbors@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f7bb262c-026f-4af2-9e17-939692c96e89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f7bb262c-026f-4af2-9e17-939692c96e89",
+      "profileUrls": []
+    },
+    "ocd-person_2b9ac6b5-8979-40b1-b2d1-8241b93061a7": {
+      "displayName": "Anne Donworth",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2b9ac6b5-8979-40b1-b2d1-8241b93061a7",
+      "email": "anne.donworth@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2b9ac6b5-8979-40b1-b2d1-8241b93061a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2b9ac6b5-8979-40b1-b2d1-8241b93061a7",
+      "profileUrls": []
+    },
+    "ocd-person_6bc2a8c3-3370-4586-b0b7-a5028f336d12": {
+      "displayName": "Ashley Laferty",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house95.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6bc2a8c3-3370-4586-b0b7-a5028f336d12",
+      "email": "ashley.tackettlaferty@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6bc2a8c3-3370-4586-b0b7-a5028f336d12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6bc2a8c3-3370-4586-b0b7-a5028f336d12",
+      "profileUrls": []
+    },
+    "ocd-person_c8a9f2cf-9a79-45f6-94df-346b546e1d9b": {
+      "displayName": "Beverly Chester-Burton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house44.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8a9f2cf-9a79-45f6-94df-346b546e1d9b",
+      "email": "beverly.chesterburton@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8a9f2cf-9a79-45f6-94df-346b546e1d9b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8a9f2cf-9a79-45f6-94df-346b546e1d9b",
+      "profileUrls": []
+    },
+    "ocd-person_91eec267-436a-49a5-9d41-b6b2632d0a51": {
+      "displayName": "Bill Wesley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house91.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/91eec267-436a-49a5-9d41-b6b2632d0a51",
+      "email": "bill.wesley@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91eec267-436a-49a5-9d41-b6b2632d0a51"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/91eec267-436a-49a5-9d41-b6b2632d0a51",
+      "profileUrls": []
+    },
+    "ocd-person_22e056d2-728a-425a-a0a1-19e0e5cc59cb": {
+      "displayName": "Bobby McCool",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house97.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/22e056d2-728a-425a-a0a1-19e0e5cc59cb",
+      "email": "bobby.mccool@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/22e056d2-728a-425a-a0a1-19e0e5cc59cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/22e056d2-728a-425a-a0a1-19e0e5cc59cb",
+      "profileUrls": []
+    },
+    "ocd-person_209d5334-d4a2-45f3-b910-0cd52f96dd4e": {
+      "displayName": "Brandon Smith",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate130.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/209d5334-d4a2-45f3-b910-0cd52f96dd4e",
+      "email": "brandon.smith@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/209d5334-d4a2-45f3-b910-0cd52f96dd4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/209d5334-d4a2-45f3-b910-0cd52f96dd4e",
+      "profileUrls": []
+    },
+    "ocd-person_257271f3-68b1-4481-94e5-f98300493413": {
+      "displayName": "Brandon Storm",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate121.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/257271f3-68b1-4481-94e5-f98300493413",
+      "email": "brandon.storm@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/257271f3-68b1-4481-94e5-f98300493413"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/257271f3-68b1-4481-94e5-f98300493413",
+      "profileUrls": []
+    },
+    "ocd-person_70d58905-dd36-4e9a-b281-639600e6b945": {
+      "displayName": "Candy Massaroni",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house50.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/70d58905-dd36-4e9a-b281-639600e6b945",
+      "email": "candy.massaroni@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/70d58905-dd36-4e9a-b281-639600e6b945"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/70d58905-dd36-4e9a-b281-639600e6b945",
+      "profileUrls": []
+    },
+    "ocd-person_8dbecabb-ef15-4925-8e50-26331e738a05": {
+      "displayName": "Cassie Armstrong",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate119.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8dbecabb-ef15-4925-8e50-26331e738a05",
+      "email": "cassie.armstrong@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8dbecabb-ef15-4925-8e50-26331e738a05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8dbecabb-ef15-4925-8e50-26331e738a05",
+      "profileUrls": []
+    },
+    "ocd-person_51dc7033-7377-44d4-a5d8-7bd36b371896": {
+      "displayName": "Chad Aull",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house79.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51dc7033-7377-44d4-a5d8-7bd36b371896",
+      "email": "chad.aull@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51dc7033-7377-44d4-a5d8-7bd36b371896"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51dc7033-7377-44d4-a5d8-7bd36b371896",
+      "profileUrls": []
+    },
+    "ocd-person_db36edd8-6c2f-4441-aa30-5b4dc48b3357": {
+      "displayName": "Chris Freeland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house6.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/db36edd8-6c2f-4441-aa30-5b4dc48b3357",
+      "email": "chris.freeland@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/db36edd8-6c2f-4441-aa30-5b4dc48b3357"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/db36edd8-6c2f-4441-aa30-5b4dc48b3357",
+      "profileUrls": []
+    },
+    "ocd-person_6843e90b-a30a-4dbf-885c-7321ccc8f73f": {
+      "displayName": "Chris Fugate",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house84.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6843e90b-a30a-4dbf-885c-7321ccc8f73f",
+      "email": "chris.fugate@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6843e90b-a30a-4dbf-885c-7321ccc8f73f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6843e90b-a30a-4dbf-885c-7321ccc8f73f",
+      "profileUrls": []
+    },
+    "ocd-person_7da80b33-fc71-4d7f-8c96-e6068bd4c19b": {
+      "displayName": "Chris Lewis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7da80b33-fc71-4d7f-8c96-e6068bd4c19b",
+      "email": "chris.lewis@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7da80b33-fc71-4d7f-8c96-e6068bd4c19b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7da80b33-fc71-4d7f-8c96-e6068bd4c19b",
+      "profileUrls": []
+    },
+    "ocd-person_b32a95c9-42ba-449b-8581-97b9cef73c6a": {
+      "displayName": "Chris McDaniel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate123.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b32a95c9-42ba-449b-8581-97b9cef73c6a",
+      "email": "chris.mcdaniel@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b32a95c9-42ba-449b-8581-97b9cef73c6a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b32a95c9-42ba-449b-8581-97b9cef73c6a",
+      "profileUrls": []
+    },
+    "ocd-person_3109e3ae-10c1-417e-bf7f-bf4f539bd3c8": {
+      "displayName": "Craig Richardson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate103.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3109e3ae-10c1-417e-bf7f-bf4f539bd3c8",
+      "email": "craig.richardson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3109e3ae-10c1-417e-bf7f-bf4f539bd3c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3109e3ae-10c1-417e-bf7f-bf4f539bd3c8",
+      "profileUrls": []
+    },
+    "ocd-person_ed9307f1-cd95-4004-9e72-46970ea64adf": {
+      "displayName": "D.J. Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house13.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed9307f1-cd95-4004-9e72-46970ea64adf",
+      "email": "dj.johnson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed9307f1-cd95-4004-9e72-46970ea64adf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed9307f1-cd95-4004-9e72-46970ea64adf",
+      "profileUrls": []
+    },
+    "ocd-person_d93e2493-49a8-4395-b7e0-5842893344e1": {
+      "displayName": "Daniel Elliott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house54.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d93e2493-49a8-4395-b7e0-5842893344e1",
+      "email": "daniel.elliott@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d93e2493-49a8-4395-b7e0-5842893344e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d93e2493-49a8-4395-b7e0-5842893344e1",
+      "profileUrls": []
+    },
+    "ocd-person_c88c6162-de24-4d8b-98a9-f1788390d043": {
+      "displayName": "Dan Fister",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house56.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c88c6162-de24-4d8b-98a9-f1788390d043",
+      "email": "daniel.fister@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c88c6162-de24-4d8b-98a9-f1788390d043"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c88c6162-de24-4d8b-98a9-f1788390d043",
+      "profileUrls": []
+    },
+    "ocd-person_d4dd968d-1508-476b-bde1-7504a47288f0": {
+      "displayName": "Daniel Grossberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house30.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4dd968d-1508-476b-bde1-7504a47288f0",
+      "email": "daniel.grossberg@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4dd968d-1508-476b-bde1-7504a47288f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4dd968d-1508-476b-bde1-7504a47288f0",
+      "profileUrls": []
+    },
+    "ocd-person_0ec7d376-4235-44e7-a6d7-d63962dff167": {
+      "displayName": "Danny Carroll",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate102.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ec7d376-4235-44e7-a6d7-d63962dff167",
+      "email": "danny.carroll@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ec7d376-4235-44e7-a6d7-d63962dff167"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ec7d376-4235-44e7-a6d7-d63962dff167",
+      "profileUrls": []
+    },
+    "ocd-person_ebd5f90d-e3cc-45ef-97ff-d51ff1685bcc": {
+      "displayName": "David Hale",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house74.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ebd5f90d-e3cc-45ef-97ff-d51ff1685bcc",
+      "email": "david.hale@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ebd5f90d-e3cc-45ef-97ff-d51ff1685bcc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ebd5f90d-e3cc-45ef-97ff-d51ff1685bcc",
+      "profileUrls": []
+    },
+    "ocd-person_3643503c-1da8-4a57-90f1-54f063b1d25e": {
+      "displayName": "David Meade",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house80.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3643503c-1da8-4a57-90f1-54f063b1d25e",
+      "email": "david.meade@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3643503c-1da8-4a57-90f1-54f063b1d25e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3643503c-1da8-4a57-90f1-54f063b1d25e",
+      "profileUrls": []
+    },
+    "ocd-person_bf8bfdc3-66f2-417c-8178-9ed16bf8843f": {
+      "displayName": "David Osborne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house59.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf8bfdc3-66f2-417c-8178-9ed16bf8843f",
+      "email": "david.osborne@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf8bfdc3-66f2-417c-8178-9ed16bf8843f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bf8bfdc3-66f2-417c-8178-9ed16bf8843f",
+      "profileUrls": []
+    },
+    "ocd-person_5594a97f-7358-427e-af84-43150a21c97e": {
+      "displayName": "David Givens",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate109.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5594a97f-7358-427e-af84-43150a21c97e",
+      "email": "david.givens@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5594a97f-7358-427e-af84-43150a21c97e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5594a97f-7358-427e-af84-43150a21c97e",
+      "profileUrls": []
+    },
+    "ocd-person_96ab59e2-44c2-4c3d-ac8a-1ee24acc5b55": {
+      "displayName": "Deanna Gordon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house81.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96ab59e2-44c2-4c3d-ac8a-1ee24acc5b55",
+      "email": "deanna.gordon@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96ab59e2-44c2-4c3d-ac8a-1ee24acc5b55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/96ab59e2-44c2-4c3d-ac8a-1ee24acc5b55",
+      "profileUrls": []
+    },
+    "ocd-person_60ef609e-8aed-4698-a626-664f536a6122": {
+      "displayName": "Derek Lewis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house90.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/60ef609e-8aed-4698-a626-664f536a6122",
+      "email": "derek.lewis@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60ef609e-8aed-4698-a626-664f536a6122"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60ef609e-8aed-4698-a626-664f536a6122",
+      "profileUrls": []
+    },
+    "ocd-person_a7cd8577-c315-4bf0-b95f-3259ab7dfce7": {
+      "displayName": "Don Douglas",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate122.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7cd8577-c315-4bf0-b95f-3259ab7dfce7",
+      "email": "donald.douglas@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7cd8577-c315-4bf0-b95f-3259ab7dfce7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a7cd8577-c315-4bf0-b95f-3259ab7dfce7",
+      "profileUrls": []
+    },
+    "ocd-person_67b233b8-474d-49ce-81a8-7f48eec3c79a": {
+      "displayName": "Emily Callaway",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house37.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/67b233b8-474d-49ce-81a8-7f48eec3c79a",
+      "email": "emily.callaway@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/67b233b8-474d-49ce-81a8-7f48eec3c79a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/67b233b8-474d-49ce-81a8-7f48eec3c79a",
+      "profileUrls": []
+    },
+    "ocd-person_4ce23404-165d-4c96-9130-56acaf2e73a7": {
+      "displayName": "Erika Hancock",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house57.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ce23404-165d-4c96-9130-56acaf2e73a7",
+      "email": "erika.hancock@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ce23404-165d-4c96-9130-56acaf2e73a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4ce23404-165d-4c96-9130-56acaf2e73a7",
+      "profileUrls": []
+    },
+    "ocd-person_4342be62-2791-4d48-b601-43949239cd94": {
+      "displayName": "Felicia Rabourn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house47.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4342be62-2791-4d48-b601-43949239cd94",
+      "email": "felicia.rabourn@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4342be62-2791-4d48-b601-43949239cd94"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4342be62-2791-4d48-b601-43949239cd94",
+      "profileUrls": []
+    },
+    "ocd-person_2d6a7358-f685-4476-aa31-b92cf72b11ec": {
+      "displayName": "Gary Boswell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate108.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d6a7358-f685-4476-aa31-b92cf72b11ec",
+      "email": "gary.boswell@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d6a7358-f685-4476-aa31-b92cf72b11ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2d6a7358-f685-4476-aa31-b92cf72b11ec",
+      "profileUrls": []
+    },
+    "ocd-person_b0cb8f76-4b91-472c-97e2-106ef21f3342": {
+      "displayName": "Gary Clemons",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate137.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b0cb8f76-4b91-472c-97e2-106ef21f3342",
+      "email": "gary.clemons@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b0cb8f76-4b91-472c-97e2-106ef21f3342"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b0cb8f76-4b91-472c-97e2-106ef21f3342",
+      "profileUrls": []
+    },
+    "ocd-person_bb3e5fee-3bda-4a5d-95ee-dc31ff9defed": {
+      "displayName": "George Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house77.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb3e5fee-3bda-4a5d-95ee-dc31ff9defed",
+      "email": "george.brown@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb3e5fee-3bda-4a5d-95ee-dc31ff9defed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bb3e5fee-3bda-4a5d-95ee-dc31ff9defed",
+      "profileUrls": []
+    },
+    "ocd-person_0d92a09c-ce23-46cd-9582-b7d1b08d76dd": {
+      "displayName": "Gerald Neal",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate133.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0d92a09c-ce23-46cd-9582-b7d1b08d76dd",
+      "email": "gerald.neal@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0d92a09c-ce23-46cd-9582-b7d1b08d76dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0d92a09c-ce23-46cd-9582-b7d1b08d76dd",
+      "profileUrls": []
+    },
+    "ocd-person_6aa07729-a16f-4465-a605-7afbbe982882": {
+      "displayName": "Gex Williams",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate120.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6aa07729-a16f-4465-a605-7afbbe982882",
+      "email": "gex.williams@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6aa07729-a16f-4465-a605-7afbbe982882"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6aa07729-a16f-4465-a605-7afbbe982882",
+      "profileUrls": []
+    },
+    "ocd-person_139d004c-7a19-4153-a58b-919a1b70180e": {
+      "displayName": "Greg Elkins",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate128.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/139d004c-7a19-4153-a58b-919a1b70180e",
+      "email": "greg.elkins@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/139d004c-7a19-4153-a58b-919a1b70180e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/139d004c-7a19-4153-a58b-919a1b70180e",
+      "profileUrls": []
+    },
+    "ocd-person_fded60a9-de72-47ba-bf20-90dddd9f9138": {
+      "displayName": "J.T. Payne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fded60a9-de72-47ba-bf20-90dddd9f9138",
+      "email": "jt.payne@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fded60a9-de72-47ba-bf20-90dddd9f9138"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fded60a9-de72-47ba-bf20-90dddd9f9138",
+      "profileUrls": []
+    },
+    "ocd-person_d6c9aa9b-3c6b-411a-bff1-fc1c38d4bce0": {
+      "displayName": "James Tipton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house53.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6c9aa9b-3c6b-411a-bff1-fc1c38d4bce0",
+      "email": "james.tipton@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6c9aa9b-3c6b-411a-bff1-fc1c38d4bce0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6c9aa9b-3c6b-411a-bff1-fc1c38d4bce0",
+      "profileUrls": []
+    },
+    "ocd-person_b86f4912-39b1-44a0-90a8-0b233921a094": {
+      "displayName": "Jared Bauman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house28.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b86f4912-39b1-44a0-90a8-0b233921a094",
+      "email": "jared.bauman@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b86f4912-39b1-44a0-90a8-0b233921a094"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b86f4912-39b1-44a0-90a8-0b233921a094",
+      "profileUrls": []
+    },
+    "ocd-person_b2299f51-c122-46ac-9937-3a6a7b682bb8": {
+      "displayName": "Jared Carpenter",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate134.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2299f51-c122-46ac-9937-3a6a7b682bb8",
+      "email": "jared.carpenter@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2299f51-c122-46ac-9937-3a6a7b682bb8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b2299f51-c122-46ac-9937-3a6a7b682bb8",
+      "profileUrls": []
+    },
+    "ocd-person_a796965c-0c0f-43b2-975b-d9726b34acd8": {
+      "displayName": "Jason Howell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate101.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a796965c-0c0f-43b2-975b-d9726b34acd8",
+      "email": "jason.howell@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a796965c-0c0f-43b2-975b-d9726b34acd8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a796965c-0c0f-43b2-975b-d9726b34acd8",
+      "profileUrls": []
+    },
+    "ocd-person_c56fc398-975e-47b9-919a-fbdd0c9f721d": {
+      "displayName": "Jason Nemes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house33.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c56fc398-975e-47b9-919a-fbdd0c9f721d",
+      "email": "jason.nemes@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c56fc398-975e-47b9-919a-fbdd0c9f721d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c56fc398-975e-47b9-919a-fbdd0c9f721d",
+      "profileUrls": []
+    },
+    "ocd-person_3fac3a9c-78ad-4b24-8483-f1786fac9c9e": {
+      "displayName": "Jason Petrie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house16.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3fac3a9c-78ad-4b24-8483-f1786fac9c9e",
+      "email": "jason.petrie@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3fac3a9c-78ad-4b24-8483-f1786fac9c9e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3fac3a9c-78ad-4b24-8483-f1786fac9c9e",
+      "profileUrls": []
+    },
+    "ocd-person_2c5c20cc-807b-44c8-a1a9-582fe69ca87c": {
+      "displayName": "Jennifer Decker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house58.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c5c20cc-807b-44c8-a1a9-582fe69ca87c",
+      "email": "jennifer.decker@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c5c20cc-807b-44c8-a1a9-582fe69ca87c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2c5c20cc-807b-44c8-a1a9-582fe69ca87c",
+      "profileUrls": []
+    },
+    "ocd-person_f40ed494-ce37-43f4-b323-1bc2b6197831": {
+      "displayName": "Jim Gooch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house12.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f40ed494-ce37-43f4-b323-1bc2b6197831",
+      "email": "jim.gooch@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f40ed494-ce37-43f4-b323-1bc2b6197831"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f40ed494-ce37-43f4-b323-1bc2b6197831",
+      "profileUrls": []
+    },
+    "ocd-person_4042b29b-c6bb-407e-856d-9197a03d55ff": {
+      "displayName": "Jimmy Higdon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate114.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4042b29b-c6bb-407e-856d-9197a03d55ff",
+      "email": "jimmy.higdon@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4042b29b-c6bb-407e-856d-9197a03d55ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4042b29b-c6bb-407e-856d-9197a03d55ff",
+      "profileUrls": []
+    },
+    "ocd-person_7cda4251-f26b-4bab-bf88-ed61b947018e": {
+      "displayName": "John Blanton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house92.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7cda4251-f26b-4bab-bf88-ed61b947018e",
+      "email": "john.blanton@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7cda4251-f26b-4bab-bf88-ed61b947018e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7cda4251-f26b-4bab-bf88-ed61b947018e",
+      "profileUrls": []
+    },
+    "ocd-person_2f3255d6-7801-4089-a275-f01e00444ee0": {
+      "displayName": "John Hodgson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house36.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f3255d6-7801-4089-a275-f01e00444ee0",
+      "email": "john.hodgson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f3255d6-7801-4089-a275-f01e00444ee0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f3255d6-7801-4089-a275-f01e00444ee0",
+      "profileUrls": []
+    },
+    "ocd-person_ff91cf3b-77a1-47b0-81b3-1c18f006349a": {
+      "displayName": "Josh Branscum",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house83.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff91cf3b-77a1-47b0-81b3-1c18f006349a",
+      "email": "josh.branscum@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff91cf3b-77a1-47b0-81b3-1c18f006349a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ff91cf3b-77a1-47b0-81b3-1c18f006349a",
+      "profileUrls": []
+    },
+    "ocd-person_a110d6ba-f17f-4847-b0e9-327c82cd7122": {
+      "displayName": "Josh Bray",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house71.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a110d6ba-f17f-4847-b0e9-327c82cd7122",
+      "email": "josh.bray@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a110d6ba-f17f-4847-b0e9-327c82cd7122"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a110d6ba-f17f-4847-b0e9-327c82cd7122",
+      "profileUrls": []
+    },
+    "ocd-person_f218fb5a-2336-4f82-b192-acc3893dabdf": {
+      "displayName": "Josh Calloway",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house10.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f218fb5a-2336-4f82-b192-acc3893dabdf",
+      "email": "josh.calloway@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f218fb5a-2336-4f82-b192-acc3893dabdf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f218fb5a-2336-4f82-b192-acc3893dabdf",
+      "profileUrls": []
+    },
+    "ocd-person_118003d1-9f48-4ef8-bbd0-748d17ebb699": {
+      "displayName": "Joshua Watkins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/118003d1-9f48-4ef8-bbd0-748d17ebb699",
+      "email": "joshua.watkins@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/118003d1-9f48-4ef8-bbd0-748d17ebb699"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/118003d1-9f48-4ef8-bbd0-748d17ebb699",
+      "profileUrls": []
+    },
+    "ocd-person_38ae421f-f4fa-40f6-b025-a75bc6b42f35": {
+      "displayName": "Julie Adams",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate136.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38ae421f-f4fa-40f6-b025-a75bc6b42f35",
+      "email": "julie.adams@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38ae421f-f4fa-40f6-b025-a75bc6b42f35"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38ae421f-f4fa-40f6-b025-a75bc6b42f35",
+      "profileUrls": []
+    },
+    "ocd-person_b45a3156-f662-4884-9c13-b33a4c2d9105": {
+      "displayName": "Karen Berg",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate126.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b45a3156-f662-4884-9c13-b33a4c2d9105",
+      "email": "karen.berg@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b45a3156-f662-4884-9c13-b33a4c2d9105"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b45a3156-f662-4884-9c13-b33a4c2d9105",
+      "profileUrls": []
+    },
+    "ocd-person_d7b86c25-2f90-4d8b-a92e-4b4ef5dd0512": {
+      "displayName": "Ken Fleming",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house48.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7b86c25-2f90-4d8b-a92e-4b4ef5dd0512",
+      "email": "ken.fleming@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7b86c25-2f90-4d8b-a92e-4b4ef5dd0512"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7b86c25-2f90-4d8b-a92e-4b4ef5dd0512",
+      "profileUrls": []
+    },
+    "ocd-person_7aa13bf4-126a-4901-bfeb-2244bd2d3cc3": {
+      "displayName": "Ken Upchurch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house52.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7aa13bf4-126a-4901-bfeb-2244bd2d3cc3",
+      "email": "ken.upchurch@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7aa13bf4-126a-4901-bfeb-2244bd2d3cc3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7aa13bf4-126a-4901-bfeb-2244bd2d3cc3",
+      "profileUrls": []
+    },
+    "ocd-person_15b970f1-bd55-4876-80d5-13570b8f1a1a": {
+      "displayName": "Keturah Herron",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate135.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15b970f1-bd55-4876-80d5-13570b8f1a1a",
+      "email": "keturah.herron@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15b970f1-bd55-4876-80d5-13570b8f1a1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15b970f1-bd55-4876-80d5-13570b8f1a1a",
+      "profileUrls": []
+    },
+    "ocd-person_0e905c68-fbcc-4392-865e-a4dbc5d2ea42": {
+      "displayName": "Kevin Jackson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house20.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e905c68-fbcc-4392-865e-a4dbc5d2ea42",
+      "email": "kevin.jackson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e905c68-fbcc-4392-865e-a4dbc5d2ea42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e905c68-fbcc-4392-865e-a4dbc5d2ea42",
+      "profileUrls": []
+    },
+    "ocd-person_27b951aa-c951-4160-9373-721ca3b6a9db": {
+      "displayName": "Kim Banta",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house63.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27b951aa-c951-4160-9373-721ca3b6a9db",
+      "email": "kim.banta@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27b951aa-c951-4160-9373-721ca3b6a9db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/27b951aa-c951-4160-9373-721ca3b6a9db",
+      "profileUrls": []
+    },
+    "ocd-person_5cb48d67-2db5-4b6e-89b1-1509110bd708": {
+      "displayName": "Kim Holloway",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5cb48d67-2db5-4b6e-89b1-1509110bd708",
+      "email": "kim.holloway@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5cb48d67-2db5-4b6e-89b1-1509110bd708"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5cb48d67-2db5-4b6e-89b1-1509110bd708",
+      "profileUrls": []
+    },
+    "ocd-person_cd95ada0-14f0-4b63-aeea-f4a92525eeaf": {
+      "displayName": "Kim King",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house55.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd95ada0-14f0-4b63-aeea-f4a92525eeaf",
+      "email": "kim.king@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd95ada0-14f0-4b63-aeea-f4a92525eeaf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cd95ada0-14f0-4b63-aeea-f4a92525eeaf",
+      "profileUrls": []
+    },
+    "ocd-person_92511255-ca06-4241-bd91-0cafd92e3d5c": {
+      "displayName": "Kim Moser",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house64.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92511255-ca06-4241-bd91-0cafd92e3d5c",
+      "email": "kimberly.moser@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92511255-ca06-4241-bd91-0cafd92e3d5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92511255-ca06-4241-bd91-0cafd92e3d5c",
+      "profileUrls": []
+    },
+    "ocd-person_8048f367-9d46-4be5-9cb8-7a249d06cb13": {
+      "displayName": "Lindsey Burke",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house75.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8048f367-9d46-4be5-9cb8-7a249d06cb13",
+      "email": "lindsey.burke@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8048f367-9d46-4be5-9cb8-7a249d06cb13"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8048f367-9d46-4be5-9cb8-7a249d06cb13",
+      "profileUrls": []
+    },
+    "ocd-person_db2324a8-1ae2-4e3a-81e5-ac83cb7bbb05": {
+      "displayName": "Lindsey Tichenor",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate106.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/db2324a8-1ae2-4e3a-81e5-ac83cb7bbb05",
+      "email": "lindsey.tichenor@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/db2324a8-1ae2-4e3a-81e5-ac83cb7bbb05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/db2324a8-1ae2-4e3a-81e5-ac83cb7bbb05",
+      "profileUrls": []
+    },
+    "ocd-person_6dd815a4-fc3c-4e79-8cd5-a574d8cf0af8": {
+      "displayName": "Lisa Willner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house35.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6dd815a4-fc3c-4e79-8cd5-a574d8cf0af8",
+      "email": "lisa.willner@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6dd815a4-fc3c-4e79-8cd5-a574d8cf0af8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6dd815a4-fc3c-4e79-8cd5-a574d8cf0af8",
+      "profileUrls": []
+    },
+    "ocd-person_1ad4657b-84d4-4ce1-864e-2f1f75686cc7": {
+      "displayName": "Marianne Proctor",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house60.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ad4657b-84d4-4ce1-864e-2f1f75686cc7",
+      "email": "marianne.proctor@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ad4657b-84d4-4ce1-864e-2f1f75686cc7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ad4657b-84d4-4ce1-864e-2f1f75686cc7",
+      "profileUrls": []
+    },
+    "ocd-person_b1a31b02-5d89-42be-97d4-7d08d99161d8": {
+      "displayName": "Mark Hart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house78.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b1a31b02-5d89-42be-97d4-7d08d99161d8",
+      "email": "mark.hart@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b1a31b02-5d89-42be-97d4-7d08d99161d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b1a31b02-5d89-42be-97d4-7d08d99161d8",
+      "profileUrls": []
+    },
+    "ocd-person_ad063b4f-a860-48c3-abfb-18e977a21caf": {
+      "displayName": "Mary Beth Imes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house5.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad063b4f-a860-48c3-abfb-18e977a21caf",
+      "email": "marybeth.imes@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad063b4f-a860-48c3-abfb-18e977a21caf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad063b4f-a860-48c3-abfb-18e977a21caf",
+      "profileUrls": []
+    },
+    "ocd-person_86342422-7a28-4631-b3d7-3912eb444ffd": {
+      "displayName": "Mary Lou Marzian",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house41.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86342422-7a28-4631-b3d7-3912eb444ffd",
+      "email": "marylou.marzian@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86342422-7a28-4631-b3d7-3912eb444ffd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86342422-7a28-4631-b3d7-3912eb444ffd",
+      "profileUrls": []
+    },
+    "ocd-person_7afd2d36-9415-44ff-b96d-0010cf4f864e": {
+      "displayName": "Matt Lehman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7afd2d36-9415-44ff-b96d-0010cf4f864e",
+      "email": "matt.lehman@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7afd2d36-9415-44ff-b96d-0010cf4f864e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7afd2d36-9415-44ff-b96d-0010cf4f864e",
+      "profileUrls": []
+    },
+    "ocd-person_9a6d1b5a-6cb4-421e-b7c2-2cb27cfa4cc9": {
+      "displayName": "Matt Lockett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house39.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9a6d1b5a-6cb4-421e-b7c2-2cb27cfa4cc9",
+      "email": "matt.lockett@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9a6d1b5a-6cb4-421e-b7c2-2cb27cfa4cc9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9a6d1b5a-6cb4-421e-b7c2-2cb27cfa4cc9",
+      "profileUrls": []
+    },
+    "ocd-person_86bd13c4-c404-4a34-aaf4-561621f2b2d8": {
+      "displayName": "Matt Nunn",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/86bd13c4-c404-4a34-aaf4-561621f2b2d8",
+      "email": "matt.nunn@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86bd13c4-c404-4a34-aaf4-561621f2b2d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86bd13c4-c404-4a34-aaf4-561621f2b2d8",
+      "profileUrls": []
+    },
+    "ocd-person_b76a3218-b1bd-475c-a775-7a6cbefbc1f3": {
+      "displayName": "Matt Deneen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate110.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b76a3218-b1bd-475c-a775-7a6cbefbc1f3",
+      "email": "matthew.deneen@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b76a3218-b1bd-475c-a775-7a6cbefbc1f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b76a3218-b1bd-475c-a775-7a6cbefbc1f3",
+      "profileUrls": []
+    },
+    "ocd-person_1b8bc567-b895-4fae-8b3f-7a7160ca5138": {
+      "displayName": "Matt Koch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house72.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b8bc567-b895-4fae-8b3f-7a7160ca5138",
+      "email": "matthew.koch@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b8bc567-b895-4fae-8b3f-7a7160ca5138"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1b8bc567-b895-4fae-8b3f-7a7160ca5138",
+      "profileUrls": []
+    },
+    "ocd-person_32b5035e-6d1a-44b8-9f7a-4173a1cdb940": {
+      "displayName": "Max Wise",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate116.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32b5035e-6d1a-44b8-9f7a-4173a1cdb940",
+      "email": "max.wise@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32b5035e-6d1a-44b8-9f7a-4173a1cdb940"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32b5035e-6d1a-44b8-9f7a-4173a1cdb940",
+      "profileUrls": []
+    },
+    "ocd-person_230c230d-7313-4a94-8eb3-60f57a86543c": {
+      "displayName": "Mike Nemes",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate138.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/230c230d-7313-4a94-8eb3-60f57a86543c",
+      "email": "mike.nemes@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/230c230d-7313-4a94-8eb3-60f57a86543c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/230c230d-7313-4a94-8eb3-60f57a86543c",
+      "profileUrls": []
+    },
+    "ocd-person_f013115a-6bbc-48ac-aab4-7949dd902701": {
+      "displayName": "Michael Meredith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house19.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f013115a-6bbc-48ac-aab4-7949dd902701",
+      "email": "michael.meredith@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f013115a-6bbc-48ac-aab4-7949dd902701"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f013115a-6bbc-48ac-aab4-7949dd902701",
+      "profileUrls": []
+    },
+    "ocd-person_3e417407-423f-45d3-b18a-c2845cd1ec57": {
+      "displayName": "Sarge Pollock",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house51.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e417407-423f-45d3-b18a-c2845cd1ec57",
+      "email": "sarge.pollock@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e417407-423f-45d3-b18a-c2845cd1ec57"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e417407-423f-45d3-b18a-c2845cd1ec57",
+      "profileUrls": []
+    },
+    "ocd-person_34a39b2d-1ff6-4ced-adf2-32f92fa781b1": {
+      "displayName": "Mike Clines",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house68.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/34a39b2d-1ff6-4ced-adf2-32f92fa781b1",
+      "email": "mike.clines@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34a39b2d-1ff6-4ced-adf2-32f92fa781b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/34a39b2d-1ff6-4ced-adf2-32f92fa781b1",
+      "profileUrls": []
+    },
+    "ocd-person_64af8584-1675-47fd-acfb-1cec59dfdda5": {
+      "displayName": "Mike Wilson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate132.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64af8584-1675-47fd-acfb-1cec59dfdda5",
+      "email": "mike.wilson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64af8584-1675-47fd-acfb-1cec59dfdda5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64af8584-1675-47fd-acfb-1cec59dfdda5",
+      "profileUrls": []
+    },
+    "ocd-person_3f4b9459-8c62-4d89-b2d6-9d0e951ed24f": {
+      "displayName": "Mitch Whitaker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f4b9459-8c62-4d89-b2d6-9d0e951ed24f",
+      "email": "mitchum.whitaker@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f4b9459-8c62-4d89-b2d6-9d0e951ed24f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3f4b9459-8c62-4d89-b2d6-9d0e951ed24f",
+      "profileUrls": []
+    },
+    "ocd-person_c6904810-37a8-428d-8342-7831d7dc100c": {
+      "displayName": "Myron Dossett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house9.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6904810-37a8-428d-8342-7831d7dc100c",
+      "email": "myron.dossett@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6904810-37a8-428d-8342-7831d7dc100c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c6904810-37a8-428d-8342-7831d7dc100c",
+      "profileUrls": []
+    },
+    "ocd-person_911af3e2-7435-4f82-a477-99cb078ea99b": {
+      "displayName": "Nancy Tate",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house27.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/911af3e2-7435-4f82-a477-99cb078ea99b",
+      "email": "nancy.tate@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/911af3e2-7435-4f82-a477-99cb078ea99b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/911af3e2-7435-4f82-a477-99cb078ea99b",
+      "profileUrls": []
+    },
+    "ocd-person_716d7b2c-0576-4bf8-b5a9-b6fa2c1f8024": {
+      "displayName": "Nick Wilson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house82.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/716d7b2c-0576-4bf8-b5a9-b6fa2c1f8024",
+      "email": "nick.wilson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/716d7b2c-0576-4bf8-b5a9-b6fa2c1f8024"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/716d7b2c-0576-4bf8-b5a9-b6fa2c1f8024",
+      "profileUrls": []
+    },
+    "ocd-person_bee3f0dd-450a-41a2-b9b9-e056d0a0f14d": {
+      "displayName": "Nima Kulkarni",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house40.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bee3f0dd-450a-41a2-b9b9-e056d0a0f14d",
+      "email": "nima.kulkarni@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bee3f0dd-450a-41a2-b9b9-e056d0a0f14d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bee3f0dd-450a-41a2-b9b9-e056d0a0f14d",
+      "profileUrls": []
+    },
+    "ocd-person_897f811e-273d-4fc1-9268-0087e57444cf": {
+      "displayName": "Pamela Stevenson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house43.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/897f811e-273d-4fc1-9268-0087e57444cf",
+      "email": "pamela.stevenson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/897f811e-273d-4fc1-9268-0087e57444cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/897f811e-273d-4fc1-9268-0087e57444cf",
+      "profileUrls": []
+    },
+    "ocd-person_8ae56ea2-3f37-490b-a3dc-0dec9fe85c7c": {
+      "displayName": "Patrick Flannery",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house96.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ae56ea2-3f37-490b-a3dc-0dec9fe85c7c",
+      "email": "patrick.flannery@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ae56ea2-3f37-490b-a3dc-0dec9fe85c7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ae56ea2-3f37-490b-a3dc-0dec9fe85c7c",
+      "profileUrls": []
+    },
+    "ocd-person_eddce954-34a0-4b9a-aaca-6114e6bf418f": {
+      "displayName": "Peyton Griffee",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/eddce954-34a0-4b9a-aaca-6114e6bf418f",
+      "email": "peyton.griffee@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eddce954-34a0-4b9a-aaca-6114e6bf418f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eddce954-34a0-4b9a-aaca-6114e6bf418f",
+      "profileUrls": []
+    },
+    "ocd-person_18063ded-67cb-46a9-b558-14d5da92b860": {
+      "displayName": "Phillip Wheeler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate131.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/18063ded-67cb-46a9-b558-14d5da92b860",
+      "email": "phillip.wheeler@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18063ded-67cb-46a9-b558-14d5da92b860"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/18063ded-67cb-46a9-b558-14d5da92b860",
+      "profileUrls": []
+    },
+    "ocd-person_1217ac1a-4ca4-4fe4-953b-572beb008bed": {
+      "displayName": "Rachel Roarx",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house38.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1217ac1a-4ca4-4fe4-953b-572beb008bed",
+      "email": "rachel.roarx@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1217ac1a-4ca4-4fe4-953b-572beb008bed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1217ac1a-4ca4-4fe4-953b-572beb008bed",
+      "profileUrls": []
+    },
+    "ocd-person_c033dd77-f8d7-4558-8582-9e0088ae5406": {
+      "displayName": "Randy Bridges",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house3.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c033dd77-f8d7-4558-8582-9e0088ae5406",
+      "email": "randy.bridges@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c033dd77-f8d7-4558-8582-9e0088ae5406"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c033dd77-f8d7-4558-8582-9e0088ae5406",
+      "profileUrls": []
+    },
+    "ocd-person_be2fd4e3-6dfe-4d54-8c45-631eac63bc27": {
+      "displayName": "Rebecca Raymer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house15.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be2fd4e3-6dfe-4d54-8c45-631eac63bc27",
+      "email": "rebecca.raymer@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be2fd4e3-6dfe-4d54-8c45-631eac63bc27"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be2fd4e3-6dfe-4d54-8c45-631eac63bc27",
+      "profileUrls": []
+    },
+    "ocd-person_42b259db-9ddb-4588-a463-b1a38c944c66": {
+      "displayName": "Reggie Thomas",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate113.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/42b259db-9ddb-4588-a463-b1a38c944c66",
+      "email": "reginald.thomas@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/42b259db-9ddb-4588-a463-b1a38c944c66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/42b259db-9ddb-4588-a463-b1a38c944c66",
+      "profileUrls": []
+    },
+    "ocd-person_29b248e1-4033-41f6-ba30-136f2aa55045": {
+      "displayName": "Richard White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house99.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/29b248e1-4033-41f6-ba30-136f2aa55045",
+      "email": "richard.white@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/29b248e1-4033-41f6-ba30-136f2aa55045"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/29b248e1-4033-41f6-ba30-136f2aa55045",
+      "profileUrls": []
+    },
+    "ocd-person_34ed9881-46b8-41ba-b625-3d350140d2b9": {
+      "displayName": "Rick Girdler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate115.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/34ed9881-46b8-41ba-b625-3d350140d2b9",
+      "email": "rick.girdler@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34ed9881-46b8-41ba-b625-3d350140d2b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/34ed9881-46b8-41ba-b625-3d350140d2b9",
+      "profileUrls": []
+    },
+    "ocd-person_366daab1-a877-49b9-86b8-e3c497143bf0": {
+      "displayName": "Robby Mills",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate104.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/366daab1-a877-49b9-86b8-e3c497143bf0",
+      "email": "robby.mills@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/366daab1-a877-49b9-86b8-e3c497143bf0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/366daab1-a877-49b9-86b8-e3c497143bf0",
+      "profileUrls": []
+    },
+    "ocd-person_ad2d1d2a-b838-4727-ac0f-a6fb64298b14": {
+      "displayName": "Robert Duvall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house17.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad2d1d2a-b838-4727-ac0f-a6fb64298b14",
+      "email": "robert.duvall@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad2d1d2a-b838-4727-ac0f-a6fb64298b14"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad2d1d2a-b838-4727-ac0f-a6fb64298b14",
+      "profileUrls": []
+    },
+    "ocd-person_8659c7e3-ec01-4c40-b7ee-d21f37facff5": {
+      "displayName": "Robert Stivers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate125.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8659c7e3-ec01-4c40-b7ee-d21f37facff5",
+      "email": "robert.stivers@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8659c7e3-ec01-4c40-b7ee-d21f37facff5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8659c7e3-ec01-4c40-b7ee-d21f37facff5",
+      "profileUrls": []
+    },
+    "ocd-person_42990da5-7020-4327-bbd8-496955b00040": {
+      "displayName": "Robin Webb",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate118.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/42990da5-7020-4327-bbd8-496955b00040",
+      "email": "robin.webb@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/42990da5-7020-4327-bbd8-496955b00040"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/42990da5-7020-4327-bbd8-496955b00040",
+      "profileUrls": []
+    },
+    "ocd-person_af59339a-aedf-4d1c-94b6-de071030773b": {
+      "displayName": "Ryan Bivens",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house24.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af59339a-aedf-4d1c-94b6-de071030773b",
+      "email": "ryan.bivens@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af59339a-aedf-4d1c-94b6-de071030773b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af59339a-aedf-4d1c-94b6-de071030773b",
+      "profileUrls": []
+    },
+    "ocd-person_718ec3d2-325d-4ddf-b72b-728cea857222": {
+      "displayName": "Ryan Dotson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house73.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/718ec3d2-325d-4ddf-b72b-728cea857222",
+      "email": "ryan.dotson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/718ec3d2-325d-4ddf-b72b-728cea857222"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/718ec3d2-325d-4ddf-b72b-728cea857222",
+      "profileUrls": []
+    },
+    "ocd-person_d3176059-683c-48be-9c43-a57da08a2f49": {
+      "displayName": "Samara Heavrin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house18.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3176059-683c-48be-9c43-a57da08a2f49",
+      "email": "samara.heavrin@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3176059-683c-48be-9c43-a57da08a2f49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d3176059-683c-48be-9c43-a57da08a2f49",
+      "profileUrls": []
+    },
+    "ocd-person_bb3f614a-7fa0-4e55-a76b-dedfea0fdaa9": {
+      "displayName": "Sarah Stalker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house34.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb3f614a-7fa0-4e55-a76b-dedfea0fdaa9",
+      "email": "sarah.stalker@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb3f614a-7fa0-4e55-a76b-dedfea0fdaa9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bb3f614a-7fa0-4e55-a76b-dedfea0fdaa9",
+      "profileUrls": []
+    },
+    "ocd-person_a8988de2-d65f-461c-96d1-4f1cddc6a969": {
+      "displayName": "Savannah Maddox",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house61.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8988de2-d65f-461c-96d1-4f1cddc6a969",
+      "email": "savannah.maddox@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8988de2-d65f-461c-96d1-4f1cddc6a969"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8988de2-d65f-461c-96d1-4f1cddc6a969",
+      "profileUrls": []
+    },
+    "ocd-person_07773b3f-387f-4e4e-ba79-571940c186f0": {
+      "displayName": "Scott Lewis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house14.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07773b3f-387f-4e4e-ba79-571940c186f0",
+      "email": "scott.lewis@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07773b3f-387f-4e4e-ba79-571940c186f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07773b3f-387f-4e4e-ba79-571940c186f0",
+      "profileUrls": []
+    },
+    "ocd-person_d7adea26-9f4f-477f-a0bd-4b29ae9072b4": {
+      "displayName": "Scott Madon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7adea26-9f4f-477f-a0bd-4b29ae9072b4",
+      "email": "scott.madon@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7adea26-9f4f-477f-a0bd-4b29ae9072b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7adea26-9f4f-477f-a0bd-4b29ae9072b4",
+      "profileUrls": []
+    },
+    "ocd-person_65469c71-edc2-4c9f-87da-bcf4d3277591": {
+      "displayName": "Scott Sharp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house100.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65469c71-edc2-4c9f-87da-bcf4d3277591",
+      "email": "scott.sharp@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65469c71-edc2-4c9f-87da-bcf4d3277591"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65469c71-edc2-4c9f-87da-bcf4d3277591",
+      "profileUrls": []
+    },
+    "ocd-person_2eab3a78-154d-43cd-8278-73ad2e166b08": {
+      "displayName": "Shane Baker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house85.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2eab3a78-154d-43cd-8278-73ad2e166b08",
+      "email": "shane.baker@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2eab3a78-154d-43cd-8278-73ad2e166b08"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2eab3a78-154d-43cd-8278-73ad2e166b08",
+      "profileUrls": []
+    },
+    "ocd-person_5a327e3b-ae91-4279-ae17-9214aad32fa9": {
+      "displayName": "Shawn McPherson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house22.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a327e3b-ae91-4279-ae17-9214aad32fa9",
+      "email": "shawn.mcpherson@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a327e3b-ae91-4279-ae17-9214aad32fa9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a327e3b-ae91-4279-ae17-9214aad32fa9",
+      "profileUrls": []
+    },
+    "ocd-person_b7112818-3357-413d-acae-a46bf3442b1d": {
+      "displayName": "Shelley Frommeyer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate124.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b7112818-3357-413d-acae-a46bf3442b1d",
+      "email": "shelley.funkefrommeyer@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b7112818-3357-413d-acae-a46bf3442b1d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b7112818-3357-413d-acae-a46bf3442b1d",
+      "profileUrls": []
+    },
+    "ocd-person_737ae037-a61c-4649-9c08-bf5fe052ff36": {
+      "displayName": "Stephanie Dietz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house65.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/737ae037-a61c-4649-9c08-bf5fe052ff36",
+      "email": "stephanie.dietz@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/737ae037-a61c-4649-9c08-bf5fe052ff36"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/737ae037-a61c-4649-9c08-bf5fe052ff36",
+      "profileUrls": []
+    },
+    "ocd-person_8915acb8-6089-451f-be08-c79b0be59c40": {
+      "displayName": "Steve Meredith",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate105.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8915acb8-6089-451f-be08-c79b0be59c40",
+      "email": "stephen.meredith@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8915acb8-6089-451f-be08-c79b0be59c40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8915acb8-6089-451f-be08-c79b0be59c40",
+      "profileUrls": []
+    },
+    "ocd-person_1f3bbab4-2be0-496c-9c3b-b8f340f6b404": {
+      "displayName": "Steve West",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate127.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f3bbab4-2be0-496c-9c3b-b8f340f6b404",
+      "email": "steve.west@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f3bbab4-2be0-496c-9c3b-b8f340f6b404"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f3bbab4-2be0-496c-9c3b-b8f340f6b404",
+      "profileUrls": []
+    },
+    "ocd-person_e0860aa8-43ba-4bf2-94d7-3632c7375ab6": {
+      "displayName": "Steve Bratcher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house25.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0860aa8-43ba-4bf2-94d7-3632c7375ab6",
+      "email": "steve.bratcher@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0860aa8-43ba-4bf2-94d7-3632c7375ab6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0860aa8-43ba-4bf2-94d7-3632c7375ab6",
+      "profileUrls": []
+    },
+    "ocd-person_b702771e-135c-4444-b148-a321ee8088b2": {
+      "displayName": "Steve Rawlings",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ky",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate111.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b702771e-135c-4444-b148-a321ee8088b2",
+      "email": "steve.rawlings@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b702771e-135c-4444-b148-a321ee8088b2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b702771e-135c-4444-b148-a321ee8088b2",
+      "profileUrls": []
+    },
+    "ocd-person_817df40b-8e76-460d-81cf-63277866268a": {
+      "displayName": "Steve Riley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house23.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/817df40b-8e76-460d-81cf-63277866268a",
+      "email": "steve.riley@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/817df40b-8e76-460d-81cf-63277866268a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/817df40b-8e76-460d-81cf-63277866268a",
+      "profileUrls": []
+    },
+    "ocd-person_a41c47ce-cbfa-49e3-8a21-5666f24ef96a": {
+      "displayName": "Steven Doan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house69.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a41c47ce-cbfa-49e3-8a21-5666f24ef96a",
+      "email": "steven.doan@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a41c47ce-cbfa-49e3-8a21-5666f24ef96a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a41c47ce-cbfa-49e3-8a21-5666f24ef96a",
+      "profileUrls": []
+    },
+    "ocd-person_f73e54d0-9547-4688-b97d-4818b104d160": {
+      "displayName": "Steven Rudy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f73e54d0-9547-4688-b97d-4818b104d160",
+      "email": "steven.rudy@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f73e54d0-9547-4688-b97d-4818b104d160"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f73e54d0-9547-4688-b97d-4818b104d160",
+      "profileUrls": []
+    },
+    "ocd-person_c85ace8f-67e3-438d-afeb-e6442aec43cd": {
+      "displayName": "Susan Witten",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house31.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c85ace8f-67e3-438d-afeb-e6442aec43cd",
+      "email": "susan.witten@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c85ace8f-67e3-438d-afeb-e6442aec43cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c85ace8f-67e3-438d-afeb-e6442aec43cd",
+      "profileUrls": []
+    },
+    "ocd-person_92576283-508e-4613-b1a0-3d227edf4068": {
+      "displayName": "Suzanne Miles",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house7.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92576283-508e-4613-b1a0-3d227edf4068",
+      "email": "suzanne.miles@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92576283-508e-4613-b1a0-3d227edf4068"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92576283-508e-4613-b1a0-3d227edf4068",
+      "profileUrls": []
+    },
+    "ocd-person_1c369689-ed04-484c-ab53-c50bd6011192": {
+      "displayName": "T.J. Roberts",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c369689-ed04-484c-ab53-c50bd6011192",
+      "email": "tj.roberts@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c369689-ed04-484c-ab53-c50bd6011192"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c369689-ed04-484c-ab53-c50bd6011192",
+      "profileUrls": []
+    },
+    "ocd-person_7d2b01df-9356-4eaa-923f-144e3f229860": {
+      "displayName": "Thomas Huff",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house49.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d2b01df-9356-4eaa-923f-144e3f229860",
+      "email": "thomas.huff@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d2b01df-9356-4eaa-923f-144e3f229860"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d2b01df-9356-4eaa-923f-144e3f229860",
+      "profileUrls": []
+    },
+    "ocd-person_b2834b48-3186-4fbd-aa3e-daa1d38fa308": {
+      "displayName": "Timmy Truett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house89.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2834b48-3186-4fbd-aa3e-daa1d38fa308",
+      "email": "timmy.truett@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2834b48-3186-4fbd-aa3e-daa1d38fa308"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b2834b48-3186-4fbd-aa3e-daa1d38fa308",
+      "profileUrls": []
+    },
+    "ocd-person_77db7bcf-dfa8-4365-bb3a-4ca0351a8368": {
+      "displayName": "Tina Bojanowski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house32.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77db7bcf-dfa8-4365-bb3a-4ca0351a8368",
+      "email": "tina.bojanowski@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77db7bcf-dfa8-4365-bb3a-4ca0351a8368"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77db7bcf-dfa8-4365-bb3a-4ca0351a8368",
+      "profileUrls": []
+    },
+    "ocd-person_5764151d-bf80-422b-bc46-93ac2be910cc": {
+      "displayName": "Tom Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house86.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5764151d-bf80-422b-bc46-93ac2be910cc",
+      "email": "tom.smith@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5764151d-bf80-422b-bc46-93ac2be910cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5764151d-bf80-422b-bc46-93ac2be910cc",
+      "profileUrls": []
+    },
+    "ocd-person_79a62906-5436-4ac8-adea-0c566273bbde": {
+      "displayName": "Tony Hampton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/79a62906-5436-4ac8-adea-0c566273bbde",
+      "email": "tony.hampton@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79a62906-5436-4ac8-adea-0c566273bbde"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/79a62906-5436-4ac8-adea-0c566273bbde",
+      "profileUrls": []
+    },
+    "ocd-person_bc34f3ad-05ad-494c-bb80-bd2eb99e4fe9": {
+      "displayName": "Vanessa Grossl",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc34f3ad-05ad-494c-bb80-bd2eb99e4fe9",
+      "email": "vanessa.grossl@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc34f3ad-05ad-494c-bb80-bd2eb99e4fe9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bc34f3ad-05ad-494c-bb80-bd2eb99e4fe9",
+      "profileUrls": []
+    },
+    "ocd-person_66619aa2-a521-4318-b5d7-b4c36954b43d": {
+      "displayName": "Wade Williams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house4.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/66619aa2-a521-4318-b5d7-b4c36954b43d",
+      "email": "wade.williams@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/66619aa2-a521-4318-b5d7-b4c36954b43d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/66619aa2-a521-4318-b5d7-b4c36954b43d",
+      "profileUrls": []
+    },
+    "ocd-person_ec846db3-c75b-4460-ba72-3e2b3fd9e04d": {
+      "displayName": "Walker Thomas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house8.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec846db3-c75b-4460-ba72-3e2b3fd9e04d",
+      "email": "walker.thomas@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec846db3-c75b-4460-ba72-3e2b3fd9e04d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ec846db3-c75b-4460-ba72-3e2b3fd9e04d",
+      "profileUrls": []
+    },
+    "ocd-person_3d3b33bc-8852-48fe-90cf-42ce9551424c": {
+      "displayName": "William Lawrence",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ky",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house70.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d3b33bc-8852-48fe-90cf-42ce9551424c",
+      "email": "william.lawrence@kylegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d3b33bc-8852-48fe-90cf-42ce9551424c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ky.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3d3b33bc-8852-48fe-90cf-42ce9551424c",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 138,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-ky",
+      "enabled": false
+    }
+  }
+}
