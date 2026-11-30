@@ -1,0 +1,3279 @@
+{
+  "jurisdictionId": "us-hi",
+  "generatedAt": "2026-11-30T02:54:51Z",
+  "count": 76,
+  "legislators": {
+    "0ce91900-de38-4ab2-a6fe-089b04b20b74": {
+      "id": "ocd-person/0ce91900-de38-4ab2-a6fe-089b04b20b74",
+      "displayName": "Adrian Tam",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "24",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Tam.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Tam.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reptam.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sentam.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/ATam.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ce91900-de38-4ab2-a6fe-089b04b20b74",
+      "email": "reptam@capitol.hawaii.gov",
+      "phone": "808-586-8520",
+      "fax": null,
+      "address": "State Capitol Room 402, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8520",
+          "fax": null,
+          "address": "State Capitol Room 402, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/adrian-tam-OMQtk9uNG23Y0clzYiCMG/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=132&year=2023",
+      "ids": {
+        "openstates": "ocd-person/0ce91900-de38-4ab2-a6fe-089b04b20b74"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/adrian-tam-OMQtk9uNG23Y0clzYiCMG/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "cb860f85-2006-4d5b-b1a8-1c56c1def2d7": {
+      "id": "ocd-person/cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+      "displayName": "Amy Perruso",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "46",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Perruso.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Perruso.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repperruso.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senperruso.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/APerruso.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+      "email": "repperruso@capitol.hawaii.gov",
+      "phone": "808-586-6700",
+      "fax": null,
+      "address": "State Capitol Room 444, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6700",
+          "fax": null,
+          "address": "State Capitol Room 444, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/amy-perruso-6C2huX2eBxRCwnJ8q4qLOJ/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=perruso&year=2019",
+      "ids": {
+        "openstates": "ocd-person/cb860f85-2006-4d5b-b1a8-1c56c1def2d7"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/amy-perruso-6C2huX2eBxRCwnJ8q4qLOJ/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "442e3aac-61ca-4efe-bbb8-716654554597": {
+      "id": "ocd-person/442e3aac-61ca-4efe-bbb8-716654554597",
+      "displayName": "Andrew Garrett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "22",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Garrett.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Garrett.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repgarrett.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sengarrett.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/AGarrett.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/442e3aac-61ca-4efe-bbb8-716654554597",
+      "email": "repgarrett@capitol.hawaii.gov",
+      "phone": "808-586-8475",
+      "fax": null,
+      "address": "State Capitol Room 323, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8475",
+          "fax": null,
+          "address": "State Capitol Room 323, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/andrew-garrett-24ebVkqRDU924tMqWwqBMN/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=256&year=2023",
+      "ids": {
+        "openstates": "ocd-person/442e3aac-61ca-4efe-bbb8-716654554597"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/andrew-garrett-24ebVkqRDU924tMqWwqBMN/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "1a5995d1-114e-4e7e-a53f-d91017df2bc3": {
+      "id": "ocd-person/1a5995d1-114e-4e7e-a53f-d91017df2bc3",
+      "displayName": "Chris Muraoka",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "45",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://assets.civicengine.com/uploads/candidate/headshot/827989/827989.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Muraoka.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmuraoka.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmuraoka.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/CMuraoka.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a5995d1-114e-4e7e-a53f-d91017df2bc3",
+      "email": "repmuraoka@capitol.hawaii.gov",
+      "phone": "808-586-8460",
+      "fax": null,
+      "address": "State Capitol Room 313, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8460",
+          "fax": null,
+          "address": "State Capitol Room 313, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/chris-muraoka-nijwdsjQvvIqKcMUHqi3f/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=307",
+      "ids": {
+        "openstates": "ocd-person/1a5995d1-114e-4e7e-a53f-d91017df2bc3"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/chris-muraoka-nijwdsjQvvIqKcMUHqi3f/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "6f62978c-5c1e-4a93-b182-caa7b97d45e0": {
+      "id": "ocd-person/6f62978c-5c1e-4a93-b182-caa7b97d45e0",
+      "displayName": "Chris Todd",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "3",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Todd.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Todd.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reptodd.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sentodd.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/CTodd.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f62978c-5c1e-4a93-b182-caa7b97d45e0",
+      "email": "reptodd@capitol.hawaii.gov",
+      "phone": "808-586-6200",
+      "fax": null,
+      "address": "State Capitol Room 306, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6200",
+          "fax": null,
+          "address": "State Capitol Room 306, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/chris-todd-3OBChrQGMmt51xknDHo8Ey/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=todd&year=2019",
+      "ids": {
+        "openstates": "ocd-person/6f62978c-5c1e-4a93-b182-caa7b97d45e0"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/chris-todd-3OBChrQGMmt51xknDHo8Ey/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "00c3bae0-1087-4a2f-bee8-af0fbd2c6cf6": {
+      "id": "ocd-person/00c3bae0-1087-4a2f-bee8-af0fbd2c6cf6",
+      "displayName": "Cory Chun",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "35",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Chun.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Chun.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repchun.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senchun.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/CChun.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/00c3bae0-1087-4a2f-bee8-af0fbd2c6cf6",
+      "email": "repchun@capitol.hawaii.gov",
+      "phone": "808-586-6170",
+      "fax": null,
+      "address": "State Capitol Room 406, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6170",
+          "fax": null,
+          "address": "State Capitol Room 406, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/cory-chun-1RRpNt09Xwt2xe9JDEp7u/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=252&year=2023",
+      "ids": {
+        "openstates": "ocd-person/00c3bae0-1087-4a2f-bee8-af0fbd2c6cf6"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/cory-chun-1RRpNt09Xwt2xe9JDEp7u/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "6003933a-c572-4df8-8ad8-d3a4f8e70882": {
+      "id": "ocd-person/6003933a-c572-4df8-8ad8-d3a4f8e70882",
+      "displayName": "Cov Ratcliffe",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "28",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://wp.civilbeat.digitaldemocracy.org/wp-content/uploads/sites/3/2026/04/Screenshot-2026-04-15-at-2.52.51-PM.png?w=384&q=75",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Ratcliffe.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repratcliffe.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senratcliffe.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/CRatcliffe.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/6003933a-c572-4df8-8ad8-d3a4f8e70882",
+      "email": "repratcliffe@capitol.hawaii.gov",
+      "phone": "808-586-6180",
+      "fax": null,
+      "address": "Room 314, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6180",
+          "fax": null,
+          "address": "Room 314, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/cov-ratcliffe-2vAtcvNkGoSCG5BQP7v4GA/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=311",
+      "ids": {
+        "openstates": "ocd-person/6003933a-c572-4df8-8ad8-d3a4f8e70882"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/cov-ratcliffe-2vAtcvNkGoSCG5BQP7v4GA/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "801d5517-e486-41e4-8c3d-53528a3a8bef": {
+      "id": "ocd-person/801d5517-e486-41e4-8c3d-53528a3a8bef",
+      "displayName": "Daisy Hartsfield",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "36",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Hartsfield.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/rephartsfield.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senhartsfield.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DHartsfield.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/801d5517-e486-41e4-8c3d-53528a3a8bef",
+      "email": "rephartsfield@capitol.hawaii.gov",
+      "phone": "808-586-6520",
+      "fax": "808-586-6521",
+      "address": "State Capitol Room 326, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6520",
+          "fax": "808-586-6521",
+          "address": "State Capitol Room 326, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/daisy-hartsfield-3tkQDEHNI25HYHfB5b5tx1/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=310",
+      "ids": {
+        "openstates": "ocd-person/801d5517-e486-41e4-8c3d-53528a3a8bef"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/daisy-hartsfield-3tkQDEHNI25HYHfB5b5tx1/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "76c9a0ff-a9f0-47ac-bf3d-9f8ee134c411": {
+      "id": "ocd-person/76c9a0ff-a9f0-47ac-bf3d-9f8ee134c411",
+      "displayName": "Darius Kila",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "44",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kila.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kila.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkila.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkila.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DKila.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/76c9a0ff-a9f0-47ac-bf3d-9f8ee134c411",
+      "email": "repkila@capitol.hawaii.gov",
+      "phone": "808-586-9480",
+      "fax": "808-586-9485",
+      "address": "State Capitol Room 403, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9480",
+          "fax": "808-586-9485",
+          "address": "State Capitol Room 403, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/darius-kila-3c9Epfv6gEswU409jxKwMb/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=266&year=2023",
+      "ids": {
+        "openstates": "ocd-person/76c9a0ff-a9f0-47ac-bf3d-9f8ee134c411"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/darius-kila-3c9Epfv6gEswU409jxKwMb/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "21e33d30-ecf0-431b-ad89-429f026efc24": {
+      "id": "ocd-person/21e33d30-ecf0-431b-ad89-429f026efc24",
+      "displayName": "David Alcos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "41",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Alcos.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Alcos.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repalcos.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senalcos.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DAlcos.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/21e33d30-ecf0-431b-ad89-429f026efc24",
+      "email": "repalcos@capitol.hawaii.gov",
+      "phone": "808-586-6080",
+      "fax": null,
+      "address": "State Capitol Room 324, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6080",
+          "fax": null,
+          "address": "State Capitol Room 324, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/david-alcos-11wauOaokAGpVAFpUXY52K/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=249&year=2023",
+      "ids": {
+        "openstates": "ocd-person/21e33d30-ecf0-431b-ad89-429f026efc24"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/david-alcos-11wauOaokAGpVAFpUXY52K/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "fca91474-67f3-4b01-a985-6b0ddbfb2227": {
+      "id": "ocd-person/fca91474-67f3-4b01-a985-6b0ddbfb2227",
+      "displayName": "David Tarnas",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "8",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Tarnas.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Tarnas.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reptarnas.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sentarnas.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DTarnas.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/fca91474-67f3-4b01-a985-6b0ddbfb2227",
+      "email": "reptarnas@capitol.hawaii.gov",
+      "phone": "808-586-8510",
+      "fax": null,
+      "address": "State Capitol Room 442, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8510",
+          "fax": null,
+          "address": "State Capitol Room 442, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/david-tarnas-7glKq5XP2T5vyZ2XN3FGNz/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=tarnas&year=2019",
+      "ids": {
+        "openstates": "ocd-person/fca91474-67f3-4b01-a985-6b0ddbfb2227"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/david-tarnas-7glKq5XP2T5vyZ2XN3FGNz/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "587a16dd-bb53-4164-829b-5e1703e06201": {
+      "id": "ocd-person/587a16dd-bb53-4164-829b-5e1703e06201",
+      "displayName": "Dee Morikawa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "17",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Morikawa.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Morikawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmorikawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmorikawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DMorikawa.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/587a16dd-bb53-4164-829b-5e1703e06201",
+      "email": "repmorikawa@capitol.hawaii.gov",
+      "phone": "808-586-6280",
+      "fax": null,
+      "address": "State Capitol Room 434, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6280",
+          "fax": null,
+          "address": "State Capitol Room 434, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/dee-morikawa-2gx7QJsBY4SqdSuyAEMRAv/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=morikawa&year=2019",
+      "ids": {
+        "openstates": "ocd-person/587a16dd-bb53-4164-829b-5e1703e06201"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/dee-morikawa-2gx7QJsBY4SqdSuyAEMRAv/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "b3a0c91b-d6fd-4a54-9a34-2ba48cc53984": {
+      "id": "ocd-person/b3a0c91b-d6fd-4a54-9a34-2ba48cc53984",
+      "displayName": "Della Belatti",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "26",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Belatti.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Belatti.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repbelatti.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senbelatti.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DBelatti.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/b3a0c91b-d6fd-4a54-9a34-2ba48cc53984",
+      "email": "repbelatti@capitol.hawaii.gov",
+      "phone": "808-586-9425",
+      "fax": null,
+      "address": "State Capitol Room 420, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9425",
+          "fax": null,
+          "address": "State Capitol Room 420, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/della-belatti-5Sx6YUMB837DZIi6LZVnyW/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=belatti&year=2019",
+      "ids": {
+        "openstates": "ocd-person/b3a0c91b-d6fd-4a54-9a34-2ba48cc53984"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/della-belatti-5Sx6YUMB837DZIi6LZVnyW/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "810a94e5-8524-4de9-bdf2-2e0d6c64b7f2": {
+      "id": "ocd-person/810a94e5-8524-4de9-bdf2-2e0d6c64b7f2",
+      "displayName": "Diamond Garcia",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "42",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Garcia.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Garcia.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repgarcia.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sengarcia.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DGarcia.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/810a94e5-8524-4de9-bdf2-2e0d6c64b7f2",
+      "email": "repgarcia@capitol.hawaii.gov",
+      "phone": "808-586-8500",
+      "fax": null,
+      "address": "State Capitol Room 303, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8500",
+          "fax": null,
+          "address": "State Capitol Room 303, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/diamond-garcia-3vUqS16zuX7PLF67lq2P6A/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255",
+      "ids": {
+        "openstates": "ocd-person/810a94e5-8524-4de9-bdf2-2e0d6c64b7f2"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/diamond-garcia-3vUqS16zuX7PLF67lq2P6A/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "313f96df-c94e-45d7-8cc6-19465ad40612": {
+      "id": "ocd-person/313f96df-c94e-45d7-8cc6-19465ad40612",
+      "displayName": "Elijah Pierick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "39",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Pierick.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Pierick.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reppierick.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senpierick.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/EPierick.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/313f96df-c94e-45d7-8cc6-19465ad40612",
+      "email": "reppierick@capitol.hawaii.gov",
+      "phone": "808-586-8490",
+      "fax": null,
+      "address": "State Capitol Room 318, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8490",
+          "fax": null,
+          "address": "State Capitol Room 318, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/elijah-pierick-1UvgQyctCSnPwVI8M4laZ0/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=283&year=2023",
+      "ids": {
+        "openstates": "ocd-person/313f96df-c94e-45d7-8cc6-19465ad40612"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/elijah-pierick-1UvgQyctCSnPwVI8M4laZ0/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "f7bd1cdd-c131-47eb-ab96-1a7c0599bfa7": {
+      "id": "ocd-person/f7bd1cdd-c131-47eb-ab96-1a7c0599bfa7",
+      "displayName": "Elle Cochran",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "14",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Cochran.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Cochran.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repcochran.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sencochran.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/ECochran.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/f7bd1cdd-c131-47eb-ab96-1a7c0599bfa7",
+      "email": "repcochran@capitol.hawaii.gov",
+      "phone": "808-586-6160",
+      "fax": null,
+      "address": "State Capitol Room 315, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6160",
+          "fax": null,
+          "address": "State Capitol Room 315, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/elle-cochran-7XTWpXjFZd8CaDcmXCykoJ/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=253&year=2023",
+      "ids": {
+        "openstates": "ocd-person/f7bd1cdd-c131-47eb-ab96-1a7c0599bfa7"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/elle-cochran-7XTWpXjFZd8CaDcmXCykoJ/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "9019d5ea-bfe8-4cca-9254-7960319a15bc": {
+      "id": "ocd-person/9019d5ea-bfe8-4cca-9254-7960319a15bc",
+      "displayName": "Garner Shimizu",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "32",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Shimizu.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repshimizu.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senshimizu.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/GShimizu.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/9019d5ea-bfe8-4cca-9254-7960319a15bc",
+      "email": "repshimizu@capitol.hawaii.gov",
+      "phone": "808-586-9470",
+      "fax": null,
+      "address": "State Capitol Room 305, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9470",
+          "fax": null,
+          "address": "State Capitol Room 305, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/garner-shimizu-4NuhWSu8WHZ4xCtawHmOdQ/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=306",
+      "ids": {
+        "openstates": "ocd-person/9019d5ea-bfe8-4cca-9254-7960319a15bc"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/garner-shimizu-4NuhWSu8WHZ4xCtawHmOdQ/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "33584899-9773-4fa2-96aa-869a6da7cf19": {
+      "id": "ocd-person/33584899-9773-4fa2-96aa-869a6da7cf19",
+      "displayName": "Gregg Takayama",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "34",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Takayama.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Takayama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reptakayama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sentakayama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/GTakayama.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/33584899-9773-4fa2-96aa-869a6da7cf19",
+      "email": "reptakayama@capitol.hawaii.gov",
+      "phone": "808-586-6340",
+      "fax": null,
+      "address": "State Capitol Room 404, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6340",
+          "fax": null,
+          "address": "State Capitol Room 404, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/gregg-takayama-1YsxAgBXyWpgHCKwGcTWdl/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=takayama&year=2019",
+      "ids": {
+        "openstates": "ocd-person/33584899-9773-4fa2-96aa-869a6da7cf19"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/gregg-takayama-1YsxAgBXyWpgHCKwGcTWdl/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "d56e9f60-c26e-4437-90d7-4414957e737d": {
+      "id": "ocd-person/d56e9f60-c26e-4437-90d7-4414957e737d",
+      "displayName": "Greggor Ilagan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "4",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Ilagan.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Ilagan.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repilagan.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senilagan.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/GIlagan.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/d56e9f60-c26e-4437-90d7-4414957e737d",
+      "email": "repilagan@capitol.hawaii.gov",
+      "phone": "808-586-6530",
+      "fax": null,
+      "address": "State Capitol Room 419, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6530",
+          "fax": null,
+          "address": "State Capitol Room 419, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/greggor-ilagan-6Ujv3eDajmR6FlTUD4vuJh/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/memberpage.aspx?member=Ilagan&year=2021",
+      "ids": {
+        "openstates": "ocd-person/d56e9f60-c26e-4437-90d7-4414957e737d"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/greggor-ilagan-6Ujv3eDajmR6FlTUD4vuJh/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "2f96974d-decf-46e2-8aed-adf60e072e1e": {
+      "id": "ocd-person/2f96974d-decf-46e2-8aed-adf60e072e1e",
+      "displayName": "Ikaika Hussey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "29",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/IkaikaHussey2.jpeg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Hussey.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/rephussey.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senhussey.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/IHussey.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f96974d-decf-46e2-8aed-adf60e072e1e",
+      "email": "rephussey@capitol.hawaii.gov",
+      "phone": "808-586-6050",
+      "fax": null,
+      "address": "State Capitol Room 320, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6050",
+          "fax": null,
+          "address": "State Capitol Room 320, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/ikaika-hussey-1RnSUwOz4AZDZEadxQiGcA/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=302",
+      "ids": {
+        "openstates": "ocd-person/2f96974d-decf-46e2-8aed-adf60e072e1e"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/ikaika-hussey-1RnSUwOz4AZDZEadxQiGcA/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "c5582fc0-ff8a-4c69-85f9-efd464e1a482": {
+      "id": "ocd-person/c5582fc0-ff8a-4c69-85f9-efd464e1a482",
+      "displayName": "Ikaika Olds",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "23",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Ikaika_Olds_20240812_095944.jpeg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Olds.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repolds.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senolds.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/IOlds.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5582fc0-ff8a-4c69-85f9-efd464e1a482",
+      "email": "repolds@capitol.hawaii.gov",
+      "phone": "808-586-8515",
+      "fax": "808-586-8519",
+      "address": "State Capitol Room 316, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8515",
+          "fax": "808-586-8519",
+          "address": "State Capitol Room 316, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/ikaika-olds-60Nmxu13kI8xX0z4nz3Kba/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=300",
+      "ids": {
+        "openstates": "ocd-person/c5582fc0-ff8a-4c69-85f9-efd464e1a482"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/ikaika-olds-60Nmxu13kI8xX0z4nz3Kba/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d": {
+      "id": "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+      "displayName": "Jackson Sayama",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "21",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Sayama.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Sayama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repsayama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sensayama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JSayama.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+      "email": "repsayama@capitol.hawaii.gov",
+      "phone": "808-586-6900",
+      "fax": null,
+      "address": "State Capitol Room 443, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6900",
+          "fax": null,
+          "address": "State Capitol Room 443, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/jackson-sayama-26Plkn7vpE0OdbzQg2km7x/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/memberpage.aspx?member=Sayama&year=2021",
+      "ids": {
+        "openstates": "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/jackson-sayama-26Plkn7vpE0OdbzQg2km7x/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "47a7e8c6-361d-4854-9253-e311b58d9e1c": {
+      "id": "ocd-person/47a7e8c6-361d-4854-9253-e311b58d9e1c",
+      "displayName": "Jeanné Kapela",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "5",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kapela.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kapela.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkapela.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkapela.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JKapela.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/47a7e8c6-361d-4854-9253-e311b58d9e1c",
+      "email": "repkapela@capitol.hawaii.gov",
+      "phone": "808-586-9605",
+      "fax": null,
+      "address": "State Capitol Room 418, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9605",
+          "fax": null,
+          "address": "State Capitol Room 418, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/jeanne-kapela-2BDBmEv5OUak3baS4Y7eCi/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/memberpage.aspx?member=Kapela&year=2021",
+      "ids": {
+        "openstates": "ocd-person/47a7e8c6-361d-4854-9253-e311b58d9e1c"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/jeanne-kapela-2BDBmEv5OUak3baS4Y7eCi/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "928645f2-46ed-4153-ab60-5b7a8250dab3": {
+      "id": "ocd-person/928645f2-46ed-4153-ab60-5b7a8250dab3",
+      "displayName": "Jenna Takenouchi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "27",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Takenouchi.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Takenouchi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reptakenouchi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sentakenouchi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JTakenouchi.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/928645f2-46ed-4153-ab60-5b7a8250dab3",
+      "email": "reptakenouchi@capitol.hawaii.gov",
+      "phone": "808-586-9415",
+      "fax": null,
+      "address": "State Capitol Room 333, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9415",
+          "fax": null,
+          "address": "State Capitol Room 333, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/jenna-takenouchi-4SUF3EVciiXUN5dvvj4rdT/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=290&year=2023",
+      "ids": {
+        "openstates": "ocd-person/928645f2-46ed-4153-ab60-5b7a8250dab3"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/jenna-takenouchi-4SUF3EVciiXUN5dvvj4rdT/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "06d54403-a57b-40f8-96a6-94b58f4b2a0c": {
+      "id": "ocd-person/06d54403-a57b-40f8-96a6-94b58f4b2a0c",
+      "displayName": "Joe Gedeon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "18",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Gedeon.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repgedeon.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sengedeon.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JGedeon.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/06d54403-a57b-40f8-96a6-94b58f4b2a0c",
+      "email": "repgedeon@capitol.hawaii.gov",
+      "phone": "808-586-6420",
+      "fax": "808-586-6421",
+      "address": "State Capitol Room 319, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6420",
+          "fax": "808-586-6421",
+          "address": "State Capitol Room 319, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/joe-gedeon-CtPpbRvuiIHwGgVFDd4Ie/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=309",
+      "ids": {
+        "openstates": "ocd-person/06d54403-a57b-40f8-96a6-94b58f4b2a0c"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/joe-gedeon-CtPpbRvuiIHwGgVFDd4Ie/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "7d6cf0c1-16d4-4c56-bba5-a50c3c5c18ce": {
+      "id": "ocd-person/7d6cf0c1-16d4-4c56-bba5-a50c3c5c18ce",
+      "displayName": "Julie Reyes Oda",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "40",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://i0.wp.com/thefilipinochronicle.com/wp-content/uploads/2024/07/Julie-Reyes-Oda-scaled.jpg?resize=733%2C1024&ssl=1",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Oda.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repoda.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senoda.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JOda.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d6cf0c1-16d4-4c56-bba5-a50c3c5c18ce",
+      "email": "repreyesoda@capitol.hawaii.gov",
+      "phone": "808-586-9730",
+      "fax": null,
+      "address": "State Capitol Room 310, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9730",
+          "fax": null,
+          "address": "State Capitol Room 310, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/julie-reyes-oda-3ofpGCk4TnE6OCQx6VUkP8/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=304",
+      "ids": {
+        "openstates": "ocd-person/7d6cf0c1-16d4-4c56-bba5-a50c3c5c18ce"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/julie-reyes-oda-3ofpGCk4TnE6OCQx6VUkP8/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0": {
+      "id": "ocd-person/5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0",
+      "displayName": "Justin Woodson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "9",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Woodson.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Woodson.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repwoodson.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senwoodson.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JWoodson.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0",
+      "email": "repwoodson@capitol.hawaii.gov",
+      "phone": "808-586-6210",
+      "fax": null,
+      "address": "State Capitol Room 405, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6210",
+          "fax": null,
+          "address": "State Capitol Room 405, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/justin-woodson-2qegYwAq2jVeIXnxoCzyC0/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=woodson&year=2019",
+      "ids": {
+        "openstates": "ocd-person/5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/justin-woodson-2qegYwAq2jVeIXnxoCzyC0/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "207b309f-9e03-4834-85cb-083725f7a7ab": {
+      "id": "ocd-person/207b309f-9e03-4834-85cb-083725f7a7ab",
+      "displayName": "Kanani Souza",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "43",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Souza.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Souza.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repsouza.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sensouza.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/KSouza.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/207b309f-9e03-4834-85cb-083725f7a7ab",
+      "email": "repsouza@capitol.hawaii.gov",
+      "phone": "808-586-8465",
+      "fax": null,
+      "address": "State Capitol Room 330, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8465",
+          "fax": null,
+          "address": "State Capitol Room 330, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/kanani-souza-zI3FVVLhm2do6QPt76hkx/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=288&year=2023",
+      "ids": {
+        "openstates": "ocd-person/207b309f-9e03-4834-85cb-083725f7a7ab"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/kanani-souza-zI3FVVLhm2do6QPt76hkx/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "824eca2b-d968-4807-a48b-7b3df400a904": {
+      "id": "ocd-person/824eca2b-d968-4807-a48b-7b3df400a904",
+      "displayName": "Kim Coco Iwamoto",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "25",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Iwamoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repiwamoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/seniwamoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/KIwamoto.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/824eca2b-d968-4807-a48b-7b3df400a904",
+      "email": "repiwamoto@capitol.hawaii.gov",
+      "phone": "808-586-8485",
+      "fax": null,
+      "address": "State Capitol Room 327, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8485",
+          "fax": null,
+          "address": "State Capitol Room 327, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/kim-coco-iwamoto-3xt0aZz9X53x0r4tSPSgIG/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=301",
+      "ids": {
+        "openstates": "ocd-person/824eca2b-d968-4807-a48b-7b3df400a904"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/kim-coco-iwamoto-3xt0aZz9X53x0r4tSPSgIG/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "b6d9dda7-d2e1-443e-a19b-ee44ed891cad": {
+      "id": "ocd-person/b6d9dda7-d2e1-443e-a19b-ee44ed891cad",
+      "displayName": "Kirstin Kahaloa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "6",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kahaloa.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kahaloa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkahaloa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkahaloa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/KKahaloa.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6d9dda7-d2e1-443e-a19b-ee44ed891cad",
+      "email": "repkahaloa@capitol.hawaii.gov",
+      "phone": "808-586-8530",
+      "fax": "808-586-8534",
+      "address": "State Capitol Room 438, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8530",
+          "fax": "808-586-8534",
+          "address": "State Capitol Room 438, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/kirstin-kahaloa-5Z2ARdQ6zxOmq57YF8nrBN/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=264&year=2023",
+      "ids": {
+        "openstates": "ocd-person/b6d9dda7-d2e1-443e-a19b-ee44ed891cad"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/kirstin-kahaloa-5Z2ARdQ6zxOmq57YF8nrBN/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "51f31e1a-2fe4-4029-b49c-c3affa0b848d": {
+      "id": "ocd-person/51f31e1a-2fe4-4029-b49c-c3affa0b848d",
+      "displayName": "Kyle Yamashita",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "12",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Yamashita.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Yamashita.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repyamashita.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senyamashita.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/KYamashita.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/51f31e1a-2fe4-4029-b49c-c3affa0b848d",
+      "email": "repyamashita@capitol.hawaii.gov",
+      "phone": "808-586-6330",
+      "fax": null,
+      "address": "State Capitol Room 422, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6330",
+          "fax": null,
+          "address": "State Capitol Room 422, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/kyle-yamashita-2UdTyhd98p3wAqBLEDezjZ/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=yamashita&year=2019",
+      "ids": {
+        "openstates": "ocd-person/51f31e1a-2fe4-4029-b49c-c3affa0b848d"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/kyle-yamashita-2UdTyhd98p3wAqBLEDezjZ/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "8562d0d7-9915-4559-98bc-ac9c456efd02": {
+      "id": "ocd-person/8562d0d7-9915-4559-98bc-ac9c456efd02",
+      "displayName": "Lauren Matsumoto",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "38",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Matsumoto.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Matsumoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmatsumoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmatsumoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LMatsumoto.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/8562d0d7-9915-4559-98bc-ac9c456efd02",
+      "email": "repmatsumoto@capitol.hawaii.gov",
+      "phone": "808-586-9490",
+      "fax": null,
+      "address": "State Capitol Room 302, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9490",
+          "fax": null,
+          "address": "State Capitol Room 302, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/lauren-matsumoto-43h8a84NJE3AGiOfObFI2c/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=matsumoto&year=2019",
+      "ids": {
+        "openstates": "ocd-person/8562d0d7-9915-4559-98bc-ac9c456efd02"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/lauren-matsumoto-43h8a84NJE3AGiOfObFI2c/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "546ef7bf-9015-4a09-b8d3-f37fd87ed97f": {
+      "id": "ocd-person/546ef7bf-9015-4a09-b8d3-f37fd87ed97f",
+      "displayName": "Linda Ichiyama",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "31",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Ichiyama.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Ichiyama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repichiyama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senichiyama.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LIchiyama.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/546ef7bf-9015-4a09-b8d3-f37fd87ed97f",
+      "email": "repichiyama@capitol.hawaii.gov",
+      "phone": "808-586-6220",
+      "fax": null,
+      "address": "State Capitol Room 432, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6220",
+          "fax": null,
+          "address": "State Capitol Room 432, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/linda-ichiyama-2ZK4CvEagYGZitSx6X2S8V/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=60&year=2023",
+      "ids": {
+        "openstates": "ocd-person/546ef7bf-9015-4a09-b8d3-f37fd87ed97f"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/linda-ichiyama-2ZK4CvEagYGZitSx6X2S8V/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "1d8bd1da-7126-4248-8a1e-dce56626b746": {
+      "id": "ocd-person/1d8bd1da-7126-4248-8a1e-dce56626b746",
+      "displayName": "Lisa Kitagawa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "48",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kitagawa.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kitagawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkitagawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkitagawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LKitagawa.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d8bd1da-7126-4248-8a1e-dce56626b746",
+      "email": "repkitagawa@capitol.hawaii.gov",
+      "phone": "808-586-8540",
+      "fax": null,
+      "address": "State Capitol Room 435, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8540",
+          "fax": null,
+          "address": "State Capitol Room 435, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/lisa-kitagawa-tkfrmdPxvd2yPy3U4BQWs/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=Kitagawa&year=2019",
+      "ids": {
+        "openstates": "ocd-person/1d8bd1da-7126-4248-8a1e-dce56626b746"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/lisa-kitagawa-tkfrmdPxvd2yPy3U4BQWs/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "c4ea2b48-612d-42f4-b396-6f13c86bfe5b": {
+      "id": "ocd-person/c4ea2b48-612d-42f4-b396-6f13c86bfe5b",
+      "displayName": "Lisa Marten",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "51",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Marten.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Marten.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmarten.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmarten.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LMarten.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/c4ea2b48-612d-42f4-b396-6f13c86bfe5b",
+      "email": "repmarten@capitol.hawaii.gov",
+      "phone": "808-586-9450",
+      "fax": null,
+      "address": "State Capitol Room 426, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9450",
+          "fax": null,
+          "address": "State Capitol Room 426, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/lisa-marten-5zZVinhAXZKn6bRfRgeE1b/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/memberpage.aspx?member=Marten&year=2021",
+      "ids": {
+        "openstates": "ocd-person/c4ea2b48-612d-42f4-b396-6f13c86bfe5b"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/lisa-marten-5zZVinhAXZKn6bRfRgeE1b/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "128214ae-53bd-4dfe-88e6-ad3a70c6a83d": {
+      "id": "ocd-person/128214ae-53bd-4dfe-88e6-ad3a70c6a83d",
+      "displayName": "Luke Evslin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "16",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Evslin.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Evslin.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repevslin.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senevslin.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LEvslin.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/128214ae-53bd-4dfe-88e6-ad3a70c6a83d",
+      "email": "repevslin@capitol.hawaii.gov",
+      "phone": "808-586-6270",
+      "fax": null,
+      "address": "State Capitol Room 427, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6270",
+          "fax": null,
+          "address": "State Capitol Room 427, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/luke-evslin-YvJ9gMMqcyTnPEkU6IziH/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=291&year=2023",
+      "ids": {
+        "openstates": "ocd-person/128214ae-53bd-4dfe-88e6-ad3a70c6a83d"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/luke-evslin-YvJ9gMMqcyTnPEkU6IziH/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "c6f087db-713b-43c2-b557-7306f62ee15c": {
+      "id": "ocd-person/c6f087db-713b-43c2-b557-7306f62ee15c",
+      "displayName": "Mahina Poepoe",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "13",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Poepoe.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Poepoe.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reppoepoe.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senpoepoe.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/MPoepoe.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6f087db-713b-43c2-b557-7306f62ee15c",
+      "email": "reppoepoe@capitol.hawaii.gov",
+      "phone": "808-586-6790",
+      "fax": null,
+      "address": "State Capitol Room 331, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6790",
+          "fax": null,
+          "address": "State Capitol Room 331, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/mahina-poepoe-63OP1Lg3Mvg3UpZaRRN3DI/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=284&year=2023",
+      "ids": {
+        "openstates": "ocd-person/c6f087db-713b-43c2-b557-7306f62ee15c"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/mahina-poepoe-63OP1Lg3Mvg3UpZaRRN3DI/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "f2d1de1a-c206-46f7-8c5f-a6193229642f": {
+      "id": "ocd-person/f2d1de1a-c206-46f7-8c5f-a6193229642f",
+      "displayName": "Mark Hashem",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "19",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Hashem.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Hashem.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/rephashem.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senhashem.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/MHashem.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2d1de1a-c206-46f7-8c5f-a6193229642f",
+      "email": "rephashem@capitol.hawaii.gov",
+      "phone": "808-586-6510",
+      "fax": null,
+      "address": "State Capitol Room 424, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6510",
+          "fax": null,
+          "address": "State Capitol Room 424, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/mark-hashem-7OC3HJC5nySGkLPRQnZURr/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=hashem&year=2019",
+      "ids": {
+        "openstates": "ocd-person/f2d1de1a-c206-46f7-8c5f-a6193229642f"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/mark-hashem-7OC3HJC5nySGkLPRQnZURr/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "fb23dd18-ee42-45da-9fc5-8379ced56c88": {
+      "id": "ocd-person/fb23dd18-ee42-45da-9fc5-8379ced56c88",
+      "displayName": "Matthias Kusch",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "1",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kusch.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkusch.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkusch.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/MKusch.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb23dd18-ee42-45da-9fc5-8379ced56c88",
+      "email": "repkusch@capitol.hawaii.gov",
+      "phone": "808-586-6680",
+      "fax": null,
+      "address": "State Capitol Room 311, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6680",
+          "fax": null,
+          "address": "State Capitol Room 311, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/matthias-kusch-7dtSktaOh6qZZc1N70KOpE/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=297&year=2024",
+      "ids": {
+        "openstates": "ocd-person/fb23dd18-ee42-45da-9fc5-8379ced56c88"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/matthias-kusch-7dtSktaOh6qZZc1N70KOpE/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "12d661c2-2391-4504-973d-e905022d3134": {
+      "id": "ocd-person/12d661c2-2391-4504-973d-e905022d3134",
+      "displayName": "Mike Lee",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "50",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/leemichael.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Lee.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/replee.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senlee.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/MLee.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/12d661c2-2391-4504-973d-e905022d3134",
+      "email": "replee@capitol.hawaii.gov",
+      "phone": "808-586-6480",
+      "fax": "808-586-6481",
+      "address": "State Capitol Room 322, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6480",
+          "fax": "808-586-6481",
+          "address": "State Capitol Room 322, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/mike-lee-ZXpkU4U7yU9kmDHpZ22Vg/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=305",
+      "ids": {
+        "openstates": "ocd-person/12d661c2-2391-4504-973d-e905022d3134"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/mike-lee-ZXpkU4U7yU9kmDHpZ22Vg/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4": {
+      "id": "ocd-person/aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4",
+      "displayName": "Nadine Nakamura",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "15",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Nakamura.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Nakamura.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repnakamura.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sennakamura.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/NNakamura.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4",
+      "email": "repnakamura@capitol.hawaii.gov",
+      "phone": "808-586-6100",
+      "fax": null,
+      "address": "State Capitol Room 431, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6100",
+          "fax": null,
+          "address": "State Capitol Room 431, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/nadine-nakamura-5B7qnXXROQMveuLOcbwD5A/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=100&year=2023",
+      "ids": {
+        "openstates": "ocd-person/aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/nadine-nakamura-5B7qnXXROQMveuLOcbwD5A/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "43795702-8cb7-40a5-945d-80fca537e085": {
+      "id": "ocd-person/43795702-8cb7-40a5-945d-80fca537e085",
+      "displayName": "Nicole Lowen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "7",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Lowen.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Lowen.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/replowen.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senlowen.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/NLowen.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/43795702-8cb7-40a5-945d-80fca537e085",
+      "email": "replowen@capitol.hawaii.gov",
+      "phone": "808-586-8400",
+      "fax": null,
+      "address": "State Capitol Room 436, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8400",
+          "fax": null,
+          "address": "State Capitol Room 436, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/nicole-lowen-23JwBAU3ZV56Q9dxVsBhxd/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=lowen&year=2019",
+      "ids": {
+        "openstates": "ocd-person/43795702-8cb7-40a5-945d-80fca537e085"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/nicole-lowen-23JwBAU3ZV56Q9dxVsBhxd/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "cbf4fe33-42cf-41c2-b689-5e4c0ff150f6": {
+      "id": "ocd-person/cbf4fe33-42cf-41c2-b689-5e4c0ff150f6",
+      "displayName": "Sam Kong",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "33",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kong.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kong.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkong.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkong.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/SKong.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbf4fe33-42cf-41c2-b689-5e4c0ff150f6",
+      "email": "repkong@capitol.hawaii.gov",
+      "phone": "808-586-8455",
+      "fax": null,
+      "address": "State Capitol Room 425, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8455",
+          "fax": null,
+          "address": "State Capitol Room 425, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/sam-kong-6CrP4oWESkTLebdng8DHwE/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=kong&year=2019",
+      "ids": {
+        "openstates": "ocd-person/cbf4fe33-42cf-41c2-b689-5e4c0ff150f6"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/sam-kong-6CrP4oWESkTLebdng8DHwE/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "78cc3d2c-31b6-421f-a666-5a96ca3fe65a": {
+      "id": "ocd-person/78cc3d2c-31b6-421f-a666-5a96ca3fe65a",
+      "displayName": "Scot Matayoshi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "49",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Matayoshi.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Matayoshi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmatayoshi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmatayoshi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/SMatayoshi.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/78cc3d2c-31b6-421f-a666-5a96ca3fe65a",
+      "email": "repmatayoshi@capitol.hawaii.gov",
+      "phone": "808-586-8470",
+      "fax": null,
+      "address": "State Capitol Room 433, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8470",
+          "fax": null,
+          "address": "State Capitol Room 433, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/scot-matayoshi-3fwPpnkV6JghFXrNDEgPJi/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=Matayoshi&year=2019",
+      "ids": {
+        "openstates": "ocd-person/78cc3d2c-31b6-421f-a666-5a96ca3fe65a"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/scot-matayoshi-3fwPpnkV6JghFXrNDEgPJi/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "078931f6-9caa-4ba0-9f53-2b27e13ed400": {
+      "id": "ocd-person/078931f6-9caa-4ba0-9f53-2b27e13ed400",
+      "displayName": "Sean Quinlan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "47",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Quinlan.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Quinlan.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repquinlan.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senquinlan.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/SQuinlan.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/078931f6-9caa-4ba0-9f53-2b27e13ed400",
+      "email": "repquinlan@capitol.hawaii.gov",
+      "phone": "808-586-6380",
+      "fax": null,
+      "address": "State Capitol Room 439, 415 S. Beretania St, Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6380",
+          "fax": null,
+          "address": "State Capitol Room 439, 415 S. Beretania St, Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/sean-quinlan-EDdy3gvtLPNnBM3jyMGu0/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=quinlan&year=2019",
+      "ids": {
+        "openstates": "ocd-person/078931f6-9caa-4ba0-9f53-2b27e13ed400"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/sean-quinlan-EDdy3gvtLPNnBM3jyMGu0/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "58181d36-e194-462d-a3cb-b3ab7615fbf9": {
+      "id": "ocd-person/58181d36-e194-462d-a3cb-b3ab7615fbf9",
+      "displayName": "Shirley Templo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "30",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Shirley_Ann_Templo.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Templo.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reptemplo.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sentemplo.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/STemplo.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/58181d36-e194-462d-a3cb-b3ab7615fbf9",
+      "email": "reptemplo@capitol.hawaii.gov",
+      "phone": "808-586-6010",
+      "fax": null,
+      "address": "State Capitol Room 317, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6010",
+          "fax": null,
+          "address": "State Capitol Room 317, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/shirley-templo-2gELO17FDeRlq5t1krrOC9/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=303",
+      "ids": {
+        "openstates": "ocd-person/58181d36-e194-462d-a3cb-b3ab7615fbf9"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/shirley-templo-2gELO17FDeRlq5t1krrOC9/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "6311f34d-9611-42be-be12-017fcc0f7aa6": {
+      "id": "ocd-person/6311f34d-9611-42be-be12-017fcc0f7aa6",
+      "displayName": "Sue Lee Loy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "2",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/SusanLeeLoy2024.png",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Loy.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reploy.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senloy.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/SLoy.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/6311f34d-9611-42be-be12-017fcc0f7aa6",
+      "email": "repleeloy@capitol.hawaii.gov",
+      "phone": "808-586-6120",
+      "fax": null,
+      "address": "State Capitol Room 332, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6120",
+          "fax": null,
+          "address": "State Capitol Room 332, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/sue-lee-loy-30wRVgwyhaSSzxRbUxmzlW/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=298",
+      "ids": {
+        "openstates": "ocd-person/6311f34d-9611-42be-be12-017fcc0f7aa6"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/sue-lee-loy-30wRVgwyhaSSzxRbUxmzlW/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "3c16b940-790f-43f2-946d-998b6177dc5a": {
+      "id": "ocd-person/3c16b940-790f-43f2-946d-998b6177dc5a",
+      "displayName": "Terez Amato",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "11",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Amato.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Amato.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repamato.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senamato.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/TAmato.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/3c16b940-790f-43f2-946d-998b6177dc5a",
+      "email": "repamato@capitol.hawaii.gov",
+      "phone": "808-586-8525",
+      "fax": null,
+      "address": "State Capitol Room 328, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8525",
+          "fax": null,
+          "address": "State Capitol Room 328, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/terez-amato-1pNvJCtZ17vKOZtLem0Joo/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=250&year=2023",
+      "ids": {
+        "openstates": "ocd-person/3c16b940-790f-43f2-946d-998b6177dc5a"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/terez-amato-1pNvJCtZ17vKOZtLem0Joo/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "bce62096-6c4d-4923-8826-7f67a6aaf35d": {
+      "id": "ocd-person/bce62096-6c4d-4923-8826-7f67a6aaf35d",
+      "displayName": "Tina Grandinetti",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "20",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Anthony_Miranda_20240808_093602.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Grandinetti.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repgrandinetti.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sengrandinetti.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/TGrandinetti.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/bce62096-6c4d-4923-8826-7f67a6aaf35d",
+      "email": "repgrandinetti@capitol.hawaii.gov",
+      "phone": "808-586-6310",
+      "fax": null,
+      "address": "State Capitol Room 304, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6310",
+          "fax": null,
+          "address": "State Capitol Room 304, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/tina-grandinetti-5kRj0W9ebPUBmx7ARADsB3/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=299",
+      "ids": {
+        "openstates": "ocd-person/bce62096-6c4d-4923-8826-7f67a6aaf35d"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/tina-grandinetti-5kRj0W9ebPUBmx7ARADsB3/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "9957f6f1-9231-45b3-940f-2122c1caf3f7": {
+      "id": "ocd-person/9957f6f1-9231-45b3-940f-2122c1caf3f7",
+      "displayName": "Trish La Chica",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "37",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LaChica.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Chica.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repchica.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senchica.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/TChica.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/9957f6f1-9231-45b3-940f-2122c1caf3f7",
+      "email": "replachica@capitol.hawaii.gov",
+      "phone": "808-586-6150",
+      "fax": null,
+      "address": "State Capitol Room 441, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6150",
+          "fax": null,
+          "address": "State Capitol Room 441, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/trish-la-chica-4fM1bqOtUehqgEuyRUk1rD/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=292&year=2023",
+      "ids": {
+        "openstates": "ocd-person/9957f6f1-9231-45b3-940f-2122c1caf3f7"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/trish-la-chica-4fM1bqOtUehqgEuyRUk1rD/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "6fb71afb-6ce8-4f21-ad16-a7255ca2bfec": {
+      "id": "ocd-person/6fb71afb-6ce8-4f21-ad16-a7255ca2bfec",
+      "displayName": "Tyson Miyake",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-hi",
+      "district": "10",
+      "state": null,
+      "roleTitle": "Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Miyake.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmiyake.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmiyake.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/TMiyake.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/6fb71afb-6ce8-4f21-ad16-a7255ca2bfec",
+      "email": "repmiyake@capitol.hawaii.gov",
+      "phone": "808-586-9444",
+      "fax": null,
+      "address": "State Capitol Room 421, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9444",
+          "fax": null,
+          "address": "State Capitol Room 421, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/tyson-miyake-3OnpJfIoeTvEHhqbz9BHBc/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=294",
+      "ids": {
+        "openstates": "ocd-person/6fb71afb-6ce8-4f21-ad16-a7255ca2bfec"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/tyson-miyake-3OnpJfIoeTvEHhqbz9BHBc/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "d31a4d99-d6f1-42f8-b902-b6bff3c667e8": {
+      "id": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+      "displayName": "Angus McKelvey",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "6",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/mckelvey.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/McKelvey.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmckelvey.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmckelvey.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/AMcKelvey.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+      "email": "senmckelvey@capitol.hawaii.gov",
+      "phone": "808-586-6070",
+      "fax": null,
+      "address": "State Capitol Room 221, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6070",
+          "fax": null,
+          "address": "State Capitol Room 221, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/angus-mckelvey-6QLOtaPj5aPUCZ3icSeBAG/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=mckelvey&year=2019",
+      "ids": {
+        "openstates": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/angus-mckelvey-6QLOtaPj5aPUCZ3icSeBAG/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "22139704-8a26-4f4a-8a03-989990c21f37": {
+      "id": "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37",
+      "displayName": "Brandon Elefante",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "16",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/elefante.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Elefante.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repelefante.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senelefante.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/BElefante.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37",
+      "email": "senelefante@capitol.hawaii.gov",
+      "phone": "808-586-6230",
+      "fax": null,
+      "address": "State Capitol Room 217, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6230",
+          "fax": null,
+          "address": "State Capitol Room 217, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/brandon-elefante-12Igt1IYDitA6J0EwbfKEx/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=229&year=2023",
+      "ids": {
+        "openstates": "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/brandon-elefante-12Igt1IYDitA6J0EwbfKEx/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "be1149eb-5b0c-48fb-b9f2-9bee875479cc": {
+      "id": "ocd-person/be1149eb-5b0c-48fb-b9f2-9bee875479cc",
+      "displayName": "Brenton Awa",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "23",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/awa.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Awa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senawa.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/BAwa.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/be1149eb-5b0c-48fb-b9f2-9bee875479cc",
+      "email": "senawa@capitol.hawaii.gov",
+      "phone": "808-586-7330",
+      "fax": null,
+      "address": "State Capitol Room 203, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-7330",
+          "fax": null,
+          "address": "State Capitol Room 203, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/brenton-awa-5meRTIqByfWwUMStwwHG3w/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=225&year=2023",
+      "ids": {
+        "openstates": "ocd-person/be1149eb-5b0c-48fb-b9f2-9bee875479cc"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/brenton-awa-5meRTIqByfWwUMStwwHG3w/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "ca85a087-4a1f-450b-9386-11c13eb8c280": {
+      "id": "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280",
+      "displayName": "Carol Fukunaga",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "11",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/fukunaga.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Fukunaga.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repfukunaga.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senfukunaga.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/CFukunaga.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280",
+      "email": "senfukunaga@capitol.hawaii.gov",
+      "phone": "808-586-6460",
+      "fax": null,
+      "address": "State Capitol Room 216, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6460",
+          "fax": null,
+          "address": "State Capitol Room 216, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/carol-fukunaga-6A9W6NwtqptJZ7yz2J4Vvc/",
+      "capitolUrl": "https://capitol.hawaii.gov//memberpage.aspx?member=fukunaga",
+      "ids": {
+        "openstates": "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/carol-fukunaga-6A9W6NwtqptJZ7yz2J4Vvc/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "3484e323-b1a2-4c41-ad9f-8153445f8cd4": {
+      "id": "ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4",
+      "displayName": "Chris Lee",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "25",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/clee.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Lee.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/replee.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senlee.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/CLee.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4",
+      "email": "senlee@capitol.hawaii.gov",
+      "phone": "808-587-8388",
+      "fax": null,
+      "address": "State Capitol Room 214, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-587-8388",
+          "fax": null,
+          "address": "State Capitol Room 214, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/chris-lee-1b6KV1jAm8D2aT1kblhfkK/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=clee&year=2019",
+      "ids": {
+        "openstates": "ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/chris-lee-1b6KV1jAm8D2aT1kblhfkK/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "f0a277d4-dbc5-4dfe-952b-bdee42260d39": {
+      "id": "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39",
+      "displayName": "Danielle Bass",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "18",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Bass.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repbass.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senbass.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DBass.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39",
+      "email": "senbass@capitol.hawaii.gov",
+      "phone": "808-586-7100",
+      "fax": "808-586-7100",
+      "address": "State Capitol Room 225, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-7100",
+          "fax": "808-586-7100",
+          "address": "State Capitol Room 225, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/danielle-bass-7K4PCyhCvXAZUR3Atx9WLR/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=313",
+      "ids": {
+        "openstates": "ocd-person/f0a277d4-dbc5-4dfe-952b-bdee42260d39"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/danielle-bass-7K4PCyhCvXAZUR3Atx9WLR/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "f196e943-c8d6-4a35-96c2-252171c6529a": {
+      "id": "ocd-person/f196e943-c8d6-4a35-96c2-252171c6529a",
+      "displayName": "Donna Kim",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "14",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/kim.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kim.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkim.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkim.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DKim.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/f196e943-c8d6-4a35-96c2-252171c6529a",
+      "email": "senkim@capitol.hawaii.gov",
+      "phone": "808-587-7200",
+      "fax": null,
+      "address": "State Capitol Room 218, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-587-7200",
+          "fax": null,
+          "address": "State Capitol Room 218, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/donna-kim-7Ls7HKEvocluW9G5SQRatm/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=kim&year=2019",
+      "ids": {
+        "openstates": "ocd-person/f196e943-c8d6-4a35-96c2-252171c6529a"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/donna-kim-7Ls7HKEvocluW9G5SQRatm/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "0a9ef1d8-8fec-48f4-963c-50f39332cfa7": {
+      "id": "ocd-person/0a9ef1d8-8fec-48f4-963c-50f39332cfa7",
+      "displayName": "Donovan Dela Cruz",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "17",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/delacruz.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Cruz.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repcruz.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sencruz.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DCruz.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/0a9ef1d8-8fec-48f4-963c-50f39332cfa7",
+      "email": "sendelacruz@capitol.hawaii.gov",
+      "phone": "808-586-6090",
+      "fax": null,
+      "address": "State Capitol Room 208, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6090",
+          "fax": null,
+          "address": "State Capitol Room 208, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/donovan-dela-cruz-K2YnH1nyBID4JjyvWiuut/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=delacruz&year=2019",
+      "ids": {
+        "openstates": "ocd-person/0a9ef1d8-8fec-48f4-963c-50f39332cfa7"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/donovan-dela-cruz-K2YnH1nyBID4JjyvWiuut/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "e75469cc-851a-4e63-9908-9e63b5215448": {
+      "id": "ocd-person/e75469cc-851a-4e63-9908-9e63b5215448",
+      "displayName": "Dru Kanuha",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "3",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/kanuha.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kanuha.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkanuha.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkanuha.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DKanuha.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/e75469cc-851a-4e63-9908-9e63b5215448",
+      "email": "senkanuha@capitol.hawaii.gov",
+      "phone": "808-586-9385",
+      "fax": null,
+      "address": "State Capitol Room 206, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-9385",
+          "fax": null,
+          "address": "State Capitol Room 206, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/dru-kanuha-72VnsX61DtJ3tdygyc8P3A/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=kanuha&year=2019",
+      "ids": {
+        "openstates": "ocd-person/e75469cc-851a-4e63-9908-9e63b5215448"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/dru-kanuha-72VnsX61DtJ3tdygyc8P3A/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df": {
+      "id": "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+      "displayName": "Glenn Wakai",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "15",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/wakai.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Wakai.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repwakai.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senwakai.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/GWakai.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+      "email": "senwakai@capitol.hawaii.gov",
+      "phone": "808-586-8585",
+      "fax": null,
+      "address": "State Capitol Room 407, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8585",
+          "fax": null,
+          "address": "State Capitol Room 407, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/glenn-wakai-2tB4aMvtK6PyoNYeMAANCB/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=wakai&year=2019",
+      "ids": {
+        "openstates": "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/glenn-wakai-2tB4aMvtK6PyoNYeMAANCB/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "07ed1559-820e-4ea1-803e-024ce5359a87": {
+      "id": "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
+      "displayName": "Jarrett Keohokalole",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "24",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/keohokalole.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Keohokalole.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkeohokalole.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkeohokalole.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JKeohokalole.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
+      "email": "senkeohokalole@capitol.hawaii.gov",
+      "phone": "808-587-7215",
+      "fax": null,
+      "address": "State Capitol Room 205, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-587-7215",
+          "fax": null,
+          "address": "State Capitol Room 205, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/jarrett-keohokalole-ExICzvaUDh4WHGbkJ6aQh/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=jkeohokalole&year=2019",
+      "ids": {
+        "openstates": "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/jarrett-keohokalole-ExICzvaUDh4WHGbkJ6aQh/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "cac74229-bacc-4358-8208-23cdac57d57c": {
+      "id": "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
+      "displayName": "Joy San Buenaventura",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "2",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sanbuenaventura.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Buenaventura.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repbuenaventura.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senbuenaventura.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/JBuenaventura.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
+      "email": "sensanbuenaventura@capitol.hawaii.gov",
+      "phone": "808-586-6890",
+      "fax": null,
+      "address": "State Capitol Room 213, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6890",
+          "fax": null,
+          "address": "State Capitol Room 213, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/joy-san-buenaventura-6AdVht1FRWHLrjzdM7r28y/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=Sanbuenaventura&year=2019",
+      "ids": {
+        "openstates": "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/joy-san-buenaventura-6AdVht1FRWHLrjzdM7r28y/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "099756de-3b84-4531-b5da-6d1c5d4c89ee": {
+      "id": "ocd-person/099756de-3b84-4531-b5da-6d1c5d4c89ee",
+      "displayName": "Karl Rhoads",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "13",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/rhoads.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Rhoads.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reprhoads.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senrhoads.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/KRhoads.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/099756de-3b84-4531-b5da-6d1c5d4c89ee",
+      "email": "senrhoads@capitol.hawaii.gov",
+      "phone": "808-586-6130",
+      "fax": null,
+      "address": "State Capitol Room 228, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6130",
+          "fax": null,
+          "address": "State Capitol Room 228, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/karl-rhoads-I65mIO3eSdW2Iz6JvdCFa/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=krhoads&year=2019",
+      "ids": {
+        "openstates": "ocd-person/099756de-3b84-4531-b5da-6d1c5d4c89ee"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/karl-rhoads-I65mIO3eSdW2Iz6JvdCFa/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "e6bafd21-a2de-41b8-8139-fcbf5ea94cf4": {
+      "id": "ocd-person/e6bafd21-a2de-41b8-8139-fcbf5ea94cf4",
+      "displayName": "Kurt Fevella",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "20",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/fevella.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Fevella.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repfevella.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senfevella.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/KFevella.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/e6bafd21-a2de-41b8-8139-fcbf5ea94cf4",
+      "email": "senfevella@capitol.hawaii.gov",
+      "phone": "808-586-6360",
+      "fax": null,
+      "address": "State Capitol Room 231, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6360",
+          "fax": null,
+          "address": "State Capitol Room 231, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/kurt-fevella-71NgjlPj7PexbLzXAQgpca/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=fevella&year=2019",
+      "ids": {
+        "openstates": "ocd-person/e6bafd21-a2de-41b8-8139-fcbf5ea94cf4"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/kurt-fevella-71NgjlPj7PexbLzXAQgpca/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "94e42ecd-2e4d-4502-8b50-c1c6324617f1": {
+      "id": "ocd-person/94e42ecd-2e4d-4502-8b50-c1c6324617f1",
+      "displayName": "Les Ihara",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "10",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/ihara.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Ihara.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repihara.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senihara.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LIhara.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/94e42ecd-2e4d-4502-8b50-c1c6324617f1",
+      "email": "senihara@capitol.hawaii.gov",
+      "phone": "808-586-6250",
+      "fax": null,
+      "address": "State Capitol Room 220, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6250",
+          "fax": null,
+          "address": "State Capitol Room 220, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/les-ihara-4Wx8wQrwU4tLza0S38YBJR/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=ihara&year=2019",
+      "ids": {
+        "openstates": "ocd-person/94e42ecd-2e4d-4502-8b50-c1c6324617f1"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/les-ihara-4Wx8wQrwU4tLza0S38YBJR/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "77991a5e-d7df-4282-b1cc-2398c56c18cc": {
+      "id": "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc",
+      "displayName": "Lorraine Inouye",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "1",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/inouye.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Inouye.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repinouye.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/seninouye.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LInouye.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc",
+      "email": "seninouye@capitol.hawaii.gov",
+      "phone": "808-586-7335",
+      "fax": null,
+      "address": "State Capitol Room 210, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-7335",
+          "fax": null,
+          "address": "State Capitol Room 210, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/lorraine-inouye-3dg3Q7Vh3qrwpfttNWWe3I/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=181&year=2023",
+      "ids": {
+        "openstates": "ocd-person/77991a5e-d7df-4282-b1cc-2398c56c18cc"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/lorraine-inouye-3dg3Q7Vh3qrwpfttNWWe3I/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2": {
+      "id": "ocd-person/d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2",
+      "displayName": "Lynn DeCoite",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "7",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/decoite.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DeCoite.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repdecoite.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sendecoite.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/LDeCoite.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2",
+      "email": "sendecoite@capitol.hawaii.gov",
+      "phone": "808-587-7225",
+      "fax": null,
+      "address": "State Capitol Room 230, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-587-7225",
+          "fax": null,
+          "address": "State Capitol Room 230, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/lynn-decoite-6YVsJSBbEdOO2rvccxRAAs/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=decoite&year=2019",
+      "ids": {
+        "openstates": "ocd-person/d76e8f2c-2e55-4d2a-94e4-c13cc0a9e5e2"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/lynn-decoite-6YVsJSBbEdOO2rvccxRAAs/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "9f87e7d6-a307-45ab-b384-96a8599dab56": {
+      "id": "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56",
+      "displayName": "Mike Gabbard",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "21",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/gabbard.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Gabbard.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repgabbard.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sengabbard.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/MGabbard.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56",
+      "email": "sengabbard@capitol.hawaii.gov",
+      "phone": "808-586-6830",
+      "fax": null,
+      "address": "State Capitol Room 201, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6830",
+          "fax": null,
+          "address": "State Capitol Room 201, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/mike-gabbard-4r1t7RHlFZSOWGWbV3nTr4/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=169&year=2023",
+      "ids": {
+        "openstates": "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/mike-gabbard-4r1t7RHlFZSOWGWbV3nTr4/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6": {
+      "id": "ocd-person/19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6",
+      "displayName": "Rachele Lamosao",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "19",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Lamosao.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Lamosao.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/replamosao.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senlamosao.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/RLamosao.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6",
+      "email": "senlamosao@capitol.hawaii.gov",
+      "phone": "808-586-6970",
+      "fax": null,
+      "address": "State Capitol Room 204, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6970",
+          "fax": null,
+          "address": "State Capitol Room 204, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/rachele-lamosao-mVYVHp3sXi8pYsvRqlDWw/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=270&year=2023",
+      "ids": {
+        "openstates": "ocd-person/19b5116e-d2b7-4f4b-8d7d-f4dfcbcbe1d6"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/rachele-lamosao-mVYVHp3sXi8pYsvRqlDWw/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "3ca1b2e5-0c68-4be1-ba5b-b0d935b85e6f": {
+      "id": "ocd-person/3ca1b2e5-0c68-4be1-ba5b-b0d935b85e6f",
+      "displayName": "Ron Kouchi",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "8",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/kouchi.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Kouchi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repkouchi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senkouchi.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/RKouchi.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ca1b2e5-0c68-4be1-ba5b-b0d935b85e6f",
+      "email": "senkouchi@capitol.hawaii.gov",
+      "phone": "808-586-6030",
+      "fax": null,
+      "address": "State Capitol Room 409, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6030",
+          "fax": null,
+          "address": "State Capitol Room 409, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/ron-kouchi-1qPR2g5Xl6rYNmHHfEUNxv/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=kouchi&year=2019",
+      "ids": {
+        "openstates": "ocd-person/3ca1b2e5-0c68-4be1-ba5b-b0d935b85e6f"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/ron-kouchi-1qPR2g5Xl6rYNmHHfEUNxv/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "8a60db8b-b07f-45da-8169-46ddd043ce02": {
+      "id": "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02",
+      "displayName": "Samantha DeCorte",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "22",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/DeCorte.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repdecorte.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/sendecorte.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/SDeCorte.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02",
+      "email": "sendecorte@capitol.hawaii.gov",
+      "phone": "808-586-7793",
+      "fax": null,
+      "address": "State Capitol Room 223, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-7793",
+          "fax": null,
+          "address": "State Capitol Room 223, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/samantha-decorte-4D7Cig2O1H80B7tGiRzhMw/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=308",
+      "ids": {
+        "openstates": "ocd-person/8a60db8b-b07f-45da-8169-46ddd043ce02"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/samantha-decorte-4D7Cig2O1H80B7tGiRzhMw/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "7e04af29-c684-402f-a7b0-bdde0591197c": {
+      "id": "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c",
+      "displayName": "Sharon Moriwaki",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "12",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/moriwaki.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Moriwaki.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repmoriwaki.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senmoriwaki.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/SMoriwaki.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c",
+      "email": "senmoriwaki@capitol.hawaii.gov",
+      "phone": "808-586-6740",
+      "fax": null,
+      "address": "State Capitol Room 215, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6740",
+          "fax": null,
+          "address": "State Capitol Room 215, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/sharon-moriwaki-3pnAmTEDfZt4T5hv3WBZ7s/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=moriwaki&year=2019",
+      "ids": {
+        "openstates": "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/sharon-moriwaki-3pnAmTEDfZt4T5hv3WBZ7s/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "d6359473-e0b5-4040-8d7f-9d95a0518650": {
+      "id": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+      "displayName": "Stanley Chang",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "9",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/schang.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Chang.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/repchang.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senchang.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/SChang.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+      "email": "senchang@capitol.hawaii.gov",
+      "phone": "808-586-8420",
+      "fax": null,
+      "address": "State Capitol Room 226, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-8420",
+          "fax": null,
+          "address": "State Capitol Room 226, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/stanley-chang-6WCqKXsg6uAUsJ47sKXoHo/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=chang&year=2019",
+      "ids": {
+        "openstates": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/stanley-chang-6WCqKXsg6uAUsJ47sKXoHo/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "ff0ea974-b3aa-4261-aa1b-fa9cf74b3728": {
+      "id": "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728",
+      "displayName": "Tim Richards",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "4",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/richards.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Richards.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/reprichards.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senrichards.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/TRichards.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728",
+      "email": "senrichards@capitol.hawaii.gov",
+      "phone": "808-586-6760",
+      "fax": null,
+      "address": "State Capitol Room 202, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-6760",
+          "fax": null,
+          "address": "State Capitol Room 202, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/tim-richards-7lHk7ZW1lHHEZGJLKStxay/",
+      "capitolUrl": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=244&year=2023",
+      "ids": {
+        "openstates": "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/tim-richards-7lHk7ZW1lHHEZGJLKStxay/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    },
+    "3b99a717-698f-4bcf-a630-183bb63e623e": {
+      "id": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+      "displayName": "Troy Hashimoto",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-hi",
+      "district": "5",
+      "state": null,
+      "roleTitle": "Senator",
+      "isCurrent": true,
+      "photoURL": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Hashimoto.jpg",
+      "photoFallbacks": [
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/Hashimoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/rephashimoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/senhashimoto.jpg",
+        "https://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/THashimoto.jpg"
+      ],
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+      "email": "senhashimoto@capitol.hawaii.gov",
+      "phone": "808-586-7344",
+      "fax": null,
+      "address": "State Capitol Room 222, 415 S. Beretania St., Honolulu, HI 96813",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "808-586-7344",
+          "fax": null,
+          "address": "State Capitol Room 222, 415 S. Beretania St., Honolulu, HI 96813"
+        }
+      ],
+      "profileUrl": "https://openstates.org/person/troy-hashimoto-1oSlXTQvbufy3p2muU3OP8/",
+      "capitolUrl": "https://capitol.hawaii.gov/memberpage.aspx?member=hashimoto&year=2019",
+      "ids": {
+        "openstates": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e"
+      },
+      "source": {
+        "kind": "openstates/people",
+        "url": "https://openstates.org/person/troy-hashimoto-1oSlXTQvbufy3p2muU3OP8/"
+      },
+      "updatedAt": "2026-11-30T02:54:51Z"
+    }
+  },
+  "meta": {
+    "source": "openstates-api",
+    "count": 76
+  }
+}
