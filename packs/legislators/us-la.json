@@ -1,0 +1,3541 @@
+{
+  "jurisdictionId": "us-la",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 141,
+  "legislators": {
+    "ocd-person_0d1a7b74-9ed8-4d8c-a1fc-f2caafc3d364": {
+      "displayName": "Adam Bass",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen36.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0d1a7b74-9ed8-4d8c-a1fc-f2caafc3d364",
+      "email": "sen36@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0d1a7b74-9ed8-4d8c-a1fc-f2caafc3d364"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0d1a7b74-9ed8-4d8c-a1fc-f2caafc3d364",
+      "profileUrls": []
+    },
+    "ocd-person_5d1fade2-4678-406c-b4ed-657baed1db2b": {
+      "displayName": "Adrian Fisher",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d1fade2-4678-406c-b4ed-657baed1db2b",
+      "email": "hse016@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d1fade2-4678-406c-b4ed-657baed1db2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5d1fade2-4678-406c-b4ed-657baed1db2b",
+      "profileUrls": []
+    },
+    "ocd-person_3937cef1-8c62-428c-8837-aa6a6a8b60e7": {
+      "displayName": "Aimee Freeman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3937cef1-8c62-428c-8837-aa6a6a8b60e7",
+      "email": "hse098@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3937cef1-8c62-428c-8837-aa6a6a8b60e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3937cef1-8c62-428c-8837-aa6a6a8b60e7",
+      "profileUrls": []
+    },
+    "ocd-person_5032448a-7275-4a02-8dc1-d251cdde8ad9": {
+      "displayName": "Alan Seabaugh",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen31.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5032448a-7275-4a02-8dc1-d251cdde8ad9",
+      "email": "sen31@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5032448a-7275-4a02-8dc1-d251cdde8ad9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5032448a-7275-4a02-8dc1-d251cdde8ad9",
+      "profileUrls": []
+    },
+    "ocd-person_967fa557-fcdc-4a75-a13e-dabf05b85905": {
+      "displayName": "Alonzo Knox",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/967fa557-fcdc-4a75-a13e-dabf05b85905",
+      "email": "hse093@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/967fa557-fcdc-4a75-a13e-dabf05b85905"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/967fa557-fcdc-4a75-a13e-dabf05b85905",
+      "profileUrls": []
+    },
+    "ocd-person_a6a9544c-d12b-44cc-a52d-f2ec0e01f556": {
+      "displayName": "Annie Spell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep45.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a6a9544c-d12b-44cc-a52d-f2ec0e01f556",
+      "email": "hse045@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a6a9544c-d12b-44cc-a52d-f2ec0e01f556"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a6a9544c-d12b-44cc-a52d-f2ec0e01f556",
+      "profileUrls": []
+    },
+    "ocd-person_bd179bf7-f90d-4e3a-baea-a590c3002586": {
+      "displayName": "Barbara Freiberg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd179bf7-f90d-4e3a-baea-a590c3002586",
+      "email": "hse070@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd179bf7-f90d-4e3a-baea-a590c3002586"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd179bf7-f90d-4e3a-baea-a590c3002586",
+      "profileUrls": []
+    },
+    "ocd-person_ad514eed-2832-4ae3-a0c5-62d8f2721297": {
+      "displayName": "Barbara Carpenter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad514eed-2832-4ae3-a0c5-62d8f2721297",
+      "email": "carpenterb@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad514eed-2832-4ae3-a0c5-62d8f2721297"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad514eed-2832-4ae3-a0c5-62d8f2721297",
+      "profileUrls": []
+    },
+    "ocd-person_cbe53992-3b3c-4ec0-a94a-58ddf96e6edd": {
+      "displayName": "Beryl Amedée",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbe53992-3b3c-4ec0-a94a-58ddf96e6edd",
+      "email": "amedeeb@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbe53992-3b3c-4ec0-a94a-58ddf96e6edd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cbe53992-3b3c-4ec0-a94a-58ddf96e6edd",
+      "profileUrls": []
+    },
+    "ocd-person_5d15439d-4139-448a-8f61-25ab54e68b19": {
+      "displayName": "Beth Billings",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep56.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d15439d-4139-448a-8f61-25ab54e68b19",
+      "email": "hse056@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d15439d-4139-448a-8f61-25ab54e68b19"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5d15439d-4139-448a-8f61-25ab54e68b19",
+      "profileUrls": []
+    },
+    "ocd-person_b6e8a5cf-ec5c-494b-b9ff-efa0fb92e1c1": {
+      "displayName": "Beth Mizell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6e8a5cf-ec5c-494b-b9ff-efa0fb92e1c1",
+      "email": "mizellb@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6e8a5cf-ec5c-494b-b9ff-efa0fb92e1c1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6e8a5cf-ec5c-494b-b9ff-efa0fb92e1c1",
+      "profileUrls": []
+    },
+    "ocd-person_20547e38-711f-4012-9217-b739f4450b91": {
+      "displayName": "Bill Wheat",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen37.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20547e38-711f-4012-9217-b739f4450b91",
+      "email": "sen37@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20547e38-711f-4012-9217-b739f4450b91"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20547e38-711f-4012-9217-b739f4450b91",
+      "profileUrls": []
+    },
+    "ocd-person_8574f94d-93ed-49b0-a5f6-aa1832b5542a": {
+      "displayName": "Blake Miguez",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen22.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8574f94d-93ed-49b0-a5f6-aa1832b5542a",
+      "email": "sen22@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8574f94d-93ed-49b0-a5f6-aa1832b5542a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8574f94d-93ed-49b0-a5f6-aa1832b5542a",
+      "profileUrls": []
+    },
+    "ocd-person_7dac3861-2ffb-45ba-b690-a8e199eb2acd": {
+      "displayName": "Bob Hensgens",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7dac3861-2ffb-45ba-b690-a8e199eb2acd",
+      "email": "sen26@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7dac3861-2ffb-45ba-b690-a8e199eb2acd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7dac3861-2ffb-45ba-b690-a8e199eb2acd",
+      "profileUrls": []
+    },
+    "ocd-person_cfe19d33-7048-4fb7-9d56-0fa0f5f985f5": {
+      "displayName": "Bob Owen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cfe19d33-7048-4fb7-9d56-0fa0f5f985f5",
+      "email": "sen01@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cfe19d33-7048-4fb7-9d56-0fa0f5f985f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cfe19d33-7048-4fb7-9d56-0fa0f5f985f5",
+      "profileUrls": []
+    },
+    "ocd-person_92439b80-4646-445b-939f-5414e309f183": {
+      "displayName": "Brach Myers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen23.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92439b80-4646-445b-939f-5414e309f183",
+      "email": "sen23@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92439b80-4646-445b-939f-5414e309f183"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92439b80-4646-445b-939f-5414e309f183",
+      "profileUrls": []
+    },
+    "ocd-person_9ffd05e6-a127-4896-b60e-fc2722fa8779": {
+      "displayName": "Brett Geymann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ffd05e6-a127-4896-b60e-fc2722fa8779",
+      "email": "hse035@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ffd05e6-a127-4896-b60e-fc2722fa8779"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9ffd05e6-a127-4896-b60e-fc2722fa8779",
+      "profileUrls": []
+    },
+    "ocd-person_96385d4e-bfae-4929-9845-502fd2ed2cc7": {
+      "displayName": "Brian Glorioso",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep90.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96385d4e-bfae-4929-9845-502fd2ed2cc7",
+      "email": "hse090@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96385d4e-bfae-4929-9845-502fd2ed2cc7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/96385d4e-bfae-4929-9845-502fd2ed2cc7",
+      "profileUrls": []
+    },
+    "ocd-person_90b6f6c3-9620-4fbb-8c23-f8ab7b163de7": {
+      "displayName": "Bryan Fontenot",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/90b6f6c3-9620-4fbb-8c23-f8ab7b163de7",
+      "email": "hse055@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/90b6f6c3-9620-4fbb-8c23-f8ab7b163de7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/90b6f6c3-9620-4fbb-8c23-f8ab7b163de7",
+      "profileUrls": []
+    },
+    "ocd-person_20def39d-ba5c-45d7-ba6c-5cf43590d4b0": {
+      "displayName": "Denise Marcelle",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep61.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20def39d-ba5c-45d7-ba6c-5cf43590d4b0",
+      "email": "marcelled@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20def39d-ba5c-45d7-ba6c-5cf43590d4b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20def39d-ba5c-45d7-ba6c-5cf43590d4b0",
+      "profileUrls": []
+    },
+    "ocd-person_871d5c01-9710-46f4-aeba-b321bdf11e30": {
+      "displayName": "Travis Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/871d5c01-9710-46f4-aeba-b321bdf11e30",
+      "email": "hse021@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/871d5c01-9710-46f4-aeba-b321bdf11e30"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/871d5c01-9710-46f4-aeba-b321bdf11e30",
+      "profileUrls": []
+    },
+    "ocd-person_75f165af-66d1-464e-99b0-4176b8636501": {
+      "displayName": "Caleb Kleinpeter",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/75f165af-66d1-464e-99b0-4176b8636501",
+      "email": "sen17@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75f165af-66d1-464e-99b0-4176b8636501"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/75f165af-66d1-464e-99b0-4176b8636501",
+      "profileUrls": []
+    },
+    "ocd-person_85a96a1b-a8a0-4ddd-acd7-9452b48f5ace": {
+      "displayName": "Candace Newell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/85a96a1b-a8a0-4ddd-acd7-9452b48f5ace",
+      "email": "hse099@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85a96a1b-a8a0-4ddd-acd7-9452b48f5ace"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/85a96a1b-a8a0-4ddd-acd7-9452b48f5ace",
+      "profileUrls": []
+    },
+    "ocd-person_a31429da-4cde-4dbe-9510-af2dfa8ab2ed": {
+      "displayName": "Chad Boyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep46.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a31429da-4cde-4dbe-9510-af2dfa8ab2ed",
+      "email": "hse046@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a31429da-4cde-4dbe-9510-af2dfa8ab2ed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a31429da-4cde-4dbe-9510-af2dfa8ab2ed",
+      "profileUrls": []
+    },
+    "ocd-person_75101b55-81b9-465a-8ec6-297fa75cdd07": {
+      "displayName": "Chance Henry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep42.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/75101b55-81b9-465a-8ec6-297fa75cdd07",
+      "email": "hse042@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75101b55-81b9-465a-8ec6-297fa75cdd07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/75101b55-81b9-465a-8ec6-297fa75cdd07",
+      "profileUrls": []
+    },
+    "ocd-person_2a4d4c31-ee06-4f32-a67b-c55db60502e4": {
+      "displayName": "Chuck Owen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a4d4c31-ee06-4f32-a67b-c55db60502e4",
+      "email": "hse030@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a4d4c31-ee06-4f32-a67b-c55db60502e4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2a4d4c31-ee06-4f32-a67b-c55db60502e4",
+      "profileUrls": []
+    },
+    "ocd-person_c58cdaf8-5e0d-4a0c-ac40-7e95c38ac83e": {
+      "displayName": "Chasity Martinez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c58cdaf8-5e0d-4a0c-ac40-7e95c38ac83e",
+      "email": "hse060@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c58cdaf8-5e0d-4a0c-ac40-7e95c38ac83e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c58cdaf8-5e0d-4a0c-ac40-7e95c38ac83e",
+      "profileUrls": []
+    },
+    "ocd-person_a07b757e-a57b-4dda-aa6a-7bf5e6b3561d": {
+      "displayName": "Chris Turner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a07b757e-a57b-4dda-aa6a-7bf5e6b3561d",
+      "email": "hse012@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a07b757e-a57b-4dda-aa6a-7bf5e6b3561d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a07b757e-a57b-4dda-aa6a-7bf5e6b3561d",
+      "profileUrls": []
+    },
+    "ocd-person_1175d9fd-94fc-4988-98ee-de8d0029de06": {
+      "displayName": "Dana Henry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1175d9fd-94fc-4988-98ee-de8d0029de06",
+      "email": "hse100@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1175d9fd-94fc-4988-98ee-de8d0029de06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1175d9fd-94fc-4988-98ee-de8d0029de06",
+      "profileUrls": []
+    },
+    "ocd-person_dc59ede6-164c-4fd4-adc1-7e080309776b": {
+      "displayName": "Danny McCormick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc59ede6-164c-4fd4-adc1-7e080309776b",
+      "email": "hse001@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc59ede6-164c-4fd4-adc1-7e080309776b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dc59ede6-164c-4fd4-adc1-7e080309776b",
+      "profileUrls": []
+    },
+    "ocd-person_2ace9f60-8f90-43ab-a45d-d1c64bdb7462": {
+      "displayName": "Daryl Deshotel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ace9f60-8f90-43ab-a45d-d1c64bdb7462",
+      "email": "hse028@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ace9f60-8f90-43ab-a45d-d1c64bdb7462"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ace9f60-8f90-43ab-a45d-d1c64bdb7462",
+      "profileUrls": []
+    },
+    "ocd-person_aefc2237-5913-4b96-9354-18fb7e58884c": {
+      "displayName": "Debbie Villio",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aefc2237-5913-4b96-9354-18fb7e58884c",
+      "email": "hse079@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aefc2237-5913-4b96-9354-18fb7e58884c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aefc2237-5913-4b96-9354-18fb7e58884c",
+      "profileUrls": []
+    },
+    "ocd-person_d107ae2b-6cb6-4545-a185-d63408f46033": {
+      "displayName": "Delisha Boyd",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d107ae2b-6cb6-4545-a185-d63408f46033",
+      "email": "hse102@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d107ae2b-6cb6-4545-a185-d63408f46033"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d107ae2b-6cb6-4545-a185-d63408f46033",
+      "profileUrls": []
+    },
+    "ocd-person_a900feca-75c7-434e-8d00-dd67170f2b01": {
+      "displayName": "Dennis Bamburg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep5.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a900feca-75c7-434e-8d00-dd67170f2b01",
+      "email": "hse005@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a900feca-75c7-434e-8d00-dd67170f2b01"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a900feca-75c7-434e-8d00-dd67170f2b01",
+      "profileUrls": []
+    },
+    "ocd-person_d3cae3e7-f6eb-4a9c-8c63-8719902f771d": {
+      "displayName": "Dixon McMakin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep68.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3cae3e7-f6eb-4a9c-8c63-8719902f771d",
+      "email": "hse068@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3cae3e7-f6eb-4a9c-8c63-8719902f771d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d3cae3e7-f6eb-4a9c-8c63-8719902f771d",
+      "profileUrls": []
+    },
+    "ocd-person_4661fe94-874c-4884-99a2-c60516c811ff": {
+      "displayName": "Dodie Horton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4661fe94-874c-4884-99a2-c60516c811ff",
+      "email": "hortond@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4661fe94-874c-4884-99a2-c60516c811ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4661fe94-874c-4884-99a2-c60516c811ff",
+      "profileUrls": []
+    },
+    "ocd-person_c725a955-93ff-415e-91df-a7398f823474": {
+      "displayName": "Doyle Boudreaux",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c725a955-93ff-415e-91df-a7398f823474",
+      "email": "hse039@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c725a955-93ff-415e-91df-a7398f823474"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c725a955-93ff-415e-91df-a7398f823474",
+      "profileUrls": []
+    },
+    "ocd-person_dcf2c7e1-e124-424c-ac0c-8d1e6600e970": {
+      "displayName": "Dustin Miller",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcf2c7e1-e124-424c-ac0c-8d1e6600e970",
+      "email": "millerd@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcf2c7e1-e124-424c-ac0c-8d1e6600e970"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dcf2c7e1-e124-424c-ac0c-8d1e6600e970",
+      "profileUrls": []
+    },
+    "ocd-person_9a91a848-9d01-46b6-84f1-cc868681e912": {
+      "displayName": "Ed Larvadain",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9a91a848-9d01-46b6-84f1-cc868681e912",
+      "email": "hse026@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9a91a848-9d01-46b6-84f1-cc868681e912"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9a91a848-9d01-46b6-84f1-cc868681e912",
+      "profileUrls": []
+    },
+    "ocd-person_807a71ac-5657-4933-add4-024d35529e38": {
+      "displayName": "Ed Murray",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/807a71ac-5657-4933-add4-024d35529e38",
+      "email": "hse097@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/807a71ac-5657-4933-add4-024d35529e38"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/807a71ac-5657-4933-add4-024d35529e38",
+      "profileUrls": []
+    },
+    "ocd-person_c89a156e-8426-4001-8364-94a179482d76": {
+      "displayName": "Eddie Lambert",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c89a156e-8426-4001-8364-94a179482d76",
+      "email": "lamberte@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c89a156e-8426-4001-8364-94a179482d76"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c89a156e-8426-4001-8364-94a179482d76",
+      "profileUrls": []
+    },
+    "ocd-person_efdf7ee4-4d37-4e57-8f0c-e0db52ee7f70": {
+      "displayName": "Edmond Jordan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/efdf7ee4-4d37-4e57-8f0c-e0db52ee7f70",
+      "email": "jordane@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/efdf7ee4-4d37-4e57-8f0c-e0db52ee7f70"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/efdf7ee4-4d37-4e57-8f0c-e0db52ee7f70",
+      "profileUrls": []
+    },
+    "ocd-person_1899dc2e-bac6-4951-b3fc-87ea5e2d4969": {
+      "displayName": "Ed Price",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1899dc2e-bac6-4951-b3fc-87ea5e2d4969",
+      "email": "pricee@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1899dc2e-bac6-4951-b3fc-87ea5e2d4969"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1899dc2e-bac6-4951-b3fc-87ea5e2d4969",
+      "profileUrls": []
+    },
+    "ocd-person_9661594c-df1e-402a-b2c5-fe2c88366506": {
+      "displayName": "Emily Chenevert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep66.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9661594c-df1e-402a-b2c5-fe2c88366506",
+      "email": "hse066@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9661594c-df1e-402a-b2c5-fe2c88366506"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9661594c-df1e-402a-b2c5-fe2c88366506",
+      "profileUrls": []
+    },
+    "ocd-person_040e17ea-a4d0-47ce-8f45-527a6bdc83a7": {
+      "displayName": "Foy Gadberry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/040e17ea-a4d0-47ce-8f45-527a6bdc83a7",
+      "email": "hse015@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/040e17ea-a4d0-47ce-8f45-527a6bdc83a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/040e17ea-a4d0-47ce-8f45-527a6bdc83a7",
+      "profileUrls": []
+    },
+    "ocd-person_7796b73e-f06a-4d0b-8a85-cfde955a4cd1": {
+      "displayName": "Francis Thompson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7796b73e-f06a-4d0b-8a85-cfde955a4cd1",
+      "email": "thompsof@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7796b73e-f06a-4d0b-8a85-cfde955a4cd1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7796b73e-f06a-4d0b-8a85-cfde955a4cd1",
+      "profileUrls": []
+    },
+    "ocd-person_a8344aaa-aff7-42b3-b1a2-59539191fbb2": {
+      "displayName": "Franklin Foil",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8344aaa-aff7-42b3-b1a2-59539191fbb2",
+      "email": "foilf@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8344aaa-aff7-42b3-b1a2-59539191fbb2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8344aaa-aff7-42b3-b1a2-59539191fbb2",
+      "profileUrls": []
+    },
+    "ocd-person_60ffe8d0-0469-4eca-a69a-deec93c203b3": {
+      "displayName": "Gary Carter",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/60ffe8d0-0469-4eca-a69a-deec93c203b3",
+      "email": "carterg@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60ffe8d0-0469-4eca-a69a-deec93c203b3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60ffe8d0-0469-4eca-a69a-deec93c203b3",
+      "profileUrls": []
+    },
+    "ocd-person_c5ea395a-7594-4585-b193-000e05f08005": {
+      "displayName": "Beau Beaullieu",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5ea395a-7594-4585-b193-000e05f08005",
+      "email": "hse048@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5ea395a-7594-4585-b193-000e05f08005"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c5ea395a-7594-4585-b193-000e05f08005",
+      "profileUrls": []
+    },
+    "ocd-person_379e9992-463c-4188-9702-668457a75c3d": {
+      "displayName": "Gerald Boudreaux",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/379e9992-463c-4188-9702-668457a75c3d",
+      "email": "boudreauxg@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/379e9992-463c-4188-9702-668457a75c3d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/379e9992-463c-4188-9702-668457a75c3d",
+      "profileUrls": []
+    },
+    "ocd-person_25923053-3679-443e-bbb1-e2f63a50585c": {
+      "displayName": "Glen Womack",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/25923053-3679-443e-bbb1-e2f63a50585c",
+      "email": "sen32@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25923053-3679-443e-bbb1-e2f63a50585c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25923053-3679-443e-bbb1-e2f63a50585c",
+      "profileUrls": []
+    },
+    "ocd-person_77166b5f-e299-431c-869d-ab2fff79cd33": {
+      "displayName": "Greg Miller",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen19.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77166b5f-e299-431c-869d-ab2fff79cd33",
+      "email": "sen19@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77166b5f-e299-431c-869d-ab2fff79cd33"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77166b5f-e299-431c-869d-ab2fff79cd33",
+      "profileUrls": []
+    },
+    "ocd-person_aa2da413-7e13-4c2b-93e8-784edc0a495e": {
+      "displayName": "Heather Cloud",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa2da413-7e13-4c2b-93e8-784edc0a495e",
+      "email": "sen28@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa2da413-7e13-4c2b-93e8-784edc0a495e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aa2da413-7e13-4c2b-93e8-784edc0a495e",
+      "profileUrls": []
+    },
+    "ocd-person_684d1cc7-cce3-4545-a6ab-d689c7c56105": {
+      "displayName": "Cameron Henry",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/684d1cc7-cce3-4545-a6ab-d689c7c56105",
+      "email": "henryc@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/684d1cc7-cce3-4545-a6ab-d689c7c56105"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/684d1cc7-cce3-4545-a6ab-d689c7c56105",
+      "profileUrls": []
+    },
+    "ocd-person_2ed9a2e2-0f61-4de1-af10-e9e0dbf02492": {
+      "displayName": "Jack McFarland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ed9a2e2-0f61-4de1-af10-e9e0dbf02492",
+      "email": "mcfarlandj@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ed9a2e2-0f61-4de1-af10-e9e0dbf02492"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ed9a2e2-0f61-4de1-af10-e9e0dbf02492",
+      "profileUrls": []
+    },
+    "ocd-person_bfe2d39a-39a1-4992-86cd-6ab25767de92": {
+      "displayName": "Jacob Braud",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep105.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bfe2d39a-39a1-4992-86cd-6ab25767de92",
+      "email": "hse105@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bfe2d39a-39a1-4992-86cd-6ab25767de92"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bfe2d39a-39a1-4992-86cd-6ab25767de92",
+      "profileUrls": []
+    },
+    "ocd-person_80ea23c0-16f8-4a57-aa48-2c5cf478a3e1": {
+      "displayName": "Jacob Landry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep49.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80ea23c0-16f8-4a57-aa48-2c5cf478a3e1",
+      "email": "hse049@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80ea23c0-16f8-4a57-aa48-2c5cf478a3e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80ea23c0-16f8-4a57-aa48-2c5cf478a3e1",
+      "profileUrls": []
+    },
+    "ocd-person_daa3d2db-d395-4c08-9020-b90d6bc2c498": {
+      "displayName": "Jason DeWitt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep25.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/daa3d2db-d395-4c08-9020-b90d6bc2c498",
+      "email": "hse025@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/daa3d2db-d395-4c08-9020-b90d6bc2c498"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/daa3d2db-d395-4c08-9020-b90d6bc2c498",
+      "profileUrls": []
+    },
+    "ocd-person_ef1c54d6-d162-48d3-b3b5-b02da086c1ee": {
+      "displayName": "Jay Gallé",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep104.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef1c54d6-d162-48d3-b3b5-b02da086c1ee",
+      "email": "hse104@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef1c54d6-d162-48d3-b3b5-b02da086c1ee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef1c54d6-d162-48d3-b3b5-b02da086c1ee",
+      "profileUrls": []
+    },
+    "ocd-person_9d6aa1d9-76b2-41ad-a3e0-4fa86da08645": {
+      "displayName": "Jay Morris",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d6aa1d9-76b2-41ad-a3e0-4fa86da08645",
+      "email": "morrisjc@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d6aa1d9-76b2-41ad-a3e0-4fa86da08645"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9d6aa1d9-76b2-41ad-a3e0-4fa86da08645",
+      "profileUrls": []
+    },
+    "ocd-person_b96a872c-91bd-47ea-a50f-f82294b3d91b": {
+      "displayName": "Jeff Wiley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep81.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b96a872c-91bd-47ea-a50f-f82294b3d91b",
+      "email": "hse081@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b96a872c-91bd-47ea-a50f-f82294b3d91b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b96a872c-91bd-47ea-a50f-f82294b3d91b",
+      "profileUrls": []
+    },
+    "ocd-person_e8c847e2-5ee6-4f9c-a4e4-d7d8daa8464c": {
+      "displayName": "Jeremy Stine",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8c847e2-5ee6-4f9c-a4e4-d7d8daa8464c",
+      "email": "sen27@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8c847e2-5ee6-4f9c-a4e4-d7d8daa8464c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e8c847e2-5ee6-4f9c-a4e4-d7d8daa8464c",
+      "profileUrls": []
+    },
+    "ocd-person_9ae6b490-4fe0-435c-93fd-ad316e474204": {
+      "displayName": "Jeremy LaCombe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ae6b490-4fe0-435c-93fd-ad316e474204",
+      "email": "hse018@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ae6b490-4fe0-435c-93fd-ad316e474204"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9ae6b490-4fe0-435c-93fd-ad316e474204",
+      "profileUrls": []
+    },
+    "ocd-person_2dafe5b8-cb5a-411a-b270-322dcaf18293": {
+      "displayName": "Jerome Zeringue",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2dafe5b8-cb5a-411a-b270-322dcaf18293",
+      "email": "zeringuej@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2dafe5b8-cb5a-411a-b270-322dcaf18293"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2dafe5b8-cb5a-411a-b270-322dcaf18293",
+      "profileUrls": []
+    },
+    "ocd-person_95e28ef0-84f6-45ec-97fe-a58f360a2ad9": {
+      "displayName": "Jessica Domangue",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep53.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95e28ef0-84f6-45ec-97fe-a58f360a2ad9",
+      "email": "hse053@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95e28ef0-84f6-45ec-97fe-a58f360a2ad9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95e28ef0-84f6-45ec-97fe-a58f360a2ad9",
+      "profileUrls": []
+    },
+    "ocd-person_ce11601e-9a67-48a1-9408-b80943312303": {
+      "displayName": "Jimmy Harris",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce11601e-9a67-48a1-9408-b80943312303",
+      "email": "harrisj@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce11601e-9a67-48a1-9408-b80943312303"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ce11601e-9a67-48a1-9408-b80943312303",
+      "profileUrls": []
+    },
+    "ocd-person_3c0eeaa2-cf62-4b17-9b62-2531c078dd42": {
+      "displayName": "John Illg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3c0eeaa2-cf62-4b17-9b62-2531c078dd42",
+      "email": "hse078@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3c0eeaa2-cf62-4b17-9b62-2531c078dd42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3c0eeaa2-cf62-4b17-9b62-2531c078dd42",
+      "profileUrls": []
+    },
+    "ocd-person_8bc5e1d1-fe97-4466-a11d-415f56c5151a": {
+      "displayName": "John Wyble",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep75.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8bc5e1d1-fe97-4466-a11d-415f56c5151a",
+      "email": "hse075@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8bc5e1d1-fe97-4466-a11d-415f56c5151a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8bc5e1d1-fe97-4466-a11d-415f56c5151a",
+      "profileUrls": []
+    },
+    "ocd-person_9002c3a7-c0d9-4112-ad34-e0c6fa909ce1": {
+      "displayName": "Joe Orgeron",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9002c3a7-c0d9-4112-ad34-e0c6fa909ce1",
+      "email": "hse054@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9002c3a7-c0d9-4112-ad34-e0c6fa909ce1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9002c3a7-c0d9-4112-ad34-e0c6fa909ce1",
+      "profileUrls": []
+    },
+    "ocd-person_85df7a11-9edb-4e27-b7ce-60ffe7b35d39": {
+      "displayName": "Josh Carlson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep43.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85df7a11-9edb-4e27-b7ce-60ffe7b35d39",
+      "email": "hse043@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85df7a11-9edb-4e27-b7ce-60ffe7b35d39"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/85df7a11-9edb-4e27-b7ce-60ffe7b35d39",
+      "profileUrls": []
+    },
+    "ocd-person_378995b0-0c3e-49a4-aa93-4633f06d5509": {
+      "displayName": "Joy Walters",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep4.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/378995b0-0c3e-49a4-aa93-4633f06d5509",
+      "email": "waltersj@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/378995b0-0c3e-49a4-aa93-4633f06d5509"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/378995b0-0c3e-49a4-aa93-4633f06d5509",
+      "profileUrls": []
+    },
+    "ocd-person_92f7834e-8ce3-437f-bdbf-8dad3528ae3b": {
+      "displayName": "Kathy Edmonston",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/92f7834e-8ce3-437f-bdbf-8dad3528ae3b",
+      "email": "hse088@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92f7834e-8ce3-437f-bdbf-8dad3528ae3b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92f7834e-8ce3-437f-bdbf-8dad3528ae3b",
+      "profileUrls": []
+    },
+    "ocd-person_acdaa5e6-3b22-44b9-8b47-480b801483dd": {
+      "displayName": "Katrina Jackson-Andrews",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/acdaa5e6-3b22-44b9-8b47-480b801483dd",
+      "email": "jacksonk@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/acdaa5e6-3b22-44b9-8b47-480b801483dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/acdaa5e6-3b22-44b9-8b47-480b801483dd",
+      "profileUrls": []
+    },
+    "ocd-person_c64e6628-efa4-4ffe-8b2f-d9df80f4f313": {
+      "displayName": "Kellee Hennessy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep64.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c64e6628-efa4-4ffe-8b2f-d9df80f4f313",
+      "email": "hse064@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c64e6628-efa4-4ffe-8b2f-d9df80f4f313"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c64e6628-efa4-4ffe-8b2f-d9df80f4f313",
+      "profileUrls": []
+    },
+    "ocd-person_43a80737-e614-475d-aace-2d1324cb516a": {
+      "displayName": "Ken Brass",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/43a80737-e614-475d-aace-2d1324cb516a",
+      "email": "brassk@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43a80737-e614-475d-aace-2d1324cb516a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43a80737-e614-475d-aace-2d1324cb516a",
+      "profileUrls": []
+    },
+    "ocd-person_bd6d41fc-8ad8-468f-8259-223d38d42bd8": {
+      "displayName": "Kim Carver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep89.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd6d41fc-8ad8-468f-8259-223d38d42bd8",
+      "email": "hse089@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd6d41fc-8ad8-468f-8259-223d38d42bd8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd6d41fc-8ad8-468f-8259-223d38d42bd8",
+      "profileUrls": []
+    },
+    "ocd-person_d6dba94d-0167-4391-992d-af96c6525253": {
+      "displayName": "Kim Coates",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep73.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6dba94d-0167-4391-992d-af96c6525253",
+      "email": "hse073@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6dba94d-0167-4391-992d-af96c6525253"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6dba94d-0167-4391-992d-af96c6525253",
+      "profileUrls": []
+    },
+    "ocd-person_f6f401f7-7fb4-40df-84a0-b5a3f0fe9ec2": {
+      "displayName": "Kirk Talbot",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6f401f7-7fb4-40df-84a0-b5a3f0fe9ec2",
+      "email": "talbotk@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6f401f7-7fb4-40df-84a0-b5a3f0fe9ec2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f6f401f7-7fb4-40df-84a0-b5a3f0fe9ec2",
+      "profileUrls": []
+    },
+    "ocd-person_8ffaa2bd-ff67-464a-b639-19a6069e28a2": {
+      "displayName": "Kyle Green",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ffaa2bd-ff67-464a-b639-19a6069e28a2",
+      "email": "hse083@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ffaa2bd-ff67-464a-b639-19a6069e28a2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ffaa2bd-ff67-464a-b639-19a6069e28a2",
+      "profileUrls": []
+    },
+    "ocd-person_d2ecd14d-09ce-4e45-8969-149531759584": {
+      "displayName": "Lauren Ventrella",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep65.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2ecd14d-09ce-4e45-8969-149531759584",
+      "email": "hse065@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2ecd14d-09ce-4e45-8969-149531759584"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d2ecd14d-09ce-4e45-8969-149531759584",
+      "profileUrls": []
+    },
+    "ocd-person_1dbd875c-89b6-4ea1-a73b-7c8efdb203a3": {
+      "displayName": "Laurie Schlegel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1dbd875c-89b6-4ea1-a73b-7c8efdb203a3",
+      "email": "hse082@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1dbd875c-89b6-4ea1-a73b-7c8efdb203a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1dbd875c-89b6-4ea1-a73b-7c8efdb203a3",
+      "profileUrls": []
+    },
+    "ocd-person_d6e47850-c123-4060-8309-74192011981b": {
+      "displayName": "Larry Bagley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6e47850-c123-4060-8309-74192011981b",
+      "email": "bagleyl@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6e47850-c123-4060-8309-74192011981b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6e47850-c123-4060-8309-74192011981b",
+      "profileUrls": []
+    },
+    "ocd-person_81379952-373b-4e6e-a29f-b9bb60e7593b": {
+      "displayName": "Les Farnum",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/81379952-373b-4e6e-a29f-b9bb60e7593b",
+      "email": "hse033@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/81379952-373b-4e6e-a29f-b9bb60e7593b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/81379952-373b-4e6e-a29f-b9bb60e7593b",
+      "profileUrls": []
+    },
+    "ocd-person_6e106343-c9e7-4993-aca8-201210f61d64": {
+      "displayName": "Mandie Landry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e106343-c9e7-4993-aca8-201210f61d64",
+      "email": "hse091@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e106343-c9e7-4993-aca8-201210f61d64"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e106343-c9e7-4993-aca8-201210f61d64",
+      "profileUrls": []
+    },
+    "ocd-person_4d1c2a6e-0339-4b7a-ac52-dfd9064bfbbf": {
+      "displayName": "Marcus Bryant",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d1c2a6e-0339-4b7a-ac52-dfd9064bfbbf",
+      "email": "hse096@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d1c2a6e-0339-4b7a-ac52-dfd9064bfbbf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4d1c2a6e-0339-4b7a-ac52-dfd9064bfbbf",
+      "profileUrls": []
+    },
+    "ocd-person_addae848-cfaf-4637-a23e-595e45c6e14f": {
+      "displayName": "Mark Abraham",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/addae848-cfaf-4637-a23e-595e45c6e14f",
+      "email": "abrahamm@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/addae848-cfaf-4637-a23e-595e45c6e14f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/addae848-cfaf-4637-a23e-595e45c6e14f",
+      "profileUrls": []
+    },
+    "ocd-person_750a2868-c9b0-4124-95c7-3516f93ff087": {
+      "displayName": "Mike Fési",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/750a2868-c9b0-4124-95c7-3516f93ff087",
+      "email": "sen20@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/750a2868-c9b0-4124-95c7-3516f93ff087"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/750a2868-c9b0-4124-95c7-3516f93ff087",
+      "profileUrls": []
+    },
+    "ocd-person_22590bd7-29fe-454d-b61d-2c54c4562274": {
+      "displayName": "Michael Echols",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/22590bd7-29fe-454d-b61d-2c54c4562274",
+      "email": "hse014@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/22590bd7-29fe-454d-b61d-2c54c4562274"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/22590bd7-29fe-454d-b61d-2c54c4562274",
+      "profileUrls": []
+    },
+    "ocd-person_50b42a20-9d29-4388-b06f-b4511eda2131": {
+      "displayName": "Gabe Firment",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/50b42a20-9d29-4388-b06f-b4511eda2131",
+      "email": "hse022@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50b42a20-9d29-4388-b06f-b4511eda2131"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50b42a20-9d29-4388-b06f-b4511eda2131",
+      "profileUrls": []
+    },
+    "ocd-person_b38eb9d5-c27d-443e-995d-f9681e3a992e": {
+      "displayName": "Michael Melerine",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep6.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b38eb9d5-c27d-443e-995d-f9681e3a992e",
+      "email": "hse006@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b38eb9d5-c27d-443e-995d-f9681e3a992e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b38eb9d5-c27d-443e-995d-f9681e3a992e",
+      "profileUrls": []
+    },
+    "ocd-person_0e901294-3718-49df-9922-0ac4503acee2": {
+      "displayName": "Mike Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e901294-3718-49df-9922-0ac4503acee2",
+      "email": "hse027@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e901294-3718-49df-9922-0ac4503acee2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e901294-3718-49df-9922-0ac4503acee2",
+      "profileUrls": []
+    },
+    "ocd-person_e06c4ec7-9051-4489-b572-5b55e5fd4a68": {
+      "displayName": "Mike Bayham",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep103.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e06c4ec7-9051-4489-b572-5b55e5fd4a68",
+      "email": "hse103@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e06c4ec7-9051-4489-b572-5b55e5fd4a68"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e06c4ec7-9051-4489-b572-5b55e5fd4a68",
+      "profileUrls": []
+    },
+    "ocd-person_723f3444-f927-44b0-8659-7ac00370aa92": {
+      "displayName": "Mike Reese",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/723f3444-f927-44b0-8659-7ac00370aa92",
+      "email": "sen30@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/723f3444-f927-44b0-8659-7ac00370aa92"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/723f3444-f927-44b0-8659-7ac00370aa92",
+      "profileUrls": []
+    },
+    "ocd-person_8ce9b8d1-a92d-4351-a098-617599dde680": {
+      "displayName": "Neil Riser",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ce9b8d1-a92d-4351-a098-617599dde680",
+      "email": "risern@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ce9b8d1-a92d-4351-a098-617599dde680"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ce9b8d1-a92d-4351-a098-617599dde680",
+      "profileUrls": []
+    },
+    "ocd-person_bc967860-a12b-4285-bd97-36379803f119": {
+      "displayName": "Nicky Muscarello",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc967860-a12b-4285-bd97-36379803f119",
+      "email": "muscarellon@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc967860-a12b-4285-bd97-36379803f119"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bc967860-a12b-4285-bd97-36379803f119",
+      "profileUrls": []
+    },
+    "ocd-person_88548c7a-b637-4821-b336-c99cfa475e22": {
+      "displayName": "Pat Moore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/88548c7a-b637-4821-b336-c99cfa475e22",
+      "email": "hse017@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/88548c7a-b637-4821-b336-c99cfa475e22"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/88548c7a-b637-4821-b336-c99cfa475e22",
+      "profileUrls": []
+    },
+    "ocd-person_a5240587-95aa-4135-befc-de2ea2aa1d51": {
+      "displayName": "Patrick Connick",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5240587-95aa-4135-befc-de2ea2aa1d51",
+      "email": "connickp@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5240587-95aa-4135-befc-de2ea2aa1d51"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5240587-95aa-4135-befc-de2ea2aa1d51",
+      "profileUrls": []
+    },
+    "ocd-person_d4a6db65-2f6f-464f-ae26-58176f2b68e6": {
+      "displayName": "Patrick McMath",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4a6db65-2f6f-464f-ae26-58176f2b68e6",
+      "email": "sen11@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4a6db65-2f6f-464f-ae26-58176f2b68e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4a6db65-2f6f-464f-ae26-58176f2b68e6",
+      "profileUrls": []
+    },
+    "ocd-person_a05f602f-6eb8-4668-9f25-f438adb5faea": {
+      "displayName": "Paul Sawyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a05f602f-6eb8-4668-9f25-f438adb5faea",
+      "email": "hse069@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a05f602f-6eb8-4668-9f25-f438adb5faea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a05f602f-6eb8-4668-9f25-f438adb5faea",
+      "profileUrls": []
+    },
+    "ocd-person_52df3631-4ef7-4b52-ab11-8a8eeb7bf499": {
+      "displayName": "Peter Egan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep74.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52df3631-4ef7-4b52-ab11-8a8eeb7bf499",
+      "email": "hse074@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52df3631-4ef7-4b52-ab11-8a8eeb7bf499"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52df3631-4ef7-4b52-ab11-8a8eeb7bf499",
+      "profileUrls": []
+    },
+    "ocd-person_04a524b7-1f7a-4d01-8491-c52df47e20cc": {
+      "displayName": "Phil Tarver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/04a524b7-1f7a-4d01-8491-c52df47e20cc",
+      "email": "hse036@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04a524b7-1f7a-4d01-8491-c52df47e20cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04a524b7-1f7a-4d01-8491-c52df47e20cc",
+      "profileUrls": []
+    },
+    "ocd-person_ee23b4bf-f5f7-498c-9fcc-f3b2d6f8fb1d": {
+      "displayName": "Phillip DeVillier",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ee23b4bf-f5f7-498c-9fcc-f3b2d6f8fb1d",
+      "email": "devillierp@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ee23b4bf-f5f7-498c-9fcc-f3b2d6f8fb1d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ee23b4bf-f5f7-498c-9fcc-f3b2d6f8fb1d",
+      "profileUrls": []
+    },
+    "ocd-person_d95410b8-a66c-4662-bcc6-1884252e061b": {
+      "displayName": "Polly Thomas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d95410b8-a66c-4662-bcc6-1884252e061b",
+      "email": "thomaspj@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d95410b8-a66c-4662-bcc6-1884252e061b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d95410b8-a66c-4662-bcc6-1884252e061b",
+      "profileUrls": []
+    },
+    "ocd-person_2bf8549d-d379-4c42-af8c-b5b9d270f17d": {
+      "displayName": "Dewith Carrier",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2bf8549d-d379-4c42-af8c-b5b9d270f17d",
+      "email": "hse032@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2bf8549d-d379-4c42-af8c-b5b9d270f17d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2bf8549d-d379-4c42-af8c-b5b9d270f17d",
+      "profileUrls": []
+    },
+    "ocd-person_655ddc35-ecd0-4db2-a3fe-cd86f1cb7d61": {
+      "displayName": "Robert Allain",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/655ddc35-ecd0-4db2-a3fe-cd86f1cb7d61",
+      "email": "sen21@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/655ddc35-ecd0-4db2-a3fe-cd86f1cb7d61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/655ddc35-ecd0-4db2-a3fe-cd86f1cb7d61",
+      "profileUrls": []
+    },
+    "ocd-person_17cf7c94-788b-49f9-bca2-2f413974a927": {
+      "displayName": "Rashid Young",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep11.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/17cf7c94-788b-49f9-bca2-2f413974a927",
+      "email": "hse011@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17cf7c94-788b-49f9-bca2-2f413974a927"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/17cf7c94-788b-49f9-bca2-2f413974a927",
+      "profileUrls": []
+    },
+    "ocd-person_126879ce-50c0-4741-a7e7-fb23fecb9d29": {
+      "displayName": "Raymond Crews",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/126879ce-50c0-4741-a7e7-fb23fecb9d29",
+      "email": "crewsr@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/126879ce-50c0-4741-a7e7-fb23fecb9d29"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/126879ce-50c0-4741-a7e7-fb23fecb9d29",
+      "profileUrls": []
+    },
+    "ocd-person_8710f3da-9aea-41a9-acd2-181377cc6ae7": {
+      "displayName": "Regina Barrow",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8710f3da-9aea-41a9-acd2-181377cc6ae7",
+      "email": "barrowr@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8710f3da-9aea-41a9-acd2-181377cc6ae7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8710f3da-9aea-41a9-acd2-181377cc6ae7",
+      "profileUrls": []
+    },
+    "ocd-person_6c232d36-fe39-4006-8397-de9cb1e5454c": {
+      "displayName": "Rhonda Butler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c232d36-fe39-4006-8397-de9cb1e5454c",
+      "email": "hse038@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c232d36-fe39-4006-8397-de9cb1e5454c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c232d36-fe39-4006-8397-de9cb1e5454c",
+      "profileUrls": []
+    },
+    "ocd-person_e49647e3-b5c3-4329-9472-27048115441c": {
+      "displayName": "Rick Edmonds",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen6.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e49647e3-b5c3-4329-9472-27048115441c",
+      "email": "sen06@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e49647e3-b5c3-4329-9472-27048115441c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e49647e3-b5c3-4329-9472-27048115441c",
+      "profileUrls": []
+    },
+    "ocd-person_a24e242f-3fd9-479c-8423-cf0c6e2c6273": {
+      "displayName": "Robby Carter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a24e242f-3fd9-479c-8423-cf0c6e2c6273",
+      "email": "carterr@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a24e242f-3fd9-479c-8423-cf0c6e2c6273"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a24e242f-3fd9-479c-8423-cf0c6e2c6273",
+      "profileUrls": []
+    },
+    "ocd-person_71696836-b261-4646-8127-407c40e2c35b": {
+      "displayName": "Rodney Lyons",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/71696836-b261-4646-8127-407c40e2c35b",
+      "email": "lyonsr@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71696836-b261-4646-8127-407c40e2c35b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/71696836-b261-4646-8127-407c40e2c35b",
+      "profileUrls": []
+    },
+    "ocd-person_01cb17b2-a215-4cd5-916a-43c3e91723c7": {
+      "displayName": "Rodney Schamerhorn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/01cb17b2-a215-4cd5-916a-43c3e91723c7",
+      "email": "hse024@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01cb17b2-a215-4cd5-916a-43c3e91723c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/01cb17b2-a215-4cd5-916a-43c3e91723c7",
+      "profileUrls": []
+    },
+    "ocd-person_c6f00cae-9826-4be6-934e-1a9516b20c4d": {
+      "displayName": "Roger Wilder",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep71.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6f00cae-9826-4be6-934e-1a9516b20c4d",
+      "email": "hse071@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6f00cae-9826-4be6-934e-1a9516b20c4d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c6f00cae-9826-4be6-934e-1a9516b20c4d",
+      "profileUrls": []
+    },
+    "ocd-person_0353532c-93a0-41cb-9621-278c8ef19178": {
+      "displayName": "Roy Adams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0353532c-93a0-41cb-9621-278c8ef19178",
+      "email": "hse062@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0353532c-93a0-41cb-9621-278c8ef19178"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0353532c-93a0-41cb-9621-278c8ef19178",
+      "profileUrls": []
+    },
+    "ocd-person_7d852e7a-ae99-4f89-b4c0-4d7cb7e816db": {
+      "displayName": "Royce Duplessis",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d852e7a-ae99-4f89-b4c0-4d7cb7e816db",
+      "email": "duplessisr@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d852e7a-ae99-4f89-b4c0-4d7cb7e816db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d852e7a-ae99-4f89-b4c0-4d7cb7e816db",
+      "profileUrls": []
+    },
+    "ocd-person_85ef927c-d038-4534-a8ff-b99ad6656bda": {
+      "displayName": "Ryan Bourriaque",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/85ef927c-d038-4534-a8ff-b99ad6656bda",
+      "email": "hse047@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85ef927c-d038-4534-a8ff-b99ad6656bda"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/85ef927c-d038-4534-a8ff-b99ad6656bda",
+      "profileUrls": []
+    },
+    "ocd-person_fc43b9e1-5e0d-4767-a12e-b2e801444d22": {
+      "displayName": "Sam Jenkins",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen39.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc43b9e1-5e0d-4767-a12e-b2e801444d22",
+      "email": "sen39@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc43b9e1-5e0d-4767-a12e-b2e801444d22"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc43b9e1-5e0d-4767-a12e-b2e801444d22",
+      "profileUrls": []
+    },
+    "ocd-person_6fdcb100-c1e5-450e-a3dd-cf42c06cff1e": {
+      "displayName": "Shaun Mena",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep23.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6fdcb100-c1e5-450e-a3dd-cf42c06cff1e",
+      "email": "hse023@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6fdcb100-c1e5-450e-a3dd-cf42c06cff1e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6fdcb100-c1e5-450e-a3dd-cf42c06cff1e",
+      "profileUrls": []
+    },
+    "ocd-person_46b660af-1c4c-46a1-905e-ffd89a9cc32f": {
+      "displayName": "Shane Mack",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/46b660af-1c4c-46a1-905e-ffd89a9cc32f",
+      "email": "hse095@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/46b660af-1c4c-46a1-905e-ffd89a9cc32f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/46b660af-1c4c-46a1-905e-ffd89a9cc32f",
+      "profileUrls": []
+    },
+    "ocd-person_7b4128f7-b147-4cdd-b6ee-0d7d3f2edb6f": {
+      "displayName": "Sidney Barthelemy",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen3.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7b4128f7-b147-4cdd-b6ee-0d7d3f2edb6f",
+      "email": "sen03@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7b4128f7-b147-4cdd-b6ee-0d7d3f2edb6f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7b4128f7-b147-4cdd-b6ee-0d7d3f2edb6f",
+      "profileUrls": []
+    },
+    "ocd-person_b114df8c-8388-44b1-8274-c346addd67c4": {
+      "displayName": "Skip Broussard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b114df8c-8388-44b1-8274-c346addd67c4",
+      "email": "hse037@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b114df8c-8388-44b1-8274-c346addd67c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b114df8c-8388-44b1-8274-c346addd67c4",
+      "profileUrls": []
+    },
+    "ocd-person_f05b1c80-c85c-42f5-8336-84bcd7b0c847": {
+      "displayName": "Stephanie Berault",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep76.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f05b1c80-c85c-42f5-8336-84bcd7b0c847",
+      "email": "hse076@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f05b1c80-c85c-42f5-8336-84bcd7b0c847"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f05b1c80-c85c-42f5-8336-84bcd7b0c847",
+      "profileUrls": []
+    },
+    "ocd-person_de7591e7-6ae0-47c3-b1ea-12073106498c": {
+      "displayName": "Stephanie Hilferty",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/de7591e7-6ae0-47c3-b1ea-12073106498c",
+      "email": "hilfertys@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de7591e7-6ae0-47c3-b1ea-12073106498c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de7591e7-6ae0-47c3-b1ea-12073106498c",
+      "profileUrls": []
+    },
+    "ocd-person_9c50a5a9-a217-4644-b29d-68d498d9e16d": {
+      "displayName": "Steven Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep2.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c50a5a9-a217-4644-b29d-68d498d9e16d",
+      "email": "hse002@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c50a5a9-a217-4644-b29d-68d498d9e16d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c50a5a9-a217-4644-b29d-68d498d9e16d",
+      "profileUrls": []
+    },
+    "ocd-person_dd47283c-c202-461f-b56a-8cc2c0b14f15": {
+      "displayName": "Stewart Cathey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd47283c-c202-461f-b56a-8cc2c0b14f15",
+      "email": "sen33@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd47283c-c202-461f-b56a-8cc2c0b14f15"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dd47283c-c202-461f-b56a-8cc2c0b14f15",
+      "profileUrls": []
+    },
+    "ocd-person_586f002d-71da-4836-a306-6e8a3d485263": {
+      "displayName": "Sylvia Taylor",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep57.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/586f002d-71da-4836-a306-6e8a3d485263",
+      "email": "hse057@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/586f002d-71da-4836-a306-6e8a3d485263"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/586f002d-71da-4836-a306-6e8a3d485263",
+      "profileUrls": []
+    },
+    "ocd-person_a838e3b6-52ea-4ad0-a308-2337762a492b": {
+      "displayName": "Tammy Phelps",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a838e3b6-52ea-4ad0-a308-2337762a492b",
+      "email": "hse003@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a838e3b6-52ea-4ad0-a308-2337762a492b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a838e3b6-52ea-4ad0-a308-2337762a492b",
+      "profileUrls": []
+    },
+    "ocd-person_8d0bbdce-eaab-4b3a-8385-bf8c6a2e0b87": {
+      "displayName": "Tehmi Chassion",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep44.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8d0bbdce-eaab-4b3a-8385-bf8c6a2e0b87",
+      "email": "hse044@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8d0bbdce-eaab-4b3a-8385-bf8c6a2e0b87"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8d0bbdce-eaab-4b3a-8385-bf8c6a2e0b87",
+      "profileUrls": []
+    },
+    "ocd-person_709dfea8-f9a9-4734-8b6d-e495f4d51aa3": {
+      "displayName": "Terry Landry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep67.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/709dfea8-f9a9-4734-8b6d-e495f4d51aa3",
+      "email": "hse067@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/709dfea8-f9a9-4734-8b6d-e495f4d51aa3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/709dfea8-f9a9-4734-8b6d-e495f4d51aa3",
+      "profileUrls": []
+    },
+    "ocd-person_577fe2a3-275b-4b82-b508-c0ce29deb2fa": {
+      "displayName": "Thomas Pressly",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen38.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/577fe2a3-275b-4b82-b508-c0ce29deb2fa",
+      "email": "sen38@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/577fe2a3-275b-4b82-b508-c0ce29deb2fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/577fe2a3-275b-4b82-b508-c0ce29deb2fa",
+      "profileUrls": []
+    },
+    "ocd-person_1ebb9d9b-329d-4a43-a33c-e3608ef09cc8": {
+      "displayName": "Tim Kerner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ebb9d9b-329d-4a43-a33c-e3608ef09cc8",
+      "email": "hse084@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ebb9d9b-329d-4a43-a33c-e3608ef09cc8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ebb9d9b-329d-4a43-a33c-e3608ef09cc8",
+      "profileUrls": []
+    },
+    "ocd-person_9fde5725-d1b2-4afc-9897-2706dda502c8": {
+      "displayName": "Tony Bacala",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9fde5725-d1b2-4afc-9897-2706dda502c8",
+      "email": "bacalat@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9fde5725-d1b2-4afc-9897-2706dda502c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9fde5725-d1b2-4afc-9897-2706dda502c8",
+      "profileUrls": []
+    },
+    "ocd-person_ba2902d5-5a0e-4e71-b396-6e85358511de": {
+      "displayName": "Troy Hebert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep31.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba2902d5-5a0e-4e71-b396-6e85358511de",
+      "email": "hse031@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba2902d5-5a0e-4e71-b396-6e85358511de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba2902d5-5a0e-4e71-b396-6e85358511de",
+      "profileUrls": []
+    },
+    "ocd-person_33e76c3a-a834-444c-9872-fc2af5c83837": {
+      "displayName": "Valarie Hodges",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.la.gov/SenPics/Sen13.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/33e76c3a-a834-444c-9872-fc2af5c83837",
+      "email": "sen13@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33e76c3a-a834-444c-9872-fc2af5c83837"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/33e76c3a-a834-444c-9872-fc2af5c83837",
+      "profileUrls": []
+    },
+    "ocd-person_9510158f-4e63-4b68-ad44-daef2987b780": {
+      "displayName": "Vanessa LaFleur",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9510158f-4e63-4b68-ad44-daef2987b780",
+      "email": "hse101@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9510158f-4e63-4b68-ad44-daef2987b780"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9510158f-4e63-4b68-ad44-daef2987b780",
+      "profileUrls": []
+    },
+    "ocd-person_fe1e7481-9bbb-4e58-8d19-9be18558f12b": {
+      "displayName": "Vincent Cox",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.louisiana.gov/H_Reps/RepPics/rep85.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe1e7481-9bbb-4e58-8d19-9be18558f12b",
+      "email": "hse085@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe1e7481-9bbb-4e58-8d19-9be18558f12b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe1e7481-9bbb-4e58-8d19-9be18558f12b",
+      "profileUrls": []
+    },
+    "ocd-person_c75a9e00-6017-4e74-95fd-70fbfa803c58": {
+      "displayName": "Vinney St. Blanc",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c75a9e00-6017-4e74-95fd-70fbfa803c58",
+      "email": "hse050@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c75a9e00-6017-4e74-95fd-70fbfa803c58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c75a9e00-6017-4e74-95fd-70fbfa803c58",
+      "profileUrls": []
+    },
+    "ocd-person_b4a4657a-e588-4036-9a0f-48847e22a140": {
+      "displayName": "Jay Luneau",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-la",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b4a4657a-e588-4036-9a0f-48847e22a140",
+      "email": "luneauj@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b4a4657a-e588-4036-9a0f-48847e22a140"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b4a4657a-e588-4036-9a0f-48847e22a140",
+      "profileUrls": []
+    },
+    "ocd-person_c3e1299d-034f-4e70-9c86-c003c6e35964": {
+      "displayName": "Wayne McMahen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3e1299d-034f-4e70-9c86-c003c6e35964",
+      "email": "mcmahenw@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3e1299d-034f-4e70-9c86-c003c6e35964"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3e1299d-034f-4e70-9c86-c003c6e35964",
+      "profileUrls": []
+    },
+    "ocd-person_3ced6b49-7f72-41d0-a84c-0e7cff17e88b": {
+      "displayName": "Wilford Carter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-la",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ced6b49-7f72-41d0-a84c-0e7cff17e88b",
+      "email": "hse034@legis.la.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ced6b49-7f72-41d0-a84c-0e7cff17e88b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/la.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ced6b49-7f72-41d0-a84c-0e7cff17e88b",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 141,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-la",
+      "enabled": false
+    }
+  }
+}

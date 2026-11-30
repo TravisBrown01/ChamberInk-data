@@ -1,0 +1,3891 @@
+{
+  "jurisdictionId": "us-fl",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 155,
+  "legislators": {
+    "ocd-person_6a3fae94-a613-49f5-acec-355e4a2722d8": {
+      "displayName": "Adam Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4885.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a3fae94-a613-49f5-acec-355e4a2722d8",
+      "email": "adam.anderson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a3fae94-a613-49f5-acec-355e4a2722d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6a3fae94-a613-49f5-acec-355e4a2722d8",
+      "profileUrls": []
+    },
+    "ocd-person_c94b1151-5034-482b-8d7b-f91f9bb5f951": {
+      "displayName": "Adam Botana",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4782.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c94b1151-5034-482b-8d7b-f91f9bb5f951",
+      "email": "adam.botana@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c94b1151-5034-482b-8d7b-f91f9bb5f951"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c94b1151-5034-482b-8d7b-f91f9bb5f951",
+      "profileUrls": []
+    },
+    "ocd-person_b2fce1a8-4ba6-483b-a534-fa48cc43ee7f": {
+      "displayName": "Alex Rizo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4796.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2fce1a8-4ba6-483b-a534-fa48cc43ee7f",
+      "email": "alex.rizo@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2fce1a8-4ba6-483b-a534-fa48cc43ee7f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b2fce1a8-4ba6-483b-a534-fa48cc43ee7f",
+      "profileUrls": []
+    },
+    "ocd-person_7f1e874f-ae8b-42a0-90d9-fe867cf9fb45": {
+      "displayName": "Alexis Calatayud",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s38_5525.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f1e874f-ae8b-42a0-90d9-fe867cf9fb45",
+      "email": "calatayud.alexis.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f1e874f-ae8b-42a0-90d9-fe867cf9fb45"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f1e874f-ae8b-42a0-90d9-fe867cf9fb45",
+      "profileUrls": []
+    },
+    "ocd-person_c26599eb-5ef8-44c3-93a6-77cf23a9567e": {
+      "displayName": "Allison Tant",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4765.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c26599eb-5ef8-44c3-93a6-77cf23a9567e",
+      "email": "allison.tant@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c26599eb-5ef8-44c3-93a6-77cf23a9567e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c26599eb-5ef8-44c3-93a6-77cf23a9567e",
+      "profileUrls": []
+    },
+    "ocd-person_afd55a58-b8f6-4dd7-9d93-a2207b65e425": {
+      "displayName": "Ana Maria Rodriguez",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s40_5379.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afd55a58-b8f6-4dd7-9d93-a2207b65e425",
+      "email": "rodriguez.anamaria.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afd55a58-b8f6-4dd7-9d93-a2207b65e425"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afd55a58-b8f6-4dd7-9d93-a2207b65e425",
+      "profileUrls": []
+    },
+    "ocd-person_66c3a112-3008-4332-a6b0-8990a7d992d5": {
+      "displayName": "Angie Nixon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4766.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/66c3a112-3008-4332-a6b0-8990a7d992d5",
+      "email": "angela.nixon@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/66c3a112-3008-4332-a6b0-8990a7d992d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/66c3a112-3008-4332-a6b0-8990a7d992d5",
+      "profileUrls": []
+    },
+    "ocd-person_1f8e10ad-0047-4854-b696-38e15fda7afa": {
+      "displayName": "Anna Eskamani",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4746.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f8e10ad-0047-4854-b696-38e15fda7afa",
+      "email": "anna.eskamani@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f8e10ad-0047-4854-b696-38e15fda7afa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f8e10ad-0047-4854-b696-38e15fda7afa",
+      "profileUrls": []
+    },
+    "ocd-person_ad877adf-e8f2-4f31-bdd2-38a6aaf74884": {
+      "displayName": "Anne Gerwig",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad877adf-e8f2-4f31-bdd2-38a6aaf74884",
+      "email": "anne.gerwig@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad877adf-e8f2-4f31-bdd2-38a6aaf74884"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad877adf-e8f2-4f31-bdd2-38a6aaf74884",
+      "profileUrls": []
+    },
+    "ocd-person_2c62c9ae-8d1d-4dc3-a86a-fcc5dd7ba286": {
+      "displayName": "Ashley Gantt",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4897.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c62c9ae-8d1d-4dc3-a86a-fcc5dd7ba286",
+      "email": "ashley.gantt@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c62c9ae-8d1d-4dc3-a86a-fcc5dd7ba286"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2c62c9ae-8d1d-4dc3-a86a-fcc5dd7ba286",
+      "profileUrls": []
+    },
+    "ocd-person_2af7bd80-7f71-4530-8d69-ee448bc32255": {
+      "displayName": "Barbara Sharief",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2af7bd80-7f71-4530-8d69-ee448bc32255",
+      "email": "sharief.barbara.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2af7bd80-7f71-4530-8d69-ee448bc32255"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2af7bd80-7f71-4530-8d69-ee448bc32255",
+      "profileUrls": []
+    },
+    "ocd-person_5c81dfe7-1cec-45e8-8044-6d9cd324f2e8": {
+      "displayName": "Ben Albritton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s27_5342.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5c81dfe7-1cec-45e8-8044-6d9cd324f2e8",
+      "email": "albritton.ben.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5c81dfe7-1cec-45e8-8044-6d9cd324f2e8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5c81dfe7-1cec-45e8-8044-6d9cd324f2e8",
+      "profileUrls": []
+    },
+    "ocd-person_8e396afa-17d2-404c-9024-7aa8d7e00e0d": {
+      "displayName": "Berny Jacques",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4886.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8e396afa-17d2-404c-9024-7aa8d7e00e0d",
+      "email": "berny.jacques@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8e396afa-17d2-404c-9024-7aa8d7e00e0d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8e396afa-17d2-404c-9024-7aa8d7e00e0d",
+      "profileUrls": []
+    },
+    "ocd-person_43724cbb-0b19-4fad-ae9b-1e8bcd47c16d": {
+      "displayName": "Bill Conerly",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/43724cbb-0b19-4fad-ae9b-1e8bcd47c16d",
+      "email": "bill.conerly@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43724cbb-0b19-4fad-ae9b-1e8bcd47c16d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43724cbb-0b19-4fad-ae9b-1e8bcd47c16d",
+      "profileUrls": []
+    },
+    "ocd-person_92e88cfe-0a68-45e1-b84c-9f181a46554e": {
+      "displayName": "Bill Partington",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/92e88cfe-0a68-45e1-b84c-9f181a46554e",
+      "email": "bill.partington@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92e88cfe-0a68-45e1-b84c-9f181a46554e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92e88cfe-0a68-45e1-b84c-9f181a46554e",
+      "profileUrls": []
+    },
+    "ocd-person_8d746fc8-370b-4d12-bcf8-3dd4a4061707": {
+      "displayName": "Brad Yeager",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4882.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8d746fc8-370b-4d12-bcf8-3dd4a4061707",
+      "email": "brad.yeager@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8d746fc8-370b-4d12-bcf8-3dd4a4061707"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8d746fc8-370b-4d12-bcf8-3dd4a4061707",
+      "profileUrls": []
+    },
+    "ocd-person_4737f2dc-8241-4329-85fc-59a9c405d7b6": {
+      "displayName": "Brian Hodgers",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/5064.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4737f2dc-8241-4329-85fc-59a9c405d7b6",
+      "email": "brian.hodgers@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4737f2dc-8241-4329-85fc-59a9c405d7b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4737f2dc-8241-4329-85fc-59a9c405d7b6",
+      "profileUrls": []
+    },
+    "ocd-person_528bc47a-e8c7-4a28-9923-aba1deefd976": {
+      "displayName": "Brian Nathan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flsenate.gov/PublishedContent/Senators/2024-2026/Photos/s14_5606.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/528bc47a-e8c7-4a28-9923-aba1deefd976",
+      "email": "nathan.brian.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/528bc47a-e8c7-4a28-9923-aba1deefd976"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/528bc47a-e8c7-4a28-9923-aba1deefd976",
+      "profileUrls": []
+    },
+    "ocd-person_617888c1-3369-49cd-a264-18ab663d2e8a": {
+      "displayName": "Bruce Antone",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4269.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/617888c1-3369-49cd-a264-18ab663d2e8a",
+      "email": "bruce.antone@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/617888c1-3369-49cd-a264-18ab663d2e8a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/617888c1-3369-49cd-a264-18ab663d2e8a",
+      "profileUrls": []
+    },
+    "ocd-person_df1d6ab6-b2cd-4a6f-b7cc-aa5a63d8011f": {
+      "displayName": "Carlos Smith",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4642.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df1d6ab6-b2cd-4a6f-b7cc-aa5a63d8011f",
+      "email": "smith.carlos.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df1d6ab6-b2cd-4a6f-b7cc-aa5a63d8011f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df1d6ab6-b2cd-4a6f-b7cc-aa5a63d8011f",
+      "profileUrls": []
+    },
+    "ocd-person_2aa3b059-b565-413d-9eac-24e34b541c1d": {
+      "displayName": "Chad Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2aa3b059-b565-413d-9eac-24e34b541c1d",
+      "email": "chad.johnson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2aa3b059-b565-413d-9eac-24e34b541c1d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2aa3b059-b565-413d-9eac-24e34b541c1d",
+      "profileUrls": []
+    },
+    "ocd-person_47cd160b-1e9e-469c-a939-002be336302f": {
+      "displayName": "Chase Tramont",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4867.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/47cd160b-1e9e-469c-a939-002be336302f",
+      "email": "chase.tramont@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/47cd160b-1e9e-469c-a939-002be336302f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/47cd160b-1e9e-469c-a939-002be336302f",
+      "profileUrls": []
+    },
+    "ocd-person_54cd0ebc-6f93-489e-a919-3583fa32b26a": {
+      "displayName": "Chip LaMarca",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4722.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/54cd0ebc-6f93-489e-a919-3583fa32b26a",
+      "email": "chip.lamarca@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/54cd0ebc-6f93-489e-a919-3583fa32b26a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/54cd0ebc-6f93-489e-a919-3583fa32b26a",
+      "profileUrls": []
+    },
+    "ocd-person_89d7d4d0-82e7-4535-bb79-3260a7b432b5": {
+      "displayName": "Christine Hunschofsky",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4799.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/89d7d4d0-82e7-4535-bb79-3260a7b432b5",
+      "email": "christine.hunschofsky@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89d7d4d0-82e7-4535-bb79-3260a7b432b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/89d7d4d0-82e7-4535-bb79-3260a7b432b5",
+      "profileUrls": []
+    },
+    "ocd-person_f1eda85d-37f2-4475-a318-8278a11c9466": {
+      "displayName": "Clay Yarborough",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s04_5394.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1eda85d-37f2-4475-a318-8278a11c9466",
+      "email": "yarborough.clay.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1eda85d-37f2-4475-a318-8278a11c9466"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f1eda85d-37f2-4475-a318-8278a11c9466",
+      "profileUrls": []
+    },
+    "ocd-person_50d5881b-ceac-49a2-98db-87ef6e09438c": {
+      "displayName": "Colleen Burton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s12_5414.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50d5881b-ceac-49a2-98db-87ef6e09438c",
+      "email": "burton.colleen.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50d5881b-ceac-49a2-98db-87ef6e09438c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50d5881b-ceac-49a2-98db-87ef6e09438c",
+      "profileUrls": []
+    },
+    "ocd-person_fca5c9b2-da9e-4836-a3d5-366a25350976": {
+      "displayName": "Corey Simon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s03_5522.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fca5c9b2-da9e-4836-a3d5-366a25350976",
+      "email": "simon.corey.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fca5c9b2-da9e-4836-a3d5-366a25350976"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fca5c9b2-da9e-4836-a3d5-366a25350976",
+      "profileUrls": []
+    },
+    "ocd-person_66308162-9b64-4d34-a8bc-fac71407f7d5": {
+      "displayName": "Dan Daley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4757.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/66308162-9b64-4d34-a8bc-fac71407f7d5",
+      "email": "dan.daley@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/66308162-9b64-4d34-a8bc-fac71407f7d5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/66308162-9b64-4d34-a8bc-fac71407f7d5",
+      "profileUrls": []
+    },
+    "ocd-person_767d2aef-21ee-4b6d-b64b-ed9350abaa60": {
+      "displayName": "Dana Trabulsy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4788.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/767d2aef-21ee-4b6d-b64b-ed9350abaa60",
+      "email": "dana.trabulsy@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/767d2aef-21ee-4b6d-b64b-ed9350abaa60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/767d2aef-21ee-4b6d-b64b-ed9350abaa60",
+      "profileUrls": []
+    },
+    "ocd-person_5a852452-a855-44a6-aa71-1e07e48c0c89": {
+      "displayName": "Danny Alvarez",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4889.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a852452-a855-44a6-aa71-1e07e48c0c89",
+      "email": "danny.alvarez@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a852452-a855-44a6-aa71-1e07e48c0c89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a852452-a855-44a6-aa71-1e07e48c0c89",
+      "profileUrls": []
+    },
+    "ocd-person_55815523-33b5-4d42-9864-28e00b805e68": {
+      "displayName": "Danny Burgess",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s23_5169.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/55815523-33b5-4d42-9864-28e00b805e68",
+      "email": "burgess.danny.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55815523-33b5-4d42-9864-28e00b805e68"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55815523-33b5-4d42-9864-28e00b805e68",
+      "profileUrls": []
+    },
+    "ocd-person_971fb9ac-b0f3-45df-89f0-f24b6ba9b5a3": {
+      "displayName": "Danny Nix",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/971fb9ac-b0f3-45df-89f0-f24b6ba9b5a3",
+      "email": "danny.nix@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/971fb9ac-b0f3-45df-89f0-f24b6ba9b5a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/971fb9ac-b0f3-45df-89f0-f24b6ba9b5a3",
+      "profileUrls": []
+    },
+    "ocd-person_3de11937-c291-4561-bee5-4f747665cb37": {
+      "displayName": "Darryl Rouson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s16_5203.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3de11937-c291-4561-bee5-4f747665cb37",
+      "email": "rouson.darryl.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3de11937-c291-4561-bee5-4f747665cb37"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3de11937-c291-4561-bee5-4f747665cb37",
+      "profileUrls": []
+    },
+    "ocd-person_2c1c37bb-fd17-46d6-9694-8f2757f6da3e": {
+      "displayName": "Daryl Campbell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4843.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c1c37bb-fd17-46d6-9694-8f2757f6da3e",
+      "email": "daryl.campbell@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c1c37bb-fd17-46d6-9694-8f2757f6da3e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2c1c37bb-fd17-46d6-9694-8f2757f6da3e",
+      "profileUrls": []
+    },
+    "ocd-person_686a3de8-6df1-4144-85bc-edaad7fe1708": {
+      "displayName": "David Borrero",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4794.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/686a3de8-6df1-4144-85bc-edaad7fe1708",
+      "email": "david.borrero@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/686a3de8-6df1-4144-85bc-edaad7fe1708"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/686a3de8-6df1-4144-85bc-edaad7fe1708",
+      "profileUrls": []
+    },
+    "ocd-person_e4bf077a-8468-49a6-a75c-24ee5076352e": {
+      "displayName": "Dave Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4718.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4bf077a-8468-49a6-a75c-24ee5076352e",
+      "email": "david.smith@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4bf077a-8468-49a6-a75c-24ee5076352e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4bf077a-8468-49a6-a75c-24ee5076352e",
+      "profileUrls": []
+    },
+    "ocd-person_c082de7e-0a73-43a6-94e7-48180a1af3d6": {
+      "displayName": "Dean Black",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4865.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c082de7e-0a73-43a6-94e7-48180a1af3d6",
+      "email": "dean.black@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c082de7e-0a73-43a6-94e7-48180a1af3d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c082de7e-0a73-43a6-94e7-48180a1af3d6",
+      "profileUrls": []
+    },
+    "ocd-person_a41e2c13-be68-4af3-8229-3c657b8d980d": {
+      "displayName": "Debbie Mayfield",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s19_5199.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a41e2c13-be68-4af3-8229-3c657b8d980d",
+      "email": "mayfield.debbie.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a41e2c13-be68-4af3-8229-3c657b8d980d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a41e2c13-be68-4af3-8229-3c657b8d980d",
+      "profileUrls": []
+    },
+    "ocd-person_88b67b7d-e856-43b3-9ae3-90092919c4e5": {
+      "displayName": "Debra Tendrich",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/88b67b7d-e856-43b3-9ae3-90092919c4e5",
+      "email": "debra.tendrich@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/88b67b7d-e856-43b3-9ae3-90092919c4e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/88b67b7d-e856-43b3-9ae3-90092919c4e5",
+      "profileUrls": []
+    },
+    "ocd-person_8407b440-b679-4d84-b642-de35869461a4": {
+      "displayName": "Demi Busatta",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4800.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8407b440-b679-4d84-b642-de35869461a4",
+      "email": "demi.busatta@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8407b440-b679-4d84-b642-de35869461a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8407b440-b679-4d84-b642-de35869461a4",
+      "profileUrls": []
+    },
+    "ocd-person_1be9ca60-ccf5-4beb-835a-3c292e04eaef": {
+      "displayName": "Dianne Hart-Lowman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4736.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1be9ca60-ccf5-4beb-835a-3c292e04eaef",
+      "email": "dianne.hart-lowman@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1be9ca60-ccf5-4beb-835a-3c292e04eaef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1be9ca60-ccf5-4beb-835a-3c292e04eaef",
+      "profileUrls": []
+    },
+    "ocd-person_c45cbed2-9b2e-4507-a6d1-3f960d330c34": {
+      "displayName": "Don Gaetz",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flsenate.gov/PublishedContent/Senators/2014-2016/Photos/s01_4804.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c45cbed2-9b2e-4507-a6d1-3f960d330c34",
+      "email": "gaetz.don.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c45cbed2-9b2e-4507-a6d1-3f960d330c34"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c45cbed2-9b2e-4507-a6d1-3f960d330c34",
+      "profileUrls": []
+    },
+    "ocd-person_bcb3b06f-882e-4012-af21-4c9ba68d093d": {
+      "displayName": "Dotie Joseph",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4716.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bcb3b06f-882e-4012-af21-4c9ba68d093d",
+      "email": "dotie.joseph@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bcb3b06f-882e-4012-af21-4c9ba68d093d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bcb3b06f-882e-4012-af21-4c9ba68d093d",
+      "profileUrls": []
+    },
+    "ocd-person_c585b9bb-83d4-4d01-8a02-778578cfe2d6": {
+      "displayName": "Doug Bankson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4873.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c585b9bb-83d4-4d01-8a02-778578cfe2d6",
+      "email": "doug.bankson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c585b9bb-83d4-4d01-8a02-778578cfe2d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c585b9bb-83d4-4d01-8a02-778578cfe2d6",
+      "profileUrls": []
+    },
+    "ocd-person_0e375630-02a4-4e59-ac80-869f9a199b2a": {
+      "displayName": "Ed Hooper",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s21_5344.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e375630-02a4-4e59-ac80-869f9a199b2a",
+      "email": "hooper.ed.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e375630-02a4-4e59-ac80-869f9a199b2a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e375630-02a4-4e59-ac80-869f9a199b2a",
+      "profileUrls": []
+    },
+    "ocd-person_e2d16b6f-6522-46c6-9817-3d4f4d1b66ce": {
+      "displayName": "Emily Gregory",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e2d16b6f-6522-46c6-9817-3d4f4d1b66ce",
+      "email": "emily.gregory@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e2d16b6f-6522-46c6-9817-3d4f4d1b66ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e2d16b6f-6522-46c6-9817-3d4f4d1b66ce",
+      "profileUrls": []
+    },
+    "ocd-person_30a6de56-a2b6-44b4-ab5a-e1bc6d944c93": {
+      "displayName": "Erika Booth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/30a6de56-a2b6-44b4-ab5a-e1bc6d944c93",
+      "email": "erika.booth@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30a6de56-a2b6-44b4-ab5a-e1bc6d944c93"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/30a6de56-a2b6-44b4-ab5a-e1bc6d944c93",
+      "profileUrls": []
+    },
+    "ocd-person_9cf042e6-01c0-4f8e-aab5-68508a0fda66": {
+      "displayName": "Erin Grall",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s29_5426.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9cf042e6-01c0-4f8e-aab5-68508a0fda66",
+      "email": "grall.erin.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9cf042e6-01c0-4f8e-aab5-68508a0fda66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9cf042e6-01c0-4f8e-aab5-68508a0fda66",
+      "profileUrls": []
+    },
+    "ocd-person_38674fed-3bec-4623-a5eb-d31e4851323f": {
+      "displayName": "Fabián Basabe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4900.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38674fed-3bec-4623-a5eb-d31e4851323f",
+      "email": "fabian.basabe@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38674fed-3bec-4623-a5eb-d31e4851323f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38674fed-3bec-4623-a5eb-d31e4851323f",
+      "profileUrls": []
+    },
+    "ocd-person_1d219f7c-140b-48fd-ac39-4683c48dbc87": {
+      "displayName": "Felicia Robinson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4791.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d219f7c-140b-48fd-ac39-4683c48dbc87",
+      "email": "felicia.robinson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1d219f7c-140b-48fd-ac39-4683c48dbc87"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1d219f7c-140b-48fd-ac39-4683c48dbc87",
+      "profileUrls": []
+    },
+    "ocd-person_5a138490-70a4-46fa-967e-8739d1ea7456": {
+      "displayName": "Fentrice Driskell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4745.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a138490-70a4-46fa-967e-8739d1ea7456",
+      "email": "fentrice.driskell@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a138490-70a4-46fa-967e-8739d1ea7456"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a138490-70a4-46fa-967e-8739d1ea7456",
+      "profileUrls": []
+    },
+    "ocd-person_741003ec-e46f-4ae8-a3af-ce2a2aba5cd4": {
+      "displayName": "Fiona McFarland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4780.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/741003ec-e46f-4ae8-a3af-ce2a2aba5cd4",
+      "email": "fiona.mcfarland@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/741003ec-e46f-4ae8-a3af-ce2a2aba5cd4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/741003ec-e46f-4ae8-a3af-ce2a2aba5cd4",
+      "profileUrls": []
+    },
+    "ocd-person_3c9e6522-75aa-40d0-870c-1792d5178b04": {
+      "displayName": "Gallop Franklin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4863.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3c9e6522-75aa-40d0-870c-1792d5178b04",
+      "email": "gallop.franklin@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3c9e6522-75aa-40d0-870c-1792d5178b04"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3c9e6522-75aa-40d0-870c-1792d5178b04",
+      "profileUrls": []
+    },
+    "ocd-person_cd3ba8e7-7c51-444b-bff3-e0c29de30660": {
+      "displayName": "Gayle Harrell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s31_5348.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+      "email": "harrell.gayle.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd3ba8e7-7c51-444b-bff3-e0c29de30660"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+      "profileUrls": []
+    },
+    "ocd-person_fd753355-7d8a-4eda-ab3c-8a6478e1ac73": {
+      "displayName": "Hilary Holley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd753355-7d8a-4eda-ab3c-8a6478e1ac73",
+      "email": "hilary.holley@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd753355-7d8a-4eda-ab3c-8a6478e1ac73"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fd753355-7d8a-4eda-ab3c-8a6478e1ac73",
+      "profileUrls": []
+    },
+    "ocd-person_d38a5a91-afd4-46d2-9bd3-7ccaf7aa0d2b": {
+      "displayName": "Hillary Cassel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4895.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d38a5a91-afd4-46d2-9bd3-7ccaf7aa0d2b",
+      "email": "hillary.cassel@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d38a5a91-afd4-46d2-9bd3-7ccaf7aa0d2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d38a5a91-afd4-46d2-9bd3-7ccaf7aa0d2b",
+      "profileUrls": []
+    },
+    "ocd-person_3b65ecb0-8a3d-469c-9db4-b70c8724610f": {
+      "displayName": "Ileana Garcia",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s36_5515.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b65ecb0-8a3d-469c-9db4-b70c8724610f",
+      "email": "garcia.ileana.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b65ecb0-8a3d-469c-9db4-b70c8724610f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b65ecb0-8a3d-469c-9db4-b70c8724610f",
+      "profileUrls": []
+    },
+    "ocd-person_b65fb87d-0544-4058-8ad6-9cbd3622a330": {
+      "displayName": "J.J. Grow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b65fb87d-0544-4058-8ad6-9cbd3622a330",
+      "email": "jj.grow@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b65fb87d-0544-4058-8ad6-9cbd3622a330"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b65fb87d-0544-4058-8ad6-9cbd3622a330",
+      "profileUrls": []
+    },
+    "ocd-person_797767ca-fadc-49d9-a7a5-5722baf6557e": {
+      "displayName": "James Buchanan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4731.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/797767ca-fadc-49d9-a7a5-5722baf6557e",
+      "email": "james.buchanan@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/797767ca-fadc-49d9-a7a5-5722baf6557e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/797767ca-fadc-49d9-a7a5-5722baf6557e",
+      "profileUrls": []
+    },
+    "ocd-person_d03b8661-852b-44ab-b7c2-aa3bf14acd39": {
+      "displayName": "Jim Mooney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "120",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4797.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d03b8661-852b-44ab-b7c2-aa3bf14acd39",
+      "email": "james.mooney@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d03b8661-852b-44ab-b7c2-aa3bf14acd39"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d03b8661-852b-44ab-b7c2-aa3bf14acd39",
+      "profileUrls": []
+    },
+    "ocd-person_b1525f57-c2db-407e-bca9-66675cc4d3ff": {
+      "displayName": "Jason Brodeur",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s10_5077.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b1525f57-c2db-407e-bca9-66675cc4d3ff",
+      "email": "brodeur.jason.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b1525f57-c2db-407e-bca9-66675cc4d3ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b1525f57-c2db-407e-bca9-66675cc4d3ff",
+      "profileUrls": []
+    },
+    "ocd-person_2bae38cc-f703-446b-93ec-576c0e388760": {
+      "displayName": "Jason Shoaf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4756.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2bae38cc-f703-446b-93ec-576c0e388760",
+      "email": "jason.shoaf@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2bae38cc-f703-446b-93ec-576c0e388760"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2bae38cc-f703-446b-93ec-576c0e388760",
+      "profileUrls": []
+    },
+    "ocd-person_42278250-8dc9-4fcc-ab11-964aa8e369e7": {
+      "displayName": "Jason Pizzo",
+      "party": "Independent",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s37_5345.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/42278250-8dc9-4fcc-ab11-964aa8e369e7",
+      "email": "pizzo.jason.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/42278250-8dc9-4fcc-ab11-964aa8e369e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/42278250-8dc9-4fcc-ab11-964aa8e369e7",
+      "profileUrls": []
+    },
+    "ocd-person_29c38853-2773-45d3-bc17-0979def1ab54": {
+      "displayName": "Jay Trumbull",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s02_5389.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/29c38853-2773-45d3-bc17-0979def1ab54",
+      "email": "trumbull.jay.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/29c38853-2773-45d3-bc17-0979def1ab54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/29c38853-2773-45d3-bc17-0979def1ab54",
+      "profileUrls": []
+    },
+    "ocd-person_5bd19ebd-e225-49a5-b0f5-42f6380a9fa8": {
+      "displayName": "Jeff Holcomb",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4890.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5bd19ebd-e225-49a5-b0f5-42f6380a9fa8",
+      "email": "jeff.holcomb@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5bd19ebd-e225-49a5-b0f5-42f6380a9fa8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5bd19ebd-e225-49a5-b0f5-42f6380a9fa8",
+      "profileUrls": []
+    },
+    "ocd-person_68e0a17f-338b-497b-ba07-1f74e9623f1d": {
+      "displayName": "Jennifer Bradley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s06_5476.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/68e0a17f-338b-497b-ba07-1f74e9623f1d",
+      "email": "bradley.jennifer.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/68e0a17f-338b-497b-ba07-1f74e9623f1d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/68e0a17f-338b-497b-ba07-1f74e9623f1d",
+      "profileUrls": []
+    },
+    "ocd-person_7fb5a540-2c3c-4661-8495-2e0e02ab8644": {
+      "displayName": "Jennifer Canady",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4879.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7fb5a540-2c3c-4661-8495-2e0e02ab8644",
+      "email": "jennifer.canady@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7fb5a540-2c3c-4661-8495-2e0e02ab8644"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7fb5a540-2c3c-4661-8495-2e0e02ab8644",
+      "profileUrls": []
+    },
+    "ocd-person_28e33eaa-f6cf-4158-83fe-aff91d0cd8f0": {
+      "displayName": "Jennifer Kincart Jonsson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/28e33eaa-f6cf-4158-83fe-aff91d0cd8f0",
+      "email": "jennifer.jonsson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28e33eaa-f6cf-4158-83fe-aff91d0cd8f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/28e33eaa-f6cf-4158-83fe-aff91d0cd8f0",
+      "profileUrls": []
+    },
+    "ocd-person_ca476441-7c7a-4f21-ba55-207c21a7d51d": {
+      "displayName": "Rita Harris",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4877.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca476441-7c7a-4f21-ba55-207c21a7d51d",
+      "email": "rita.harris@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca476441-7c7a-4f21-ba55-207c21a7d51d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ca476441-7c7a-4f21-ba55-207c21a7d51d",
+      "profileUrls": []
+    },
+    "ocd-person_bb2ae855-2e7a-4744-9271-a8ae1af89428": {
+      "displayName": "Tae Edmonds",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4842.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb2ae855-2e7a-4744-9271-a8ae1af89428",
+      "email": "jervonte.edmonds@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb2ae855-2e7a-4744-9271-a8ae1af89428"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bb2ae855-2e7a-4744-9271-a8ae1af89428",
+      "profileUrls": []
+    },
+    "ocd-person_8dd703e2-8024-47c5-a22b-87a36db841cb": {
+      "displayName": "Jessica Baker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4866.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8dd703e2-8024-47c5-a22b-87a36db841cb",
+      "email": "jessica.baker@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8dd703e2-8024-47c5-a22b-87a36db841cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8dd703e2-8024-47c5-a22b-87a36db841cb",
+      "profileUrls": []
+    },
+    "ocd-person_c70f231f-92e2-4a55-a59b-fcf113ab51af": {
+      "displayName": "Jim Boyd",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s20_5070.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c70f231f-92e2-4a55-a59b-fcf113ab51af",
+      "email": "boyd.jim.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c70f231f-92e2-4a55-a59b-fcf113ab51af"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c70f231f-92e2-4a55-a59b-fcf113ab51af",
+      "profileUrls": []
+    },
+    "ocd-person_24b4458a-bc61-42f8-805a-6bc43edf6acb": {
+      "displayName": "Joe Gruters",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s22_5347.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/24b4458a-bc61-42f8-805a-6bc43edf6acb",
+      "email": "gruters.joe.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/24b4458a-bc61-42f8-805a-6bc43edf6acb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/24b4458a-bc61-42f8-805a-6bc43edf6acb",
+      "profileUrls": []
+    },
+    "ocd-person_fa6bc3c9-a107-4954-adf1-e1461e9f3520": {
+      "displayName": "Johanna López",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4875.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa6bc3c9-a107-4954-adf1-e1461e9f3520",
+      "email": "johanna.lopez@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa6bc3c9-a107-4954-adf1-e1461e9f3520"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa6bc3c9-a107-4954-adf1-e1461e9f3520",
+      "profileUrls": []
+    },
+    "ocd-person_5055fc3a-3cdd-4f4d-addb-23634fd1df92": {
+      "displayName": "John Snyder",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4787.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5055fc3a-3cdd-4f4d-addb-23634fd1df92",
+      "email": "john.snyder@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5055fc3a-3cdd-4f4d-addb-23634fd1df92"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5055fc3a-3cdd-4f4d-addb-23634fd1df92",
+      "profileUrls": []
+    },
+    "ocd-person_c7ee0194-6ff9-4b95-83ee-bac26e80467d": {
+      "displayName": "Jon Albert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c7ee0194-6ff9-4b95-83ee-bac26e80467d",
+      "email": "jon.albert@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c7ee0194-6ff9-4b95-83ee-bac26e80467d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c7ee0194-6ff9-4b95-83ee-bac26e80467d",
+      "profileUrls": []
+    },
+    "ocd-person_e5e1f892-4d9e-464e-b58d-6acf50069b75": {
+      "displayName": "Jonathan Martin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s33_5524.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e5e1f892-4d9e-464e-b58d-6acf50069b75",
+      "email": "martin.jonathan.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e5e1f892-4d9e-464e-b58d-6acf50069b75"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e5e1f892-4d9e-464e-b58d-6acf50069b75",
+      "profileUrls": []
+    },
+    "ocd-person_c3e8a214-183a-4b9c-970c-5332e83eb8e6": {
+      "displayName": "Jose Alvarez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3e8a214-183a-4b9c-970c-5332e83eb8e6",
+      "email": "jose.alvarez@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3e8a214-183a-4b9c-970c-5332e83eb8e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3e8a214-183a-4b9c-970c-5332e83eb8e6",
+      "profileUrls": []
+    },
+    "ocd-person_6c673f21-8f64-44b7-831f-d3d2e9c78eb3": {
+      "displayName": "Juan Porras",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "119",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4898.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c673f21-8f64-44b7-831f-d3d2e9c78eb3",
+      "email": "juancarlos.porras@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c673f21-8f64-44b7-831f-d3d2e9c78eb3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c673f21-8f64-44b7-831f-d3d2e9c78eb3",
+      "profileUrls": []
+    },
+    "ocd-person_09ff6379-dbcc-4aa2-bc70-0b2fa9fd69ec": {
+      "displayName": "Judson Sapp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/09ff6379-dbcc-4aa2-bc70-0b2fa9fd69ec",
+      "email": "judson.sapp@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/09ff6379-dbcc-4aa2-bc70-0b2fa9fd69ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/09ff6379-dbcc-4aa2-bc70-0b2fa9fd69ec",
+      "profileUrls": []
+    },
+    "ocd-person_d1296445-72e8-45e5-ad0e-4443275176ef": {
+      "displayName": "Karen Gonzalez Pittman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4888.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1296445-72e8-45e5-ad0e-4443275176ef",
+      "email": "karen.pittman@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1296445-72e8-45e5-ad0e-4443275176ef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1296445-72e8-45e5-ad0e-4443275176ef",
+      "profileUrls": []
+    },
+    "ocd-person_ae123d54-1076-49b2-84f9-2897b7d60ebd": {
+      "displayName": "Kathleen Passidomo",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s28_5196.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ae123d54-1076-49b2-84f9-2897b7d60ebd",
+      "email": "passidomo.kathleen.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ae123d54-1076-49b2-84f9-2897b7d60ebd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ae123d54-1076-49b2-84f9-2897b7d60ebd",
+      "profileUrls": []
+    },
+    "ocd-person_43356d29-3396-423e-9286-f7bd1e52ebde": {
+      "displayName": "Kaylee Tuck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4776.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43356d29-3396-423e-9286-f7bd1e52ebde",
+      "email": "kaylee.tuck@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43356d29-3396-423e-9286-f7bd1e52ebde"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43356d29-3396-423e-9286-f7bd1e52ebde",
+      "profileUrls": []
+    },
+    "ocd-person_9c87088c-e5a4-4902-b3cb-4477e062de66": {
+      "displayName": "Keith Truenow",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4772.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c87088c-e5a4-4902-b3cb-4477e062de66",
+      "email": "truenow.keith.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c87088c-e5a4-4902-b3cb-4477e062de66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c87088c-e5a4-4902-b3cb-4477e062de66",
+      "profileUrls": []
+    },
+    "ocd-person_8eff1a19-557d-4a5d-8a3b-c77015a7babe": {
+      "displayName": "Kelly Skidmore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4786.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8eff1a19-557d-4a5d-8a3b-c77015a7babe",
+      "email": "kelly.skidmore@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8eff1a19-557d-4a5d-8a3b-c77015a7babe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8eff1a19-557d-4a5d-8a3b-c77015a7babe",
+      "profileUrls": []
+    },
+    "ocd-person_313e81ee-19af-4d9d-9186-fbbca7e6d65d": {
+      "displayName": "Kevin Chambliss",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4798.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/313e81ee-19af-4d9d-9186-fbbca7e6d65d",
+      "email": "kevin.chambliss@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/313e81ee-19af-4d9d-9186-fbbca7e6d65d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/313e81ee-19af-4d9d-9186-fbbca7e6d65d",
+      "profileUrls": []
+    },
+    "ocd-person_e809e1f7-641f-47c7-8754-964f1ceae10d": {
+      "displayName": "Kim Kendall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e809e1f7-641f-47c7-8754-964f1ceae10d",
+      "email": "kim.kendall@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e809e1f7-641f-47c7-8754-964f1ceae10d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e809e1f7-641f-47c7-8754-964f1ceae10d",
+      "profileUrls": []
+    },
+    "ocd-person_d6c0ddf5-2821-4510-83d1-da9eb422739a": {
+      "displayName": "Kim Berfield",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4210.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6c0ddf5-2821-4510-83d1-da9eb422739a",
+      "email": "kim.berfield@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6c0ddf5-2821-4510-83d1-da9eb422739a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6c0ddf5-2821-4510-83d1-da9eb422739a",
+      "profileUrls": []
+    },
+    "ocd-person_469b8c3d-5133-43c1-8598-b63ea936f135": {
+      "displayName": "Kim Daniels",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4652.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/469b8c3d-5133-43c1-8598-b63ea936f135",
+      "email": "kimberly.daniels@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/469b8c3d-5133-43c1-8598-b63ea936f135"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/469b8c3d-5133-43c1-8598-b63ea936f135",
+      "profileUrls": []
+    },
+    "ocd-person_efa5f0b9-e10e-4ae0-a352-db879b1e0d3b": {
+      "displayName": "Kiyan Michael",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4869.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/efa5f0b9-e10e-4ae0-a352-db879b1e0d3b",
+      "email": "kiyan.michael@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/efa5f0b9-e10e-4ae0-a352-db879b1e0d3b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/efa5f0b9-e10e-4ae0-a352-db879b1e0d3b",
+      "profileUrls": []
+    },
+    "ocd-person_e4a84025-e4fd-4d36-8e12-64bd9f61ed6d": {
+      "displayName": "Kristen Arrington",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4774.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4a84025-e4fd-4d36-8e12-64bd9f61ed6d",
+      "email": "arrington.kristen.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4a84025-e4fd-4d36-8e12-64bd9f61ed6d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e4a84025-e4fd-4d36-8e12-64bd9f61ed6d",
+      "profileUrls": []
+    },
+    "ocd-person_2f86f22f-b277-4441-b322-b1fbfb017b74": {
+      "displayName": "LaVon Bracy Davis",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4874.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f86f22f-b277-4441-b322-b1fbfb017b74",
+      "email": "bracydavis.lavon.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f86f22f-b277-4441-b322-b1fbfb017b74"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f86f22f-b277-4441-b322-b1fbfb017b74",
+      "profileUrls": []
+    },
+    "ocd-person_f835385b-0837-4cfc-a81c-54982ba185d7": {
+      "displayName": "Lauren Melo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4784.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f835385b-0837-4cfc-a81c-54982ba185d7",
+      "email": "lauren.melo@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f835385b-0837-4cfc-a81c-54982ba185d7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f835385b-0837-4cfc-a81c-54982ba185d7",
+      "profileUrls": []
+    },
+    "ocd-person_56263ea0-3c5c-45cb-998d-ac7cf8db5446": {
+      "displayName": "Lawrence McClure",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4686.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/56263ea0-3c5c-45cb-998d-ac7cf8db5446",
+      "email": "lawrence.mcclure@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/56263ea0-3c5c-45cb-998d-ac7cf8db5446"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/56263ea0-3c5c-45cb-998d-ac7cf8db5446",
+      "profileUrls": []
+    },
+    "ocd-person_69e5941c-0def-4c79-a33e-c318ff516c9a": {
+      "displayName": "Leonard Spencer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/69e5941c-0def-4c79-a33e-c318ff516c9a",
+      "email": "leonard.spencer@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69e5941c-0def-4c79-a33e-c318ff516c9a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/69e5941c-0def-4c79-a33e-c318ff516c9a",
+      "profileUrls": []
+    },
+    "ocd-person_7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e": {
+      "displayName": "Linda Chaney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4778.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e",
+      "email": "linda.chaney@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e",
+      "profileUrls": []
+    },
+    "ocd-person_8bcd1df3-2697-42a9-842a-f3cced1fcb0f": {
+      "displayName": "Lindsay Cross",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4887.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8bcd1df3-2697-42a9-842a-f3cced1fcb0f",
+      "email": "lindsay.cross@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8bcd1df3-2697-42a9-842a-f3cced1fcb0f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8bcd1df3-2697-42a9-842a-f3cced1fcb0f",
+      "profileUrls": []
+    },
+    "ocd-person_314f9b75-2167-4b73-b7b8-9c7dee31aaee": {
+      "displayName": "Lisa Dunkley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4893.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/314f9b75-2167-4b73-b7b8-9c7dee31aaee",
+      "email": "lisa.dunkley@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/314f9b75-2167-4b73-b7b8-9c7dee31aaee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/314f9b75-2167-4b73-b7b8-9c7dee31aaee",
+      "profileUrls": []
+    },
+    "ocd-person_762d321c-5bbe-4513-b9f0-7e3d8a6972f5": {
+      "displayName": "Lori Berman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s26_5339.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/762d321c-5bbe-4513-b9f0-7e3d8a6972f5",
+      "email": "berman.lori.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/762d321c-5bbe-4513-b9f0-7e3d8a6972f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/762d321c-5bbe-4513-b9f0-7e3d8a6972f5",
+      "profileUrls": []
+    },
+    "ocd-person_3038008c-cb9b-4735-92b4-b8f2be9c5d8e": {
+      "displayName": "Mack Bernard",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4422.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3038008c-cb9b-4735-92b4-b8f2be9c5d8e",
+      "email": "bernard.mack.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3038008c-cb9b-4735-92b4-b8f2be9c5d8e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3038008c-cb9b-4735-92b4-b8f2be9c5d8e",
+      "profileUrls": []
+    },
+    "ocd-person_5eb39c7e-3582-4269-a012-7a88c54623c9": {
+      "displayName": "Marie Woodson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4789.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5eb39c7e-3582-4269-a012-7a88c54623c9",
+      "email": "marie.woodson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5eb39c7e-3582-4269-a012-7a88c54623c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5eb39c7e-3582-4269-a012-7a88c54623c9",
+      "profileUrls": []
+    },
+    "ocd-person_7079537f-b144-4304-b389-8e572e62e1c9": {
+      "displayName": "Meg Weinberger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7079537f-b144-4304-b389-8e572e62e1c9",
+      "email": "meg.weinberger@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7079537f-b144-4304-b389-8e572e62e1c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7079537f-b144-4304-b389-8e572e62e1c9",
+      "profileUrls": []
+    },
+    "ocd-person_1c170657-03fb-4ab7-ae9f-f8e83568471e": {
+      "displayName": "Mike Gottlieb",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4724.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c170657-03fb-4ab7-ae9f-f8e83568471e",
+      "email": "mike.gottlieb@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c170657-03fb-4ab7-ae9f-f8e83568471e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c170657-03fb-4ab7-ae9f-f8e83568471e",
+      "profileUrls": []
+    },
+    "ocd-person_fc683ed7-c458-46b4-a133-6ab6916237d0": {
+      "displayName": "Michael Owen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc683ed7-c458-46b4-a133-6ab6916237d0",
+      "email": "michael.owen@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc683ed7-c458-46b4-a133-6ab6916237d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fc683ed7-c458-46b4-a133-6ab6916237d0",
+      "profileUrls": []
+    },
+    "ocd-person_9b6f17f5-ec19-4302-8a45-2b40175bb39b": {
+      "displayName": "Michele Rayner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4781.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b6f17f5-ec19-4302-8a45-2b40175bb39b",
+      "email": "michele.rayner@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b6f17f5-ec19-4302-8a45-2b40175bb39b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b6f17f5-ec19-4302-8a45-2b40175bb39b",
+      "profileUrls": []
+    },
+    "ocd-person_a3c0aa9f-c261-4904-b73b-4dc127778222": {
+      "displayName": "Michelle Salzman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4763.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a3c0aa9f-c261-4904-b73b-4dc127778222",
+      "email": "michelle.salzman@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a3c0aa9f-c261-4904-b73b-4dc127778222"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a3c0aa9f-c261-4904-b73b-4dc127778222",
+      "profileUrls": []
+    },
+    "ocd-person_9a44c892-cd4a-452b-88cb-435e8ece8d82": {
+      "displayName": "Mike Giallombardo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4783.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9a44c892-cd4a-452b-88cb-435e8ece8d82",
+      "email": "mike.giallombardo@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9a44c892-cd4a-452b-88cb-435e8ece8d82"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9a44c892-cd4a-452b-88cb-435e8ece8d82",
+      "profileUrls": []
+    },
+    "ocd-person_a4a0a7bf-62c4-412e-9501-007d712009ca": {
+      "displayName": "Mike Redondo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4902.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a4a0a7bf-62c4-412e-9501-007d712009ca",
+      "email": "mike.redondo@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a4a0a7bf-62c4-412e-9501-007d712009ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a4a0a7bf-62c4-412e-9501-007d712009ca",
+      "profileUrls": []
+    },
+    "ocd-person_04a025da-737a-4580-9c0f-64531e9cbbec": {
+      "displayName": "Mitch Rosenwald",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/04a025da-737a-4580-9c0f-64531e9cbbec",
+      "email": "mitch.rosenwald@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04a025da-737a-4580-9c0f-64531e9cbbec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04a025da-737a-4580-9c0f-64531e9cbbec",
+      "profileUrls": []
+    },
+    "ocd-person_4a001cb2-e0ab-4036-a85d-b4f8ab3664cc": {
+      "displayName": "Monique Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a001cb2-e0ab-4036-a85d-b4f8ab3664cc",
+      "email": "monique.miller@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a001cb2-e0ab-4036-a85d-b4f8ab3664cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4a001cb2-e0ab-4036-a85d-b4f8ab3664cc",
+      "profileUrls": []
+    },
+    "ocd-person_609d82db-51d0-4705-a6c4-4d0bd487a61f": {
+      "displayName": "Nan Cobb",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/609d82db-51d0-4705-a6c4-4d0bd487a61f",
+      "email": "nan.cobb@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/609d82db-51d0-4705-a6c4-4d0bd487a61f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/609d82db-51d0-4705-a6c4-4d0bd487a61f",
+      "profileUrls": []
+    },
+    "ocd-person_7fa0c00f-c006-401c-88e7-06485e394c34": {
+      "displayName": "Nathan Boyles",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/5063.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7fa0c00f-c006-401c-88e7-06485e394c34",
+      "email": "nathan.boyles@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7fa0c00f-c006-401c-88e7-06485e394c34"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7fa0c00f-c006-401c-88e7-06485e394c34",
+      "profileUrls": []
+    },
+    "ocd-person_618247ea-caa1-462c-a29a-636c1720fd14": {
+      "displayName": "Nick DiCeglie",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s18_5365.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/618247ea-caa1-462c-a29a-636c1720fd14",
+      "email": "diceglie.nick.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/618247ea-caa1-462c-a29a-636c1720fd14"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/618247ea-caa1-462c-a29a-636c1720fd14",
+      "profileUrls": []
+    },
+    "ocd-person_4bae75ba-b3df-4780-984b-144ae4d80a77": {
+      "displayName": "Omar Blanco",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4bae75ba-b3df-4780-984b-144ae4d80a77",
+      "email": "omar.blanco@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4bae75ba-b3df-4780-984b-144ae4d80a77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4bae75ba-b3df-4780-984b-144ae4d80a77",
+      "profileUrls": []
+    },
+    "ocd-person_0a0ec0a3-4f1d-4cd8-b790-d51bff717798": {
+      "displayName": "Paula Stark",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4878.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0a0ec0a3-4f1d-4cd8-b790-d51bff717798",
+      "email": "paula.stark@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0a0ec0a3-4f1d-4cd8-b790-d51bff717798"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0a0ec0a3-4f1d-4cd8-b790-d51bff717798",
+      "profileUrls": []
+    },
+    "ocd-person_ab654947-84ed-4526-9b00-487642499106": {
+      "displayName": "Peggy Gossett-Seidman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4891.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab654947-84ed-4526-9b00-487642499106",
+      "email": "peggy.gossettseidman@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab654947-84ed-4526-9b00-487642499106"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab654947-84ed-4526-9b00-487642499106",
+      "profileUrls": []
+    },
+    "ocd-person_25748543-5a46-49c2-bc52-f7d39c18a2e6": {
+      "displayName": "Griff Griffitts",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4862.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25748543-5a46-49c2-bc52-f7d39c18a2e6",
+      "email": "griff.griffitts@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25748543-5a46-49c2-bc52-f7d39c18a2e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25748543-5a46-49c2-bc52-f7d39c18a2e6",
+      "profileUrls": []
+    },
+    "ocd-person_ff372569-d6f5-4bd0-8d36-569a7458f3e2": {
+      "displayName": "RaShon Young",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/5065.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff372569-d6f5-4bd0-8d36-569a7458f3e2",
+      "email": "rashon.young@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff372569-d6f5-4bd0-8d36-569a7458f3e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ff372569-d6f5-4bd0-8d36-569a7458f3e2",
+      "profileUrls": []
+    },
+    "ocd-person_1b25c111-e59b-429e-a6b7-fd22a38c1581": {
+      "displayName": "Rachel Plakon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4871.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b25c111-e59b-429e-a6b7-fd22a38c1581",
+      "email": "rachel.plakon@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b25c111-e59b-429e-a6b7-fd22a38c1581"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1b25c111-e59b-429e-a6b7-fd22a38c1581",
+      "profileUrls": []
+    },
+    "ocd-person_6d1623ae-0b24-4007-9c0f-af352ea22180": {
+      "displayName": "Ralph Massullo",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4624.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d1623ae-0b24-4007-9c0f-af352ea22180",
+      "email": "massullo.ralph.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d1623ae-0b24-4007-9c0f-af352ea22180"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d1623ae-0b24-4007-9c0f-af352ea22180",
+      "profileUrls": []
+    },
+    "ocd-person_2a415c08-da66-402b-ada6-93390a5df820": {
+      "displayName": "Randy Maggard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4758.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a415c08-da66-402b-ada6-93390a5df820",
+      "email": "randy.maggard@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a415c08-da66-402b-ada6-93390a5df820"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2a415c08-da66-402b-ada6-93390a5df820",
+      "profileUrls": []
+    },
+    "ocd-person_c95a0c72-09d5-40dc-8df8-a865051b9ea0": {
+      "displayName": "Richard Gentry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c95a0c72-09d5-40dc-8df8-a865051b9ea0",
+      "email": "richard.gentry@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c95a0c72-09d5-40dc-8df8-a865051b9ea0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c95a0c72-09d5-40dc-8df8-a865051b9ea0",
+      "profileUrls": []
+    },
+    "ocd-person_50be2c32-37ea-4b93-9525-21d7b6f0b463": {
+      "displayName": "Rob Long",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/5067.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/50be2c32-37ea-4b93-9525-21d7b6f0b463",
+      "email": "rob.long@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/50be2c32-37ea-4b93-9525-21d7b6f0b463"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/50be2c32-37ea-4b93-9525-21d7b6f0b463",
+      "profileUrls": []
+    },
+    "ocd-person_c63b8e5e-fd63-45a1-b7e9-16595039f34a": {
+      "displayName": "Robbie Brackett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4870.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c63b8e5e-fd63-45a1-b7e9-16595039f34a",
+      "email": "robert.brackett@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c63b8e5e-fd63-45a1-b7e9-16595039f34a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c63b8e5e-fd63-45a1-b7e9-16595039f34a",
+      "profileUrls": []
+    },
+    "ocd-person_de5ddba1-d7fe-41da-9f36-16a03b0b22fc": {
+      "displayName": "Alex Andrade",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de5ddba1-d7fe-41da-9f36-16a03b0b22fc",
+      "email": "alex.andrade@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de5ddba1-d7fe-41da-9f36-16a03b0b22fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de5ddba1-d7fe-41da-9f36-16a03b0b22fc",
+      "profileUrls": []
+    },
+    "ocd-person_caf95c6f-3143-433e-8654-c17d39b94f88": {
+      "displayName": "Chuck Brannan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4708.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/caf95c6f-3143-433e-8654-c17d39b94f88",
+      "email": "chuck.brannan@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/caf95c6f-3143-433e-8654-c17d39b94f88"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/caf95c6f-3143-433e-8654-c17d39b94f88",
+      "profileUrls": []
+    },
+    "ocd-person_67c201cf-9aaa-4a06-8dda-28e93ea27f6b": {
+      "displayName": "Robin Bartleman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4793.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/67c201cf-9aaa-4a06-8dda-28e93ea27f6b",
+      "email": "robin.bartleman@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/67c201cf-9aaa-4a06-8dda-28e93ea27f6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/67c201cf-9aaa-4a06-8dda-28e93ea27f6b",
+      "profileUrls": []
+    },
+    "ocd-person_3194701f-dfa8-40e9-9081-56aa20c63f6e": {
+      "displayName": "Rosalind Osgood",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s32_5520.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3194701f-dfa8-40e9-9081-56aa20c63f6e",
+      "email": "osgood.rosalind.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3194701f-dfa8-40e9-9081-56aa20c63f6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3194701f-dfa8-40e9-9081-56aa20c63f6e",
+      "profileUrls": []
+    },
+    "ocd-person_baa03ffb-0948-4975-9e3a-c3fb9c0fcf40": {
+      "displayName": "Ryan Chamberlin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4901.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/baa03ffb-0948-4975-9e3a-c3fb9c0fcf40",
+      "email": "ryan.chamberlin@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/baa03ffb-0948-4975-9e3a-c3fb9c0fcf40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/baa03ffb-0948-4975-9e3a-c3fb9c0fcf40",
+      "profileUrls": []
+    },
+    "ocd-person_965e180a-177f-49ac-baba-0f0c7fe9a836": {
+      "displayName": "Sam Garrison",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4767.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/965e180a-177f-49ac-baba-0f0c7fe9a836",
+      "email": "sam.garrison@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/965e180a-177f-49ac-baba-0f0c7fe9a836"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/965e180a-177f-49ac-baba-0f0c7fe9a836",
+      "profileUrls": []
+    },
+    "ocd-person_2da96449-663b-48ed-ab70-ef4e433afda3": {
+      "displayName": "Sam Greco",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2da96449-663b-48ed-ab70-ef4e433afda3",
+      "email": "sam.greco@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2da96449-663b-48ed-ab70-ef4e433afda3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2da96449-663b-48ed-ab70-ef4e433afda3",
+      "profileUrls": []
+    },
+    "ocd-person_6e6024d7-d66b-437d-b4a7-1e96bc365d5d": {
+      "displayName": "Samantha Scott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e6024d7-d66b-437d-b4a7-1e96bc365d5d",
+      "email": "samantha.scott@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e6024d7-d66b-437d-b4a7-1e96bc365d5d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e6024d7-d66b-437d-b4a7-1e96bc365d5d",
+      "profileUrls": []
+    },
+    "ocd-person_c844e345-f2a8-42fa-9ef9-d278bcb8fa4c": {
+      "displayName": "Shane Abbott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4864.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c844e345-f2a8-42fa-9ef9-d278bcb8fa4c",
+      "email": "shane.abbott@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c844e345-f2a8-42fa-9ef9-d278bcb8fa4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c844e345-f2a8-42fa-9ef9-d278bcb8fa4c",
+      "profileUrls": []
+    },
+    "ocd-person_a8a2eaa4-449b-441f-96bb-d8a3e8191479": {
+      "displayName": "Shev Jones",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s34_5453.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8a2eaa4-449b-441f-96bb-d8a3e8191479",
+      "email": "jones.shevrin.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8a2eaa4-449b-441f-96bb-d8a3e8191479"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a8a2eaa4-449b-441f-96bb-d8a3e8191479",
+      "profileUrls": []
+    },
+    "ocd-person_5844fc0a-b2d2-4a09-baa7-6774e684326a": {
+      "displayName": "Stan McClain",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4658.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5844fc0a-b2d2-4a09-baa7-6774e684326a",
+      "email": "mcclain.stan.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5844fc0a-b2d2-4a09-baa7-6774e684326a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5844fc0a-b2d2-4a09-baa7-6774e684326a",
+      "profileUrls": []
+    },
+    "ocd-person_811dfa67-2615-4d45-9cf9-bd1a587a34fe": {
+      "displayName": "Susan Valdés",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4752.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/811dfa67-2615-4d45-9cf9-bd1a587a34fe",
+      "email": "susan.valdes@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/811dfa67-2615-4d45-9cf9-bd1a587a34fe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/811dfa67-2615-4d45-9cf9-bd1a587a34fe",
+      "profileUrls": []
+    },
+    "ocd-person_a5af681e-9679-4fed-83a3-ed16405055cb": {
+      "displayName": "Susan Plasencia",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4872.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5af681e-9679-4fed-83a3-ed16405055cb",
+      "email": "susan.plasencia@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5af681e-9679-4fed-83a3-ed16405055cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5af681e-9679-4fed-83a3-ed16405055cb",
+      "profileUrls": []
+    },
+    "ocd-person_4ba15ff2-a717-4ea5-ad72-34e673ef63d8": {
+      "displayName": "Taylor Yarkosky",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4868.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ba15ff2-a717-4ea5-ad72-34e673ef63d8",
+      "email": "taylor.yarkosky@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ba15ff2-a717-4ea5-ad72-34e673ef63d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4ba15ff2-a717-4ea5-ad72-34e673ef63d8",
+      "profileUrls": []
+    },
+    "ocd-person_04066eef-919c-4dc9-a655-ebc5e185f0c7": {
+      "displayName": "Tom Leek",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4662.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04066eef-919c-4dc9-a655-ebc5e185f0c7",
+      "email": "leek.tom.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04066eef-919c-4dc9-a655-ebc5e185f0c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04066eef-919c-4dc9-a655-ebc5e185f0c7",
+      "profileUrls": []
+    },
+    "ocd-person_ed56c597-3652-45a5-9c01-de0bf3eb8ab9": {
+      "displayName": "Patt Maney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4764.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed56c597-3652-45a5-9c01-de0bf3eb8ab9",
+      "email": "patt.maney@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed56c597-3652-45a5-9c01-de0bf3eb8ab9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed56c597-3652-45a5-9c01-de0bf3eb8ab9",
+      "profileUrls": []
+    },
+    "ocd-person_36219a90-2f5f-4ac6-b6ad-04139103c70c": {
+      "displayName": "Tiffany Esposito",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4892.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/36219a90-2f5f-4ac6-b6ad-04139103c70c",
+      "email": "tiffany.esposito@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/36219a90-2f5f-4ac6-b6ad-04139103c70c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/36219a90-2f5f-4ac6-b6ad-04139103c70c",
+      "profileUrls": []
+    },
+    "ocd-person_8c728fd0-2a3b-48ea-88a9-c7d675eb05d0": {
+      "displayName": "Tina Polsky",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s30_5371.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c728fd0-2a3b-48ea-88a9-c7d675eb05d0",
+      "email": "polsky.tina.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c728fd0-2a3b-48ea-88a9-c7d675eb05d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c728fd0-2a3b-48ea-88a9-c7d675eb05d0",
+      "profileUrls": []
+    },
+    "ocd-person_a44181b6-df0b-466d-9989-d369083201aa": {
+      "displayName": "Toby Overdorf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4728.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a44181b6-df0b-466d-9989-d369083201aa",
+      "email": "toby.overdorf@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a44181b6-df0b-466d-9989-d369083201aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a44181b6-df0b-466d-9989-d369083201aa",
+      "profileUrls": []
+    },
+    "ocd-person_4ae2bacf-d265-42a5-888d-5050015a6602": {
+      "displayName": "Tommy Wright",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s08_5346.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ae2bacf-d265-42a5-888d-5050015a6602",
+      "email": "wright.tom.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ae2bacf-d265-42a5-888d-5050015a6602"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4ae2bacf-d265-42a5-888d-5050015a6602",
+      "profileUrls": []
+    },
+    "ocd-person_35f68144-b99b-4f86-b223-726897926bfa": {
+      "displayName": "Tom Fabricio",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4792.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/35f68144-b99b-4f86-b223-726897926bfa",
+      "email": "tom.fabricio@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/35f68144-b99b-4f86-b223-726897926bfa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/35f68144-b99b-4f86-b223-726897926bfa",
+      "profileUrls": []
+    },
+    "ocd-person_217f848d-99c2-43aa-98d2-6fee2812c1e6": {
+      "displayName": "Traci Koster",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4779.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/217f848d-99c2-43aa-98d2-6fee2812c1e6",
+      "email": "traci.koster@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/217f848d-99c2-43aa-98d2-6fee2812c1e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/217f848d-99c2-43aa-98d2-6fee2812c1e6",
+      "profileUrls": []
+    },
+    "ocd-person_03362949-948c-415d-a5b6-f99e8fbc6495": {
+      "displayName": "Tracie Davis",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-fl",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://flsenate.gov/PublishedContent/Senators/2022-2024/Photos/s05_5385.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03362949-948c-415d-a5b6-f99e8fbc6495",
+      "email": "davis.tracie.web@flsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03362949-948c-415d-a5b6-f99e8fbc6495"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03362949-948c-415d-a5b6-f99e8fbc6495",
+      "profileUrls": []
+    },
+    "ocd-person_ac26aaa6-1f59-4893-ae7f-30f5d2e5d8fc": {
+      "displayName": "Tyler Sirois",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4748.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ac26aaa6-1f59-4893-ae7f-30f5d2e5d8fc",
+      "email": "tyler.sirois@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ac26aaa6-1f59-4893-ae7f-30f5d2e5d8fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ac26aaa6-1f59-4893-ae7f-30f5d2e5d8fc",
+      "profileUrls": []
+    },
+    "ocd-person_2d1c1c14-3ff1-468e-920a-07a081df4775": {
+      "displayName": "Vanessa Oliver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d1c1c14-3ff1-468e-920a-07a081df4775",
+      "email": "vanessa.oliver@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d1c1c14-3ff1-468e-920a-07a081df4775"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2d1c1c14-3ff1-468e-920a-07a081df4775",
+      "profileUrls": []
+    },
+    "ocd-person_7cba4eb9-69b5-431d-817e-41f54ccf9ceb": {
+      "displayName": "Wallace Aristide",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7cba4eb9-69b5-431d-817e-41f54ccf9ceb",
+      "email": "wallace.aristide@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7cba4eb9-69b5-431d-817e-41f54ccf9ceb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7cba4eb9-69b5-431d-817e-41f54ccf9ceb",
+      "profileUrls": []
+    },
+    "ocd-person_f2b23850-7feb-484e-8ed2-68e2f6108fbf": {
+      "displayName": "Webster Barnaby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4770.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2b23850-7feb-484e-8ed2-68e2f6108fbf",
+      "email": "webster.barnaby@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2b23850-7feb-484e-8ed2-68e2f6108fbf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2b23850-7feb-484e-8ed2-68e2f6108fbf",
+      "profileUrls": []
+    },
+    "ocd-person_042b27f1-ec82-497e-958c-ebe5da28b706": {
+      "displayName": "Will Robinson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4733.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/042b27f1-ec82-497e-958c-ebe5da28b706",
+      "email": "will.robinson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/042b27f1-ec82-497e-958c-ebe5da28b706"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/042b27f1-ec82-497e-958c-ebe5da28b706",
+      "profileUrls": []
+    },
+    "ocd-person_17ae3cd7-1aa0-44b4-baab-ed839b6776a6": {
+      "displayName": "Wyman Duggan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4712.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/17ae3cd7-1aa0-44b4-baab-ed839b6776a6",
+      "email": "wyman.duggan@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17ae3cd7-1aa0-44b4-baab-ed839b6776a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/17ae3cd7-1aa0-44b4-baab-ed839b6776a6",
+      "profileUrls": []
+    },
+    "ocd-person_88aacea0-124a-4980-b046-90cfb0cda4db": {
+      "displayName": "Yvette Benarroch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/88aacea0-124a-4980-b046-90cfb0cda4db",
+      "email": "yvette.benarroch@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/88aacea0-124a-4980-b046-90cfb0cda4db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/88aacea0-124a-4980-b046-90cfb0cda4db",
+      "profileUrls": []
+    },
+    "ocd-person_0f5d2710-6b7c-4444-8a45-ea3e917805ba": {
+      "displayName": "Yvonne Hinson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-fl",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.flhouse.gov/FileStores/Web/Imaging/Member/4768.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f5d2710-6b7c-4444-8a45-ea3e917805ba",
+      "email": "yvonne.hinson@flhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f5d2710-6b7c-4444-8a45-ea3e917805ba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/fl.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f5d2710-6b7c-4444-8a45-ea3e917805ba",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 155,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-fl",
+      "enabled": false
+    }
+  }
+}

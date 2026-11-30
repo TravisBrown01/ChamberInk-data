@@ -1,0 +1,3366 @@
+{
+  "jurisdictionId": "us-wv",
+  "generatedAt": "2026-11-30T04:08:18Z",
+  "count": 134,
+  "legislators": {
+    "ocd-person_feedb0b5-72da-4529-ab31-630805452e1a": {
+      "displayName": "Aaron Holley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/holley_aaron.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/feedb0b5-72da-4529-ab31-630805452e1a",
+      "email": "aaron.holley@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/feedb0b5-72da-4529-ab31-630805452e1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/feedb0b5-72da-4529-ab31-630805452e1a",
+      "profileUrls": []
+    },
+    "ocd-person_76544899-58ec-4065-a3e8-4a4d8a12b4eb": {
+      "displayName": "Adam Burkhammer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/burkhammer_adam.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/76544899-58ec-4065-a3e8-4a4d8a12b4eb",
+      "email": "adam.burkhammer@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/76544899-58ec-4065-a3e8-4a4d8a12b4eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/76544899-58ec-4065-a3e8-4a4d8a12b4eb",
+      "profileUrls": []
+    },
+    "ocd-person_c15b4eb1-1dc4-498f-9929-43ff34445317": {
+      "displayName": "Adam Vance",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/vance_adam.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c15b4eb1-1dc4-498f-9929-43ff34445317",
+      "email": "adam.vance@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c15b4eb1-1dc4-498f-9929-43ff34445317"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c15b4eb1-1dc4-498f-9929-43ff34445317",
+      "profileUrls": []
+    },
+    "ocd-person_57c08164-a673-4269-84d9-6017e740eaac": {
+      "displayName": "Amy Grady",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/senate/grady_amy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57c08164-a673-4269-84d9-6017e740eaac",
+      "email": "amy.grady@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57c08164-a673-4269-84d9-6017e740eaac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/57c08164-a673-4269-84d9-6017e740eaac",
+      "profileUrls": []
+    },
+    "ocd-person_e6deff1e-fb70-4bf0-a2b6-9c30567fcd9d": {
+      "displayName": "Andy Shamblin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/shamblin_andy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e6deff1e-fb70-4bf0-a2b6-9c30567fcd9d",
+      "email": "andy.shamblin@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e6deff1e-fb70-4bf0-a2b6-9c30567fcd9d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e6deff1e-fb70-4bf0-a2b6-9c30567fcd9d",
+      "profileUrls": []
+    },
+    "ocd-person_86a1fdf7-e6af-41b4-8d69-0d0815fc9512": {
+      "displayName": "Anitra Hamilton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/hamilton_anitra.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86a1fdf7-e6af-41b4-8d69-0d0815fc9512",
+      "email": "anitra.hamilton@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86a1fdf7-e6af-41b4-8d69-0d0815fc9512"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/86a1fdf7-e6af-41b4-8d69-0d0815fc9512",
+      "profileUrls": []
+    },
+    "ocd-person_37bf9de9-84b5-4983-8742-a5c3eeeca64a": {
+      "displayName": "Anne Charnock",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/charnock_anne.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37bf9de9-84b5-4983-8742-a5c3eeeca64a",
+      "email": "anne.charnock@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37bf9de9-84b5-4983-8742-a5c3eeeca64a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/37bf9de9-84b5-4983-8742-a5c3eeeca64a",
+      "profileUrls": []
+    },
+    "ocd-person_de50d28d-6a58-4244-8c74-36ca3f41767a": {
+      "displayName": "Ben Queen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/queen_ben.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de50d28d-6a58-4244-8c74-36ca3f41767a",
+      "email": "ben.queen@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de50d28d-6a58-4244-8c74-36ca3f41767a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/de50d28d-6a58-4244-8c74-36ca3f41767a",
+      "profileUrls": []
+    },
+    "ocd-person_ffd4b452-510d-48f0-ac07-51af538b46f0": {
+      "displayName": "Betsy Kelly",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/kelly_betsy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ffd4b452-510d-48f0-ac07-51af538b46f0",
+      "email": "betsy.kelly@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ffd4b452-510d-48f0-ac07-51af538b46f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ffd4b452-510d-48f0-ac07-51af538b46f0",
+      "profileUrls": []
+    },
+    "ocd-person_4d4f0511-706a-406b-9259-05c4008d8b64": {
+      "displayName": "Bill Bell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/bell_bill.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d4f0511-706a-406b-9259-05c4008d8b64",
+      "email": "bill.bell@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d4f0511-706a-406b-9259-05c4008d8b64"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4d4f0511-706a-406b-9259-05c4008d8b64",
+      "profileUrls": []
+    },
+    "ocd-person_8bd21671-34c1-4ba3-aced-0dcaa110029c": {
+      "displayName": "Bill Hamilton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/senate/hamilton_bill.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8bd21671-34c1-4ba3-aced-0dcaa110029c",
+      "email": "bill.hamilton@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8bd21671-34c1-4ba3-aced-0dcaa110029c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8bd21671-34c1-4ba3-aced-0dcaa110029c",
+      "profileUrls": []
+    },
+    "ocd-person_ad2e5607-a6ef-4458-88fc-bea91da19ac6": {
+      "displayName": "Bill Ridenour",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/ridenour_bill.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad2e5607-a6ef-4458-88fc-bea91da19ac6",
+      "email": "bill.ridenour@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad2e5607-a6ef-4458-88fc-bea91da19ac6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ad2e5607-a6ef-4458-88fc-bea91da19ac6",
+      "profileUrls": []
+    },
+    "ocd-person_9f35a509-bd40-4ed2-8792-407169b7a944": {
+      "displayName": "Bill Roop",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/roop_carl.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f35a509-bd40-4ed2-8792-407169b7a944",
+      "email": "bill.roop@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f35a509-bd40-4ed2-8792-407169b7a944"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9f35a509-bd40-4ed2-8792-407169b7a944",
+      "profileUrls": []
+    },
+    "ocd-person_a49643ec-8dac-4464-8658-1cf68602be17": {
+      "displayName": "Bill Vest",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/vest_william.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a49643ec-8dac-4464-8658-1cf68602be17",
+      "email": "william.vest@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a49643ec-8dac-4464-8658-1cf68602be17"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a49643ec-8dac-4464-8658-1cf68602be17",
+      "profileUrls": []
+    },
+    "ocd-person_a70a295b-82a5-44a0-ba22-a462823f7abb": {
+      "displayName": "Bob Fehrenbacher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/fehrenbacher_bob.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a70a295b-82a5-44a0-ba22-a462823f7abb",
+      "email": "bob.fehrenbacher@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a70a295b-82a5-44a0-ba22-a462823f7abb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a70a295b-82a5-44a0-ba22-a462823f7abb",
+      "profileUrls": []
+    },
+    "ocd-person_be5e24ac-6372-4364-a9b0-2e9b33a1a234": {
+      "displayName": "Brian Helton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/helton_brian.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be5e24ac-6372-4364-a9b0-2e9b33a1a234",
+      "email": "brian.helton@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be5e24ac-6372-4364-a9b0-2e9b33a1a234"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/be5e24ac-6372-4364-a9b0-2e9b33a1a234",
+      "profileUrls": []
+    },
+    "ocd-person_9cdbf48f-3fd5-4147-9f26-a78632d99929": {
+      "displayName": "Bryan Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/smith_bryan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9cdbf48f-3fd5-4147-9f26-a78632d99929",
+      "email": "bryan.smith@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9cdbf48f-3fd5-4147-9f26-a78632d99929"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9cdbf48f-3fd5-4147-9f26-a78632d99929",
+      "profileUrls": []
+    },
+    "ocd-person_6e588e9a-4d48-444d-92b4-629e00900440": {
+      "displayName": "Bryan Ward",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/ward_bryan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e588e9a-4d48-444d-92b4-629e00900440",
+      "email": "bryan.ward@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e588e9a-4d48-444d-92b4-629e00900440"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6e588e9a-4d48-444d-92b4-629e00900440",
+      "profileUrls": []
+    },
+    "ocd-person_aa01a651-9834-4b98-b9c3-25aee388087a": {
+      "displayName": "Robbie Martin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2019/house/martin_carl.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa01a651-9834-4b98-b9c3-25aee388087a",
+      "email": "carl.martin@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa01a651-9834-4b98-b9c3-25aee388087a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aa01a651-9834-4b98-b9c3-25aee388087a",
+      "profileUrls": []
+    },
+    "ocd-person_8941d02d-cee0-47a4-9c68-de73382b20af": {
+      "displayName": "Charles Clements",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/senate/clements_charles.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8941d02d-cee0-47a4-9c68-de73382b20af",
+      "email": "charles.clements@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8941d02d-cee0-47a4-9c68-de73382b20af"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8941d02d-cee0-47a4-9c68-de73382b20af",
+      "profileUrls": []
+    },
+    "ocd-person_338acc2a-d910-4c29-aa94-bf39fbebdeec": {
+      "displayName": "Chuck Sheedy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/sheedy_charles.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/338acc2a-d910-4c29-aa94-bf39fbebdeec",
+      "email": "charles.sheedy@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/338acc2a-d910-4c29-aa94-bf39fbebdeec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/338acc2a-d910-4c29-aa94-bf39fbebdeec",
+      "profileUrls": []
+    },
+    "ocd-person_7ad5da9a-c2b3-4f9b-b62c-6cd7f0564f43": {
+      "displayName": "Chris Anders",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/anders_chris.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ad5da9a-c2b3-4f9b-b62c-6cd7f0564f43",
+      "email": "chris.anders@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ad5da9a-c2b3-4f9b-b62c-6cd7f0564f43"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7ad5da9a-c2b3-4f9b-b62c-6cd7f0564f43",
+      "profileUrls": []
+    },
+    "ocd-person_eb6d633a-5526-413b-872d-bd36f4d9a906": {
+      "displayName": "Chris Phillips",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2019/house/phillips_chris.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb6d633a-5526-413b-872d-bd36f4d9a906",
+      "email": "chris.phillips@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb6d633a-5526-413b-872d-bd36f4d9a906"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/eb6d633a-5526-413b-872d-bd36f4d9a906",
+      "profileUrls": []
+    },
+    "ocd-person_9c82f11d-28f2-4167-b10c-26815533f73a": {
+      "displayName": "Chris Rose",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/rose_chris.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c82f11d-28f2-4167-b10c-26815533f73a",
+      "email": "chris.rose@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c82f11d-28f2-4167-b10c-26815533f73a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9c82f11d-28f2-4167-b10c-26815533f73a",
+      "profileUrls": []
+    },
+    "ocd-person_cdd73d73-98d4-43f0-9eec-a030c4ce080f": {
+      "displayName": "Chris Toney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/toney_christopher.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cdd73d73-98d4-43f0-9eec-a030c4ce080f",
+      "email": "chris.toney@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cdd73d73-98d4-43f0-9eec-a030c4ce080f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cdd73d73-98d4-43f0-9eec-a030c4ce080f",
+      "profileUrls": []
+    },
+    "ocd-person_1f91d255-ce76-40b4-86fd-f9412407f869": {
+      "displayName": "Chuck Horst",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/horst_chuck.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f91d255-ce76-40b4-86fd-f9412407f869",
+      "email": "charles.horst@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f91d255-ce76-40b4-86fd-f9412407f869"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1f91d255-ce76-40b4-86fd-f9412407f869",
+      "profileUrls": []
+    },
+    "ocd-person_cf728c9e-40e8-4f73-a5fa-0d46844aa38e": {
+      "displayName": "Clay Riley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/riley_clay.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf728c9e-40e8-4f73-a5fa-0d46844aa38e",
+      "email": "clay.riley@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf728c9e-40e8-4f73-a5fa-0d46844aa38e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cf728c9e-40e8-4f73-a5fa-0d46844aa38e",
+      "profileUrls": []
+    },
+    "ocd-person_e304d393-2b0a-45c3-9f59-98455e0d73a0": {
+      "displayName": "Craig Hart",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/hart_craig.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e304d393-2b0a-45c3-9f59-98455e0d73a0",
+      "email": "craig.hart@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e304d393-2b0a-45c3-9f59-98455e0d73a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e304d393-2b0a-45c3-9f59-98455e0d73a0",
+      "profileUrls": []
+    },
+    "ocd-person_34e1e6dd-469b-4e3d-9cc5-604bffe79730": {
+      "displayName": "Buck Jennings",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/jennings_d.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/34e1e6dd-469b-4e3d-9cc5-604bffe79730",
+      "email": "buck.jennings@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34e1e6dd-469b-4e3d-9cc5-604bffe79730"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/34e1e6dd-469b-4e3d-9cc5-604bffe79730",
+      "profileUrls": []
+    },
+    "ocd-person_6c7fa52c-c313-4f10-aab9-ba9cc0269743": {
+      "displayName": "Dana Ferrell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/ferrell_dana.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c7fa52c-c313-4f10-aab9-ba9cc0269743",
+      "email": "dana.ferrell@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c7fa52c-c313-4f10-aab9-ba9cc0269743"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6c7fa52c-c313-4f10-aab9-ba9cc0269743",
+      "profileUrls": []
+    },
+    "ocd-person_60b7f294-2c42-40ab-ab7d-2a639e5be5e5": {
+      "displayName": "Darren Thorne",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/thorne_darren.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/60b7f294-2c42-40ab-ab7d-2a639e5be5e5",
+      "email": "darren.thorne@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60b7f294-2c42-40ab-ab7d-2a639e5be5e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/60b7f294-2c42-40ab-ab7d-2a639e5be5e5",
+      "profileUrls": []
+    },
+    "ocd-person_9ad2e11c-daf4-4f33-9c2d-0075beaeada8": {
+      "displayName": "Dave Foggin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/foggin_dave.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ad2e11c-daf4-4f33-9c2d-0075beaeada8",
+      "email": "dave.foggin@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ad2e11c-daf4-4f33-9c2d-0075beaeada8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9ad2e11c-daf4-4f33-9c2d-0075beaeada8",
+      "profileUrls": []
+    },
+    "ocd-person_297732cd-3e12-4ce1-b6ca-7e046d8b3e46": {
+      "displayName": "Dave McCormick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/mccormick_david.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/297732cd-3e12-4ce1-b6ca-7e046d8b3e46",
+      "email": "david.mccormick@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/297732cd-3e12-4ce1-b6ca-7e046d8b3e46"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/297732cd-3e12-4ce1-b6ca-7e046d8b3e46",
+      "profileUrls": []
+    },
+    "ocd-person_79e71ddf-33fc-4e28-8324-dd52aaa0e653": {
+      "displayName": "David Cannon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/cannon_david.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/79e71ddf-33fc-4e28-8324-dd52aaa0e653",
+      "email": "david.cannon@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79e71ddf-33fc-4e28-8324-dd52aaa0e653"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/79e71ddf-33fc-4e28-8324-dd52aaa0e653",
+      "profileUrls": []
+    },
+    "ocd-person_b0526275-df8b-4f42-b16b-064aa721a858": {
+      "displayName": "David Green",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/green_david.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b0526275-df8b-4f42-b16b-064aa721a858",
+      "email": "david.green@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b0526275-df8b-4f42-b16b-064aa721a858"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b0526275-df8b-4f42-b16b-064aa721a858",
+      "profileUrls": []
+    },
+    "ocd-person_94a511d8-31ee-4f7d-9227-005b143f9c47": {
+      "displayName": "Dean Jeffries",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2022/house/jeffries_dean.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/94a511d8-31ee-4f7d-9227-005b143f9c47",
+      "email": "dean.jeffries@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94a511d8-31ee-4f7d-9227-005b143f9c47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/94a511d8-31ee-4f7d-9227-005b143f9c47",
+      "profileUrls": []
+    },
+    "ocd-person_43f0eeae-cf06-4d8b-a568-03e63c72b796": {
+      "displayName": "Donald Bennett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/bennett_donald.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43f0eeae-cf06-4d8b-a568-03e63c72b796",
+      "email": "donaldlee.bennett@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43f0eeae-cf06-4d8b-a568-03e63c72b796"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/43f0eeae-cf06-4d8b-a568-03e63c72b796",
+      "profileUrls": []
+    },
+    "ocd-person_70ac0a53-79d8-426b-950b-83e9be022bf3": {
+      "displayName": "Doug Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/smith_doug.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/70ac0a53-79d8-426b-950b-83e9be022bf3",
+      "email": "doug.smith@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/70ac0a53-79d8-426b-950b-83e9be022bf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/70ac0a53-79d8-426b-950b-83e9be022bf3",
+      "profileUrls": []
+    },
+    "ocd-person_0714e7e4-9da4-46bf-a8f5-e48be1af2242": {
+      "displayName": "Elías Coop-González",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/coopgonzalez_elias.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0714e7e4-9da4-46bf-a8f5-e48be1af2242",
+      "email": "elias.coop-gonzalez@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0714e7e4-9da4-46bf-a8f5-e48be1af2242"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0714e7e4-9da4-46bf-a8f5-e48be1af2242",
+      "profileUrls": []
+    },
+    "ocd-person_db5d813b-3cd2-4a6d-b656-b48624f61094": {
+      "displayName": "Eric Brooks",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/brooks_eric.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/db5d813b-3cd2-4a6d-b656-b48624f61094",
+      "email": "eric.brooks@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/db5d813b-3cd2-4a6d-b656-b48624f61094"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/db5d813b-3cd2-4a6d-b656-b48624f61094",
+      "profileUrls": []
+    },
+    "ocd-person_18d03332-9bd9-4070-9101-6cf93ab2105e": {
+      "displayName": "Eric Tarr",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/tarr_eric.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/18d03332-9bd9-4070-9101-6cf93ab2105e",
+      "email": "eric.tarr@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18d03332-9bd9-4070-9101-6cf93ab2105e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/18d03332-9bd9-4070-9101-6cf93ab2105e",
+      "profileUrls": []
+    },
+    "ocd-person_74fee589-c9e9-4dd7-a719-d9b165b2b2c7": {
+      "displayName": "Erica Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/moore_erica.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/74fee589-c9e9-4dd7-a719-d9b165b2b2c7",
+      "email": "erica.moore@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74fee589-c9e9-4dd7-a719-d9b165b2b2c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/74fee589-c9e9-4dd7-a719-d9b165b2b2c7",
+      "profileUrls": []
+    },
+    "ocd-person_10dbdccd-3754-49b8-ae28-8f75c4d6936f": {
+      "displayName": "Evan Hansen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2019/house/hansen_evan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10dbdccd-3754-49b8-ae28-8f75c4d6936f",
+      "email": "evan.hansen@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10dbdccd-3754-49b8-ae28-8f75c4d6936f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/10dbdccd-3754-49b8-ae28-8f75c4d6936f",
+      "profileUrls": []
+    },
+    "ocd-person_b875b7d6-4941-42a6-bcdf-c5da19bf0ced": {
+      "displayName": "Evan Worrell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/worrell_evan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b875b7d6-4941-42a6-bcdf-c5da19bf0ced",
+      "email": "evan.worrell@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b875b7d6-4941-42a6-bcdf-c5da19bf0ced"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b875b7d6-4941-42a6-bcdf-c5da19bf0ced",
+      "profileUrls": []
+    },
+    "ocd-person_405fa851-873f-4895-acd5-d394fbb06be3": {
+      "displayName": "Gary Howell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/howell_gary.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/405fa851-873f-4895-acd5-d394fbb06be3",
+      "email": "gary.howell@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/405fa851-873f-4895-acd5-d394fbb06be3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/405fa851-873f-4895-acd5-d394fbb06be3",
+      "profileUrls": []
+    },
+    "ocd-person_409397ae-ceea-4b1b-bce5-b042af057232": {
+      "displayName": "Geno Chiarelli",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/chiarelli_geno.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/409397ae-ceea-4b1b-bce5-b042af057232",
+      "email": "geno.chiarelli@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/409397ae-ceea-4b1b-bce5-b042af057232"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/409397ae-ceea-4b1b-bce5-b042af057232",
+      "profileUrls": []
+    },
+    "ocd-person_5bb7ff93-88f4-42ec-ba11-6921dead66a1": {
+      "displayName": "George Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/miller_george.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5bb7ff93-88f4-42ec-ba11-6921dead66a1",
+      "email": "george.miller@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5bb7ff93-88f4-42ec-ba11-6921dead66a1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5bb7ff93-88f4-42ec-ba11-6921dead66a1",
+      "profileUrls": []
+    },
+    "ocd-person_2ee0335d-f067-4ca3-99ce-e10944fa8875": {
+      "displayName": "George Street",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/street_george.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ee0335d-f067-4ca3-99ce-e10944fa8875",
+      "email": "george.street@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ee0335d-f067-4ca3-99ce-e10944fa8875"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2ee0335d-f067-4ca3-99ce-e10944fa8875",
+      "profileUrls": []
+    },
+    "ocd-person_de2f5e4b-192a-463d-91b0-73f212e8f953": {
+      "displayName": "Glenn Jeffries",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/jeffries_glenn.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de2f5e4b-192a-463d-91b0-73f212e8f953",
+      "email": "glenn.jeffries@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de2f5e4b-192a-463d-91b0-73f212e8f953"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/de2f5e4b-192a-463d-91b0-73f212e8f953",
+      "profileUrls": []
+    },
+    "ocd-person_c66e0d8a-9d20-47ce-8d45-50d4b5aaa0d3": {
+      "displayName": "Greg Watt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/watt_gregory.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c66e0d8a-9d20-47ce-8d45-50d4b5aaa0d3",
+      "email": "gregory.watt@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c66e0d8a-9d20-47ce-8d45-50d4b5aaa0d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c66e0d8a-9d20-47ce-8d45-50d4b5aaa0d3",
+      "profileUrls": []
+    },
+    "ocd-person_1495b97d-e012-4f6f-84b9-3e1d67b8a016": {
+      "displayName": "Guy Ward",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/ward_guy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1495b97d-e012-4f6f-84b9-3e1d67b8a016",
+      "email": "guy.ward@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1495b97d-e012-4f6f-84b9-3e1d67b8a016"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1495b97d-e012-4f6f-84b9-3e1d67b8a016",
+      "profileUrls": []
+    },
+    "ocd-person_e05b927b-a702-4143-87b2-79a8c81d4eee": {
+      "displayName": "Corby Dillon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/dillon_henry.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e05b927b-a702-4143-87b2-79a8c81d4eee",
+      "email": "henry.dillon@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e05b927b-a702-4143-87b2-79a8c81d4eee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e05b927b-a702-4143-87b2-79a8c81d4eee",
+      "profileUrls": []
+    },
+    "ocd-person_68163122-16de-4528-8eda-fd1f9783c45d": {
+      "displayName": "Hollis Lewis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/lewis_hollis.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/68163122-16de-4528-8eda-fd1f9783c45d",
+      "email": "hollis.lewis@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/68163122-16de-4528-8eda-fd1f9783c45d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/68163122-16de-4528-8eda-fd1f9783c45d",
+      "profileUrls": []
+    },
+    "ocd-person_f8921713-413e-4f72-8291-464f2cef3f7b": {
+      "displayName": "Ian Masters",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/masters_ian.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8921713-413e-4f72-8291-464f2cef3f7b",
+      "email": "ian.masters@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8921713-413e-4f72-8291-464f2cef3f7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f8921713-413e-4f72-8291-464f2cef3f7b",
+      "profileUrls": []
+    },
+    "ocd-person_33e56ab1-3106-45fa-a992-fab181983a99": {
+      "displayName": "J.B. Akers",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/akers_james.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/33e56ab1-3106-45fa-a992-fab181983a99",
+      "email": "jb.akers@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33e56ab1-3106-45fa-a992-fab181983a99"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/33e56ab1-3106-45fa-a992-fab181983a99",
+      "profileUrls": []
+    },
+    "ocd-person_b4df4940-ac0e-4e1a-ba3c-940d604b4ad2": {
+      "displayName": "Jack Woodrum",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/woodrum_jack.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b4df4940-ac0e-4e1a-ba3c-940d604b4ad2",
+      "email": "jack.woodrum@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b4df4940-ac0e-4e1a-ba3c-940d604b4ad2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b4df4940-ac0e-4e1a-ba3c-940d604b4ad2",
+      "profileUrls": []
+    },
+    "ocd-person_e617259d-e2c9-4043-a759-321c7e3ff7f0": {
+      "displayName": "Jarred Cannon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2022/house/cannon_jarred.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e617259d-e2c9-4043-a759-321c7e3ff7f0",
+      "email": "jarred.cannon@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e617259d-e2c9-4043-a759-321c7e3ff7f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e617259d-e2c9-4043-a759-321c7e3ff7f0",
+      "profileUrls": []
+    },
+    "ocd-person_bcbe03de-3df0-4c07-8973-0304dafa2cb8": {
+      "displayName": "Jason Barrett",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/barrett_jason.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bcbe03de-3df0-4c07-8973-0304dafa2cb8",
+      "email": "jason.barrett@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bcbe03de-3df0-4c07-8973-0304dafa2cb8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bcbe03de-3df0-4c07-8973-0304dafa2cb8",
+      "profileUrls": []
+    },
+    "ocd-person_a7ae16a1-8a1e-4280-8d00-9125719a893e": {
+      "displayName": "Jay Taylor",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/taylor_jay.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7ae16a1-8a1e-4280-8d00-9125719a893e",
+      "email": "jay.taylor@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7ae16a1-8a1e-4280-8d00-9125719a893e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a7ae16a1-8a1e-4280-8d00-9125719a893e",
+      "profileUrls": []
+    },
+    "ocd-person_81cad520-b015-42c8-b533-64a9e4596197": {
+      "displayName": "Jeff Campbell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/campbell_jeff.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/81cad520-b015-42c8-b533-64a9e4596197",
+      "email": "jeff.campbell@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/81cad520-b015-42c8-b533-64a9e4596197"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/81cad520-b015-42c8-b533-64a9e4596197",
+      "profileUrls": []
+    },
+    "ocd-person_e43a22ad-b630-496b-81f8-6b1f6ceaa13e": {
+      "displayName": "Jeff Eldridge",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/eldridge_jeff.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e43a22ad-b630-496b-81f8-6b1f6ceaa13e",
+      "email": "jeff.eldridge@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e43a22ad-b630-496b-81f8-6b1f6ceaa13e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e43a22ad-b630-496b-81f8-6b1f6ceaa13e",
+      "profileUrls": []
+    },
+    "ocd-person_0092e49c-3dfe-4a2b-b053-e7a0360accf1": {
+      "displayName": "Jeff Stephens",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/stephens_jeffrey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0092e49c-3dfe-4a2b-b053-e7a0360accf1",
+      "email": "jeffrey.stephens@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0092e49c-3dfe-4a2b-b053-e7a0360accf1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0092e49c-3dfe-4a2b-b053-e7a0360accf1",
+      "profileUrls": []
+    },
+    "ocd-person_905290bd-c655-4a3d-9961-65a2f9c0e271": {
+      "displayName": "Jim Butler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/butler_jim.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/905290bd-c655-4a3d-9961-65a2f9c0e271",
+      "email": "jim.butler@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/905290bd-c655-4a3d-9961-65a2f9c0e271"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/905290bd-c655-4a3d-9961-65a2f9c0e271",
+      "profileUrls": []
+    },
+    "ocd-person_5a2928e1-3371-480d-be6f-1c3133de4609": {
+      "displayName": "Jimmy Willis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/willis_jimmy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a2928e1-3371-480d-be6f-1c3133de4609",
+      "email": "jimmy.willis@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a2928e1-3371-480d-be6f-1c3133de4609"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5a2928e1-3371-480d-be6f-1c3133de4609",
+      "profileUrls": []
+    },
+    "ocd-person_fe6a6b8e-91f2-427f-9060-2cac2b9eb66c": {
+      "displayName": "Joe Ellington",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/ellington_joe.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe6a6b8e-91f2-427f-9060-2cac2b9eb66c",
+      "email": "joe.ellington@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe6a6b8e-91f2-427f-9060-2cac2b9eb66c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fe6a6b8e-91f2-427f-9060-2cac2b9eb66c",
+      "profileUrls": []
+    },
+    "ocd-person_c93039e0-7c57-4289-9447-466f56bba802": {
+      "displayName": "Joe Funkhouser",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/funkhouser_joe.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c93039e0-7c57-4289-9447-466f56bba802",
+      "email": "joe.funkhouser@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c93039e0-7c57-4289-9447-466f56bba802"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c93039e0-7c57-4289-9447-466f56bba802",
+      "profileUrls": []
+    },
+    "ocd-person_e2f71bb6-832a-46f3-8247-5e2c16685fe1": {
+      "displayName": "Joe Parsons",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/parsons_frederick.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e2f71bb6-832a-46f3-8247-5e2c16685fe1",
+      "email": "frederick.parsons@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e2f71bb6-832a-46f3-8247-5e2c16685fe1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e2f71bb6-832a-46f3-8247-5e2c16685fe1",
+      "profileUrls": []
+    },
+    "ocd-person_79271821-3d79-4f99-bba3-a147779bb3d0": {
+      "displayName": "Joe Statler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/statler_joe.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/79271821-3d79-4f99-bba3-a147779bb3d0",
+      "email": "joe.statler@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79271821-3d79-4f99-bba3-a147779bb3d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/79271821-3d79-4f99-bba3-a147779bb3d0",
+      "profileUrls": []
+    },
+    "ocd-person_387d11ce-ecf1-4c80-a338-bd8c86f52004": {
+      "displayName": "Joey Garcia",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/garcia_joey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/387d11ce-ecf1-4c80-a338-bd8c86f52004",
+      "email": "joey.garcia@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/387d11ce-ecf1-4c80-a338-bd8c86f52004"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/387d11ce-ecf1-4c80-a338-bd8c86f52004",
+      "profileUrls": []
+    },
+    "ocd-person_642a1eab-3a94-4d91-b1ff-5fc5e720cb06": {
+      "displayName": "John Jordan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/jordan_john.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/642a1eab-3a94-4d91-b1ff-5fc5e720cb06",
+      "email": "john.jordan@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/642a1eab-3a94-4d91-b1ff-5fc5e720cb06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/642a1eab-3a94-4d91-b1ff-5fc5e720cb06",
+      "profileUrls": []
+    },
+    "ocd-person_06c041be-0a45-4bfe-8e2d-49055af1205f": {
+      "displayName": "John Paul Hott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/hott_john.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/06c041be-0a45-4bfe-8e2d-49055af1205f",
+      "email": "johnpaul.hott@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/06c041be-0a45-4bfe-8e2d-49055af1205f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/06c041be-0a45-4bfe-8e2d-49055af1205f",
+      "profileUrls": []
+    },
+    "ocd-person_2c8a36d4-5afa-4b68-a6a0-1a9b170401b0": {
+      "displayName": "John Williams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/williams_john.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c8a36d4-5afa-4b68-a6a0-1a9b170401b0",
+      "email": "john.williams@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c8a36d4-5afa-4b68-a6a0-1a9b170401b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2c8a36d4-5afa-4b68-a6a0-1a9b170401b0",
+      "profileUrls": []
+    },
+    "ocd-person_e83c168f-6725-47ea-ac8d-7dbadc6736c7": {
+      "displayName": "Jonathan Kyle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/kyle_jonathan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e83c168f-6725-47ea-ac8d-7dbadc6736c7",
+      "email": "jonathan.kyle@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e83c168f-6725-47ea-ac8d-7dbadc6736c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e83c168f-6725-47ea-ac8d-7dbadc6736c7",
+      "profileUrls": []
+    },
+    "ocd-person_a71cd621-aa1e-4338-b0bd-ca9f7a03f667": {
+      "displayName": "Jonathan Pinson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/pinson_jonathan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a71cd621-aa1e-4338-b0bd-ca9f7a03f667",
+      "email": "jonathan.pinson@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a71cd621-aa1e-4338-b0bd-ca9f7a03f667"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a71cd621-aa1e-4338-b0bd-ca9f7a03f667",
+      "profileUrls": []
+    },
+    "ocd-person_be682c29-e66f-4a19-89cc-761c60330eea": {
+      "displayName": "Jordan Bridges",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/bridges_jordan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be682c29-e66f-4a19-89cc-761c60330eea",
+      "email": "jordan.bridges@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be682c29-e66f-4a19-89cc-761c60330eea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/be682c29-e66f-4a19-89cc-761c60330eea",
+      "profileUrls": []
+    },
+    "ocd-person_487dd54b-3091-4b0e-b798-0df99523b4c6": {
+      "displayName": "Jordan Maynor",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/maynor_jordan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/487dd54b-3091-4b0e-b798-0df99523b4c6",
+      "email": "jordan.maynor@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/487dd54b-3091-4b0e-b798-0df99523b4c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/487dd54b-3091-4b0e-b798-0df99523b4c6",
+      "profileUrls": []
+    },
+    "ocd-person_9d8c89be-2ece-4dff-8a6d-65dccb8e647e": {
+      "displayName": "Josh Holstein",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/holstein_josh.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d8c89be-2ece-4dff-8a6d-65dccb8e647e",
+      "email": "josh.holstein@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d8c89be-2ece-4dff-8a6d-65dccb8e647e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9d8c89be-2ece-4dff-8a6d-65dccb8e647e",
+      "profileUrls": []
+    },
+    "ocd-person_0686b8e2-2d6a-4950-b3c3-0dbfe5a6e719": {
+      "displayName": "Kathie Hess Crouse",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/crouse_kathie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0686b8e2-2d6a-4950-b3c3-0dbfe5a6e719",
+      "email": "kathie.crouse@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0686b8e2-2d6a-4950-b3c3-0dbfe5a6e719"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0686b8e2-2d6a-4950-b3c3-0dbfe5a6e719",
+      "profileUrls": []
+    },
+    "ocd-person_3317959e-9fbd-40dc-aa7a-0f0a9cc06c3f": {
+      "displayName": "Kayla Young",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/young_kayla.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3317959e-9fbd-40dc-aa7a-0f0a9cc06c3f",
+      "email": "kayla.young@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3317959e-9fbd-40dc-aa7a-0f0a9cc06c3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3317959e-9fbd-40dc-aa7a-0f0a9cc06c3f",
+      "profileUrls": []
+    },
+    "ocd-person_13a851e4-7ecb-4609-bd19-3bd4ff7fbc1c": {
+      "displayName": "Keith Marple",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/marple_keith.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/13a851e4-7ecb-4609-bd19-3bd4ff7fbc1c",
+      "email": "keith.marple@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/13a851e4-7ecb-4609-bd19-3bd4ff7fbc1c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/13a851e4-7ecb-4609-bd19-3bd4ff7fbc1c",
+      "profileUrls": []
+    },
+    "ocd-person_bf1213a4-9f13-4c3e-a900-c1722909f8a6": {
+      "displayName": "Kevan Bartlett",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2019/house/bartlett_t.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf1213a4-9f13-4c3e-a900-c1722909f8a6",
+      "email": "kevan.bartlett@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf1213a4-9f13-4c3e-a900-c1722909f8a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bf1213a4-9f13-4c3e-a900-c1722909f8a6",
+      "profileUrls": []
+    },
+    "ocd-person_ce1e7053-19d4-4405-8e31-f5c39af87ae9": {
+      "displayName": "Laura Kimble",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/kimble_laura.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce1e7053-19d4-4405-8e31-f5c39af87ae9",
+      "email": "laura.kimble@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce1e7053-19d4-4405-8e31-f5c39af87ae9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ce1e7053-19d4-4405-8e31-f5c39af87ae9",
+      "profileUrls": []
+    },
+    "ocd-person_599fd572-0475-4215-8d43-1474237f5a78": {
+      "displayName": "Laura Chapman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/chapman_laura.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/599fd572-0475-4215-8d43-1474237f5a78",
+      "email": "laura.chapman@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/599fd572-0475-4215-8d43-1474237f5a78"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/599fd572-0475-4215-8d43-1474237f5a78",
+      "profileUrls": []
+    },
+    "ocd-person_7ae7ca12-88dc-4387-a9ee-49295af32fb7": {
+      "displayName": "Lisa White",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/white_lisa.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ae7ca12-88dc-4387-a9ee-49295af32fb7",
+      "email": "lisa.white@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ae7ca12-88dc-4387-a9ee-49295af32fb7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7ae7ca12-88dc-4387-a9ee-49295af32fb7",
+      "profileUrls": []
+    },
+    "ocd-person_3f45442d-ffd9-4566-a661-42efa25f8e18": {
+      "displayName": "Lori Dittman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/dittman_lori.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f45442d-ffd9-4566-a661-42efa25f8e18",
+      "email": "lori.dittman@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f45442d-ffd9-4566-a661-42efa25f8e18"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3f45442d-ffd9-4566-a661-42efa25f8e18",
+      "profileUrls": []
+    },
+    "ocd-person_92599af8-32f7-4aa4-bab2-8c7b461f54a5": {
+      "displayName": "Margitta Mazzocchi",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/mazzocchi_margitta.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92599af8-32f7-4aa4-bab2-8c7b461f54a5",
+      "email": "margitta.mazzocchi@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92599af8-32f7-4aa4-bab2-8c7b461f54a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/92599af8-32f7-4aa4-bab2-8c7b461f54a5",
+      "profileUrls": []
+    },
+    "ocd-person_2461647c-b7dc-4df2-b1b8-6acee9700b7c": {
+      "displayName": "Mark Dean",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/dean_mark.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2461647c-b7dc-4df2-b1b8-6acee9700b7c",
+      "email": "mark.dean@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2461647c-b7dc-4df2-b1b8-6acee9700b7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2461647c-b7dc-4df2-b1b8-6acee9700b7c",
+      "profileUrls": []
+    },
+    "ocd-person_e98e90d4-7e6d-47e0-b837-6f5f8b492d9c": {
+      "displayName": "Mark Maynard",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/maynard_mark.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e98e90d4-7e6d-47e0-b837-6f5f8b492d9c",
+      "email": "mark.maynard@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e98e90d4-7e6d-47e0-b837-6f5f8b492d9c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e98e90d4-7e6d-47e0-b837-6f5f8b492d9c",
+      "profileUrls": []
+    },
+    "ocd-person_af0b8606-3832-40d4-91e2-3b71975e4b8f": {
+      "displayName": "Mark Zatezalo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/zatezalo_mark.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af0b8606-3832-40d4-91e2-3b71975e4b8f",
+      "email": "mark.zatezalo@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af0b8606-3832-40d4-91e2-3b71975e4b8f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/af0b8606-3832-40d4-91e2-3b71975e4b8f",
+      "profileUrls": []
+    },
+    "ocd-person_6a8371d3-32ba-4997-9cd4-ad26bafab694": {
+      "displayName": "Marshall Clay",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/clay_marshall.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a8371d3-32ba-4997-9cd4-ad26bafab694",
+      "email": "marshall.clay@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a8371d3-32ba-4997-9cd4-ad26bafab694"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6a8371d3-32ba-4997-9cd4-ad26bafab694",
+      "profileUrls": []
+    },
+    "ocd-person_c56adc82-a476-4d3c-bd7f-51b2257b0032": {
+      "displayName": "Marty Gearheart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/gearheart_marty.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c56adc82-a476-4d3c-bd7f-51b2257b0032",
+      "email": "marty.gearheart@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c56adc82-a476-4d3c-bd7f-51b2257b0032"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c56adc82-a476-4d3c-bd7f-51b2257b0032",
+      "profileUrls": []
+    },
+    "ocd-person_074a2aa9-d012-437a-8d59-d3f4b9d73905": {
+      "displayName": "Matthew Rohrbach",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/rohrbach_matthew.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/074a2aa9-d012-437a-8d59-d3f4b9d73905",
+      "email": "matthew.rohrbach@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/074a2aa9-d012-437a-8d59-d3f4b9d73905"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/074a2aa9-d012-437a-8d59-d3f4b9d73905",
+      "profileUrls": []
+    },
+    "ocd-person_3d5db222-66fb-4f3a-a178-d12246697654": {
+      "displayName": "Michael Amos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/amos_michael.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d5db222-66fb-4f3a-a178-d12246697654",
+      "email": "michael.amos@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d5db222-66fb-4f3a-a178-d12246697654"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3d5db222-66fb-4f3a-a178-d12246697654",
+      "profileUrls": []
+    },
+    "ocd-person_0ef791a3-2e24-4751-8686-21ffac958ce0": {
+      "displayName": "Mike Hite",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/hite_michael.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ef791a3-2e24-4751-8686-21ffac958ce0",
+      "email": "michael.hite@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ef791a3-2e24-4751-8686-21ffac958ce0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0ef791a3-2e24-4751-8686-21ffac958ce0",
+      "profileUrls": []
+    },
+    "ocd-person_b76899a3-5189-495c-af2f-9ca8a4e8036e": {
+      "displayName": "Mike Hornby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/hornby_mike.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b76899a3-5189-495c-af2f-9ca8a4e8036e",
+      "email": "michael.hornby@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b76899a3-5189-495c-af2f-9ca8a4e8036e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b76899a3-5189-495c-af2f-9ca8a4e8036e",
+      "profileUrls": []
+    },
+    "ocd-person_354b56ae-dee4-4536-879e-cfb0d80b4069": {
+      "displayName": "Mickey Petitto",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/petitto_mickey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/354b56ae-dee4-4536-879e-cfb0d80b4069",
+      "email": "mickey.petitto@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/354b56ae-dee4-4536-879e-cfb0d80b4069"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/354b56ae-dee4-4536-879e-cfb0d80b4069",
+      "profileUrls": []
+    },
+    "ocd-person_8fe81e26-b0ce-4349-a3e3-91d25247b980": {
+      "displayName": "Mike Azinger",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/azinger_michael.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8fe81e26-b0ce-4349-a3e3-91d25247b980",
+      "email": "mike.azinger@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8fe81e26-b0ce-4349-a3e3-91d25247b980"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8fe81e26-b0ce-4349-a3e3-91d25247b980",
+      "profileUrls": []
+    },
+    "ocd-person_c00003a6-3518-496e-b972-fd5aa566d4c4": {
+      "displayName": "Mike Oliverio",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/oliverio_michael.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c00003a6-3518-496e-b972-fd5aa566d4c4",
+      "email": "mike.oliverio@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c00003a6-3518-496e-b972-fd5aa566d4c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c00003a6-3518-496e-b972-fd5aa566d4c4",
+      "profileUrls": []
+    },
+    "ocd-person_1a97b137-218f-43cc-a24f-d806c6ac9fd2": {
+      "displayName": "Mike Pushkin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/pushkin_mike.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a97b137-218f-43cc-a24f-d806c6ac9fd2",
+      "email": "mike.pushkin@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a97b137-218f-43cc-a24f-d806c6ac9fd2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1a97b137-218f-43cc-a24f-d806c6ac9fd2",
+      "profileUrls": []
+    },
+    "ocd-person_500ddd59-2fb2-406a-869c-2b06f6cc2385": {
+      "displayName": "Mike Woelfel",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/woelfel_michael.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/500ddd59-2fb2-406a-869c-2b06f6cc2385",
+      "email": "mike.woelfel@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/500ddd59-2fb2-406a-869c-2b06f6cc2385"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/500ddd59-2fb2-406a-869c-2b06f6cc2385",
+      "profileUrls": []
+    },
+    "ocd-person_aa7bf09a-ce90-4e58-a893-42c813a16434": {
+      "displayName": "Pat McGeehan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/mcgeehan_pat.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa7bf09a-ce90-4e58-a893-42c813a16434",
+      "email": "pat.mcgeehan@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa7bf09a-ce90-4e58-a893-42c813a16434"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aa7bf09a-ce90-4e58-a893-42c813a16434",
+      "profileUrls": []
+    },
+    "ocd-person_61c66718-ebd4-4ded-827d-14b21ed01b0a": {
+      "displayName": "Patricia Rucker",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/rucker_patricia.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/61c66718-ebd4-4ded-827d-14b21ed01b0a",
+      "email": "patricia.rucker@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/61c66718-ebd4-4ded-827d-14b21ed01b0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/61c66718-ebd4-4ded-827d-14b21ed01b0a",
+      "profileUrls": []
+    },
+    "ocd-person_9a7c2d4d-002a-439e-b095-e7b86329fc1c": {
+      "displayName": "Patrick Lucas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/lucas_patrick.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9a7c2d4d-002a-439e-b095-e7b86329fc1c",
+      "email": "patrick.lucas@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9a7c2d4d-002a-439e-b095-e7b86329fc1c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9a7c2d4d-002a-439e-b095-e7b86329fc1c",
+      "profileUrls": []
+    },
+    "ocd-person_69547a9d-4e96-4ea8-94eb-528e40d5d004": {
+      "displayName": "Patrick Martin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/senate/martin_patrick.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/69547a9d-4e96-4ea8-94eb-528e40d5d004",
+      "email": "patrick.martin@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69547a9d-4e96-4ea8-94eb-528e40d5d004"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/69547a9d-4e96-4ea8-94eb-528e40d5d004",
+      "profileUrls": []
+    },
+    "ocd-person_ca7ec436-00a0-447d-8592-00fc7d358571": {
+      "displayName": "Phil Mallow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/mallow_phil.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca7ec436-00a0-447d-8592-00fc7d358571",
+      "email": "phil.mallow@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca7ec436-00a0-447d-8592-00fc7d358571"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ca7ec436-00a0-447d-8592-00fc7d358571",
+      "profileUrls": []
+    },
+    "ocd-person_28321ca7-5b8c-4b1a-9a85-2ae30e52045b": {
+      "displayName": "Randy Smith",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/smith_randy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/28321ca7-5b8c-4b1a-9a85-2ae30e52045b",
+      "email": "randy.smith@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28321ca7-5b8c-4b1a-9a85-2ae30e52045b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/28321ca7-5b8c-4b1a-9a85-2ae30e52045b",
+      "profileUrls": []
+    },
+    "ocd-person_639eb22f-b161-4be3-9abc-9cccf4dfdd05": {
+      "displayName": "Ray Canterbury",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/canterbury_ray.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/639eb22f-b161-4be3-9abc-9cccf4dfdd05",
+      "email": "ray.canterbury@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/639eb22f-b161-4be3-9abc-9cccf4dfdd05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/639eb22f-b161-4be3-9abc-9cccf4dfdd05",
+      "profileUrls": []
+    },
+    "ocd-person_cc1fb64b-859b-4009-88b3-2cb23e7e9d9b": {
+      "displayName": "Rick Garcia",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/garcia_rick.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc1fb64b-859b-4009-88b3-2cb23e7e9d9b",
+      "email": "rick.garcia@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc1fb64b-859b-4009-88b3-2cb23e7e9d9b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cc1fb64b-859b-4009-88b3-2cb23e7e9d9b",
+      "profileUrls": []
+    },
+    "ocd-person_5e9dad08-2267-4354-b695-814e1014a0ec": {
+      "displayName": "Rick Hillenbrand",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/hillenbrand_rick.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e9dad08-2267-4354-b695-814e1014a0ec",
+      "email": "rick.hillenbrand@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e9dad08-2267-4354-b695-814e1014a0ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5e9dad08-2267-4354-b695-814e1014a0ec",
+      "profileUrls": []
+    },
+    "ocd-person_86c70f70-4fc9-43f3-bd70-632d3a8f023b": {
+      "displayName": "Robbie Morris",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/morris_robbie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86c70f70-4fc9-43f3-bd70-632d3a8f023b",
+      "email": "robbie.morris@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86c70f70-4fc9-43f3-bd70-632d3a8f023b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/86c70f70-4fc9-43f3-bd70-632d3a8f023b",
+      "profileUrls": []
+    },
+    "ocd-person_a5fb80fa-41db-4bb7-8d0c-9f643b029b86": {
+      "displayName": "Roger Hanshaw",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/hanshaw_roger.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5fb80fa-41db-4bb7-8d0c-9f643b029b86",
+      "email": "roger.hanshaw@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5fb80fa-41db-4bb7-8d0c-9f643b029b86"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a5fb80fa-41db-4bb7-8d0c-9f643b029b86",
+      "profileUrls": []
+    },
+    "ocd-person_e0166da1-e7d4-42ed-bf99-fe2a9cd3e82e": {
+      "displayName": "Rollan Roberts",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/roberts_rollan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0166da1-e7d4-42ed-bf99-fe2a9cd3e82e",
+      "email": "rollan.roberts@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0166da1-e7d4-42ed-bf99-fe2a9cd3e82e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e0166da1-e7d4-42ed-bf99-fe2a9cd3e82e",
+      "profileUrls": []
+    },
+    "ocd-person_f7a82cd3-d2c6-4f57-b0d0-d38322d1ad54": {
+      "displayName": "Roy Cooper",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/cooper_roy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f7a82cd3-d2c6-4f57-b0d0-d38322d1ad54",
+      "email": "roy.cooper@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f7a82cd3-d2c6-4f57-b0d0-d38322d1ad54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f7a82cd3-d2c6-4f57-b0d0-d38322d1ad54",
+      "profileUrls": []
+    },
+    "ocd-person_c1187148-471e-4bdc-acf5-16fa0d5d998e": {
+      "displayName": "Rupie Phillips",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/senate/phillips_rupie.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1187148-471e-4bdc-acf5-16fa0d5d998e",
+      "email": "rupie.phillips@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1187148-471e-4bdc-acf5-16fa0d5d998e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c1187148-471e-4bdc-acf5-16fa0d5d998e",
+      "profileUrls": []
+    },
+    "ocd-person_c95f5292-14c3-4e79-8465-05cca13242b6": {
+      "displayName": "Ryan Browning",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2024/house/browning_ryan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c95f5292-14c3-4e79-8465-05cca13242b6",
+      "email": "ryan.browning@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c95f5292-14c3-4e79-8465-05cca13242b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c95f5292-14c3-4e79-8465-05cca13242b6",
+      "profileUrls": []
+    },
+    "ocd-person_680aa2ce-6408-4047-a36b-0b3badc82851": {
+      "displayName": "Ryan Weld",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/senate/weld_ryan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/680aa2ce-6408-4047-a36b-0b3badc82851",
+      "email": "ryan.weld@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/680aa2ce-6408-4047-a36b-0b3badc82851"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/680aa2ce-6408-4047-a36b-0b3badc82851",
+      "profileUrls": []
+    },
+    "ocd-person_003871b4-bf51-4bba-bacc-bf1ead7a9947": {
+      "displayName": "Sarah Drennan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/drennan_sarah.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/003871b4-bf51-4bba-bacc-bf1ead7a9947",
+      "email": "sarah.drennan@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/003871b4-bf51-4bba-bacc-bf1ead7a9947"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/003871b4-bf51-4bba-bacc-bf1ead7a9947",
+      "profileUrls": []
+    },
+    "ocd-person_5cd39fcf-7682-4cb0-8ac3-f7c4816f950d": {
+      "displayName": "Scot Heckert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/heckert_scot.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5cd39fcf-7682-4cb0-8ac3-f7c4816f950d",
+      "email": "scot.heckert@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5cd39fcf-7682-4cb0-8ac3-f7c4816f950d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5cd39fcf-7682-4cb0-8ac3-f7c4816f950d",
+      "profileUrls": []
+    },
+    "ocd-person_7a94bf35-24ea-49ba-bf09-b53c1465ffa7": {
+      "displayName": "Scott Fuller",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/fuller_scott.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7a94bf35-24ea-49ba-bf09-b53c1465ffa7",
+      "email": "scott.fuller@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7a94bf35-24ea-49ba-bf09-b53c1465ffa7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7a94bf35-24ea-49ba-bf09-b53c1465ffa7",
+      "profileUrls": []
+    },
+    "ocd-person_916ee127-a228-4dac-b945-312a5f76121a": {
+      "displayName": "Sean Hornbuckle",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/hornbuckle_sean.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/916ee127-a228-4dac-b945-312a5f76121a",
+      "email": "sean.hornbuckle@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/916ee127-a228-4dac-b945-312a5f76121a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/916ee127-a228-4dac-b945-312a5f76121a",
+      "profileUrls": []
+    },
+    "ocd-person_290eeecf-40a3-4418-a80d-15a61b809607": {
+      "displayName": "Shane Stack",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/stack_shane.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/290eeecf-40a3-4418-a80d-15a61b809607",
+      "email": "shane.stack@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/290eeecf-40a3-4418-a80d-15a61b809607"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/290eeecf-40a3-4418-a80d-15a61b809607",
+      "profileUrls": []
+    },
+    "ocd-person_bd0e9ba2-fe37-4251-96f2-44715a186750": {
+      "displayName": "Shawn Fluharty",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.wvlegislature.gov/images/delegates/H-517-Shawn-Fluharty.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd0e9ba2-fe37-4251-96f2-44715a186750",
+      "email": "shawn.fluharty@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd0e9ba2-fe37-4251-96f2-44715a186750"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bd0e9ba2-fe37-4251-96f2-44715a186750",
+      "profileUrls": []
+    },
+    "ocd-person_4b7f8925-344a-4ce2-b70c-76bb9127c4fa": {
+      "displayName": "Stan Adkins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/adkins_stanley.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b7f8925-344a-4ce2-b70c-76bb9127c4fa",
+      "email": "stanley.adkins@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b7f8925-344a-4ce2-b70c-76bb9127c4fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4b7f8925-344a-4ce2-b70c-76bb9127c4fa",
+      "profileUrls": []
+    },
+    "ocd-person_c6a91d2b-9230-4d3e-a3d0-c3844ad9e985": {
+      "displayName": "Tom Takubo",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/senate/takubo_tom.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6a91d2b-9230-4d3e-a3d0-c3844ad9e985",
+      "email": "tom.takubo@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6a91d2b-9230-4d3e-a3d0-c3844ad9e985"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c6a91d2b-9230-4d3e-a3d0-c3844ad9e985",
+      "profileUrls": []
+    },
+    "ocd-person_da86ac6a-5d19-472e-80a0-8b8595cb3054": {
+      "displayName": "Tom Willis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/senate/willis_tom.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/da86ac6a-5d19-472e-80a0-8b8595cb3054",
+      "email": "tom.willis@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da86ac6a-5d19-472e-80a0-8b8595cb3054"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/da86ac6a-5d19-472e-80a0-8b8595cb3054",
+      "profileUrls": []
+    },
+    "ocd-person_4a909c49-37c6-4105-ac77-afe4745a1b1b": {
+      "displayName": "Trenton Barnhart",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/barnhart_trenton.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a909c49-37c6-4105-ac77-afe4745a1b1b",
+      "email": "trenton.barnhart@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a909c49-37c6-4105-ac77-afe4745a1b1b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4a909c49-37c6-4105-ac77-afe4745a1b1b",
+      "profileUrls": []
+    },
+    "ocd-person_a6ad12cd-7040-4cf0-83b5-9de1fd835fa8": {
+      "displayName": "Tresa Howell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/howell_tresa.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a6ad12cd-7040-4cf0-83b5-9de1fd835fa8",
+      "email": "tresa.howell@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a6ad12cd-7040-4cf0-83b5-9de1fd835fa8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a6ad12cd-7040-4cf0-83b5-9de1fd835fa8",
+      "profileUrls": []
+    },
+    "ocd-person_8b2ff1b1-618d-47c4-8b20-8388c53eb412": {
+      "displayName": "Tristan Leavitt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/leavitt_tristan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b2ff1b1-618d-47c4-8b20-8388c53eb412",
+      "email": "tristan.leavitt@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b2ff1b1-618d-47c4-8b20-8388c53eb412"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8b2ff1b1-618d-47c4-8b20-8388c53eb412",
+      "profileUrls": []
+    },
+    "ocd-person_381e0784-9202-4308-a138-399c84740804": {
+      "displayName": "Vernon Criss",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/criss_vernon.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/381e0784-9202-4308-a138-399c84740804",
+      "email": "vernon.criss@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/381e0784-9202-4308-a138-399c84740804"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/381e0784-9202-4308-a138-399c84740804",
+      "profileUrls": []
+    },
+    "ocd-person_147a2b54-846b-4fec-b394-be4b50827f5f": {
+      "displayName": "Vince Deeds",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/senate/deeds_vince.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/147a2b54-846b-4fec-b394-be4b50827f5f",
+      "email": "vince.deeds@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/147a2b54-846b-4fec-b394-be4b50827f5f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/147a2b54-846b-4fec-b394-be4b50827f5f",
+      "profileUrls": []
+    },
+    "ocd-person_542b49b1-72ed-4e96-98bf-e7c236b92e12": {
+      "displayName": "Walter Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2023/house/hall_walter.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/542b49b1-72ed-4e96-98bf-e7c236b92e12",
+      "email": "walter.hall@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/542b49b1-72ed-4e96-98bf-e7c236b92e12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/542b49b1-72ed-4e96-98bf-e7c236b92e12",
+      "profileUrls": []
+    },
+    "ocd-person_de66a26a-0d5d-44d4-a687-58cffa1a2512": {
+      "displayName": "Wayne Clark",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2025/house/clark_wayne.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de66a26a-0d5d-44d4-a687-58cffa1a2512",
+      "email": "wayne.clark@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de66a26a-0d5d-44d4-a687-58cffa1a2512"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/de66a26a-0d5d-44d4-a687-58cffa1a2512",
+      "profileUrls": []
+    },
+    "ocd-person_b5b3734c-fa9f-422b-b0d4-ce8b2b2624c5": {
+      "displayName": "Bill Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-wv",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2022/house/anderson_bill.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5b3734c-fa9f-422b-b0d4-ce8b2b2624c5",
+      "email": "bill.anderson@wvhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5b3734c-fa9f-422b-b0d4-ce8b2b2624c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b5b3734c-fa9f-422b-b0d4-ce8b2b2624c5",
+      "profileUrls": []
+    },
+    "ocd-person_1039d280-ca07-4923-a501-408c5f7703dc": {
+      "displayName": "Zack Maynard",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-wv",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.wvlegislature.gov/images/members/2021/house/maynard_zack.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1039d280-ca07-4923-a501-408c5f7703dc",
+      "email": "zack.maynard@wvsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1039d280-ca07-4923-a501-408c5f7703dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/wv.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1039d280-ca07-4923-a501-408c5f7703dc",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 134,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-wv",
+      "enabled": false
+    }
+  }
+}

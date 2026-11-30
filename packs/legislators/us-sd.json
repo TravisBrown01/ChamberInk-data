@@ -1,0 +1,3375 @@
+{
+  "jurisdictionId": "us-sd",
+  "generatedAt": "2026-11-30T04:06:34Z",
+  "count": 105,
+  "legislators": {
+    "ocd-person_d3d7563b-420c-4498-8bc5-4f9d6ed90806": {
+      "displayName": "Aaron Aylward",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/aylward, aaron rep-4997 rt js.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3d7563b-420c-4498-8bc5-4f9d6ed90806",
+      "email": "aaron.aylward@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3d7563b-420c-4498-8bc5-4f9d6ed90806"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/d3d7563b-420c-4498-8bc5-4f9d6ed90806",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4734/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4734/Detail"
+        }
+      ]
+    },
+    "ocd-person_02f0edff-2879-4fbb-9b23-796358690d07": {
+      "displayName": "Al Novstrup",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/NOVSTRUP_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/02f0edff-2879-4fbb-9b23-796358690d07",
+      "email": "al.novstrup@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/02f0edff-2879-4fbb-9b23-796358690d07"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/02f0edff-2879-4fbb-9b23-796358690d07",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4796/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4796/Detail"
+        }
+      ]
+    },
+    "ocd-person_f9dd87da-ac23-450d-9574-1efa95ef0d81": {
+      "displayName": "Amber Arlint",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/arlint, amber rep-6194 rt js.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f9dd87da-ac23-450d-9574-1efa95ef0d81",
+      "email": "amber.arlint@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f9dd87da-ac23-450d-9574-1efa95ef0d81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/f9dd87da-ac23-450d-9574-1efa95ef0d81",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4732/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4732/Detail"
+        }
+      ]
+    },
+    "ocd-person_ae4b500c-4a37-43ed-a3a2-dbb08071e265": {
+      "displayName": "Amber Hulse",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/hulse, amber sen-4857 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ae4b500c-4a37-43ed-a3a2-dbb08071e265",
+      "email": "amber.hulse@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ae4b500c-4a37-43ed-a3a2-dbb08071e265"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/ae4b500c-4a37-43ed-a3a2-dbb08071e265",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4765/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4765/Detail"
+        }
+      ]
+    },
+    "ocd-person_169a8374-daaa-4884-9add-d1719eabd966": {
+      "displayName": "Arch Beal",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/BEAL_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/169a8374-daaa-4884-9add-d1719eabd966",
+      "email": "arch.beal@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/169a8374-daaa-4884-9add-d1719eabd966"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/169a8374-daaa-4884-9add-d1719eabd966",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4738/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4738/Detail"
+        }
+      ]
+    },
+    "ocd-person_3b05e975-1b79-42ec-94e8-7a258142dd46": {
+      "displayName": "Bethany Soye",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/soye, bethany rep-3056 from 2021 rt.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b05e975-1b79-42ec-94e8-7a258142dd46",
+      "email": "bethany.soye@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b05e975-1b79-42ec-94e8-7a258142dd46"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/3b05e975-1b79-42ec-94e8-7a258142dd46",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4822/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4822/Detail"
+        }
+      ]
+    },
+    "ocd-person_1e3d4ebf-2669-4b20-acd4-e339d24f73c3": {
+      "displayName": "Bobbi Andera",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/andera, bobbi rep-5375 rtjskf.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e3d4ebf-2669-4b20-acd4-e339d24f73c3",
+      "email": "bobbi.andera@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e3d4ebf-2669-4b20-acd4-e339d24f73c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/1e3d4ebf-2669-4b20-acd4-e339d24f73c3",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4731/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4731/Detail"
+        }
+      ]
+    },
+    "ocd-person_713ca571-304b-48f0-a853-b49fa859134e": {
+      "displayName": "Brandei Schaefbauer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/schaefbauer, brandei rep-4122 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/713ca571-304b-48f0-a853-b49fa859134e",
+      "email": "brandei.schaefbauer@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/713ca571-304b-48f0-a853-b49fa859134e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/713ca571-304b-48f0-a853-b49fa859134e",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4816/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4816/Detail"
+        }
+      ]
+    },
+    "ocd-person_a5c12215-2e38-4d1f-a8b0-cc6ce0e859ca": {
+      "displayName": "Brandon Wipf",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://governor.sd.gov/doc/IMG_4416-scaled.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5c12215-2e38-4d1f-a8b0-cc6ce0e859ca",
+      "email": "brandon.wipf@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5c12215-2e38-4d1f-a8b0-cc6ce0e859ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/a5c12215-2e38-4d1f-a8b0-cc6ce0e859ca",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4837/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4837/Detail"
+        }
+      ]
+    },
+    "ocd-person_d9d8a84f-96df-4dbf-b638-d63e216166d4": {
+      "displayName": "Brian Mulder",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/mulder, brian rep-5137 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9d8a84f-96df-4dbf-b638-d63e216166d4",
+      "email": "brian.mulder@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9d8a84f-96df-4dbf-b638-d63e216166d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/d9d8a84f-96df-4dbf-b638-d63e216166d4",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4793/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4793/Detail"
+        }
+      ]
+    },
+    "ocd-person_5a5c92d7-0b2c-418e-a0ce-8ba0a6e4790a": {
+      "displayName": "Carl Perry",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/perry, carl sen-4051 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a5c92d7-0b2c-418e-a0ce-8ba0a6e4790a",
+      "email": "carl.perry@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a5c92d7-0b2c-418e-a0ce-8ba0a6e4790a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/5a5c92d7-0b2c-418e-a0ce-8ba0a6e4790a",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4800/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4800/Detail"
+        }
+      ]
+    },
+    "ocd-person_6dabb48d-f267-4fb3-9e8c-0a3c182d44d3": {
+      "displayName": "Casey Crabtree",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/crabtree_2020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6dabb48d-f267-4fb3-9e8c-0a3c182d44d3",
+      "email": "casey.crabtree@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6dabb48d-f267-4fb3-9e8c-0a3c182d44d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/6dabb48d-f267-4fb3-9e8c-0a3c182d44d3",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4741/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4741/Detail"
+        }
+      ]
+    },
+    "ocd-person_85616a5d-63b7-4794-8eb0-63ab7b121761": {
+      "displayName": "Chris Karr",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Karr_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85616a5d-63b7-4794-8eb0-63ab7b121761",
+      "email": "chris.karr@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85616a5d-63b7-4794-8eb0-63ab7b121761"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/85616a5d-63b7-4794-8eb0-63ab7b121761",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4773/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4773/Detail"
+        }
+      ]
+    },
+    "ocd-person_87c4b9d3-1e14-4c64-af35-e9a95a1f4bf3": {
+      "displayName": "Chris Kassin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/kassin,%20chris%20rep-0599%20rt.webp",
+      "bioguide": null,
+      "openstatesId": "ocd-person/87c4b9d3-1e14-4c64-af35-e9a95a1f4bf3",
+      "email": "chris.kassin@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/87c4b9d3-1e14-4c64-af35-e9a95a1f4bf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/87c4b9d3-1e14-4c64-af35-e9a95a1f4bf3",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4774/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4774/Detail"
+        }
+      ]
+    },
+    "ocd-person_132b0654-ebb2-4b6b-81b3-d39b41110d45": {
+      "displayName": "Curt Massie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/massie, curt rep-5295 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/132b0654-ebb2-4b6b-81b3-d39b41110d45",
+      "email": "curt.massie@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/132b0654-ebb2-4b6b-81b3-d39b41110d45"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/132b0654-ebb2-4b6b-81b3-d39b41110d45",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4785/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4785/Detail"
+        }
+      ]
+    },
+    "ocd-person_6dce0110-114c-467d-adb2-50e0309a8079": {
+      "displayName": "Curt Voight",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/voight, curt sen-3956 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6dce0110-114c-467d-adb2-50e0309a8079",
+      "email": "curt.voight@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6dce0110-114c-467d-adb2-50e0309a8079"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/6dce0110-114c-467d-adb2-50e0309a8079",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4828/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4828/Detail"
+        }
+      ]
+    },
+    "ocd-person_4d2f522f-336a-4794-8b89-48d65d250f6e": {
+      "displayName": "David Kull",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/kull, david rep-4885 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d2f522f-336a-4794-8b89-48d65d250f6e",
+      "email": "david.kull@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d2f522f-336a-4794-8b89-48d65d250f6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/4d2f522f-336a-4794-8b89-48d65d250f6e",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4778/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4778/Detail"
+        }
+      ]
+    },
+    "ocd-person_ce0a6958-a2d1-4e9e-ab06-943bc84a271a": {
+      "displayName": "Drew Peterson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/peterson, drew rep-5091 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce0a6958-a2d1-4e9e-ab06-943bc84a271a",
+      "email": "drew.peterson@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce0a6958-a2d1-4e9e-ab06-943bc84a271a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/ce0a6958-a2d1-4e9e-ab06-943bc84a271a",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4801/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4801/Detail"
+        }
+      ]
+    },
+    "ocd-person_d458ae29-45a8-4406-a5c0-c256ec743172": {
+      "displayName": "Dylan Jordan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/jordan, dylan rep-4556 rt js.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d458ae29-45a8-4406-a5c0-c256ec743172",
+      "email": "dylan.jordan@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d458ae29-45a8-4406-a5c0-c256ec743172"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/d458ae29-45a8-4406-a5c0-c256ec743172",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4771/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4771/Detail"
+        }
+      ]
+    },
+    "ocd-person_589ced64-f78f-447d-ab9a-8ead6965c61b": {
+      "displayName": "Eric Emery",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "26A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/emery, eric rep-6102 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/589ced64-f78f-447d-ab9a-8ead6965c61b",
+      "email": "eric.emery@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/589ced64-f78f-447d-ab9a-8ead6965c61b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/589ced64-f78f-447d-ab9a-8ead6965c61b",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4749/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4749/Detail"
+        }
+      ]
+    },
+    "ocd-person_c123398a-d235-488f-ba5f-cc71983a66de": {
+      "displayName": "Erik Muckey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/muckey, erik rep-4618 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c123398a-d235-488f-ba5f-cc71983a66de",
+      "email": "erik.muckey@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c123398a-d235-488f-ba5f-cc71983a66de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/c123398a-d235-488f-ba5f-cc71983a66de",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4791/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4791/Detail"
+        }
+      ]
+    },
+    "ocd-person_85bda678-d416-4caa-b439-8a579288f2ec": {
+      "displayName": "Erin Healy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Healy_2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85bda678-d416-4caa-b439-8a579288f2ec",
+      "email": "erin.healy@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85bda678-d416-4caa-b439-8a579288f2ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/85bda678-d416-4caa-b439-8a579288f2ec",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4759/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4759/Detail"
+        }
+      ]
+    },
+    "ocd-person_dda7bd46-d880-453e-b830-269e79425a9a": {
+      "displayName": "Ernie Otten",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/OTTEN_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dda7bd46-d880-453e-b830-269e79425a9a",
+      "email": "ernie.otten@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dda7bd46-d880-453e-b830-269e79425a9a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/dda7bd46-d880-453e-b830-269e79425a9a",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4798/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4798/Detail"
+        }
+      ]
+    },
+    "ocd-person_4d53d676-05f1-409a-8ef8-762d97143443": {
+      "displayName": "Glen Vilhauer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/vilhauer, glen sen-3820 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d53d676-05f1-409a-8ef8-762d97143443",
+      "email": "glen.vilhauer@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d53d676-05f1-409a-8ef8-762d97143443"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/4d53d676-05f1-409a-8ef8-762d97143443",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4827/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4827/Detail"
+        }
+      ]
+    },
+    "ocd-person_4a052dc7-31aa-4a24-b72d-7e922ce7bf8b": {
+      "displayName": "Greg Blanc",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/blanc, greg sen-5712 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4a052dc7-31aa-4a24-b72d-7e922ce7bf8b",
+      "email": "greg.blanc@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4a052dc7-31aa-4a24-b72d-7e922ce7bf8b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/4a052dc7-31aa-4a24-b72d-7e922ce7bf8b",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4739/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4739/Detail"
+        }
+      ]
+    },
+    "ocd-person_fe9a44c7-7241-4395-98e3-8445b1bc2d54": {
+      "displayName": "Greg Jamison",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Jamison_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe9a44c7-7241-4395-98e3-8445b1bc2d54",
+      "email": "greg.jamison@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe9a44c7-7241-4395-98e3-8445b1bc2d54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/fe9a44c7-7241-4395-98e3-8445b1bc2d54",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4768/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4768/Detail"
+        }
+      ]
+    },
+    "ocd-person_229c5337-951c-41d2-9e76-dc74878bcf89": {
+      "displayName": "Heather Baxter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/baxter, heather rep-6271 rt js.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/229c5337-951c-41d2-9e76-dc74878bcf89",
+      "email": "heather.baxter@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/229c5337-951c-41d2-9e76-dc74878bcf89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/229c5337-951c-41d2-9e76-dc74878bcf89",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4737/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4737/Detail"
+        }
+      ]
+    },
+    "ocd-person_950b0ec2-1c69-4c81-ab1d-c61464519e26": {
+      "displayName": "Les Heinemann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/950b0ec2-1c69-4c81-ab1d-c61464519e26",
+      "email": "les.heinemann@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/950b0ec2-1c69-4c81-ab1d-c61464519e26"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:33Z",
+      "id": "ocd-person/950b0ec2-1c69-4c81-ab1d-c61464519e26"
+    },
+    "ocd-person_e0548110-ef50-435f-8c99-fbd53a06d8ff": {
+      "displayName": "Helene Duhamel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Duhamel_2020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0548110-ef50-435f-8c99-fbd53a06d8ff",
+      "email": "helene.duhamel@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0548110-ef50-435f-8c99-fbd53a06d8ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/e0548110-ef50-435f-8c99-fbd53a06d8ff",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4748/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4748/Detail"
+        }
+      ]
+    },
+    "ocd-person_fd692c4a-e6c1-45c1-b970-1fcdbe732cfe": {
+      "displayName": "Jack Kolbeck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Kolbeck_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd692c4a-e6c1-45c1-b970-1fcdbe732cfe",
+      "email": "jack.kolbeck@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd692c4a-e6c1-45c1-b970-1fcdbe732cfe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/fd692c4a-e6c1-45c1-b970-1fcdbe732cfe",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4776/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4776/Detail"
+        }
+      ]
+    },
+    "ocd-person_bea6d77a-6773-463b-946c-b23b27f5f4c0": {
+      "displayName": "Jamie Smith",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Smith_jamie_2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bea6d77a-6773-463b-946c-b23b27f5f4c0",
+      "email": "jamie.smith@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bea6d77a-6773-463b-946c-b23b27f5f4c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/bea6d77a-6773-463b-946c-b23b27f5f4c0",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4821/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4821/Detail"
+        }
+      ]
+    },
+    "ocd-person_3900be26-2367-48af-8083-6ec4b4f18cf1": {
+      "displayName": "Jana Hunt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "28A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/hunt, jana rep-4789 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3900be26-2367-48af-8083-6ec4b4f18cf1",
+      "email": "jana.hunt@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3900be26-2367-48af-8083-6ec4b4f18cf1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/3900be26-2367-48af-8083-6ec4b4f18cf1",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4766/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4766/Detail"
+        }
+      ]
+    },
+    "ocd-person_94fa8c46-b27a-452e-85b2-27baca009678": {
+      "displayName": "Jeff Bathke",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/bathke, jeff rep-3945 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/94fa8c46-b27a-452e-85b2-27baca009678",
+      "email": "jeff.bathke@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/94fa8c46-b27a-452e-85b2-27baca009678"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/94fa8c46-b27a-452e-85b2-27baca009678",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4736/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4736/Detail"
+        }
+      ]
+    },
+    "ocd-person_7d5691be-08ff-4684-978d-81aaa8bdd99b": {
+      "displayName": "Jessica Bahmuller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/bahmuller, jessica rep-4246 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d5691be-08ff-4684-978d-81aaa8bdd99b",
+      "email": "jessica.bahmuller@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d5691be-08ff-4684-978d-81aaa8bdd99b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/7d5691be-08ff-4684-978d-81aaa8bdd99b",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4735/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4735/Detail"
+        }
+      ]
+    },
+    "ocd-person_98281de1-c8bc-4c3a-9a5b-6a45c96c6087": {
+      "displayName": "Jim Halverson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://halversonforhouse.com/wp-content/uploads/2024/04/Jim-Halverson-for-House.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/98281de1-c8bc-4c3a-9a5b-6a45c96c6087",
+      "email": "jim.halverson@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/98281de1-c8bc-4c3a-9a5b-6a45c96c6087"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/98281de1-c8bc-4c3a-9a5b-6a45c96c6087",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4757/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4757/Detail"
+        }
+      ]
+    },
+    "ocd-person_c8ca77f5-97e7-4604-aec3-fe4ee5e7dc31": {
+      "displayName": "Jim Mehlhaff",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/mehlhaff, jim sen-6170 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8ca77f5-97e7-4604-aec3-fe4ee5e7dc31",
+      "email": "jim.mehlhaff@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8ca77f5-97e7-4604-aec3-fe4ee5e7dc31"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/c8ca77f5-97e7-4604-aec3-fe4ee5e7dc31",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4787/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4787/Detail"
+        }
+      ]
+    },
+    "ocd-person_2d13f154-7e05-462c-b8d9-da5c5556d8b9": {
+      "displayName": "John Carley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/carley, john sen-5570 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d13f154-7e05-462c-b8d9-da5c5556d8b9",
+      "email": "john.carley@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d13f154-7e05-462c-b8d9-da5c5556d8b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/2d13f154-7e05-462c-b8d9-da5c5556d8b9",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4740/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4740/Detail"
+        }
+      ]
+    },
+    "ocd-person_123a6b73-d0a1-4263-96fd-a65373159918": {
+      "displayName": "John Hughes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/hughes, john-4296 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/123a6b73-d0a1-4263-96fd-a65373159918",
+      "email": "john.hughes@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/123a6b73-d0a1-4263-96fd-a65373159918"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/123a6b73-d0a1-4263-96fd-a65373159918",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4764/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4764/Detail"
+        }
+      ]
+    },
+    "ocd-person_de36e5d9-b079-4778-bd29-2d7a161488f6": {
+      "displayName": "John Shubeck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/schubeck, john 2026-2451 full.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de36e5d9-b079-4778-bd29-2d7a161488f6",
+      "email": "john.shubeck@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de36e5d9-b079-4778-bd29-2d7a161488f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/de36e5d9-b079-4778-bd29-2d7a161488f6",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4947/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4947/Detail"
+        }
+      ]
+    },
+    "ocd-person_fe5950b8-b6e8-4a95-87b5-fd569f43b286": {
+      "displayName": "John Sjaarda",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/sjaarda, john rep-5426 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe5950b8-b6e8-4a95-87b5-fd569f43b286",
+      "email": "john.sjaarda@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe5950b8-b6e8-4a95-87b5-fd569f43b286"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/fe5950b8-b6e8-4a95-87b5-fd569f43b286",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4820/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4820/Detail"
+        }
+      ]
+    },
+    "ocd-person_912b0c53-5674-42b0-8f22-8ccd01c3264c": {
+      "displayName": "Jon Hansen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/hansen, jon rep-6160 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/912b0c53-5674-42b0-8f22-8ccd01c3264c",
+      "email": "jon.hansen@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/912b0c53-5674-42b0-8f22-8ccd01c3264c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/912b0c53-5674-42b0-8f22-8ccd01c3264c",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4758/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4758/Detail"
+        }
+      ]
+    },
+    "ocd-person_6ca3c0b7-e0d2-4d68-8b33-725c378ff130": {
+      "displayName": "Josephine Garcia",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/garcia, josephine rep-5214 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ca3c0b7-e0d2-4d68-8b33-725c378ff130",
+      "email": "josephine.garcia@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ca3c0b7-e0d2-4d68-8b33-725c378ff130"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/6ca3c0b7-e0d2-4d68-8b33-725c378ff130",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4752/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4752/Detail"
+        }
+      ]
+    },
+    "ocd-person_3a454e94-ca27-4e34-b603-c2768c047bc3": {
+      "displayName": "Joy Hohn",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/hohn, joy sen-6383 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a454e94-ca27-4e34-b603-c2768c047bc3",
+      "email": "joy.hohn@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a454e94-ca27-4e34-b603-c2768c047bc3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/3a454e94-ca27-4e34-b603-c2768c047bc3",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4762/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4762/Detail"
+        }
+      ]
+    },
+    "ocd-person_8fabf252-4409-4c1f-b754-ab54759ea3ce": {
+      "displayName": "Julie Auch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/auch, julie rep-6305 rt js.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8fabf252-4409-4c1f-b754-ab54759ea3ce",
+      "email": "julie.auch@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8fabf252-4409-4c1f-b754-ab54759ea3ce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/8fabf252-4409-4c1f-b754-ab54759ea3ce",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4733/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4733/Detail"
+        }
+      ]
+    },
+    "ocd-person_892b6289-0bd8-441d-94bf-30e6f1cfce49": {
+      "displayName": "Kadyn Wittman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/wittman, kadyn rep-5006 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/892b6289-0bd8-441d-94bf-30e6f1cfce49",
+      "email": "kadyn.wittman@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/892b6289-0bd8-441d-94bf-30e6f1cfce49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/892b6289-0bd8-441d-94bf-30e6f1cfce49",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4834/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4834/Detail"
+        }
+      ]
+    },
+    "ocd-person_0baaa53b-6468-4de4-98ce-bf1e218f8d38": {
+      "displayName": "Kaley Nolz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/nolz, kaley rep-4855 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0baaa53b-6468-4de4-98ce-bf1e218f8d38",
+      "email": "kaley.nolz@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0baaa53b-6468-4de4-98ce-bf1e218f8d38"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/0baaa53b-6468-4de4-98ce-bf1e218f8d38",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4795/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4795/Detail"
+        }
+      ]
+    },
+    "ocd-person_0c864308-04a8-4b22-af5b-5d718046b99f": {
+      "displayName": "Karla Lems",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/lems, karla rep-3914 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0c864308-04a8-4b22-af5b-5d718046b99f",
+      "email": "karla.lems@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0c864308-04a8-4b22-af5b-5d718046b99f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/0c864308-04a8-4b22-af5b-5d718046b99f",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4782/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4782/Detail"
+        }
+      ]
+    },
+    "ocd-person_f2a2616a-c0d4-45d2-8c52-2c8d7dac5e26": {
+      "displayName": "Kathy Rice",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/rice, kathy rep-6062 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2a2616a-c0d4-45d2-8c52-2c8d7dac5e26",
+      "email": "kathy.rice@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2a2616a-c0d4-45d2-8c52-2c8d7dac5e26"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/f2a2616a-c0d4-45d2-8c52-2c8d7dac5e26",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4811/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4811/Detail"
+        }
+      ]
+    },
+    "ocd-person_8125bf75-9ccc-41c4-b76b-3e84dc083c43": {
+      "displayName": "Kent Roe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/roe, kent rep-4759 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8125bf75-9ccc-41c4-b76b-3e84dc083c43",
+      "email": "kent.roe@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8125bf75-9ccc-41c4-b76b-3e84dc083c43"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/8125bf75-9ccc-41c4-b76b-3e84dc083c43",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4813/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4813/Detail"
+        }
+      ]
+    },
+    "ocd-person_708ee344-687f-499a-9f52-48cb79686167": {
+      "displayName": "Keri Weems",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/weems, keri rep-5609 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/708ee344-687f-499a-9f52-48cb79686167",
+      "email": "keri.weems@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/708ee344-687f-499a-9f52-48cb79686167"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/708ee344-687f-499a-9f52-48cb79686167",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4831/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4831/Detail"
+        }
+      ]
+    },
+    "ocd-person_1de26fd7-bcde-486b-b290-afdee6756c7c": {
+      "displayName": "Kevin Jensen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Jensen_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1de26fd7-bcde-486b-b290-afdee6756c7c",
+      "email": "kevin.jensen@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1de26fd7-bcde-486b-b290-afdee6756c7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/1de26fd7-bcde-486b-b290-afdee6756c7c",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4769/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4769/Detail"
+        }
+      ]
+    },
+    "ocd-person_e94f9d65-3b95-40cb-b3c2-74126023b55f": {
+      "displayName": "Kevin Van Diepen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/van diepen, kevin rep-4504 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e94f9d65-3b95-40cb-b3c2-74126023b55f",
+      "email": "kevin.vandiepen@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e94f9d65-3b95-40cb-b3c2-74126023b55f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/e94f9d65-3b95-40cb-b3c2-74126023b55f",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4825/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4825/Detail"
+        }
+      ]
+    },
+    "ocd-person_bd74c8bf-cc11-4bfc-a721-269a01a6ccb1": {
+      "displayName": "Kyle Schoenfish",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Schoenfish_2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd74c8bf-cc11-4bfc-a721-269a01a6ccb1",
+      "email": "kyle.schoenfish@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd74c8bf-cc11-4bfc-a721-269a01a6ccb1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/bd74c8bf-cc11-4bfc-a721-269a01a6ccb1",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4817/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4817/Detail"
+        }
+      ]
+    },
+    "ocd-person_7eefd193-a618-4a9b-b416-cd495239ead6": {
+      "displayName": "Lana Greenfield",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/GreenfieldLana_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7eefd193-a618-4a9b-b416-cd495239ead6",
+      "email": "lana.greenfield@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7eefd193-a618-4a9b-b416-cd495239ead6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/7eefd193-a618-4a9b-b416-cd495239ead6",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4755/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4755/Detail"
+        }
+      ]
+    },
+    "ocd-person_5e23171d-49a3-471f-a6f8-24b057f2d836": {
+      "displayName": "Larry Zikmund",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/ZIKMUND_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e23171d-49a3-471f-a6f8-24b057f2d836",
+      "email": "larry.zikmund@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e23171d-49a3-471f-a6f8-24b057f2d836"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/5e23171d-49a3-471f-a6f8-24b057f2d836",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4835/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4835/Detail"
+        }
+      ]
+    },
+    "ocd-person_a5c8c5c0-c02e-49cf-834b-f8e9d118935a": {
+      "displayName": "Lauren Nelson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/nelson, lauren sen-4833 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5c8c5c0-c02e-49cf-834b-f8e9d118935a",
+      "email": "lauren.nelson@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5c8c5c0-c02e-49cf-834b-f8e9d118935a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/a5c8c5c0-c02e-49cf-834b-f8e9d118935a",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4794/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4794/Detail"
+        }
+      ]
+    },
+    "ocd-person_81df3498-7677-4749-9753-c1ae9799e444": {
+      "displayName": "Liz Larson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/larson, liz sen-5911 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/81df3498-7677-4749-9753-c1ae9799e444",
+      "email": "liz.larson@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/81df3498-7677-4749-9753-c1ae9799e444"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/81df3498-7677-4749-9753-c1ae9799e444",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4781/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4781/Detail"
+        }
+      ]
+    },
+    "ocd-person_2b581087-9814-4f0d-80e5-b29a6e7aee67": {
+      "displayName": "Liz May",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/MAY_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2b581087-9814-4f0d-80e5-b29a6e7aee67",
+      "email": "liz.may@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2b581087-9814-4f0d-80e5-b29a6e7aee67"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/2b581087-9814-4f0d-80e5-b29a6e7aee67",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4786/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4786/Detail"
+        }
+      ]
+    },
+    "ocd-person_533da64d-d703-4d56-9d65-8bf3b730d552": {
+      "displayName": "Logan Manhart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/manhart, logan rep-4061 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/533da64d-d703-4d56-9d65-8bf3b730d552",
+      "email": "logan.manhart@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/533da64d-d703-4d56-9d65-8bf3b730d552"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/533da64d-d703-4d56-9d65-8bf3b730d552",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4783/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4783/Detail"
+        }
+      ]
+    },
+    "ocd-person_04b57e8f-1cbe-4637-84a5-6b2257413d18": {
+      "displayName": "Mark Lapka",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/lapka, mark sen-4028 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04b57e8f-1cbe-4637-84a5-6b2257413d18",
+      "email": "mark.lapka@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04b57e8f-1cbe-4637-84a5-6b2257413d18"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/04b57e8f-1cbe-4637-84a5-6b2257413d18",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4780/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4780/Detail"
+        }
+      ]
+    },
+    "ocd-person_7dc4b8d9-148b-4622-a6de-b27dc27030be": {
+      "displayName": "Marty Overweg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/overweg_2020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7dc4b8d9-148b-4622-a6de-b27dc27030be",
+      "email": "marty.overweg@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7dc4b8d9-148b-4622-a6de-b27dc27030be"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/7dc4b8d9-148b-4622-a6de-b27dc27030be",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4799/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4799/Detail"
+        }
+      ]
+    },
+    "ocd-person_e03644b8-7ddd-4ae0-a734-6f6e76e735ba": {
+      "displayName": "Mary Fitzgerald",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/fitzgerald, mary rep-4983 copy rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e03644b8-7ddd-4ae0-a734-6f6e76e735ba",
+      "email": "mary.fitzgerald@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e03644b8-7ddd-4ae0-a734-6f6e76e735ba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/e03644b8-7ddd-4ae0-a734-6f6e76e735ba",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4750/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4750/Detail"
+        }
+      ]
+    },
+    "ocd-person_8ea8be55-3862-4034-b0c9-8aa418dfc915": {
+      "displayName": "Matt Roby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/roby, matt rep-5983 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ea8be55-3862-4034-b0c9-8aa418dfc915",
+      "email": "matt.roby@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ea8be55-3862-4034-b0c9-8aa418dfc915"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/8ea8be55-3862-4034-b0c9-8aa418dfc915",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4812/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4812/Detail"
+        }
+      ]
+    },
+    "ocd-person_82afbbac-f85b-47ec-aad9-c7218f35d44c": {
+      "displayName": "Mellissa Heermann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/heermann, mellissa rep-6261 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/82afbbac-f85b-47ec-aad9-c7218f35d44c",
+      "email": "mellissa.heermann@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82afbbac-f85b-47ec-aad9-c7218f35d44c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/82afbbac-f85b-47ec-aad9-c7218f35d44c",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4760/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4760/Detail"
+        }
+      ]
+    },
+    "ocd-person_9f5c460a-6f5d-4198-8be2-e78a9d4980bf": {
+      "displayName": "Michael Rohl",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/rohl,%20michael%20sen-2772%20full%20rt.webp",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f5c460a-6f5d-4198-8be2-e78a9d4980bf",
+      "email": "michael.rohl@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f5c460a-6f5d-4198-8be2-e78a9d4980bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/9f5c460a-6f5d-4198-8be2-e78a9d4980bf",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4814/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4814/Detail"
+        }
+      ]
+    },
+    "ocd-person_0121d607-e75c-4427-bd76-a6e01434afca": {
+      "displayName": "Mike Stevens",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/STEVENS_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0121d607-e75c-4427-bd76-a6e01434afca",
+      "email": "mike.stevens@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0121d607-e75c-4427-bd76-a6e01434afca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/0121d607-e75c-4427-bd76-a6e01434afca",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4823/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4823/Detail"
+        }
+      ]
+    },
+    "ocd-person_082e4c6e-c16a-4bfa-8c17-9c46952da446": {
+      "displayName": "Mike Derby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/derby, mike rep-4960 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/082e4c6e-c16a-4bfa-8c17-9c46952da446",
+      "email": "mike.derby@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/082e4c6e-c16a-4bfa-8c17-9c46952da446"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/082e4c6e-c16a-4bfa-8c17-9c46952da446",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4746/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4746/Detail"
+        }
+      ]
+    },
+    "ocd-person_f611d7e5-8438-49da-a323-374bbf0af218": {
+      "displayName": "Mike Weisgram",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/weisgram, mike rep-4783 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f611d7e5-8438-49da-a323-374bbf0af218",
+      "email": "mike.weisgram@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f611d7e5-8438-49da-a323-374bbf0af218"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/f611d7e5-8438-49da-a323-374bbf0af218",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4832/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4832/Detail"
+        }
+      ]
+    },
+    "ocd-person_5cfb95b9-aa6a-4285-89d1-04770ae033fd": {
+      "displayName": "MyKala Voita",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/voita, mykala sen-5597 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5cfb95b9-aa6a-4285-89d1-04770ae033fd",
+      "email": "mykala.voita@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5cfb95b9-aa6a-4285-89d1-04770ae033fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/5cfb95b9-aa6a-4285-89d1-04770ae033fd",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4829/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4829/Detail"
+        }
+      ]
+    },
+    "ocd-person_1f9d8833-6a73-4985-b33e-635b6bc194b7": {
+      "displayName": "Nick Fosness",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/fosness, nick 2026-2507 full.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f9d8833-6a73-4985-b33e-635b6bc194b7",
+      "email": "nick.fosness@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f9d8833-6a73-4985-b33e-635b6bc194b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/1f9d8833-6a73-4985-b33e-635b6bc194b7",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4839/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4839/Detail"
+        }
+      ]
+    },
+    "ocd-person_00ed522e-529c-4ec7-bec2-90e124a2b3df": {
+      "displayName": "Nicole Uhre-Balk",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/uhre-balk, nicole rep-3799 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/00ed522e-529c-4ec7-bec2-90e124a2b3df",
+      "email": "nicole.uhre-balk@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/00ed522e-529c-4ec7-bec2-90e124a2b3df"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/00ed522e-529c-4ec7-bec2-90e124a2b3df",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4824/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4824/Detail"
+        }
+      ]
+    },
+    "ocd-person_169a02e3-c161-4cca-8adb-10e55934a94f": {
+      "displayName": "Paul Miskimins",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/miskimins_2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/169a02e3-c161-4cca-8adb-10e55934a94f",
+      "email": "paul.miskimins@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/169a02e3-c161-4cca-8adb-10e55934a94f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/169a02e3-c161-4cca-8adb-10e55934a94f",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4788/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4788/Detail"
+        }
+      ]
+    },
+    "ocd-person_8dc5a857-0514-4a81-8215-a2f21a069075": {
+      "displayName": "Peri Pourier",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Pourier_2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8dc5a857-0514-4a81-8215-a2f21a069075",
+      "email": "peri.pourier@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8dc5a857-0514-4a81-8215-a2f21a069075"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/8dc5a857-0514-4a81-8215-a2f21a069075",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4804/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4804/Detail"
+        }
+      ]
+    },
+    "ocd-person_cc4fe32a-b912-4876-96e5-32341ccdd06d": {
+      "displayName": "Phil Jensen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/jensen, phil rep-5410 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc4fe32a-b912-4876-96e5-32341ccdd06d",
+      "email": "phil.jensen@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc4fe32a-b912-4876-96e5-32341ccdd06d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/cc4fe32a-b912-4876-96e5-32341ccdd06d",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4770/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4770/Detail"
+        }
+      ]
+    },
+    "ocd-person_73f418c4-6d07-4ef5-924f-1664738d2b46": {
+      "displayName": "Randy Deibert",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/deibert, randy sen-4196 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/73f418c4-6d07-4ef5-924f-1664738d2b46",
+      "email": "randy.deibert@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73f418c4-6d07-4ef5-924f-1664738d2b46"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/73f418c4-6d07-4ef5-924f-1664738d2b46",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4745/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4745/Detail"
+        }
+      ]
+    },
+    "ocd-person_6ce3a563-339c-4bf4-8a70-0f5de85e5693": {
+      "displayName": "Rebecca Reimer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "26B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Reimer_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ce3a563-339c-4bf4-8a70-0f5de85e5693",
+      "email": "rebecca.reimer@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ce3a563-339c-4bf4-8a70-0f5de85e5693"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/6ce3a563-339c-4bf4-8a70-0f5de85e5693",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4809/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4809/Detail"
+        }
+      ]
+    },
+    "ocd-person_d2b91681-6a72-42f8-94f6-c489309798b7": {
+      "displayName": "Red Dawn Foster",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/foster, red dawn sen-4168 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2b91681-6a72-42f8-94f6-c489309798b7",
+      "email": "reddawn.foster@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2b91681-6a72-42f8-94f6-c489309798b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/d2b91681-6a72-42f8-94f6-c489309798b7",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4751/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4751/Detail"
+        }
+      ]
+    },
+    "ocd-person_69b0ca35-e513-4250-90fd-3a8c44dbeae8": {
+      "displayName": "Roger DeGroot",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/degroot, roger rep-5058 rt js.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/69b0ca35-e513-4250-90fd-3a8c44dbeae8",
+      "email": "roger.degroot@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69b0ca35-e513-4250-90fd-3a8c44dbeae8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/69b0ca35-e513-4250-90fd-3a8c44dbeae8",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4744/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4744/Detail"
+        }
+      ]
+    },
+    "ocd-person_3ff2f0b9-b570-4980-941f-9616ea0bbc55": {
+      "displayName": "Sam Marty",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/marty, sam sen-4017 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ff2f0b9-b570-4980-941f-9616ea0bbc55",
+      "email": "sam.marty@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ff2f0b9-b570-4980-941f-9616ea0bbc55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/3ff2f0b9-b570-4980-941f-9616ea0bbc55",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4784/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4784/Detail"
+        }
+      ]
+    },
+    "ocd-person_f6efc9b6-c985-4765-bd47-8da24d06712b": {
+      "displayName": "Scott Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/moore, scott rep-5328 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6efc9b6-c985-4765-bd47-8da24d06712b",
+      "email": "scott.moore@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6efc9b6-c985-4765-bd47-8da24d06712b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/f6efc9b6-c985-4765-bd47-8da24d06712b",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4789/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4789/Detail"
+        }
+      ]
+    },
+    "ocd-person_18602d7b-fb7f-495b-bf94-2b0da2aae00f": {
+      "displayName": "Scott Odenbach",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/representative_scott_odenbach_2025_20250211081858_3234201_.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/18602d7b-fb7f-495b-bf94-2b0da2aae00f",
+      "email": "scott.odenbach@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18602d7b-fb7f-495b-bf94-2b0da2aae00f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/18602d7b-fb7f-495b-bf94-2b0da2aae00f",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4797/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4797/Detail"
+        }
+      ]
+    },
+    "ocd-person_138b5508-01b0-43ed-b8b6-ce9b9d07806f": {
+      "displayName": "Spencer Gosch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Gosch_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/138b5508-01b0-43ed-b8b6-ce9b9d07806f",
+      "email": "spencer.gosch@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/138b5508-01b0-43ed-b8b6-ce9b9d07806f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/138b5508-01b0-43ed-b8b6-ce9b9d07806f",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4754/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4754/Detail"
+        }
+      ]
+    },
+    "ocd-person_229f3180-5808-47f9-b473-3da3c9585bc5": {
+      "displayName": "Stephanie Sauder",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/sm_sauder,%20stephanie%20rep-0648%20rt.webp",
+      "bioguide": null,
+      "openstatesId": "ocd-person/229f3180-5808-47f9-b473-3da3c9585bc5",
+      "email": "stephanie.sauder@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/229f3180-5808-47f9-b473-3da3c9585bc5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/229f3180-5808-47f9-b473-3da3c9585bc5",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4815/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4815/Detail"
+        }
+      ]
+    },
+    "ocd-person_a86e2b88-677f-4819-9fc2-0e9ba4c04377": {
+      "displayName": "Steve Duffy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/duffy, steve-4527 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a86e2b88-677f-4819-9fc2-0e9ba4c04377",
+      "email": "steve.duffy@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a86e2b88-677f-4819-9fc2-0e9ba4c04377"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/a86e2b88-677f-4819-9fc2-0e9ba4c04377",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4747/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4747/Detail"
+        }
+      ]
+    },
+    "ocd-person_d8b7a70b-2c34-4319-aaaf-54112c5ca471": {
+      "displayName": "Steve Kolbeck",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/kolbeck, steve sen-4653 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d8b7a70b-2c34-4319-aaaf-54112c5ca471",
+      "email": "steve.kolbeck@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d8b7a70b-2c34-4319-aaaf-54112c5ca471"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/d8b7a70b-2c34-4319-aaaf-54112c5ca471",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4777/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4777/Detail"
+        }
+      ]
+    },
+    "ocd-person_10c3de09-4e65-4885-bbbb-78b2903a36e2": {
+      "displayName": "Sue Peterson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/PetersonSue_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/10c3de09-4e65-4885-bbbb-78b2903a36e2",
+      "email": "sue.peterson@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/10c3de09-4e65-4885-bbbb-78b2903a36e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/10c3de09-4e65-4885-bbbb-78b2903a36e2",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4802/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4802/Detail"
+        }
+      ]
+    },
+    "ocd-person_c2149a50-34ee-42c5-8440-e1c5ddcf66e4": {
+      "displayName": "Sydney Davis",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/davis, sydney sen-6051 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2149a50-34ee-42c5-8440-e1c5ddcf66e4",
+      "email": "sydney.davis@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2149a50-34ee-42c5-8440-e1c5ddcf66e4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/c2149a50-34ee-42c5-8440-e1c5ddcf66e4",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4743/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4743/Detail"
+        }
+      ]
+    },
+    "ocd-person_f06bd3c9-8cac-4cc6-be62-f949e51f28eb": {
+      "displayName": "Taffy Howard",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Howard_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f06bd3c9-8cac-4cc6-be62-f949e51f28eb",
+      "email": "taffy.howard@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f06bd3c9-8cac-4cc6-be62-f949e51f28eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/f06bd3c9-8cac-4cc6-be62-f949e51f28eb",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4763/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4763/Detail"
+        }
+      ]
+    },
+    "ocd-person_e195011d-04f8-4e39-a9f9-b804495b3f2c": {
+      "displayName": "Tamara Grove",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/grove, tamara r sen-4267 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e195011d-04f8-4e39-a9f9-b804495b3f2c",
+      "email": "tamara.grove@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e195011d-04f8-4e39-a9f9-b804495b3f2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/e195011d-04f8-4e39-a9f9-b804495b3f2c",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4756/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4756/Detail"
+        }
+      ]
+    },
+    "ocd-person_ba249bd9-5b3e-42f3-a367-061bf63d620a": {
+      "displayName": "Taylor Rehfeldt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/rehfeldt, taylor rep-6138 rtjsss.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba249bd9-5b3e-42f3-a367-061bf63d620a",
+      "email": "taylor.rehfeldt@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba249bd9-5b3e-42f3-a367-061bf63d620a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/ba249bd9-5b3e-42f3-a367-061bf63d620a",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4808/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4808/Detail"
+        }
+      ]
+    },
+    "ocd-person_5f9be535-0a3a-4661-a651-f65dbd39ce2b": {
+      "displayName": "Terri Jorgenson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/jorgenson, terri rep-4645 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f9be535-0a3a-4661-a651-f65dbd39ce2b",
+      "email": "terri.jorgenson@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f9be535-0a3a-4661-a651-f65dbd39ce2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/5f9be535-0a3a-4661-a651-f65dbd39ce2b",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4772/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4772/Detail"
+        }
+      ]
+    },
+    "ocd-person_052b96bd-7f02-4518-ba11-b1a55084149e": {
+      "displayName": "Tesa Schwans",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/schwans, tesa rep-5343 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/052b96bd-7f02-4518-ba11-b1a55084149e",
+      "email": "tesa.schwans@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/052b96bd-7f02-4518-ba11-b1a55084149e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/052b96bd-7f02-4518-ba11-b1a55084149e",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4818/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4818/Detail"
+        }
+      ]
+    },
+    "ocd-person_6a9db533-590a-4481-980b-b5efe3412d9b": {
+      "displayName": "Tim Czmowski",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/czmowski, tim (rep) 2025 8807 1200x960x150.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a9db533-590a-4481-980b-b5efe3412d9b",
+      "email": "tim.czmowski@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a9db533-590a-4481-980b-b5efe3412d9b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/6a9db533-590a-4481-980b-b5efe3412d9b",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4742/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4742/Detail"
+        }
+      ]
+    },
+    "ocd-person_e12868fa-61b7-4ad5-9f68-bcfca817057d": {
+      "displayName": "Tim Goodwin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Goodwin_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e12868fa-61b7-4ad5-9f68-bcfca817057d",
+      "email": "tim.goodwin@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e12868fa-61b7-4ad5-9f68-bcfca817057d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/e12868fa-61b7-4ad5-9f68-bcfca817057d",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4753/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4753/Detail"
+        }
+      ]
+    },
+    "ocd-person_6206c534-4bec-4228-b86f-5005547c6957": {
+      "displayName": "Tim Reed",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Reed_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6206c534-4bec-4228-b86f-5005547c6957",
+      "email": "tim.reed@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6206c534-4bec-4228-b86f-5005547c6957"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/6206c534-4bec-4228-b86f-5005547c6957",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4807/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4807/Detail"
+        }
+      ]
+    },
+    "ocd-person_3c82e6e9-348f-40cd-818e-76d4901d9ec5": {
+      "displayName": "Tim Reisch",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/reisch, tim rep-3999 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3c82e6e9-348f-40cd-818e-76d4901d9ec5",
+      "email": "tim.reisch@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3c82e6e9-348f-40cd-818e-76d4901d9ec5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/3c82e6e9-348f-40cd-818e-76d4901d9ec5",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4810/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4810/Detail"
+        }
+      ]
+    },
+    "ocd-person_cc78d0ae-544c-4b45-8073-4aed3ee1a513": {
+      "displayName": "Tim Walburg",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/walburg, tim rep-4554 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc78d0ae-544c-4b45-8073-4aed3ee1a513",
+      "email": "tim.walburg@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc78d0ae-544c-4b45-8073-4aed3ee1a513"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/cc78d0ae-544c-4b45-8073-4aed3ee1a513",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4830/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4830/Detail"
+        }
+      ]
+    },
+    "ocd-person_ebadc687-f53a-4ec4-9c37-b362a2ea6842": {
+      "displayName": "Tina Mulally",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Mulally_2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ebadc687-f53a-4ec4-9c37-b362a2ea6842",
+      "email": "tina.mulally@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ebadc687-f53a-4ec4-9c37-b362a2ea6842"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/ebadc687-f53a-4ec4-9c37-b362a2ea6842",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4792/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4792/Detail"
+        }
+      ]
+    },
+    "ocd-person_f6b50a35-18e6-4e0c-bdd9-071f4a99bbed": {
+      "displayName": "Tom Pischke",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-sd",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Pischke_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6b50a35-18e6-4e0c-bdd9-071f4a99bbed",
+      "email": "tom.pischke@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6b50a35-18e6-4e0c-bdd9-071f4a99bbed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/f6b50a35-18e6-4e0c-bdd9-071f4a99bbed",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4803/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4803/Detail"
+        }
+      ]
+    },
+    "ocd-person_a0e95faf-3b79-4657-bdd2-3a496d04e03c": {
+      "displayName": "Tony Kayser",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/kayser, tony rep-5677 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0e95faf-3b79-4657-bdd2-3a496d04e03c",
+      "email": "tony.kayser@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0e95faf-3b79-4657-bdd2-3a496d04e03c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/a0e95faf-3b79-4657-bdd2-3a496d04e03c",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4775/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4775/Detail"
+        }
+      ]
+    },
+    "ocd-person_74bc4404-28a3-413b-b01f-3f303da1c8a9": {
+      "displayName": "Tony Randolph",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://sdlegislature.gov/inc/img/Legislators/Randolph_2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/74bc4404-28a3-413b-b01f-3f303da1c8a9",
+      "email": "tony.randolph@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74bc4404-28a3-413b-b01f-3f303da1c8a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/74bc4404-28a3-413b-b01f-3f303da1c8a9",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4805/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4805/Detail"
+        }
+      ]
+    },
+    "ocd-person_1e73baba-bddd-4b8c-901d-a1324f3194eb": {
+      "displayName": "Travis Ismay",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "28B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/ismay, travis rep-5750 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e73baba-bddd-4b8c-901d-a1324f3194eb",
+      "email": "travis.ismay@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e73baba-bddd-4b8c-901d-a1324f3194eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/1e73baba-bddd-4b8c-901d-a1324f3194eb",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4767/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4767/Detail"
+        }
+      ]
+    },
+    "ocd-person_e7bb9291-fd90-4db8-b3e6-c90ebc41c997": {
+      "displayName": "Trish Ladner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/ladner, trish rep-6012 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7bb9291-fd90-4db8-b3e6-c90ebc41c997",
+      "email": "trish.ladner@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7bb9291-fd90-4db8-b3e6-c90ebc41c997"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/e7bb9291-fd90-4db8-b3e6-c90ebc41c997",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4779/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4779/Detail"
+        }
+      ]
+    },
+    "ocd-person_46a0838c-0bb9-446a-8828-21a3f2124d1b": {
+      "displayName": "Will Mortenson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/mortenson, will rep-5300 rtjs.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/46a0838c-0bb9-446a-8828-21a3f2124d1b",
+      "email": "will.mortenson@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/46a0838c-0bb9-446a-8828-21a3f2124d1b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/46a0838c-0bb9-446a-8828-21a3f2124d1b",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4790/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4790/Detail"
+        }
+      ]
+    },
+    "ocd-person_705bda08-a613-4be4-9c90-ac7e30eef6bf": {
+      "displayName": "William Shorma",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-sd",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/shorma,%20william%20rep-1194%20rt.webp",
+      "bioguide": null,
+      "openstatesId": "ocd-person/705bda08-a613-4be4-9c90-ac7e30eef6bf",
+      "email": "william.shorma@sdlegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/705bda08-a613-4be4-9c90-ac7e30eef6bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/sd.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:34Z",
+      "id": "ocd-person/705bda08-a613-4be4-9c90-ac7e30eef6bf",
+      "capitolUrl": "https://sdlegislature.gov/Legislators/Profile/4819/Detail",
+      "sourceUrl": "https://sdlegislature.gov/api/SessionMembers/Session/71",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://sdlegislature.gov/Legislators/Profile/4819/Detail"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 105,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-sd",
+      "enabled": true,
+      "southDakota": {
+        "matched": 104,
+        "updated": 104,
+        "sourceRows": 105,
+        "error": null,
+        "sessionId": 71
+      }
+    }
+  }
+}

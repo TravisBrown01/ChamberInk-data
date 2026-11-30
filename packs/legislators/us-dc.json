@@ -1,0 +1,341 @@
+{
+  "jurisdictionId": "us-dc",
+  "generatedAt": "2026-11-30T04:08:18Z",
+  "count": 13,
+  "legislators": {
+    "ocd-person_860fa95b-c737-43bd-948d-1dd6dc1b734e": {
+      "displayName": "Anita Bonds",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "At-Large",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2017/03/Anita-Bonds-Official-Portrait-Shot-002-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/860fa95b-c737-43bd-948d-1dd6dc1b734e",
+      "email": "abonds@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/860fa95b-c737-43bd-948d-1dd6dc1b734e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/860fa95b-c737-43bd-948d-1dd6dc1b734e",
+      "profileUrls": []
+    },
+    "ocd-person_4e806a33-bba3-4484-95f8-d723769b99f1": {
+      "displayName": "Brianne Nadeau",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 1",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2017/03/Copy-of-IMG_0900_Fotor-scaled-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4e806a33-bba3-4484-95f8-d723769b99f1",
+      "email": "bnadeau@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4e806a33-bba3-4484-95f8-d723769b99f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4e806a33-bba3-4484-95f8-d723769b99f1",
+      "profileUrls": []
+    },
+    "ocd-person_bf329860-076e-4d14-bed2-969d0d13dfec": {
+      "displayName": "Brooke Pinto",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 2",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2020/06/cmbphs-scaled-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf329860-076e-4d14-bed2-969d0d13dfec",
+      "email": "bpinto@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf329860-076e-4d14-bed2-969d0d13dfec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bf329860-076e-4d14-bed2-969d0d13dfec",
+      "profileUrls": []
+    },
+    "ocd-person_ab8e39c8-583e-4e9d-b481-0f43c21318ba": {
+      "displayName": "Charles Allen",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 6",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2017/06/C._Allen_small_1-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+      "email": "callen@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab8e39c8-583e-4e9d-b481-0f43c21318ba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+      "profileUrls": []
+    },
+    "ocd-person_43dcb6c4-0eb1-48c7-965b-4979eb747b5b": {
+      "displayName": "Christina Henderson",
+      "party": "Independent",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "At-Large",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2021/01/Headshot-Official-scaled-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
+      "email": "chenderson@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43dcb6c4-0eb1-48c7-965b-4979eb747b5b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
+      "profileUrls": []
+    },
+    "ocd-person_438f747e-7345-47f9-ba1b-bb20c8844383": {
+      "displayName": "Elissa Silverman",
+      "party": "Independent",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "At-Large",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2017/03/silverman2-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/438f747e-7345-47f9-ba1b-bb20c8844383",
+      "email": "esilverman@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/438f747e-7345-47f9-ba1b-bb20c8844383"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/438f747e-7345-47f9-ba1b-bb20c8844383",
+      "profileUrls": []
+    },
+    "ocd-person_4fc6d65b-d6d2-46d7-bdea-48b5458576ab": {
+      "displayName": "Janeese Lewis George",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 4",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2021/01/0EB064A9-D1C7-4387-945B-4DDD13AF8415-75x75-c-default.jpeg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
+      "email": "jlewisgeorge@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4fc6d65b-d6d2-46d7-bdea-48b5458576ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
+      "profileUrls": []
+    },
+    "ocd-person_3451eb73-5042-4269-91b5-0287e527e72e": {
+      "displayName": "Matt Frumin",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 3",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2023/01/Headshot1-scaled-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3451eb73-5042-4269-91b5-0287e527e72e",
+      "email": "mfrumin@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3451eb73-5042-4269-91b5-0287e527e72e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3451eb73-5042-4269-91b5-0287e527e72e",
+      "profileUrls": []
+    },
+    "ocd-person_e3b9567d-67ff-4cc1-89eb-1ed1af646393": {
+      "displayName": "Phil Mendelson",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Chairman",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2017/03/Photo-107-002-110x110-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+      "email": "pmendelson@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e3b9567d-67ff-4cc1-89eb-1ed1af646393"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+      "profileUrls": []
+    },
+    "ocd-person_07b9c384-a232-40d5-b445-61db9e4bb65b": {
+      "displayName": "Robert White",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "At-Large",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2017/06/CM-Robert-White-Headshot_Photo-credit-Sebastian-Vizcarra-scaled-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07b9c384-a232-40d5-b445-61db9e4bb65b",
+      "email": "rwhite@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07b9c384-a232-40d5-b445-61db9e4bb65b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/07b9c384-a232-40d5-b445-61db9e4bb65b",
+      "profileUrls": []
+    },
+    "ocd-person_8c48b12b-59a2-41bb-96c5-fc3b367637aa": {
+      "displayName": "Trayon White",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 8",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2017/06/tw-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c48b12b-59a2-41bb-96c5-fc3b367637aa",
+      "email": "twhite@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c48b12b-59a2-41bb-96c5-fc3b367637aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8c48b12b-59a2-41bb-96c5-fc3b367637aa",
+      "profileUrls": []
+    },
+    "ocd-person_f71836b9-1112-4210-a794-40b9d2c1e648": {
+      "displayName": "Wendell Felder",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 7",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2025/02/Felder-Photo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f71836b9-1112-4210-a794-40b9d2c1e648",
+      "email": "wfelder@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f71836b9-1112-4210-a794-40b9d2c1e648"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f71836b9-1112-4210-a794-40b9d2c1e648",
+      "profileUrls": []
+    },
+    "ocd-person_30cb555a-f684-418e-8b63-8101e7a34552": {
+      "displayName": "Zachary Parker",
+      "party": "Democratic",
+      "chamber": "legislature",
+      "jurisdictionId": "us-dc",
+      "district": "Ward 5",
+      "roleTitle": null,
+      "isCurrent": true,
+      "photoURL": "https://dccouncil.gov/wp-content/uploads/2023/01/Zachary-Parker-Headshot-75x75-c-default.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/30cb555a-f684-418e-8b63-8101e7a34552",
+      "email": "zparker@dccouncil.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30cb555a-f684-418e-8b63-8101e7a34552"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/dc.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/30cb555a-f684-418e-8b63-8101e7a34552",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 13,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-dc",
+      "enabled": false
+    }
+  }
+}

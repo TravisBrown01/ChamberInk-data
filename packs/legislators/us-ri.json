@@ -1,0 +1,2816 @@
+{
+  "jurisdictionId": "us-ri",
+  "generatedAt": "2026-11-30T04:08:18Z",
+  "count": 112,
+  "legislators": {
+    "ocd-person_9dbec823-aab4-40bb-a26a-e51a896dcc1f": {
+      "displayName": "Alana DiMario",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/pictures/dimario.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9dbec823-aab4-40bb-a26a-e51a896dcc1f",
+      "email": "sen-dimario@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9dbec823-aab4-40bb-a26a-e51a896dcc1f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9dbec823-aab4-40bb-a26a-e51a896dcc1f",
+      "profileUrls": []
+    },
+    "ocd-person_7769ff96-3f6e-4747-b14b-de0a8648af61": {
+      "displayName": "Alex Marszalkowski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/marszalkowski.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7769ff96-3f6e-4747-b14b-de0a8648af61",
+      "email": "rep-marszalkowski@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7769ff96-3f6e-4747-b14b-de0a8648af61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7769ff96-3f6e-4747-b14b-de0a8648af61",
+      "profileUrls": []
+    },
+    "ocd-person_202a1def-abb3-4f77-8ef1-5c453d2d5423": {
+      "displayName": "Alex Finkelman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Alex%20Finkelman.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/202a1def-abb3-4f77-8ef1-5c453d2d5423",
+      "email": "rep-finkelman@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/202a1def-abb3-4f77-8ef1-5c453d2d5423"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/202a1def-abb3-4f77-8ef1-5c453d2d5423",
+      "profileUrls": []
+    },
+    "ocd-person_a857e27b-7ced-43ad-bd08-a954e5f781ac": {
+      "displayName": "Ana Quezada",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/pictures/quezada.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a857e27b-7ced-43ad-bd08-a954e5f781ac",
+      "email": "sen-quezada@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a857e27b-7ced-43ad-bd08-a954e5f781ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a857e27b-7ced-43ad-bd08-a954e5f781ac",
+      "profileUrls": []
+    },
+    "ocd-person_89fadd1c-b02c-45aa-b008-bf31d3fea4a1": {
+      "displayName": "Andrew Dimitri",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/89fadd1c-b02c-45aa-b008-bf31d3fea4a1",
+      "email": "sen-dimitri@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89fadd1c-b02c-45aa-b008-bf31d3fea4a1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/89fadd1c-b02c-45aa-b008-bf31d3fea4a1",
+      "profileUrls": []
+    },
+    "ocd-person_b9359c6a-fbb2-4165-af9b-a6c63290d851": {
+      "displayName": "Anthony DeSimone",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/DeSimone.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b9359c6a-fbb2-4165-af9b-a6c63290d851",
+      "email": "rep-desimone@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b9359c6a-fbb2-4165-af9b-a6c63290d851"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b9359c6a-fbb2-4165-af9b-a6c63290d851",
+      "profileUrls": []
+    },
+    "ocd-person_6d4c7be7-4e68-4aa1-9262-81995fcc231e": {
+      "displayName": "Arthur Handy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/handy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d4c7be7-4e68-4aa1-9262-81995fcc231e",
+      "email": "rep-handy@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d4c7be7-4e68-4aa1-9262-81995fcc231e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6d4c7be7-4e68-4aa1-9262-81995fcc231e",
+      "profileUrls": []
+    },
+    "ocd-person_6cb1ca03-2ea8-4ee8-9ecb-faa37f4c5966": {
+      "displayName": "Doc Corvese",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/corvese.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6cb1ca03-2ea8-4ee8-9ecb-faa37f4c5966",
+      "email": "rep-corvese@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6cb1ca03-2ea8-4ee8-9ecb-faa37f4c5966"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6cb1ca03-2ea8-4ee8-9ecb-faa37f4c5966",
+      "profileUrls": []
+    },
+    "ocd-person_6ddaaa6f-48c9-468e-a744-714728251586": {
+      "displayName": "Brandon Potter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/potter.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ddaaa6f-48c9-468e-a744-714728251586",
+      "email": "rep-potter@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ddaaa6f-48c9-468e-a744-714728251586"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6ddaaa6f-48c9-468e-a744-714728251586",
+      "profileUrls": []
+    },
+    "ocd-person_f0206346-2c07-4316-a556-cee7fe595e9a": {
+      "displayName": "Brandon Voas",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Brandon%20Voas.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0206346-2c07-4316-a556-cee7fe595e9a",
+      "email": "rep-voas@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0206346-2c07-4316-a556-cee7fe595e9a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f0206346-2c07-4316-a556-cee7fe595e9a",
+      "profileUrls": []
+    },
+    "ocd-person_397f8729-c37c-4882-af7e-d7235e9f06f2": {
+      "displayName": "Brian Newberry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/newberry.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/397f8729-c37c-4882-af7e-d7235e9f06f2",
+      "email": "rep-newberry@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/397f8729-c37c-4882-af7e-d7235e9f06f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/397f8729-c37c-4882-af7e-d7235e9f06f2",
+      "profileUrls": []
+    },
+    "ocd-person_632b3bf0-a3f8-4c0d-9818-d03c861318dc": {
+      "displayName": "Brian Kennedy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/kennedy.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/632b3bf0-a3f8-4c0d-9818-d03c861318dc",
+      "email": "rep-kennedy@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/632b3bf0-a3f8-4c0d-9818-d03c861318dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/632b3bf0-a3f8-4c0d-9818-d03c861318dc",
+      "profileUrls": []
+    },
+    "ocd-person_177cd512-2835-4b9b-b77c-60fe178ec26e": {
+      "displayName": "Brian Thompson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/177cd512-2835-4b9b-b77c-60fe178ec26e",
+      "email": "sen-thompson@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/177cd512-2835-4b9b-b77c-60fe178ec26e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/177cd512-2835-4b9b-b77c-60fe178ec26e",
+      "profileUrls": []
+    },
+    "ocd-person_80931d0d-c52e-492a-8b92-c191aa00c03f": {
+      "displayName": "Bridget Valverde",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/valverde.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80931d0d-c52e-492a-8b92-c191aa00c03f",
+      "email": "sen-valverde@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80931d0d-c52e-492a-8b92-c191aa00c03f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/80931d0d-c52e-492a-8b92-c191aa00c03f",
+      "profileUrls": []
+    },
+    "ocd-person_7daab32c-5d7f-4db2-b141-026d3595f69f": {
+      "displayName": "Carol McEntee",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/McEntee.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7daab32c-5d7f-4db2-b141-026d3595f69f",
+      "email": "rep-mcentee@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7daab32c-5d7f-4db2-b141-026d3595f69f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7daab32c-5d7f-4db2-b141-026d3595f69f",
+      "profileUrls": []
+    },
+    "ocd-person_8fad7738-c303-432e-9442-ce2b6dfe87e5": {
+      "displayName": "Charlene Lima",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/lima.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8fad7738-c303-432e-9442-ce2b6dfe87e5",
+      "email": "rep-lima@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8fad7738-c303-432e-9442-ce2b6dfe87e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8fad7738-c303-432e-9442-ce2b6dfe87e5",
+      "profileUrls": []
+    },
+    "ocd-person_386a8117-95b5-441f-91d0-665effac1af4": {
+      "displayName": "Cherie Cruz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Cruz%20preferred%20pic.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/386a8117-95b5-441f-91d0-665effac1af4",
+      "email": "rep-cruz@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/386a8117-95b5-441f-91d0-665effac1af4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/386a8117-95b5-441f-91d0-665effac1af4",
+      "profileUrls": []
+    },
+    "ocd-person_4f6ac85b-f69f-4916-beaf-a30087ba1214": {
+      "displayName": "Chris Paplauskas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.cranstonri.gov/_resources/common/userfiles/image/IMG-0103.JPG",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f6ac85b-f69f-4916-beaf-a30087ba1214",
+      "email": "rep-paplauskas@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f6ac85b-f69f-4916-beaf-a30087ba1214"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4f6ac85b-f69f-4916-beaf-a30087ba1214",
+      "profileUrls": []
+    },
+    "ocd-person_a9ba95ac-22f3-4aeb-8fdd-eb236675d8d4": {
+      "displayName": "Chris Blazejewski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/blazejewski.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9ba95ac-22f3-4aeb-8fdd-eb236675d8d4",
+      "email": "rep-blazejewski@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9ba95ac-22f3-4aeb-8fdd-eb236675d8d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a9ba95ac-22f3-4aeb-8fdd-eb236675d8d4",
+      "profileUrls": []
+    },
+    "ocd-person_b12f1651-fc9e-440c-9bc3-ff326505cca4": {
+      "displayName": "David Bennett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/bennett.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b12f1651-fc9e-440c-9bc3-ff326505cca4",
+      "email": "rep-bennett@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b12f1651-fc9e-440c-9bc3-ff326505cca4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b12f1651-fc9e-440c-9bc3-ff326505cca4",
+      "profileUrls": []
+    },
+    "ocd-person_785df766-de25-496b-a823-e4ad64c462cb": {
+      "displayName": "David Place",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/place.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/785df766-de25-496b-a823-e4ad64c462cb",
+      "email": "rep-place@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/785df766-de25-496b-a823-e4ad64c462cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/785df766-de25-496b-a823-e4ad64c462cb",
+      "profileUrls": []
+    },
+    "ocd-person_75bd1298-3fc9-42cc-87c6-23bdc20a7b56": {
+      "displayName": "David Morales",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/75bd1298-3fc9-42cc-87c6-23bdc20a7b56",
+      "email": "rep-morales@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75bd1298-3fc9-42cc-87c6-23bdc20a7b56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/75bd1298-3fc9-42cc-87c6-23bdc20a7b56",
+      "profileUrls": []
+    },
+    "ocd-person_63bb0194-1993-4149-b39d-23f229c3040e": {
+      "displayName": "David Tikoian",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Tikoian%202023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63bb0194-1993-4149-b39d-23f229c3040e",
+      "email": "sen-tikoian@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63bb0194-1993-4149-b39d-23f229c3040e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/63bb0194-1993-4149-b39d-23f229c3040e",
+      "profileUrls": []
+    },
+    "ocd-person_b747e057-fdd2-480a-beb9-c4ef37ae1e12": {
+      "displayName": "Dawn Euer",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/pictures/euer.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b747e057-fdd2-480a-beb9-c4ef37ae1e12",
+      "email": "sen-euer@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b747e057-fdd2-480a-beb9-c4ef37ae1e12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b747e057-fdd2-480a-beb9-c4ef37ae1e12",
+      "profileUrls": []
+    },
+    "ocd-person_3efcf2f9-f7f8-4441-9ec7-4f6d8c17940f": {
+      "displayName": "Deb Fellela",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/fellela.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3efcf2f9-f7f8-4441-9ec7-4f6d8c17940f",
+      "email": "rep-fellela@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3efcf2f9-f7f8-4441-9ec7-4f6d8c17940f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3efcf2f9-f7f8-4441-9ec7-4f6d8c17940f",
+      "profileUrls": []
+    },
+    "ocd-person_0065fe7b-08cf-4d17-b358-c0c04ab45616": {
+      "displayName": "Dick Fascia",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0065fe7b-08cf-4d17-b358-c0c04ab45616",
+      "email": "rep-fascia@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0065fe7b-08cf-4d17-b358-c0c04ab45616"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0065fe7b-08cf-4d17-b358-c0c04ab45616",
+      "profileUrls": []
+    },
+    "ocd-person_6e9979b1-f131-4d71-8146-71f10bd06e57": {
+      "displayName": "Earl Read",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e9979b1-f131-4d71-8146-71f10bd06e57",
+      "email": "rep-read@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e9979b1-f131-4d71-8146-71f10bd06e57"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6e9979b1-f131-4d71-8146-71f10bd06e57",
+      "profileUrls": []
+    },
+    "ocd-person_e073b501-75f0-4fc6-9e61-392b9931f070": {
+      "displayName": "Edith Ajello",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/ajello.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e073b501-75f0-4fc6-9e61-392b9931f070",
+      "email": "rep-ajello@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e073b501-75f0-4fc6-9e61-392b9931f070"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e073b501-75f0-4fc6-9e61-392b9931f070",
+      "profileUrls": []
+    },
+    "ocd-person_6913b936-2e96-414a-80d6-6518f5accb7e": {
+      "displayName": "Elaine Morgan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/morgan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6913b936-2e96-414a-80d6-6518f5accb7e",
+      "email": "sen-morgan@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6913b936-2e96-414a-80d6-6518f5accb7e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6913b936-2e96-414a-80d6-6518f5accb7e",
+      "profileUrls": []
+    },
+    "ocd-person_e70e3449-7587-4a64-a940-922d543f5a2d": {
+      "displayName": "Enrique Sanchez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Sanchez.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e70e3449-7587-4a64-a940-922d543f5a2d",
+      "email": "rep-sanchez@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e70e3449-7587-4a64-a940-922d543f5a2d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e70e3449-7587-4a64-a940-922d543f5a2d",
+      "profileUrls": []
+    },
+    "ocd-person_c5f9a1f5-502b-41b6-8848-bfa359b1bad9": {
+      "displayName": "Evan Shanley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/shanley.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5f9a1f5-502b-41b6-8848-bfa359b1bad9",
+      "email": "rep-shanley@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5f9a1f5-502b-41b6-8848-bfa359b1bad9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c5f9a1f5-502b-41b6-8848-bfa359b1bad9",
+      "profileUrls": []
+    },
+    "ocd-person_d688b16c-5bf2-41df-b1c9-e8c5de7e437c": {
+      "displayName": "Frank Ciccone",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/ciccone.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d688b16c-5bf2-41df-b1c9-e8c5de7e437c",
+      "email": "sen-ciccone@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d688b16c-5bf2-41df-b1c9-e8c5de7e437c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d688b16c-5bf2-41df-b1c9-e8c5de7e437c",
+      "profileUrls": []
+    },
+    "ocd-person_5d976bb8-2481-45d2-bae9-df4b565d9526": {
+      "displayName": "George Nardone",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/nardone.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d976bb8-2481-45d2-bae9-df4b565d9526",
+      "email": "rep-nardone@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d976bb8-2481-45d2-bae9-df4b565d9526"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5d976bb8-2481-45d2-bae9-df4b565d9526",
+      "profileUrls": []
+    },
+    "ocd-person_961061c2-4ce9-4ac4-85c4-28b20c800e9d": {
+      "displayName": "Gordon Rogers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/gordon_rogers.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/961061c2-4ce9-4ac4-85c4-28b20c800e9d",
+      "email": "sen-rogers@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/961061c2-4ce9-4ac4-85c4-28b20c800e9d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/961061c2-4ce9-4ac4-85c4-28b20c800e9d",
+      "profileUrls": []
+    },
+    "ocd-person_44424388-03a6-452b-992b-3c082949f62f": {
+      "displayName": "Grace Diaz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/diaz.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/44424388-03a6-452b-992b-3c082949f62f",
+      "email": "rep-diaz@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/44424388-03a6-452b-992b-3c082949f62f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/44424388-03a6-452b-992b-3c082949f62f",
+      "profileUrls": []
+    },
+    "ocd-person_4b45cbc5-99f3-4a08-a154-cac0cc90ae1a": {
+      "displayName": "Greg Costantino",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/costantino.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b45cbc5-99f3-4a08-a154-cac0cc90ae1a",
+      "email": "rep-costantino@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b45cbc5-99f3-4a08-a154-cac0cc90ae1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4b45cbc5-99f3-4a08-a154-cac0cc90ae1a",
+      "profileUrls": []
+    },
+    "ocd-person_75750ad6-0bec-4d81-8561-85036c0d99df": {
+      "displayName": "Hanna Gallo",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/gallo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/75750ad6-0bec-4d81-8561-85036c0d99df",
+      "email": "sen-gallo@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75750ad6-0bec-4d81-8561-85036c0d99df"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/75750ad6-0bec-4d81-8561-85036c0d99df",
+      "profileUrls": []
+    },
+    "ocd-person_e9b6ecf5-de39-4026-83fa-3766ed43cc49": {
+      "displayName": "Jake Bissaillon",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9b6ecf5-de39-4026-83fa-3766ed43cc49",
+      "email": "sen-bissaillon@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9b6ecf5-de39-4026-83fa-3766ed43cc49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e9b6ecf5-de39-4026-83fa-3766ed43cc49",
+      "profileUrls": []
+    },
+    "ocd-person_c2b18728-5409-42b0-a789-d7f5bd717780": {
+      "displayName": "Jackie Baginski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Baginski.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2b18728-5409-42b0-a789-d7f5bd717780",
+      "email": "rep-baginski@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2b18728-5409-42b0-a789-d7f5bd717780"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c2b18728-5409-42b0-a789-d7f5bd717780",
+      "profileUrls": []
+    },
+    "ocd-person_cef11d28-cbbb-4ffd-b8f2-23c71e73f1b3": {
+      "displayName": "Jason Knight",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/jason_knight.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cef11d28-cbbb-4ffd-b8f2-23c71e73f1b3",
+      "email": "rep-knight@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cef11d28-cbbb-4ffd-b8f2-23c71e73f1b3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cef11d28-cbbb-4ffd-b8f2-23c71e73f1b3",
+      "profileUrls": []
+    },
+    "ocd-person_c937560c-277e-4c48-9656-bb385a7910f3": {
+      "displayName": "Jenni Furtado",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c937560c-277e-4c48-9656-bb385a7910f3",
+      "email": "rep-furtado@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c937560c-277e-4c48-9656-bb385a7910f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c937560c-277e-4c48-9656-bb385a7910f3",
+      "profileUrls": []
+    },
+    "ocd-person_c11b7057-fe39-42b6-8a38-91d9e7349118": {
+      "displayName": "Jennifer Stewart",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Stewart.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c11b7057-fe39-42b6-8a38-91d9e7349118",
+      "email": "rep-stewart@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c11b7057-fe39-42b6-8a38-91d9e7349118"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c11b7057-fe39-42b6-8a38-91d9e7349118",
+      "profileUrls": []
+    },
+    "ocd-person_32458c0f-8b82-4f49-a191-90d68c3f375f": {
+      "displayName": "Jennifer Boylan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/jennifer_boylan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32458c0f-8b82-4f49-a191-90d68c3f375f",
+      "email": "rep-boylan@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32458c0f-8b82-4f49-a191-90d68c3f375f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/32458c0f-8b82-4f49-a191-90d68c3f375f",
+      "profileUrls": []
+    },
+    "ocd-person_03fdc4f3-715d-4f83-ab31-1a63f86a4dcf": {
+      "displayName": "Jessica de la Cruz",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/de%20la%20cruz%20NEW%202022.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03fdc4f3-715d-4f83-ab31-1a63f86a4dcf",
+      "email": "sen-delacruz@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03fdc4f3-715d-4f83-ab31-1a63f86a4dcf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/03fdc4f3-715d-4f83-ab31-1a63f86a4dcf",
+      "profileUrls": []
+    },
+    "ocd-person_85b2ef21-1f02-4d9e-9f74-a40a2e942f7c": {
+      "displayName": "Jay Edwards",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/edwards.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85b2ef21-1f02-4d9e-9f74-a40a2e942f7c",
+      "email": "rep-edwards@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85b2ef21-1f02-4d9e-9f74-a40a2e942f7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/85b2ef21-1f02-4d9e-9f74-a40a2e942f7c",
+      "profileUrls": []
+    },
+    "ocd-person_f9877000-1919-4f5b-a8b7-f05a1092bdab": {
+      "displayName": "John Lombardi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/lombardi.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f9877000-1919-4f5b-a8b7-f05a1092bdab",
+      "email": "rep-lombardi@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f9877000-1919-4f5b-a8b7-f05a1092bdab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f9877000-1919-4f5b-a8b7-f05a1092bdab",
+      "profileUrls": []
+    },
+    "ocd-person_a5f646b2-0370-494c-aebc-25869f019a1b": {
+      "displayName": "John Burke",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/pictures/burke.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5f646b2-0370-494c-aebc-25869f019a1b",
+      "email": "sen-burke@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5f646b2-0370-494c-aebc-25869f019a1b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a5f646b2-0370-494c-aebc-25869f019a1b",
+      "profileUrls": []
+    },
+    "ocd-person_89e9f600-0af5-471c-89bb-b27142def4c9": {
+      "displayName": "Jon Brien",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Brien.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/89e9f600-0af5-471c-89bb-b27142def4c9",
+      "email": "rep-brien@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89e9f600-0af5-471c-89bb-b27142def4c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/89e9f600-0af5-471c-89bb-b27142def4c9",
+      "profileUrls": []
+    },
+    "ocd-person_23ac0ada-a340-4539-a4c9-33e4c437add6": {
+      "displayName": "Jonathon Acosta",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/23ac0ada-a340-4539-a4c9-33e4c437add6",
+      "email": "sen-acosta@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23ac0ada-a340-4539-a4c9-33e4c437add6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/23ac0ada-a340-4539-a4c9-33e4c437add6",
+      "profileUrls": []
+    },
+    "ocd-person_be85e7a9-0455-4e02-92f7-834710d0e401": {
+      "displayName": "Jose Batista",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/batista.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be85e7a9-0455-4e02-92f7-834710d0e401",
+      "email": "rep-batista@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be85e7a9-0455-4e02-92f7-834710d0e401"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/be85e7a9-0455-4e02-92f7-834710d0e401",
+      "profileUrls": []
+    },
+    "ocd-person_0b700db6-fe30-4fb4-a988-05ae0d618720": {
+      "displayName": "Joseph Solomon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/solomon.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b700db6-fe30-4fb4-a988-05ae0d618720",
+      "email": "rep-solomon@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b700db6-fe30-4fb4-a988-05ae0d618720"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0b700db6-fe30-4fb4-a988-05ae0d618720",
+      "profileUrls": []
+    },
+    "ocd-person_ce92c860-ad04-4cc5-91eb-52add74c98e5": {
+      "displayName": "Joseph McNamara",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/mcnamara.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce92c860-ad04-4cc5-91eb-52add74c98e5",
+      "email": "rep-mcnamara@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce92c860-ad04-4cc5-91eb-52add74c98e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ce92c860-ad04-4cc5-91eb-52add74c98e5",
+      "profileUrls": []
+    },
+    "ocd-person_b6a9a38c-0f39-4150-b041-fd6c75f9c8ad": {
+      "displayName": "Joshua Giraldo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Giraldo.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6a9a38c-0f39-4150-b041-fd6c75f9c8ad",
+      "email": "rep-giraldo@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6a9a38c-0f39-4150-b041-fd6c75f9c8ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b6a9a38c-0f39-4150-b041-fd6c75f9c8ad",
+      "profileUrls": []
+    },
+    "ocd-person_9386224e-9603-4695-8f46-a1033d8534a5": {
+      "displayName": "June Speakman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/speakman.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9386224e-9603-4695-8f46-a1033d8534a5",
+      "email": "rep-speakman@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9386224e-9603-4695-8f46-a1033d8534a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9386224e-9603-4695-8f46-a1033d8534a5",
+      "profileUrls": []
+    },
+    "ocd-person_38c539f2-0698-4fa2-a761-477608365838": {
+      "displayName": "Justine Caldwell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/caldwell.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38c539f2-0698-4fa2-a761-477608365838",
+      "email": "rep-caldwell@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38c539f2-0698-4fa2-a761-477608365838"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/38c539f2-0698-4fa2-a761-477608365838",
+      "profileUrls": []
+    },
+    "ocd-person_00644fec-e128-4e7f-9af0-8e79d0903da3": {
+      "displayName": "Joe Shekarchi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/shekarchi.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/00644fec-e128-4e7f-9af0-8e79d0903da3",
+      "email": "rep-shekarchi@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/00644fec-e128-4e7f-9af0-8e79d0903da3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/00644fec-e128-4e7f-9af0-8e79d0903da3",
+      "profileUrls": []
+    },
+    "ocd-person_016b40cf-1be0-4e66-acdf-78a029822e1c": {
+      "displayName": "Karen Alzate",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/alzate.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/016b40cf-1be0-4e66-acdf-78a029822e1c",
+      "email": "rep-alzate@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/016b40cf-1be0-4e66-acdf-78a029822e1c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/016b40cf-1be0-4e66-acdf-78a029822e1c",
+      "profileUrls": []
+    },
+    "ocd-person_bd30e693-11a2-412f-b81a-bebc78d91145": {
+      "displayName": "Katie Kazarian",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/katherine_kazarian.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd30e693-11a2-412f-b81a-bebc78d91145",
+      "email": "rep-kazarian@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd30e693-11a2-412f-b81a-bebc78d91145"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bd30e693-11a2-412f-b81a-bebc78d91145",
+      "profileUrls": []
+    },
+    "ocd-person_570c899e-34b2-4e30-93e2-79f588ff8aef": {
+      "displayName": "Kathleen Fogarty",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/fogarty.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/570c899e-34b2-4e30-93e2-79f588ff8aef",
+      "email": "rep-fogarty@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/570c899e-34b2-4e30-93e2-79f588ff8aef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/570c899e-34b2-4e30-93e2-79f588ff8aef",
+      "profileUrls": []
+    },
+    "ocd-person_5ab817c5-d86c-4bf0-9a8f-78ca20cdc56b": {
+      "displayName": "Lammis Vargas",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ab817c5-d86c-4bf0-9a8f-78ca20cdc56b",
+      "email": "sen-vargas@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ab817c5-d86c-4bf0-9a8f-78ca20cdc56b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5ab817c5-d86c-4bf0-9a8f-78ca20cdc56b",
+      "profileUrls": []
+    },
+    "ocd-person_320f08df-f7d3-4ebe-a696-9c2b8d98f75b": {
+      "displayName": "Lauren Carson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/carson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/320f08df-f7d3-4ebe-a696-9c2b8d98f75b",
+      "email": "rep-carson@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/320f08df-f7d3-4ebe-a696-9c2b8d98f75b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/320f08df-f7d3-4ebe-a696-9c2b8d98f75b",
+      "profileUrls": []
+    },
+    "ocd-person_ad453635-2239-4a63-a153-a9f925b32621": {
+      "displayName": "Leo Felix",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Felix.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad453635-2239-4a63-a153-a9f925b32621",
+      "email": "rep-felix@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad453635-2239-4a63-a153-a9f925b32621"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ad453635-2239-4a63-a153-a9f925b32621",
+      "profileUrls": []
+    },
+    "ocd-person_ef7ddd55-3351-4ca9-adfc-aef71505ec95": {
+      "displayName": "Lou Raptakis",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/raptakis.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef7ddd55-3351-4ca9-adfc-aef71505ec95",
+      "email": "sen-raptakis@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef7ddd55-3351-4ca9-adfc-aef71505ec95"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ef7ddd55-3351-4ca9-adfc-aef71505ec95",
+      "profileUrls": []
+    },
+    "ocd-person_825b006a-e38e-4f0c-81b7-4df73e2a90fa": {
+      "displayName": "Linda Ujifusa",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Ujifusa%20FINAL.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/825b006a-e38e-4f0c-81b7-4df73e2a90fa",
+      "email": "sen-ujifusa@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/825b006a-e38e-4f0c-81b7-4df73e2a90fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/825b006a-e38e-4f0c-81b7-4df73e2a90fa",
+      "profileUrls": []
+    },
+    "ocd-person_e676d270-0470-40c2-ab57-e8ced3471005": {
+      "displayName": "Lori Urso",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e676d270-0470-40c2-ab57-e8ced3471005",
+      "email": "sen-urso@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e676d270-0470-40c2-ab57-e8ced3471005"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e676d270-0470-40c2-ab57-e8ced3471005",
+      "profileUrls": []
+    },
+    "ocd-person_71da5365-46a9-4f2c-abc8-308bde2577ec": {
+      "displayName": "Lou DiPalma",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/dipalma.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/71da5365-46a9-4f2c-abc8-308bde2577ec",
+      "email": "sen-dipalma@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71da5365-46a9-4f2c-abc8-308bde2577ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/71da5365-46a9-4f2c-abc8-308bde2577ec",
+      "profileUrls": []
+    },
+    "ocd-person_bc0b7591-fb22-44c1-9766-49ea0d70d894": {
+      "displayName": "Marie Hopkins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bc0b7591-fb22-44c1-9766-49ea0d70d894",
+      "email": "rep-hopkins@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bc0b7591-fb22-44c1-9766-49ea0d70d894"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bc0b7591-fb22-44c1-9766-49ea0d70d894",
+      "profileUrls": []
+    },
+    "ocd-person_580b2e15-faff-4b83-bbea-fb6110a9f975": {
+      "displayName": "Mark McKenney",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/McKenney%202023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/580b2e15-faff-4b83-bbea-fb6110a9f975",
+      "email": "sen-mckenney@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/580b2e15-faff-4b83-bbea-fb6110a9f975"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/580b2e15-faff-4b83-bbea-fb6110a9f975",
+      "profileUrls": []
+    },
+    "ocd-person_ed735cca-8f53-4304-a1ec-9e212744ec17": {
+      "displayName": "Marvin Abney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/abney.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed735cca-8f53-4304-a1ec-9e212744ec17",
+      "email": "rep-abney@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed735cca-8f53-4304-a1ec-9e212744ec17"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ed735cca-8f53-4304-a1ec-9e212744ec17",
+      "profileUrls": []
+    },
+    "ocd-person_20543a6c-f763-4297-a19b-c670fbe8a68b": {
+      "displayName": "Mary Ann Shallcross-Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/shallcross%20smith.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20543a6c-f763-4297-a19b-c670fbe8a68b",
+      "email": "rep-shallcross-smith@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20543a6c-f763-4297-a19b-c670fbe8a68b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/20543a6c-f763-4297-a19b-c670fbe8a68b",
+      "profileUrls": []
+    },
+    "ocd-person_cad61cfb-b3e8-417a-934e-1add601d4cba": {
+      "displayName": "Mary Messier",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/messier.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cad61cfb-b3e8-417a-934e-1add601d4cba",
+      "email": "rep-messier@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cad61cfb-b3e8-417a-934e-1add601d4cba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cad61cfb-b3e8-417a-934e-1add601d4cba",
+      "profileUrls": []
+    },
+    "ocd-person_57b194bd-2b6a-46b8-a7b4-35b629bb0b04": {
+      "displayName": "Matt LaMountain",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/LaMountain%202023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57b194bd-2b6a-46b8-a7b4-35b629bb0b04",
+      "email": "sen-lamountain@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57b194bd-2b6a-46b8-a7b4-35b629bb0b04"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/57b194bd-2b6a-46b8-a7b4-35b629bb0b04",
+      "profileUrls": []
+    },
+    "ocd-person_bffdb553-5c5c-403e-8e2c-47b34a7b50f5": {
+      "displayName": "Matthew Dawson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bffdb553-5c5c-403e-8e2c-47b34a7b50f5",
+      "email": "rep-dawson@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bffdb553-5c5c-403e-8e2c-47b34a7b50f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bffdb553-5c5c-403e-8e2c-47b34a7b50f5",
+      "profileUrls": []
+    },
+    "ocd-person_4ad02cf0-3ead-4bc4-84e3-d1c08c3aa11a": {
+      "displayName": "Megan Cotter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Cotter.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ad02cf0-3ead-4bc4-84e3-d1c08c3aa11a",
+      "email": "rep-cotter@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ad02cf0-3ead-4bc4-84e3-d1c08c3aa11a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4ad02cf0-3ead-4bc4-84e3-d1c08c3aa11a",
+      "profileUrls": []
+    },
+    "ocd-person_2cd8c21d-f576-4060-a311-0459e01ffef6": {
+      "displayName": "Meghan Kallman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/pictures/kallman.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2cd8c21d-f576-4060-a311-0459e01ffef6",
+      "email": "sen-kallman@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2cd8c21d-f576-4060-a311-0459e01ffef6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2cd8c21d-f576-4060-a311-0459e01ffef6",
+      "profileUrls": []
+    },
+    "ocd-person_e7d41b59-5619-4a67-a1ec-221fdc24e6c3": {
+      "displayName": "Melissa Murray",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/murray.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7d41b59-5619-4a67-a1ec-221fdc24e6c3",
+      "email": "sen-murray@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7d41b59-5619-4a67-a1ec-221fdc24e6c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e7d41b59-5619-4a67-a1ec-221fdc24e6c3",
+      "profileUrls": []
+    },
+    "ocd-person_7c4d8cad-55e5-474d-ac05-8db9a59da7fd": {
+      "displayName": "Mia Ackerman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/ackerman.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c4d8cad-55e5-474d-ac05-8db9a59da7fd",
+      "email": "rep-ackerman@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c4d8cad-55e5-474d-ac05-8db9a59da7fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7c4d8cad-55e5-474d-ac05-8db9a59da7fd",
+      "profileUrls": []
+    },
+    "ocd-person_02f4f018-3639-4fb1-aced-f8684161121d": {
+      "displayName": "Mike Chippendale",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/chippendale.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/02f4f018-3639-4fb1-aced-f8684161121d",
+      "email": "rep-chippendale@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/02f4f018-3639-4fb1-aced-f8684161121d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/02f4f018-3639-4fb1-aced-f8684161121d",
+      "profileUrls": []
+    },
+    "ocd-person_8318a7d4-6d81-4825-8821-4e7aed69b4dc": {
+      "displayName": "Michelle McGaw",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/mcgaw.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8318a7d4-6d81-4825-8821-4e7aed69b4dc",
+      "email": "rep-mcgaw@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8318a7d4-6d81-4825-8821-4e7aed69b4dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8318a7d4-6d81-4825-8821-4e7aed69b4dc",
+      "profileUrls": []
+    },
+    "ocd-person_39bdc05c-bda5-4ea9-b4ad-4cc7172adf56": {
+      "displayName": "Nathan Biah",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/biah.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/39bdc05c-bda5-4ea9-b4ad-4cc7172adf56",
+      "email": "rep-biah@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/39bdc05c-bda5-4ea9-b4ad-4cc7172adf56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/39bdc05c-bda5-4ea9-b4ad-4cc7172adf56",
+      "profileUrls": []
+    },
+    "ocd-person_c5991f11-e719-473e-93c4-cfc52fae3e6d": {
+      "displayName": "Pam Lauria",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Lauria%202023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5991f11-e719-473e-93c4-cfc52fae3e6d",
+      "email": "sen-lauria@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5991f11-e719-473e-93c4-cfc52fae3e6d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c5991f11-e719-473e-93c4-cfc52fae3e6d",
+      "profileUrls": []
+    },
+    "ocd-person_45fd70a7-613e-405d-959f-2900eea0f264": {
+      "displayName": "Pat Serpa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/serpa.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/45fd70a7-613e-405d-959f-2900eea0f264",
+      "email": "rep-serpa@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45fd70a7-613e-405d-959f-2900eea0f264"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/45fd70a7-613e-405d-959f-2900eea0f264",
+      "profileUrls": []
+    },
+    "ocd-person_d28514b2-da9f-4c03-9590-781d3c1529ad": {
+      "displayName": "Paul Santucci",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d28514b2-da9f-4c03-9590-781d3c1529ad",
+      "email": "rep-santucci@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d28514b2-da9f-4c03-9590-781d3c1529ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d28514b2-da9f-4c03-9590-781d3c1529ad",
+      "profileUrls": []
+    },
+    "ocd-person_66e402e8-4f13-44f3-b029-7d1c3aab99b7": {
+      "displayName": "Pete Appollonio",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/peter_appollonio.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/66e402e8-4f13-44f3-b029-7d1c3aab99b7",
+      "email": "sen-appollonio@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/66e402e8-4f13-44f3-b029-7d1c3aab99b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/66e402e8-4f13-44f3-b029-7d1c3aab99b7",
+      "profileUrls": []
+    },
+    "ocd-person_181465b6-b392-4222-acec-456182d23aa5": {
+      "displayName": "Ramon Perez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/perez.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/181465b6-b392-4222-acec-456182d23aa5",
+      "email": "rep-perez@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/181465b6-b392-4222-acec-456182d23aa5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/181465b6-b392-4222-acec-456182d23aa5",
+      "profileUrls": []
+    },
+    "ocd-person_da9a4b15-1cbf-4645-bd98-58ce413b68e1": {
+      "displayName": "Raymond Hull",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/hull.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/da9a4b15-1cbf-4645-bd98-58ce413b68e1",
+      "email": "rep-hull@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da9a4b15-1cbf-4645-bd98-58ce413b68e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/da9a4b15-1cbf-4645-bd98-58ce413b68e1",
+      "profileUrls": []
+    },
+    "ocd-person_dd5636ac-e9a1-4d98-8f21-6376b8977706": {
+      "displayName": "Rebecca Kislak",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/kislak.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd5636ac-e9a1-4d98-8f21-6376b8977706",
+      "email": "rep-kislak@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd5636ac-e9a1-4d98-8f21-6376b8977706"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/dd5636ac-e9a1-4d98-8f21-6376b8977706",
+      "profileUrls": []
+    },
+    "ocd-person_53f07987-a534-4194-ba51-2fcd62f0f63e": {
+      "displayName": "Bob Phillips",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/phillips.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53f07987-a534-4194-ba51-2fcd62f0f63e",
+      "email": "rep-phillips@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53f07987-a534-4194-ba51-2fcd62f0f63e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/53f07987-a534-4194-ba51-2fcd62f0f63e",
+      "profileUrls": []
+    },
+    "ocd-person_a6d519b0-89bd-45d5-9067-3ae0b421eee7": {
+      "displayName": "Robert Craven",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/craven.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a6d519b0-89bd-45d5-9067-3ae0b421eee7",
+      "email": "rep-craven@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a6d519b0-89bd-45d5-9067-3ae0b421eee7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a6d519b0-89bd-45d5-9067-3ae0b421eee7",
+      "profileUrls": []
+    },
+    "ocd-person_11bc8a51-bee7-422d-8bb7-6a9177e55735": {
+      "displayName": "Bob Quattrocchi",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/robert_quattrocchi.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/11bc8a51-bee7-422d-8bb7-6a9177e55735",
+      "email": "rep-quattrocchi@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/11bc8a51-bee7-422d-8bb7-6a9177e55735"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/11bc8a51-bee7-422d-8bb7-6a9177e55735",
+      "profileUrls": []
+    },
+    "ocd-person_01ddc920-772c-4098-b9f8-8704783940e5": {
+      "displayName": "Bob Britto",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Britto%202023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/01ddc920-772c-4098-b9f8-8704783940e5",
+      "email": "sen-britto@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01ddc920-772c-4098-b9f8-8704783940e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/01ddc920-772c-4098-b9f8-8704783940e5",
+      "profileUrls": []
+    },
+    "ocd-person_1378a3d6-95fe-4a21-8fcb-11fefdb97d84": {
+      "displayName": "Ryan Pearson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/pearson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1378a3d6-95fe-4a21-8fcb-11fefdb97d84",
+      "email": "sen-pearson@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1378a3d6-95fe-4a21-8fcb-11fefdb97d84"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1378a3d6-95fe-4a21-8fcb-11fefdb97d84",
+      "profileUrls": []
+    },
+    "ocd-person_c9229f5a-b4ac-4cf2-b227-a0b4e56cca2f": {
+      "displayName": "Sam Azzinaro",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/azzinaro.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9229f5a-b4ac-4cf2-b227-a0b4e56cca2f",
+      "email": "rep-azzinaro@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9229f5a-b4ac-4cf2-b227-a0b4e56cca2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c9229f5a-b4ac-4cf2-b227-a0b4e56cca2f",
+      "profileUrls": []
+    },
+    "ocd-person_3a4fd015-1c56-4d7b-9e57-1a2a6b9b4c9b": {
+      "displayName": "Sam Zurier",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Zurier-2022.jpg?csf=1&e=5y4LAP",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a4fd015-1c56-4d7b-9e57-1a2a6b9b4c9b",
+      "email": "sen-zurier@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a4fd015-1c56-4d7b-9e57-1a2a6b9b4c9b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3a4fd015-1c56-4d7b-9e57-1a2a6b9b4c9b",
+      "profileUrls": []
+    },
+    "ocd-person_8d466b6a-ea53-46bb-aa86-3131ac76533f": {
+      "displayName": "Sam Bell",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/bell.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8d466b6a-ea53-46bb-aa86-3131ac76533f",
+      "email": "sen-bell@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8d466b6a-ea53-46bb-aa86-3131ac76533f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8d466b6a-ea53-46bb-aa86-3131ac76533f",
+      "profileUrls": []
+    },
+    "ocd-person_1cd78f67-6adb-47c6-98cd-f49ca8eb603f": {
+      "displayName": "Scott Slater",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/slater.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1cd78f67-6adb-47c6-98cd-f49ca8eb603f",
+      "email": "rep-slater@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1cd78f67-6adb-47c6-98cd-f49ca8eb603f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1cd78f67-6adb-47c6-98cd-f49ca8eb603f",
+      "profileUrls": []
+    },
+    "ocd-person_6c7285bd-fdd3-4629-be6f-4a01d19e9c25": {
+      "displayName": "Sherry Roberts",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/roberts.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c7285bd-fdd3-4629-be6f-4a01d19e9c25",
+      "email": "rep-roberts@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c7285bd-fdd3-4629-be6f-4a01d19e9c25"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6c7285bd-fdd3-4629-be6f-4a01d19e9c25",
+      "profileUrls": []
+    },
+    "ocd-person_a2ff0de0-40d1-4ac1-a347-e1e9dedb6d30": {
+      "displayName": "Stefano Famiglietti",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/stefano_famiglietti.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a2ff0de0-40d1-4ac1-a347-e1e9dedb6d30",
+      "email": "sen-famiglietti@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a2ff0de0-40d1-4ac1-a347-e1e9dedb6d30"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a2ff0de0-40d1-4ac1-a347-e1e9dedb6d30",
+      "profileUrls": []
+    },
+    "ocd-person_0b20a11e-e90b-4ff2-aa25-5334a8592071": {
+      "displayName": "Stephen Casey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/casey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b20a11e-e90b-4ff2-aa25-5334a8592071",
+      "email": "rep-casey@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b20a11e-e90b-4ff2-aa25-5334a8592071"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0b20a11e-e90b-4ff2-aa25-5334a8592071",
+      "profileUrls": []
+    },
+    "ocd-person_160de7ca-e70f-4cd4-b218-e9600c24a5aa": {
+      "displayName": "Susan Donovan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/donovan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/160de7ca-e70f-4cd4-b218-e9600c24a5aa",
+      "email": "rep-donovan@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/160de7ca-e70f-4cd4-b218-e9600c24a5aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/160de7ca-e70f-4cd4-b218-e9600c24a5aa",
+      "profileUrls": []
+    },
+    "ocd-person_bdccc3f1-4b2d-4f64-8653-ada4322d6a10": {
+      "displayName": "Teresa Tanzi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/tanzi.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdccc3f1-4b2d-4f64-8653-ada4322d6a10",
+      "email": "rep-tanzi@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdccc3f1-4b2d-4f64-8653-ada4322d6a10"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bdccc3f1-4b2d-4f64-8653-ada4322d6a10",
+      "profileUrls": []
+    },
+    "ocd-person_0e459c44-8d77-408e-9db6-c0e0b79274fd": {
+      "displayName": "Terri Cortvriend",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/cortvriend.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e459c44-8d77-408e-9db6-c0e0b79274fd",
+      "email": "rep-cortvriend@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e459c44-8d77-408e-9db6-c0e0b79274fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0e459c44-8d77-408e-9db6-c0e0b79274fd",
+      "profileUrls": []
+    },
+    "ocd-person_1f8f3c9b-ba19-45de-af45-b0501d0607f0": {
+      "displayName": "Tom Noret",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/noret.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f8f3c9b-ba19-45de-af45-b0501d0607f0",
+      "email": "rep-noret@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f8f3c9b-ba19-45de-af45-b0501d0607f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1f8f3c9b-ba19-45de-af45-b0501d0607f0",
+      "profileUrls": []
+    },
+    "ocd-person_285c33e3-5c40-44d8-9c16-22e49b6a0a81": {
+      "displayName": "Thomas Paolino",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Paolino%202022.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/285c33e3-5c40-44d8-9c16-22e49b6a0a81",
+      "email": "sen-paolino@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/285c33e3-5c40-44d8-9c16-22e49b6a0a81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/285c33e3-5c40-44d8-9c16-22e49b6a0a81",
+      "profileUrls": []
+    },
+    "ocd-person_b3d5296c-05df-46f5-9a93-4caf96121a84": {
+      "displayName": "Tiara Mack",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Mack%202023%20NEW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b3d5296c-05df-46f5-9a93-4caf96121a84",
+      "email": "sen-mack@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b3d5296c-05df-46f5-9a93-4caf96121a84"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b3d5296c-05df-46f5-9a93-4caf96121a84",
+      "profileUrls": []
+    },
+    "ocd-person_2c3d82e7-8bdc-4da9-bbab-e42bb5e223fb": {
+      "displayName": "Tina Spears",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/Pictures/Tina%20Spears.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c3d82e7-8bdc-4da9-bbab-e42bb5e223fb",
+      "email": "rep-spears@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c3d82e7-8bdc-4da9-bbab-e42bb5e223fb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2c3d82e7-8bdc-4da9-bbab-e42bb5e223fb",
+      "profileUrls": []
+    },
+    "ocd-person_9f4a0209-d8b0-42e5-9217-d4fd2f0d67e6": {
+      "displayName": "Todd Patalano",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://rilegislature.gov/LegislationPictures/todd_patalano.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f4a0209-d8b0-42e5-9217-d4fd2f0d67e6",
+      "email": "sen-patalano@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f4a0209-d8b0-42e5-9217-d4fd2f0d67e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9f4a0209-d8b0-42e5-9217-d4fd2f0d67e6",
+      "profileUrls": []
+    },
+    "ocd-person_c5757781-d437-4b9b-b7a1-9bb96c9b74ab": {
+      "displayName": "Sue Sosnowski",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/Senators/Pictures/sosnowski.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5757781-d437-4b9b-b7a1-9bb96c9b74ab",
+      "email": "sen-sosnowski@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5757781-d437-4b9b-b7a1-9bb96c9b74ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c5757781-d437-4b9b-b7a1-9bb96c9b74ab",
+      "profileUrls": []
+    },
+    "ocd-person_bfb76f36-00b6-47da-89da-e1db5421ff55": {
+      "displayName": "Val Lawson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/LegislationPictures/valarie_lawson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bfb76f36-00b6-47da-89da-e1db5421ff55",
+      "email": "sen-lawson@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bfb76f36-00b6-47da-89da-e1db5421ff55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bfb76f36-00b6-47da-89da-e1db5421ff55",
+      "profileUrls": []
+    },
+    "ocd-person_afeed427-2ef1-4197-840d-7ab06883e186": {
+      "displayName": "Victoria Gu",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Gu%202023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afeed427-2ef1-4197-840d-7ab06883e186",
+      "email": "sen-gu@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afeed427-2ef1-4197-840d-7ab06883e186"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/afeed427-2ef1-4197-840d-7ab06883e186",
+      "profileUrls": []
+    },
+    "ocd-person_037e3b02-7f48-4cab-bb04-2524aa9a883d": {
+      "displayName": "Walter Felag",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ri",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/senators/Pictures/Felag%202023.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/037e3b02-7f48-4cab-bb04-2524aa9a883d",
+      "email": "sen-felag@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/037e3b02-7f48-4cab-bb04-2524aa9a883d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/037e3b02-7f48-4cab-bb04-2524aa9a883d",
+      "profileUrls": []
+    },
+    "ocd-person_4352dbd3-90e5-4cf3-9bf6-accff7592c33": {
+      "displayName": "Bill O'Brien",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ri",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.rilegislature.gov/representatives/pictures/o'brien.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4352dbd3-90e5-4cf3-9bf6-accff7592c33",
+      "email": "rep-obrien@rilegislature.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4352dbd3-90e5-4cf3-9bf6-accff7592c33"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ri.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4352dbd3-90e5-4cf3-9bf6-accff7592c33",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 112,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-ri",
+      "enabled": false
+    }
+  }
+}

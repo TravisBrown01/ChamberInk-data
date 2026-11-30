@@ -1,0 +1,4716 @@
+{
+  "jurisdictionId": "us-md",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 188,
+  "legislators": {
+    "ocd-person_5037901c-64bd-472c-a440-a440841cbb13": {
+      "displayName": "Aaron Kaufman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/kaufman01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5037901c-64bd-472c-a440-a440841cbb13",
+      "email": "aaron.kaufman@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5037901c-64bd-472c-a440-a440841cbb13"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5037901c-64bd-472c-a440-a440841cbb13",
+      "profileUrls": []
+    },
+    "ocd-person_a1a2b050-266e-4d44-9463-be3a02e16e41": {
+      "displayName": "Adrian Boafo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/boafo01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1a2b050-266e-4d44-9463-be3a02e16e41",
+      "email": "adrian.boafo@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1a2b050-266e-4d44-9463-be3a02e16e41"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1a2b050-266e-4d44-9463-be3a02e16e41",
+      "profileUrls": []
+    },
+    "ocd-person_4bf0680f-fd5c-48a1-b6d3-73672f71048a": {
+      "displayName": "Adrienne Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/jones.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4bf0680f-fd5c-48a1-b6d3-73672f71048a",
+      "email": "adrienne.jones@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4bf0680f-fd5c-48a1-b6d3-73672f71048a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4bf0680f-fd5c-48a1-b6d3-73672f71048a",
+      "profileUrls": []
+    },
+    "ocd-person_311ecab9-74b4-4c0f-849b-c077dfbb291f": {
+      "displayName": "Aletheia McCaskill",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "44B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/mccaskill01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/311ecab9-74b4-4c0f-849b-c077dfbb291f",
+      "email": "aletheia.mccaskill@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/311ecab9-74b4-4c0f-849b-c077dfbb291f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/311ecab9-74b4-4c0f-849b-c077dfbb291f",
+      "profileUrls": []
+    },
+    "ocd-person_39fb5148-7e60-4df3-b538-3bee07dd8a68": {
+      "displayName": "Alex Harlan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "42A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/harlan01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/39fb5148-7e60-4df3-b538-3bee07dd8a68",
+      "email": "alexander.harlan@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/39fb5148-7e60-4df3-b538-3bee07dd8a68"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/39fb5148-7e60-4df3-b538-3bee07dd8a68",
+      "profileUrls": []
+    },
+    "ocd-person_0ddc9257-e4a4-4414-b21d-3467c8285806": {
+      "displayName": "Alonzo Washington",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/washington02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ddc9257-e4a4-4414-b21d-3467c8285806",
+      "email": "alonzo.washington@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ddc9257-e4a4-4414-b21d-3467c8285806"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ddc9257-e4a4-4414-b21d-3467c8285806",
+      "profileUrls": []
+    },
+    "ocd-person_ecb19095-2750-4bef-bb87-1f646818a9b1": {
+      "displayName": "Andre Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "34A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://msa.maryland.gov/msa/mdmanual/36loc/ha/leg/images/1198-1-09406b.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ecb19095-2750-4bef-bb87-1f646818a9b1",
+      "email": "andre.johnson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ecb19095-2750-4bef-bb87-1f646818a9b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ecb19095-2750-4bef-bb87-1f646818a9b1",
+      "profileUrls": []
+    },
+    "ocd-person_7636786f-1db3-4094-8527-e339576314d6": {
+      "displayName": "Andrea Harrison",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/harrison01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7636786f-1db3-4094-8527-e339576314d6",
+      "email": "andreafletcher.harrison@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7636786f-1db3-4094-8527-e339576314d6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7636786f-1db3-4094-8527-e339576314d6",
+      "profileUrls": []
+    },
+    "ocd-person_7c57193f-f7af-4f7b-9b5f-cf17a7f51f25": {
+      "displayName": "Andrew Pruski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "33A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/pruski01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c57193f-f7af-4f7b-9b5f-cf17a7f51f25",
+      "email": "andrew.pruski@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c57193f-f7af-4f7b-9b5f-cf17a7f51f25"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7c57193f-f7af-4f7b-9b5f-cf17a7f51f25",
+      "profileUrls": []
+    },
+    "ocd-person_7bcb723d-68c2-4826-acab-0437aa27471f": {
+      "displayName": "Anne Healey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/healey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7bcb723d-68c2-4826-acab-0437aa27471f",
+      "email": "anne.healey@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7bcb723d-68c2-4826-acab-0437aa27471f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7bcb723d-68c2-4826-acab-0437aa27471f",
+      "profileUrls": []
+    },
+    "ocd-person_88aa2d42-9bca-4df7-b961-1516d5c1f73a": {
+      "displayName": "Anne Kaiser",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/kaiser.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/88aa2d42-9bca-4df7-b961-1516d5c1f73a",
+      "email": "anne.kaiser@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/88aa2d42-9bca-4df7-b961-1516d5c1f73a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/88aa2d42-9bca-4df7-b961-1516d5c1f73a",
+      "profileUrls": []
+    },
+    "ocd-person_2b26dc52-cb0c-4750-af6b-9c00e12eef29": {
+      "displayName": "Antonio Hayes",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/hayes02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2b26dc52-cb0c-4750-af6b-9c00e12eef29",
+      "email": "antonio.hayes@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2b26dc52-cb0c-4750-af6b-9c00e12eef29"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2b26dc52-cb0c-4750-af6b-9c00e12eef29",
+      "profileUrls": []
+    },
+    "ocd-person_ce14f02f-4b1e-407e-b8e5-57eb78c8d557": {
+      "displayName": "April Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce14f02f-4b1e-407e-b8e5-57eb78c8d557",
+      "email": "april.miller@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce14f02f-4b1e-407e-b8e5-57eb78c8d557"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ce14f02f-4b1e-407e-b8e5-57eb78c8d557",
+      "profileUrls": []
+    },
+    "ocd-person_76812cdb-3d6d-458a-b864-feb72f363a8e": {
+      "displayName": "April Rose",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/rose01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/76812cdb-3d6d-458a-b864-feb72f363a8e",
+      "email": "april.rose@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/76812cdb-3d6d-458a-b864-feb72f363a8e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/76812cdb-3d6d-458a-b864-feb72f363a8e",
+      "profileUrls": []
+    },
+    "ocd-person_ad59d051-2efb-495f-b032-524d21a95e50": {
+      "displayName": "Arthur Ellis",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/ellis01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad59d051-2efb-495f-b032-524d21a95e50",
+      "email": "arthur.ellis@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad59d051-2efb-495f-b032-524d21a95e50"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad59d051-2efb-495f-b032-524d21a95e50",
+      "profileUrls": []
+    },
+    "ocd-person_61ddb821-9c47-454b-8185-b68c47dcb144": {
+      "displayName": "Ashanti Martínez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/martinez01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/61ddb821-9c47-454b-8185-b68c47dcb144",
+      "email": "ashanti.martinez@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/61ddb821-9c47-454b-8185-b68c47dcb144"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/61ddb821-9c47-454b-8185-b68c47dcb144",
+      "profileUrls": []
+    },
+    "ocd-person_515dbb17-6f5d-482a-8799-a2490be688fb": {
+      "displayName": "Barrie Ciliberti",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/ciliberti01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/515dbb17-6f5d-482a-8799-a2490be688fb",
+      "email": "barrie.ciliberti@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/515dbb17-6f5d-482a-8799-a2490be688fb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/515dbb17-6f5d-482a-8799-a2490be688fb",
+      "profileUrls": []
+    },
+    "ocd-person_c1495953-153b-4316-ad04-58a12b2b7fd9": {
+      "displayName": "Barry Beauchamp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "38B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/beauchamp01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1495953-153b-4316-ad04-58a12b2b7fd9",
+      "email": "barry.beauchamp@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1495953-153b-4316-ad04-58a12b2b7fd9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1495953-153b-4316-ad04-58a12b2b7fd9",
+      "profileUrls": []
+    },
+    "ocd-person_0e4cb257-11b9-4772-b323-624ef28fb8b6": {
+      "displayName": "Ben Barnes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/barnes.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e4cb257-11b9-4772-b323-624ef28fb8b6",
+      "email": "ben.barnes@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e4cb257-11b9-4772-b323-624ef28fb8b6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e4cb257-11b9-4772-b323-624ef28fb8b6",
+      "profileUrls": []
+    },
+    "ocd-person_4e1fee1d-1f1c-416b-9615-4171d4074db8": {
+      "displayName": "Ben Brooks",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/brooks02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4e1fee1d-1f1c-416b-9615-4171d4074db8",
+      "email": "benjamin.brooks@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4e1fee1d-1f1c-416b-9615-4171d4074db8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4e1fee1d-1f1c-416b-9615-4171d4074db8",
+      "profileUrls": []
+    },
+    "ocd-person_f43bc1a5-01e8-416f-86ca-bd857bf6ed80": {
+      "displayName": "Ben Kramer",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/kramer%20b.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f43bc1a5-01e8-416f-86ca-bd857bf6ed80",
+      "email": "ben.kramer@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f43bc1a5-01e8-416f-86ca-bd857bf6ed80"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f43bc1a5-01e8-416f-86ca-bd857bf6ed80",
+      "profileUrls": []
+    },
+    "ocd-person_c5a06a0d-f611-4526-8674-23e035caab74": {
+      "displayName": "Bernice Mireku-North",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/mireku01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5a06a0d-f611-4526-8674-23e035caab74",
+      "email": "bernice.mireku-north@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5a06a0d-f611-4526-8674-23e035caab74"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c5a06a0d-f611-4526-8674-23e035caab74",
+      "profileUrls": []
+    },
+    "ocd-person_86f0d40f-05f4-46a2-9c24-21ff52fdc6fe": {
+      "displayName": "Bill Ferguson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/ferguson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86f0d40f-05f4-46a2-9c24-21ff52fdc6fe",
+      "email": "bill.ferguson@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86f0d40f-05f4-46a2-9c24-21ff52fdc6fe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/86f0d40f-05f4-46a2-9c24-21ff52fdc6fe",
+      "profileUrls": []
+    },
+    "ocd-person_de3cab57-1771-4805-b984-618ad887e38e": {
+      "displayName": "Bonnie Cullison",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/cullison.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de3cab57-1771-4805-b984-618ad887e38e",
+      "email": "bonnie.cullison@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de3cab57-1771-4805-b984-618ad887e38e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de3cab57-1771-4805-b984-618ad887e38e",
+      "profileUrls": []
+    },
+    "ocd-person_395603e6-0fdf-4cf6-bacb-18d98c848990": {
+      "displayName": "Brian Chisholm",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/chisholm01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/395603e6-0fdf-4cf6-bacb-18d98c848990",
+      "email": "brian.chisholm@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/395603e6-0fdf-4cf6-bacb-18d98c848990"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/395603e6-0fdf-4cf6-bacb-18d98c848990",
+      "profileUrls": []
+    },
+    "ocd-person_c3ce882c-89d3-453c-a70f-b0ef9046fcf3": {
+      "displayName": "Brian Feldman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/feldman.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3ce882c-89d3-453c-a70f-b0ef9046fcf3",
+      "email": "brian.feldman@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3ce882c-89d3-453c-a70f-b0ef9046fcf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c3ce882c-89d3-453c-a70f-b0ef9046fcf3",
+      "profileUrls": []
+    },
+    "ocd-person_d9828ed6-bdb0-414e-ba12-486b78362842": {
+      "displayName": "Brian Crosby",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "29B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/crosby01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9828ed6-bdb0-414e-ba12-486b78362842",
+      "email": "brian.crosby@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9828ed6-bdb0-414e-ba12-486b78362842"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9828ed6-bdb0-414e-ba12-486b78362842",
+      "profileUrls": []
+    },
+    "ocd-person_b0d22b6f-68c0-4dd0-892c-7844e6830693": {
+      "displayName": "Bryan Simonaire",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/simonaire.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b0d22b6f-68c0-4dd0-892c-7844e6830693",
+      "email": "bryan.simonaire@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b0d22b6f-68c0-4dd0-892c-7844e6830693"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b0d22b6f-68c0-4dd0-892c-7844e6830693",
+      "profileUrls": []
+    },
+    "ocd-person_bbf4a659-f7a7-4db7-8cb1-4dc654db53e3": {
+      "displayName": "Anthony Muse",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/muse.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bbf4a659-f7a7-4db7-8cb1-4dc654db53e3",
+      "email": "anthony.muse@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bbf4a659-f7a7-4db7-8cb1-4dc654db53e3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bbf4a659-f7a7-4db7-8cb1-4dc654db53e3",
+      "profileUrls": []
+    },
+    "ocd-person_ab6c2e37-3818-467c-ad60-997274e897d0": {
+      "displayName": "C.T. Wilson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2024RS/images/wilson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0",
+      "email": "ct.wilson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab6c2e37-3818-467c-ad60-997274e897d0",
+      "profileUrls": []
+    },
+    "ocd-person_4eb57c5a-70c0-4b16-a247-53cf291bc38a": {
+      "displayName": "Carl Jackson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/jackson04.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4eb57c5a-70c0-4b16-a247-53cf291bc38a",
+      "email": "carl.jackson@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4eb57c5a-70c0-4b16-a247-53cf291bc38a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4eb57c5a-70c0-4b16-a247-53cf291bc38a",
+      "profileUrls": []
+    },
+    "ocd-person_3c9356a4-fd55-43ff-809f-65568d0a8e53": {
+      "displayName": "Cathi Forbes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "43B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/forbes01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3c9356a4-fd55-43ff-809f-65568d0a8e53",
+      "email": "catherine.forbes@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3c9356a4-fd55-43ff-809f-65568d0a8e53"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3c9356a4-fd55-43ff-809f-65568d0a8e53",
+      "profileUrls": []
+    },
+    "ocd-person_d0ca1dc9-5ac3-42ea-8ec5-c86a229ccba5": {
+      "displayName": "Caylin Young",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/young05.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0ca1dc9-5ac3-42ea-8ec5-c86a229ccba5",
+      "email": "caylin.young@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0ca1dc9-5ac3-42ea-8ec5-c86a229ccba5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d0ca1dc9-5ac3-42ea-8ec5-c86a229ccba5",
+      "profileUrls": []
+    },
+    "ocd-person_6bfe5c90-c168-41e5-a36d-6dcab4c0f5be": {
+      "displayName": "Chao Wu",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "9A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6bfe5c90-c168-41e5-a36d-6dcab4c0f5be",
+      "email": "chao.wu@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6bfe5c90-c168-41e5-a36d-6dcab4c0f5be"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6bfe5c90-c168-41e5-a36d-6dcab4c0f5be",
+      "profileUrls": []
+    },
+    "ocd-person_0f51a760-22e6-4a05-8be0-983dffe30e42": {
+      "displayName": "Charlotte Crutchfield",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/crutchfield01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f51a760-22e6-4a05-8be0-983dffe30e42",
+      "email": "charlotte.crutchfield@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f51a760-22e6-4a05-8be0-983dffe30e42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f51a760-22e6-4a05-8be0-983dffe30e42",
+      "profileUrls": []
+    },
+    "ocd-person_3b21ad36-c0bc-4341-9f55-c4529affc7f5": {
+      "displayName": "Cheryl Kagan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/kagan01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b21ad36-c0bc-4341-9f55-c4529affc7f5",
+      "email": "cheryl.kagan@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b21ad36-c0bc-4341-9f55-c4529affc7f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b21ad36-c0bc-4341-9f55-c4529affc7f5",
+      "profileUrls": []
+    },
+    "ocd-person_f6826933-02c6-40ff-9df9-b9e82c54febc": {
+      "displayName": "Cheryl Pasteur",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "11A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/pasteur01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6826933-02c6-40ff-9df9-b9e82c54febc",
+      "email": "cheryl.pasteur@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6826933-02c6-40ff-9df9-b9e82c54febc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f6826933-02c6-40ff-9df9-b9e82c54febc",
+      "profileUrls": []
+    },
+    "ocd-person_b722dd05-587d-4b70-90b2-37f1e75be01f": {
+      "displayName": "Chris Tomlinson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/tomlinson01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b722dd05-587d-4b70-90b2-37f1e75be01f",
+      "email": "chris.tomlinson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b722dd05-587d-4b70-90b2-37f1e75be01f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b722dd05-587d-4b70-90b2-37f1e75be01f",
+      "profileUrls": []
+    },
+    "ocd-person_99ff7e2c-87d6-49d5-b112-3807852511bc": {
+      "displayName": "Chris West",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/west02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/99ff7e2c-87d6-49d5-b112-3807852511bc",
+      "email": "chris.west@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/99ff7e2c-87d6-49d5-b112-3807852511bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/99ff7e2c-87d6-49d5-b112-3807852511bc",
+      "profileUrls": []
+    },
+    "ocd-person_0ec36459-c974-4c63-8c06-5f268766dbc6": {
+      "displayName": "Christopher Bouchat",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/bouchat01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ec36459-c974-4c63-8c06-5f268766dbc6",
+      "email": "christopher.bouchat@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ec36459-c974-4c63-8c06-5f268766dbc6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ec36459-c974-4c63-8c06-5f268766dbc6",
+      "profileUrls": []
+    },
+    "ocd-person_b7e16db2-0bde-4bed-8eb1-09f30ae66d4e": {
+      "displayName": "Chris Adams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "37B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/adams01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b7e16db2-0bde-4bed-8eb1-09f30ae66d4e",
+      "email": "christopher.adams@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b7e16db2-0bde-4bed-8eb1-09f30ae66d4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b7e16db2-0bde-4bed-8eb1-09f30ae66d4e",
+      "profileUrls": []
+    },
+    "ocd-person_b002bdd1-0622-4462-8623-e8bb52fde504": {
+      "displayName": "Clarence Lam",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/lam01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b002bdd1-0622-4462-8623-e8bb52fde504",
+      "email": "clarence.lam@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b002bdd1-0622-4462-8623-e8bb52fde504"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b002bdd1-0622-4462-8623-e8bb52fde504",
+      "profileUrls": []
+    },
+    "ocd-person_be00c352-4825-4b80-97cd-954097e3a482": {
+      "displayName": "Cory McCray",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/mccray01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be00c352-4825-4b80-97cd-954097e3a482",
+      "email": "cory.mccray@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be00c352-4825-4b80-97cd-954097e3a482"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be00c352-4825-4b80-97cd-954097e3a482",
+      "profileUrls": []
+    },
+    "ocd-person_ef1a4d48-39d0-4b6c-9ffc-a6d30b28476d": {
+      "displayName": "Courtney Watson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "9B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/watson02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef1a4d48-39d0-4b6c-9ffc-a6d30b28476d",
+      "email": "courtney.watson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef1a4d48-39d0-4b6c-9ffc-a6d30b28476d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef1a4d48-39d0-4b6c-9ffc-a6d30b28476d",
+      "profileUrls": []
+    },
+    "ocd-person_00b4a416-e9ca-44ad-b808-58c19d6fb54a": {
+      "displayName": "Craig Zucker",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/zucker01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/00b4a416-e9ca-44ad-b808-58c19d6fb54a",
+      "email": "craig.zucker@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/00b4a416-e9ca-44ad-b808-58c19d6fb54a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/00b4a416-e9ca-44ad-b808-58c19d6fb54a",
+      "profileUrls": []
+    },
+    "ocd-person_d848993b-65e9-4ea3-ab2a-dfaf796142cc": {
+      "displayName": "Dalya Attar",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/attar01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d848993b-65e9-4ea3-ab2a-dfaf796142cc",
+      "email": "dalya.attar@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d848993b-65e9-4ea3-ab2a-dfaf796142cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d848993b-65e9-4ea3-ab2a-dfaf796142cc",
+      "profileUrls": []
+    },
+    "ocd-person_73faf103-715f-425d-8642-0ecd0cf1d4c9": {
+      "displayName": "Dana Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "30A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/jones01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/73faf103-715f-425d-8642-0ecd0cf1d4c9",
+      "email": "dana.jones@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73faf103-715f-425d-8642-0ecd0cf1d4c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/73faf103-715f-425d-8642-0ecd0cf1d4c9",
+      "profileUrls": []
+    },
+    "ocd-person_0418164e-2e86-4186-9f2d-327cb86b7eda": {
+      "displayName": "Dana Stein",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "11B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/stein.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0418164e-2e86-4186-9f2d-327cb86b7eda",
+      "email": "dana.stein@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0418164e-2e86-4186-9f2d-327cb86b7eda"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0418164e-2e86-4186-9f2d-327cb86b7eda",
+      "profileUrls": []
+    },
+    "ocd-person_1bfa80b8-7204-4f06-8b78-e3cb95b9a475": {
+      "displayName": "Darrell Odom",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "27A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/odom01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1bfa80b8-7204-4f06-8b78-e3cb95b9a475",
+      "email": "darrell.odom@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1bfa80b8-7204-4f06-8b78-e3cb95b9a475"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1bfa80b8-7204-4f06-8b78-e3cb95b9a475",
+      "profileUrls": []
+    },
+    "ocd-person_ccc2ad8a-fa2a-432c-8e95-d301636547fc": {
+      "displayName": "David Fraser-Hidalgo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/fraser01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ccc2ad8a-fa2a-432c-8e95-d301636547fc",
+      "email": "david.fraser.hidalgo@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ccc2ad8a-fa2a-432c-8e95-d301636547fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ccc2ad8a-fa2a-432c-8e95-d301636547fc",
+      "profileUrls": []
+    },
+    "ocd-person_0692b705-a577-4edb-9da0-8c828e2473ab": {
+      "displayName": "David Moon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/moon01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0692b705-a577-4edb-9da0-8c828e2473ab",
+      "email": "david.moon@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0692b705-a577-4edb-9da0-8c828e2473ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0692b705-a577-4edb-9da0-8c828e2473ab",
+      "profileUrls": []
+    },
+    "ocd-person_4f379062-a8ba-49af-850a-a1a358797d48": {
+      "displayName": "Dawn Gile",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/gile01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f379062-a8ba-49af-850a-a1a358797d48",
+      "email": "dawn.gile@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f379062-a8ba-49af-850a-a1a358797d48"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f379062-a8ba-49af-850a-a1a358797d48",
+      "profileUrls": []
+    },
+    "ocd-person_64b23008-9889-4fd1-9353-42888d9bc4bb": {
+      "displayName": "Debra Davis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/davis02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64b23008-9889-4fd1-9353-42888d9bc4bb",
+      "email": "debra.davis@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64b23008-9889-4fd1-9353-42888d9bc4bb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64b23008-9889-4fd1-9353-42888d9bc4bb",
+      "profileUrls": []
+    },
+    "ocd-person_1ef3da63-78d6-4d56-a5a0-b4c4106eda34": {
+      "displayName": "Deni Taveras",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "47B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ef3da63-78d6-4d56-a5a0-b4c4106eda34",
+      "email": "deni.taveras@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ef3da63-78d6-4d56-a5a0-b4c4106eda34"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ef3da63-78d6-4d56-a5a0-b4c4106eda34",
+      "profileUrls": []
+    },
+    "ocd-person_59787563-473b-4975-a473-4a1e4d505905": {
+      "displayName": "Denise Roberts",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2024RS/images/roberts01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/59787563-473b-4975-a473-4a1e4d505905",
+      "email": "denise.roberts@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/59787563-473b-4975-a473-4a1e4d505905"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/59787563-473b-4975-a473-4a1e4d505905",
+      "profileUrls": []
+    },
+    "ocd-person_768071e2-ba4a-4910-b4b4-f9b2e88eff7c": {
+      "displayName": "Derrick Coley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/coley01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/768071e2-ba4a-4910-b4b4-f9b2e88eff7c",
+      "email": "derrick.coley@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/768071e2-ba4a-4910-b4b4-f9b2e88eff7c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/768071e2-ba4a-4910-b4b4-f9b2e88eff7c",
+      "profileUrls": []
+    },
+    "ocd-person_3235313d-d279-4aaf-97fd-476d4c79c11a": {
+      "displayName": "Diana Fennell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "47A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/fennell01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3235313d-d279-4aaf-97fd-476d4c79c11a",
+      "email": "diana.fennell@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3235313d-d279-4aaf-97fd-476d4c79c11a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3235313d-d279-4aaf-97fd-476d4c79c11a",
+      "profileUrls": []
+    },
+    "ocd-person_5a00e3a7-f7ac-4f41-b180-1cf821a4c241": {
+      "displayName": "Dylan Behler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "30A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/behler01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a00e3a7-f7ac-4f41-b180-1cf821a4c241",
+      "email": "dylan.behler@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a00e3a7-f7ac-4f41-b180-1cf821a4c241"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a00e3a7-f7ac-4f41-b180-1cf821a4c241",
+      "profileUrls": []
+    },
+    "ocd-person_c8851cc0-d707-49c5-939a-485fc7e14075": {
+      "displayName": "Edith Patterson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2018RS/images/patterson02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8851cc0-d707-49c5-939a-485fc7e14075",
+      "email": "edith.patterson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8851cc0-d707-49c5-939a-485fc7e14075"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8851cc0-d707-49c5-939a-485fc7e14075",
+      "profileUrls": []
+    },
+    "ocd-person_cded392e-47da-4c74-998d-7276520db9ad": {
+      "displayName": "Elizabeth Embry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "43A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/embry01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cded392e-47da-4c74-998d-7276520db9ad",
+      "email": "elizabeth.embry@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cded392e-47da-4c74-998d-7276520db9ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cded392e-47da-4c74-998d-7276520db9ad",
+      "profileUrls": []
+    },
+    "ocd-person_ea24b6b8-ecff-4a51-badf-001c8889c5df": {
+      "displayName": "Emily Shetty",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2024RS/images/shetty01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea24b6b8-ecff-4a51-badf-001c8889c5df",
+      "email": "emily.shetty@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea24b6b8-ecff-4a51-badf-001c8889c5df"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea24b6b8-ecff-4a51-badf-001c8889c5df",
+      "profileUrls": []
+    },
+    "ocd-person_cbf6aefa-a6aa-4de5-9237-d1c34e5c4930": {
+      "displayName": "Eric Ebersole",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "44A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/ebersole01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbf6aefa-a6aa-4de5-9237-d1c34e5c4930",
+      "email": "eric.ebersole@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbf6aefa-a6aa-4de5-9237-d1c34e5c4930"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cbf6aefa-a6aa-4de5-9237-d1c34e5c4930",
+      "profileUrls": []
+    },
+    "ocd-person_2f6dc3da-2750-4c4a-b4cf-034c40f3cb31": {
+      "displayName": "Gabriel Acevero",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/acevero01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f6dc3da-2750-4c4a-b4cf-034c40f3cb31",
+      "email": "gabriel.acevero@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f6dc3da-2750-4c4a-b4cf-034c40f3cb31"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f6dc3da-2750-4c4a-b4cf-034c40f3cb31",
+      "profileUrls": []
+    },
+    "ocd-person_75e68cdb-a1b8-48ca-a7f9-73dc27f6a6bd": {
+      "displayName": "Gabriel Moreno",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/moreno01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/75e68cdb-a1b8-48ca-a7f9-73dc27f6a6bd",
+      "email": "gabriel.moreno@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75e68cdb-a1b8-48ca-a7f9-73dc27f6a6bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/75e68cdb-a1b8-48ca-a7f9-73dc27f6a6bd",
+      "profileUrls": []
+    },
+    "ocd-person_e420ea16-5cb8-49b4-ba37-e5b5876a02fc": {
+      "displayName": "Gary Simmons",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "12B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/simmons01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e420ea16-5cb8-49b4-ba37-e5b5876a02fc",
+      "email": "gary.simmons@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e420ea16-5cb8-49b4-ba37-e5b5876a02fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e420ea16-5cb8-49b4-ba37-e5b5876a02fc",
+      "profileUrls": []
+    },
+    "ocd-person_330c3ef8-92a2-41fc-9ef8-877d389aecdf": {
+      "displayName": "Greg Wims",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/wims01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/330c3ef8-92a2-41fc-9ef8-877d389aecdf",
+      "email": "greg.wims@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/330c3ef8-92a2-41fc-9ef8-877d389aecdf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/330c3ef8-92a2-41fc-9ef8-877d389aecdf",
+      "profileUrls": []
+    },
+    "ocd-person_04eec23c-719e-46b1-ae56-f34de9207e8c": {
+      "displayName": "Guy Guzzone",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2020RS/images/guzzone.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04eec23c-719e-46b1-ae56-f34de9207e8c",
+      "email": "guy.guzzone@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04eec23c-719e-46b1-ae56-f34de9207e8c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04eec23c-719e-46b1-ae56-f34de9207e8c",
+      "profileUrls": []
+    },
+    "ocd-person_14830b25-7188-44be-836f-2d3d0324dec1": {
+      "displayName": "Harry Bhandari",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/bhandari01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/14830b25-7188-44be-836f-2d3d0324dec1",
+      "email": "harry.bhandari@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/14830b25-7188-44be-836f-2d3d0324dec1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/14830b25-7188-44be-836f-2d3d0324dec1",
+      "profileUrls": []
+    },
+    "ocd-person_396e14a6-1903-4a12-ad7b-aefae5263b0c": {
+      "displayName": "Heather Bagnall Tudball",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "33C",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/bagnall01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/396e14a6-1903-4a12-ad7b-aefae5263b0c",
+      "email": "heather.bagnall@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/396e14a6-1903-4a12-ad7b-aefae5263b0c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/396e14a6-1903-4a12-ad7b-aefae5263b0c",
+      "profileUrls": []
+    },
+    "ocd-person_a111b899-ab75-4934-a6e9-a9c8be9bc70d": {
+      "displayName": "Charles Sydnor",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2021RS/images/sydnor02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a111b899-ab75-4934-a6e9-a9c8be9bc70d",
+      "email": "charles.sydnor@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a111b899-ab75-4934-a6e9-a9c8be9bc70d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a111b899-ab75-4934-a6e9-a9c8be9bc70d",
+      "profileUrls": []
+    },
+    "ocd-person_72201809-94c8-4c48-a0be-18555a2d55fa": {
+      "displayName": "J.B. Jennings",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2020RS/images/jennings.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72201809-94c8-4c48-a0be-18555a2d55fa",
+      "email": "jb.jennings@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72201809-94c8-4c48-a0be-18555a2d55fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72201809-94c8-4c48-a0be-18555a2d55fa",
+      "profileUrls": []
+    },
+    "ocd-person_9fbc0383-4845-42ae-a2db-06b16c6f6728": {
+      "displayName": "Sandy Bartlett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/bartlett02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9fbc0383-4845-42ae-a2db-06b16c6f6728",
+      "email": "sandy.bartlett@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9fbc0383-4845-42ae-a2db-06b16c6f6728"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9fbc0383-4845-42ae-a2db-06b16c6f6728",
+      "profileUrls": []
+    },
+    "ocd-person_d6ad9dff-6f4f-48c9-8806-d651a0d86f58": {
+      "displayName": "Jack Bailey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/bailey01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6ad9dff-6f4f-48c9-8806-d651a0d86f58",
+      "email": "jack.bailey@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6ad9dff-6f4f-48c9-8806-d651a0d86f58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6ad9dff-6f4f-48c9-8806-d651a0d86f58",
+      "profileUrls": []
+    },
+    "ocd-person_76c59be2-cf5e-49d2-8dd6-7d2506a7bcef": {
+      "displayName": "Jackie Addison",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/addison01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/76c59be2-cf5e-49d2-8dd6-7d2506a7bcef",
+      "email": "jackie.addison@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/76c59be2-cf5e-49d2-8dd6-7d2506a7bcef"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/76c59be2-cf5e-49d2-8dd6-7d2506a7bcef",
+      "profileUrls": []
+    },
+    "ocd-person_108e1cf8-7e40-49bd-a7c8-1a7978e55b32": {
+      "displayName": "Jamila Woods",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/108e1cf8-7e40-49bd-a7c8-1a7978e55b32",
+      "email": "jamila.woods@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/108e1cf8-7e40-49bd-a7c8-1a7978e55b32"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/108e1cf8-7e40-49bd-a7c8-1a7978e55b32",
+      "profileUrls": []
+    },
+    "ocd-person_4edadbc3-1635-4ce9-9b8c-1220f07e7b23": {
+      "displayName": "Jared Solomon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4edadbc3-1635-4ce9-9b8c-1220f07e7b23",
+      "email": "jared.solomon@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4edadbc3-1635-4ce9-9b8c-1220f07e7b23"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4edadbc3-1635-4ce9-9b8c-1220f07e7b23",
+      "profileUrls": []
+    },
+    "ocd-person_0218a7f4-9904-426e-b676-be22eb714185": {
+      "displayName": "Jason Buckel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "1B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/buckel01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0218a7f4-9904-426e-b676-be22eb714185",
+      "email": "jason.buckel@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0218a7f4-9904-426e-b676-be22eb714185"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0218a7f4-9904-426e-b676-be22eb714185",
+      "profileUrls": []
+    },
+    "ocd-person_7c2a7a4b-f847-4efa-baea-2e5633acdcd5": {
+      "displayName": "Jason Gallion",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/gallion01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c2a7a4b-f847-4efa-baea-2e5633acdcd5",
+      "email": "jason.gallion@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c2a7a4b-f847-4efa-baea-2e5633acdcd5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7c2a7a4b-f847-4efa-baea-2e5633acdcd5",
+      "profileUrls": []
+    },
+    "ocd-person_4f0a99bb-9045-471a-88d2-1fea0ad8ccab": {
+      "displayName": "Jay Jacobs",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/jacobs%20j.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f0a99bb-9045-471a-88d2-1fea0ad8ccab",
+      "email": "jay.jacobs@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f0a99bb-9045-471a-88d2-1fea0ad8ccab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f0a99bb-9045-471a-88d2-1fea0ad8ccab",
+      "profileUrls": []
+    },
+    "ocd-person_43ee08fa-dce5-4526-8242-17e3e70baad7": {
+      "displayName": "Jeff Waldstreicher",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/waldstreicher1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43ee08fa-dce5-4526-8242-17e3e70baad7",
+      "email": "jeff.waldstreicher@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43ee08fa-dce5-4526-8242-17e3e70baad7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43ee08fa-dce5-4526-8242-17e3e70baad7",
+      "profileUrls": []
+    },
+    "ocd-person_297d462e-6cee-4faf-ab3e-4ded2ea6f916": {
+      "displayName": "Jeff Ghrist",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/ghrist01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/297d462e-6cee-4faf-ab3e-4ded2ea6f916",
+      "email": "jeff.ghrist@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/297d462e-6cee-4faf-ab3e-4ded2ea6f916"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/297d462e-6cee-4faf-ab3e-4ded2ea6f916",
+      "profileUrls": []
+    },
+    "ocd-person_20f85b73-be94-4030-bac8-4a6e515f9285": {
+      "displayName": "Jeff Long",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "27B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/long02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20f85b73-be94-4030-bac8-4a6e515f9285",
+      "email": "jeffrie.long@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20f85b73-be94-4030-bac8-4a6e515f9285"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20f85b73-be94-4030-bac8-4a6e515f9285",
+      "profileUrls": []
+    },
+    "ocd-person_51573cf9-a7d7-40d5-bd9a-90e3042c4cab": {
+      "displayName": "Jen Terrasa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/terrasa01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51573cf9-a7d7-40d5-bd9a-90e3042c4cab",
+      "email": "jen.terrasa@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51573cf9-a7d7-40d5-bd9a-90e3042c4cab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51573cf9-a7d7-40d5-bd9a-90e3042c4cab",
+      "profileUrls": []
+    },
+    "ocd-person_e9d8fb0f-3272-47c8-8926-28c7bdfc19ca": {
+      "displayName": "Jennifer White Holland",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2024RS/images/white01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9d8fb0f-3272-47c8-8926-28c7bdfc19ca",
+      "email": "jennifer.white@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9d8fb0f-3272-47c8-8926-28c7bdfc19ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e9d8fb0f-3272-47c8-8926-28c7bdfc19ca",
+      "profileUrls": []
+    },
+    "ocd-person_208e3148-8653-4162-8c92-6ba02e15e59b": {
+      "displayName": "Jesse Pippy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/pippy01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/208e3148-8653-4162-8c92-6ba02e15e59b",
+      "email": "jesse.pippy@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/208e3148-8653-4162-8c92-6ba02e15e59b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/208e3148-8653-4162-8c92-6ba02e15e59b",
+      "profileUrls": []
+    },
+    "ocd-person_5e096a5d-1598-49c1-ba34-758759953f2f": {
+      "displayName": "Jessica Feldmark",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "12A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/feldmark01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e096a5d-1598-49c1-ba34-758759953f2f",
+      "email": "jessica.feldmark@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e096a5d-1598-49c1-ba34-758759953f2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5e096a5d-1598-49c1-ba34-758759953f2f",
+      "profileUrls": []
+    },
+    "ocd-person_03da7272-eadc-4ad3-ba4b-f06f60acbed0": {
+      "displayName": "Jheanelle Wilkins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/wilkins01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03da7272-eadc-4ad3-ba4b-f06f60acbed0",
+      "email": "jheanelle.wilkins@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03da7272-eadc-4ad3-ba4b-f06f60acbed0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03da7272-eadc-4ad3-ba4b-f06f60acbed0",
+      "profileUrls": []
+    },
+    "ocd-person_bb4f12c9-db2f-449d-a3a3-a7f77ad5d1f9": {
+      "displayName": "Jim Hinebaugh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "1A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/hinebaugh01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb4f12c9-db2f-449d-a3a3-a7f77ad5d1f9",
+      "email": "jim.hinebaugh@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb4f12c9-db2f-449d-a3a3-a7f77ad5d1f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bb4f12c9-db2f-449d-a3a3-a7f77ad5d1f9",
+      "profileUrls": []
+    },
+    "ocd-person_0867a6dd-db6b-4c2f-8748-f9b4782d9a19": {
+      "displayName": "Jim Rosapepe",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/rosapepe.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0867a6dd-db6b-4c2f-8748-f9b4782d9a19",
+      "email": "jim.rosapepe@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0867a6dd-db6b-4c2f-8748-f9b4782d9a19"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0867a6dd-db6b-4c2f-8748-f9b4782d9a19",
+      "profileUrls": []
+    },
+    "ocd-person_a5a952f8-f001-4619-9056-103a1f4e4d8e": {
+      "displayName": "Joanne Benson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/benson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5a952f8-f001-4619-9056-103a1f4e4d8e",
+      "email": "joanne.benson@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5a952f8-f001-4619-9056-103a1f4e4d8e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5a952f8-f001-4619-9056-103a1f4e4d8e",
+      "profileUrls": []
+    },
+    "ocd-person_08182b0f-8c65-4ff2-994e-a0e04063cd4d": {
+      "displayName": "Joe Vogel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/vogel01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08182b0f-8c65-4ff2-994e-a0e04063cd4d",
+      "email": "joe.vogel@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08182b0f-8c65-4ff2-994e-a0e04063cd4d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08182b0f-8c65-4ff2-994e-a0e04063cd4d",
+      "profileUrls": []
+    },
+    "ocd-person_84e203b4-277c-4e10-aeb3-a80158bdf525": {
+      "displayName": "Johnny Mautz",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/mautz02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84e203b4-277c-4e10-aeb3-a80158bdf525",
+      "email": "johnny.mautz@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84e203b4-277c-4e10-aeb3-a80158bdf525"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84e203b4-277c-4e10-aeb3-a80158bdf525",
+      "profileUrls": []
+    },
+    "ocd-person_6a5dec66-3631-424f-aceb-6aa9f107cea1": {
+      "displayName": "Johnny Salling",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2020RS/images/salling01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a5dec66-3631-424f-aceb-6aa9f107cea1",
+      "email": "johnnyray.salling@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a5dec66-3631-424f-aceb-6aa9f107cea1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6a5dec66-3631-424f-aceb-6aa9f107cea1",
+      "profileUrls": []
+    },
+    "ocd-person_13771198-ddf4-4dfd-80f1-b4069ec55914": {
+      "displayName": "Jon Cardin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "11B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/cardin01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/13771198-ddf4-4dfd-80f1-b4069ec55914",
+      "email": "jon.cardin@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/13771198-ddf4-4dfd-80f1-b4069ec55914"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/13771198-ddf4-4dfd-80f1-b4069ec55914",
+      "profileUrls": []
+    },
+    "ocd-person_366c0122-84a8-460e-bc98-93d4ca5f0176": {
+      "displayName": "Joseline Peña-Melnyk",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/pena.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/366c0122-84a8-460e-bc98-93d4ca5f0176",
+      "email": "joseline.pena.melnyk@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/366c0122-84a8-460e-bc98-93d4ca5f0176"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/366c0122-84a8-460e-bc98-93d4ca5f0176",
+      "profileUrls": []
+    },
+    "ocd-person_9026e10a-e925-4bcb-ba28-85852dc4b2a4": {
+      "displayName": "Josh Stonko",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "42C",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/stonko01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9026e10a-e925-4bcb-ba28-85852dc4b2a4",
+      "email": "joshua.stonko@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9026e10a-e925-4bcb-ba28-85852dc4b2a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9026e10a-e925-4bcb-ba28-85852dc4b2a4",
+      "profileUrls": []
+    },
+    "ocd-person_a07dd6a0-012b-41a7-901d-754d1cd194bb": {
+      "displayName": "Frank Conaway",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/conaway.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a07dd6a0-012b-41a7-901d-754d1cd194bb",
+      "email": "frank.conaway@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a07dd6a0-012b-41a7-901d-754d1cd194bb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a07dd6a0-012b-41a7-901d-754d1cd194bb",
+      "profileUrls": []
+    },
+    "ocd-person_5fff41d7-cea5-4e01-a4da-e4474d267691": {
+      "displayName": "Marvin Holmes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/holmes.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5fff41d7-cea5-4e01-a4da-e4474d267691",
+      "email": "marvin.holmes@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5fff41d7-cea5-4e01-a4da-e4474d267691"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5fff41d7-cea5-4e01-a4da-e4474d267691",
+      "profileUrls": []
+    },
+    "ocd-person_84c7f5dc-7dfc-4a3b-9a85-7c7732515f0a": {
+      "displayName": "Robin Grammer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2020RS/images/grammer01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84c7f5dc-7dfc-4a3b-9a85-7c7732515f0a",
+      "email": "robin.grammer@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84c7f5dc-7dfc-4a3b-9a85-7c7732515f0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84c7f5dc-7dfc-4a3b-9a85-7c7732515f0a",
+      "profileUrls": []
+    },
+    "ocd-person_2271e390-772d-440c-9601-f72ed997092b": {
+      "displayName": "Steve Hershey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/hershey.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2271e390-772d-440c-9601-f72ed997092b",
+      "email": "steve.hershey@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2271e390-772d-440c-9601-f72ed997092b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2271e390-772d-440c-9601-f72ed997092b",
+      "profileUrls": []
+    },
+    "ocd-person_6e1c09ac-57e7-4a54-bd83-74905670ad7f": {
+      "displayName": "Will Smith",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2017RS/images/smith02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e1c09ac-57e7-4a54-bd83-74905670ad7f",
+      "email": "will.smith@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e1c09ac-57e7-4a54-bd83-74905670ad7f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e1c09ac-57e7-4a54-bd83-74905670ad7f",
+      "profileUrls": []
+    },
+    "ocd-person_e57fb9b8-7870-4bd2-8f46-df05edf038ac": {
+      "displayName": "Julian Ivey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "47A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/ivey01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e57fb9b8-7870-4bd2-8f46-df05edf038ac",
+      "email": "julian.ivey@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e57fb9b8-7870-4bd2-8f46-df05edf038ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e57fb9b8-7870-4bd2-8f46-df05edf038ac",
+      "profileUrls": []
+    },
+    "ocd-person_0d479110-74e8-45dd-bc01-330a169918b1": {
+      "displayName": "Julie Palakovich Carr",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/palakovich01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0d479110-74e8-45dd-bc01-330a169918b1",
+      "email": "julie.palakovichcarr@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0d479110-74e8-45dd-bc01-330a169918b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0d479110-74e8-45dd-bc01-330a169918b1",
+      "profileUrls": []
+    },
+    "ocd-person_eea44ceb-5bec-458e-b22e-16351c5f98f9": {
+      "displayName": "Justin Ready",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/ready01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eea44ceb-5bec-458e-b22e-16351c5f98f9",
+      "email": "justin.ready@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eea44ceb-5bec-458e-b22e-16351c5f98f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eea44ceb-5bec-458e-b22e-16351c5f98f9",
+      "profileUrls": []
+    },
+    "ocd-person_eebac21f-2ba7-4368-a8e9-fcc20672ad1e": {
+      "displayName": "Karen Young",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/young04.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eebac21f-2ba7-4368-a8e9-fcc20672ad1e",
+      "email": "karen.lewisyoung@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eebac21f-2ba7-4368-a8e9-fcc20672ad1e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eebac21f-2ba7-4368-a8e9-fcc20672ad1e",
+      "profileUrls": []
+    },
+    "ocd-person_fd61aa90-0a23-4cc2-8c6f-9fae2aa49a81": {
+      "displayName": "Karen Simpson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/simpson01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd61aa90-0a23-4cc2-8c6f-9fae2aa49a81",
+      "email": "karen.simpson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd61aa90-0a23-4cc2-8c6f-9fae2aa49a81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fd61aa90-0a23-4cc2-8c6f-9fae2aa49a81",
+      "profileUrls": []
+    },
+    "ocd-person_ba6cafdb-f65b-4397-bc36-3d4c0a248cca": {
+      "displayName": "Karen Toles",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/toles01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba6cafdb-f65b-4397-bc36-3d4c0a248cca",
+      "email": "karen.toles@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba6cafdb-f65b-4397-bc36-3d4c0a248cca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba6cafdb-f65b-4397-bc36-3d4c0a248cca",
+      "profileUrls": []
+    },
+    "ocd-person_943d1601-904b-40dc-8b98-84bbb02851ab": {
+      "displayName": "Kathy Szeliga",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "7A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/szeliga.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/943d1601-904b-40dc-8b98-84bbb02851ab",
+      "email": "kathy.szeliga@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/943d1601-904b-40dc-8b98-84bbb02851ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/943d1601-904b-40dc-8b98-84bbb02851ab",
+      "profileUrls": []
+    },
+    "ocd-person_232b5c5d-87e8-4ce9-921c-8c05af96afd4": {
+      "displayName": "Katie Hester",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/hester01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/232b5c5d-87e8-4ce9-921c-8c05af96afd4",
+      "email": "katiefry.hester@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/232b5c5d-87e8-4ce9-921c-8c05af96afd4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/232b5c5d-87e8-4ce9-921c-8c05af96afd4",
+      "profileUrls": []
+    },
+    "ocd-person_38379d8c-a63d-4e2b-88ee-ee6dcd646c95": {
+      "displayName": "Ken Kerr",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/kerr01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38379d8c-a63d-4e2b-88ee-ee6dcd646c95",
+      "email": "ken.kerr@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38379d8c-a63d-4e2b-88ee-ee6dcd646c95"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38379d8c-a63d-4e2b-88ee-ee6dcd646c95",
+      "profileUrls": []
+    },
+    "ocd-person_a6771d68-fa3d-4ced-a613-3543f54fe153": {
+      "displayName": "Kent Roberson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/roberson01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a6771d68-fa3d-4ced-a613-3543f54fe153",
+      "email": "kent.roberson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a6771d68-fa3d-4ced-a613-3543f54fe153"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a6771d68-fa3d-4ced-a613-3543f54fe153",
+      "profileUrls": []
+    },
+    "ocd-person_0eeebd2a-0708-458e-85f4-74c8d2ebd0f8": {
+      "displayName": "Kevin Anderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "38A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025S1/images/anderson01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0eeebd2a-0708-458e-85f4-74c8d2ebd0f8",
+      "email": "h.kevin.anderson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0eeebd2a-0708-458e-85f4-74c8d2ebd0f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0eeebd2a-0708-458e-85f4-74c8d2ebd0f8",
+      "profileUrls": []
+    },
+    "ocd-person_fe412f7a-cff0-4153-bfea-a0578f2e1aaa": {
+      "displayName": "Kevin Hornberger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "35B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/hornberger01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe412f7a-cff0-4153-bfea-a0578f2e1aaa",
+      "email": "kevin.hornberger@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe412f7a-cff0-4153-bfea-a0578f2e1aaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe412f7a-cff0-4153-bfea-a0578f2e1aaa",
+      "profileUrls": []
+    },
+    "ocd-person_0b93e4f5-9d81-4c35-a9d3-04ad1375bae9": {
+      "displayName": "Kevin Harris",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/harris03.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b93e4f5-9d81-4c35-a9d3-04ad1375bae9",
+      "email": "kevin.harris@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b93e4f5-9d81-4c35-a9d3-04ad1375bae9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0b93e4f5-9d81-4c35-a9d3-04ad1375bae9",
+      "profileUrls": []
+    },
+    "ocd-person_fa2b66d8-b93a-434b-9588-9b5cf3fd2e4b": {
+      "displayName": "Kim Ross",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/ross01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa2b66d8-b93a-434b-9588-9b5cf3fd2e4b",
+      "email": "kim.ross@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa2b66d8-b93a-434b-9588-9b5cf3fd2e4b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa2b66d8-b93a-434b-9588-9b5cf3fd2e4b",
+      "profileUrls": []
+    },
+    "ocd-person_cda5b902-c106-4458-a951-c74230e76e6a": {
+      "displayName": "Kris Fair",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/fair01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cda5b902-c106-4458-a951-c74230e76e6a",
+      "email": "kris.fair@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cda5b902-c106-4458-a951-c74230e76e6a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cda5b902-c106-4458-a951-c74230e76e6a",
+      "profileUrls": []
+    },
+    "ocd-person_dcd83c80-dab5-4c22-be2f-0b4081af2f77": {
+      "displayName": "Kris Valderrama",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/valderrama.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcd83c80-dab5-4c22-be2f-0b4081af2f77",
+      "email": "kris.valderrama@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcd83c80-dab5-4c22-be2f-0b4081af2f77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dcd83c80-dab5-4c22-be2f-0b4081af2f77",
+      "profileUrls": []
+    },
+    "ocd-person_f14ad8e7-adc9-44f2-95eb-8b29c34aa4dc": {
+      "displayName": "Kym Taylor",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f14ad8e7-adc9-44f2-95eb-8b29c34aa4dc",
+      "email": "kym.taylor@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f14ad8e7-adc9-44f2-95eb-8b29c34aa4dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f14ad8e7-adc9-44f2-95eb-8b29c34aa4dc",
+      "profileUrls": []
+    },
+    "ocd-person_fd113fb7-c248-4277-9e39-d975898d4a1a": {
+      "displayName": "LaToya Nkongolo",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/nkongolo01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fd113fb7-c248-4277-9e39-d975898d4a1a",
+      "email": "latoya.nkongolo@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fd113fb7-c248-4277-9e39-d975898d4a1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fd113fb7-c248-4277-9e39-d975898d4a1a",
+      "profileUrls": []
+    },
+    "ocd-person_6d88ea30-7b4e-4dcb-8cc7-ed4bb6edc317": {
+      "displayName": "Lauren Arikan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "7B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/arikan01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d88ea30-7b4e-4dcb-8cc7-ed4bb6edc317",
+      "email": "lauren.arikan@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d88ea30-7b4e-4dcb-8cc7-ed4bb6edc317"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d88ea30-7b4e-4dcb-8cc7-ed4bb6edc317",
+      "profileUrls": []
+    },
+    "ocd-person_3972ae32-865b-4f83-961f-d8a7ca703ad5": {
+      "displayName": "Lesley Lopez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3972ae32-865b-4f83-961f-d8a7ca703ad5",
+      "email": "lesley.lopez@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3972ae32-865b-4f83-961f-d8a7ca703ad5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3972ae32-865b-4f83-961f-d8a7ca703ad5",
+      "profileUrls": []
+    },
+    "ocd-person_832c64da-9793-49a2-8231-c62d0cd7078a": {
+      "displayName": "Lily Qi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/qi01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/832c64da-9793-49a2-8231-c62d0cd7078a",
+      "email": "lily.qi@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/832c64da-9793-49a2-8231-c62d0cd7078a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/832c64da-9793-49a2-8231-c62d0cd7078a",
+      "profileUrls": []
+    },
+    "ocd-person_9858db06-ec0e-40fe-b000-0630238a6ad1": {
+      "displayName": "Linda Foley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2022RS/images/foley01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9858db06-ec0e-40fe-b000-0630238a6ad1",
+      "email": "linda.foley@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9858db06-ec0e-40fe-b000-0630238a6ad1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9858db06-ec0e-40fe-b000-0630238a6ad1",
+      "profileUrls": []
+    },
+    "ocd-person_d4354cae-a994-4b2d-863f-238322fc6135": {
+      "displayName": "Lorig Charkoudian",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/charkoudian01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4354cae-a994-4b2d-863f-238322fc6135",
+      "email": "lorig.charkoudian@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4354cae-a994-4b2d-863f-238322fc6135"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4354cae-a994-4b2d-863f-238322fc6135",
+      "profileUrls": []
+    },
+    "ocd-person_1403e204-8965-4cb4-adcb-6754808e119a": {
+      "displayName": "Luke Clippinger",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2020RS/images/clippinger.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1403e204-8965-4cb4-adcb-6754808e119a",
+      "email": "luke.clippinger@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1403e204-8965-4cb4-adcb-6754808e119a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1403e204-8965-4cb4-adcb-6754808e119a",
+      "profileUrls": []
+    },
+    "ocd-person_6c4c1b4d-7c32-4d2b-83ab-d207f92e1818": {
+      "displayName": "Malcolm Augustine",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/augustine01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c4c1b4d-7c32-4d2b-83ab-d207f92e1818",
+      "email": "malcolm.augustine@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c4c1b4d-7c32-4d2b-83ab-d207f92e1818"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c4c1b4d-7c32-4d2b-83ab-d207f92e1818",
+      "profileUrls": []
+    },
+    "ocd-person_8ae09510-12a7-41f7-ae83-82b48e3b9af4": {
+      "displayName": "Malcolm Ruff",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/ruff01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ae09510-12a7-41f7-ae83-82b48e3b9af4",
+      "email": "malcolm.ruff@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ae09510-12a7-41f7-ae83-82b48e3b9af4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ae09510-12a7-41f7-ae83-82b48e3b9af4",
+      "profileUrls": []
+    },
+    "ocd-person_b86e252c-2904-4d28-9d2f-b13d854efa66": {
+      "displayName": "Marc Korman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/korman01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b86e252c-2904-4d28-9d2f-b13d854efa66",
+      "email": "marc.korman@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b86e252c-2904-4d28-9d2f-b13d854efa66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b86e252c-2904-4d28-9d2f-b13d854efa66",
+      "profileUrls": []
+    },
+    "ocd-person_d09ea440-65a0-4e4f-81dd-201202f1ff3c": {
+      "displayName": "Mark Edelson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/edelson01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d09ea440-65a0-4e4f-81dd-201202f1ff3c",
+      "email": "mark.edelson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d09ea440-65a0-4e4f-81dd-201202f1ff3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d09ea440-65a0-4e4f-81dd-201202f1ff3c",
+      "profileUrls": []
+    },
+    "ocd-person_77d4130a-be8c-46a7-adc4-08ecd11ea6ee": {
+      "displayName": "Mark Fisher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "27C",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/fisher.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77d4130a-be8c-46a7-adc4-08ecd11ea6ee",
+      "email": "mark.fisher@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77d4130a-be8c-46a7-adc4-08ecd11ea6ee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77d4130a-be8c-46a7-adc4-08ecd11ea6ee",
+      "profileUrls": []
+    },
+    "ocd-person_5393ab25-fbd9-455b-8da2-76c53e955823": {
+      "displayName": "Mark Chang",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/chang01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823",
+      "email": "mark.chang@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5393ab25-fbd9-455b-8da2-76c53e955823",
+      "profileUrls": []
+    },
+    "ocd-person_b6c25db2-72d7-47d0-a70d-f598d135180a": {
+      "displayName": "Marlon Amprey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2021RS/images/amprey01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6c25db2-72d7-47d0-a70d-f598d135180a",
+      "email": "marlon.amprey@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6c25db2-72d7-47d0-a70d-f598d135180a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b6c25db2-72d7-47d0-a70d-f598d135180a",
+      "profileUrls": []
+    },
+    "ocd-person_07185e4b-2314-476e-9c3b-48959096f2a5": {
+      "displayName": "Mary Lehman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/lehman01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07185e4b-2314-476e-9c3b-48959096f2a5",
+      "email": "mary.lehman@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07185e4b-2314-476e-9c3b-48959096f2a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07185e4b-2314-476e-9c3b-48959096f2a5",
+      "profileUrls": []
+    },
+    "ocd-person_6e819331-2ab7-4a58-be19-1585dc2872ff": {
+      "displayName": "Mary Beth Carozza",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/carozza01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e819331-2ab7-4a58-be19-1585dc2872ff",
+      "email": "marybeth.carozza@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e819331-2ab7-4a58-be19-1585dc2872ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e819331-2ab7-4a58-be19-1585dc2872ff",
+      "profileUrls": []
+    },
+    "ocd-person_72a5c405-0523-4ea4-9029-024c49d76cb3": {
+      "displayName": "Mary-Dulany James",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/james01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72a5c405-0523-4ea4-9029-024c49d76cb3",
+      "email": "marydulany.james@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72a5c405-0523-4ea4-9029-024c49d76cb3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72a5c405-0523-4ea4-9029-024c49d76cb3",
+      "profileUrls": []
+    },
+    "ocd-person_0bdef1bb-ea31-4a27-937c-eb680ae67343": {
+      "displayName": "Mary Washington",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/washington.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bdef1bb-ea31-4a27-937c-eb680ae67343",
+      "email": "mary.washington@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bdef1bb-ea31-4a27-937c-eb680ae67343"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0bdef1bb-ea31-4a27-937c-eb680ae67343",
+      "profileUrls": []
+    },
+    "ocd-person_d7346fb4-948a-4e86-8b06-5e43345e4b4a": {
+      "displayName": "Matt Morgan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "29A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/morgan02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7346fb4-948a-4e86-8b06-5e43345e4b4a",
+      "email": "matt.morgan@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7346fb4-948a-4e86-8b06-5e43345e4b4a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7346fb4-948a-4e86-8b06-5e43345e4b4a",
+      "profileUrls": []
+    },
+    "ocd-person_44ae1380-2bae-4b52-9fe9-03b29bf4e8b1": {
+      "displayName": "Matthew Schindler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "2B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/schindler01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/44ae1380-2bae-4b52-9fe9-03b29bf4e8b1",
+      "email": "matthew.schindler@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/44ae1380-2bae-4b52-9fe9-03b29bf4e8b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/44ae1380-2bae-4b52-9fe9-03b29bf4e8b1",
+      "profileUrls": []
+    },
+    "ocd-person_55cb04cb-cd28-44ed-a4a4-dcb2b064ede9": {
+      "displayName": "Melissa Wells",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/55cb04cb-cd28-44ed-a4a4-dcb2b064ede9",
+      "email": "melissa.wells@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55cb04cb-cd28-44ed-a4a4-dcb2b064ede9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55cb04cb-cd28-44ed-a4a4-dcb2b064ede9",
+      "profileUrls": []
+    },
+    "ocd-person_b120ed9c-3669-44e7-a5ef-710b716071e7": {
+      "displayName": "Michele Guyton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "42B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/guyton01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b120ed9c-3669-44e7-a5ef-710b716071e7",
+      "email": "michele.guyton@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b120ed9c-3669-44e7-a5ef-710b716071e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b120ed9c-3669-44e7-a5ef-710b716071e7",
+      "profileUrls": []
+    },
+    "ocd-person_79a4ffd2-8ca9-4fb2-beb2-bcbfd1d49897": {
+      "displayName": "Mike Griffith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "35A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2020RS/images/griffith02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/79a4ffd2-8ca9-4fb2-beb2-bcbfd1d49897",
+      "email": "mike.griffith@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79a4ffd2-8ca9-4fb2-beb2-bcbfd1d49897"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/79a4ffd2-8ca9-4fb2-beb2-bcbfd1d49897",
+      "profileUrls": []
+    },
+    "ocd-person_5bdf592a-c502-4b60-8799-8ed681950475": {
+      "displayName": "Mike McKay",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/mckay02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5bdf592a-c502-4b60-8799-8ed681950475",
+      "email": "mike.mckay@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5bdf592a-c502-4b60-8799-8ed681950475"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5bdf592a-c502-4b60-8799-8ed681950475",
+      "profileUrls": []
+    },
+    "ocd-person_eb13f926-c0f1-426b-b0a7-63c324f9a558": {
+      "displayName": "Mike Rogers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/rogers01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb13f926-c0f1-426b-b0a7-63c324f9a558",
+      "email": "mike.rogers@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb13f926-c0f1-426b-b0a7-63c324f9a558"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eb13f926-c0f1-426b-b0a7-63c324f9a558",
+      "profileUrls": []
+    },
+    "ocd-person_bae5d58b-dc40-476e-8845-063ed7fd81bd": {
+      "displayName": "Scott Phillips",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/phillips02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bae5d58b-dc40-476e-8845-063ed7fd81bd",
+      "email": "n.scott.phillips@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bae5d58b-dc40-476e-8845-063ed7fd81bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bae5d58b-dc40-476e-8845-063ed7fd81bd",
+      "profileUrls": []
+    },
+    "ocd-person_92f41e40-4782-4c52-81a1-de8f78e05ab1": {
+      "displayName": "Nancy King",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/king.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92f41e40-4782-4c52-81a1-de8f78e05ab1",
+      "email": "nancy.king@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92f41e40-4782-4c52-81a1-de8f78e05ab1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92f41e40-4782-4c52-81a1-de8f78e05ab1",
+      "profileUrls": []
+    },
+    "ocd-person_9496938b-7a65-4f74-9ecf-5b3e1ef94287": {
+      "displayName": "Natalie Ziegler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "9A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/ziegler01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9496938b-7a65-4f74-9ecf-5b3e1ef94287",
+      "email": "natalie.ziegler@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9496938b-7a65-4f74-9ecf-5b3e1ef94287"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9496938b-7a65-4f74-9ecf-5b3e1ef94287",
+      "profileUrls": []
+    },
+    "ocd-person_36e6313f-b85b-4c14-9ff4-e23fc015d904": {
+      "displayName": "Nic Kipke",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/kipke.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904",
+      "email": "nicholaus.kipke@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/36e6313f-b85b-4c14-9ff4-e23fc015d904",
+      "profileUrls": []
+    },
+    "ocd-person_e8548408-5e6b-4fda-bd93-99fa1c84c1bf": {
+      "displayName": "Nick Allen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/allen01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8548408-5e6b-4fda-bd93-99fa1c84c1bf",
+      "email": "nick.allen@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8548408-5e6b-4fda-bd93-99fa1c84c1bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e8548408-5e6b-4fda-bd93-99fa1c84c1bf",
+      "profileUrls": []
+    },
+    "ocd-person_23c9c495-1fe1-4258-bb15-7f1183ffc4fe": {
+      "displayName": "Nick Charles",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2024RS/images/charles02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/23c9c495-1fe1-4258-bb15-7f1183ffc4fe",
+      "email": "nick.charles@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/23c9c495-1fe1-4258-bb15-7f1183ffc4fe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/23c9c495-1fe1-4258-bb15-7f1183ffc4fe",
+      "profileUrls": []
+    },
+    "ocd-person_0e07b201-0a1a-4a45-af43-f4d9d779b409": {
+      "displayName": "Nicole Williams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/williams01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e07b201-0a1a-4a45-af43-f4d9d779b409",
+      "email": "nicole.williams@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e07b201-0a1a-4a45-af43-f4d9d779b409"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e07b201-0a1a-4a45-af43-f4d9d779b409",
+      "profileUrls": []
+    },
+    "ocd-person_ba217836-74e4-49ec-8eac-58d21e792e63": {
+      "displayName": "Pam Guzzone",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/guzzone01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba217836-74e4-49ec-8eac-58d21e792e63",
+      "email": "pam.guzzone@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba217836-74e4-49ec-8eac-58d21e792e63"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba217836-74e4-49ec-8eac-58d21e792e63",
+      "profileUrls": []
+    },
+    "ocd-person_aa70aec7-1d13-4ac0-912d-408ae8ee0763": {
+      "displayName": "Pam Queen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/queen01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa70aec7-1d13-4ac0-912d-408ae8ee0763",
+      "email": "pam.queen@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa70aec7-1d13-4ac0-912d-408ae8ee0763"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aa70aec7-1d13-4ac0-912d-408ae8ee0763",
+      "profileUrls": []
+    },
+    "ocd-person_15921e4d-a07c-4ad7-863c-1d8dfd2d6725": {
+      "displayName": "Pam Beidle",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/beidle01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15921e4d-a07c-4ad7-863c-1d8dfd2d6725",
+      "email": "pamela.beidle@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15921e4d-a07c-4ad7-863c-1d8dfd2d6725"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15921e4d-a07c-4ad7-863c-1d8dfd2d6725",
+      "profileUrls": []
+    },
+    "ocd-person_6605f7aa-80cb-4ee0-8d0d-18cff943f158": {
+      "displayName": "Paul Corderman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2018RS/images/corderman01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6605f7aa-80cb-4ee0-8d0d-18cff943f158",
+      "email": "paul.corderman@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6605f7aa-80cb-4ee0-8d0d-18cff943f158"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6605f7aa-80cb-4ee0-8d0d-18cff943f158",
+      "profileUrls": []
+    },
+    "ocd-person_f25013b8-d93b-46bf-a1ef-8b368731040d": {
+      "displayName": "Regina Boyce",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "43A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/boyce01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f25013b8-d93b-46bf-a1ef-8b368731040d",
+      "email": "regina.boyce@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f25013b8-d93b-46bf-a1ef-8b368731040d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f25013b8-d93b-46bf-a1ef-8b368731040d",
+      "profileUrls": []
+    },
+    "ocd-person_253942ff-e83a-46ca-a05a-2e8e8644b4c2": {
+      "displayName": "Ric Metzgar",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/metzgar01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/253942ff-e83a-46ca-a05a-2e8e8644b4c2",
+      "email": "ric.metzgar@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/253942ff-e83a-46ca-a05a-2e8e8644b4c2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/253942ff-e83a-46ca-a05a-2e8e8644b4c2",
+      "profileUrls": []
+    },
+    "ocd-person_d0e4f14b-c4a3-485e-88f7-ea7a86f67ca1": {
+      "displayName": "Robbyn Lewis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://msa.maryland.gov/msa/mdmanual/06hse/images/1198-1-07944b.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0e4f14b-c4a3-485e-88f7-ea7a86f67ca1",
+      "email": "robbyn.lewis@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0e4f14b-c4a3-485e-88f7-ea7a86f67ca1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d0e4f14b-c4a3-485e-88f7-ea7a86f67ca1",
+      "profileUrls": []
+    },
+    "ocd-person_f84bc5c0-1a2f-4eac-8a7a-63c879ad56e5": {
+      "displayName": "Bob Long",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/long01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f84bc5c0-1a2f-4eac-8a7a-63c879ad56e5",
+      "email": "bob.long@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f84bc5c0-1a2f-4eac-8a7a-63c879ad56e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f84bc5c0-1a2f-4eac-8a7a-63c879ad56e5",
+      "profileUrls": []
+    },
+    "ocd-person_177ee919-8310-4485-9b07-041cd83b2947": {
+      "displayName": "Ron Watson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/watson03.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/177ee919-8310-4485-9b07-041cd83b2947",
+      "email": "ron.watson@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/177ee919-8310-4485-9b07-041cd83b2947"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/177ee919-8310-4485-9b07-041cd83b2947",
+      "profileUrls": []
+    },
+    "ocd-person_bf30221f-f777-4158-bf3b-2ca40dad8144": {
+      "displayName": "Ryan Nawrocki",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "7A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/nawrocki01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf30221f-f777-4158-bf3b-2ca40dad8144",
+      "email": "ryan.nawrocki@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf30221f-f777-4158-bf3b-2ca40dad8144"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bf30221f-f777-4158-bf3b-2ca40dad8144",
+      "profileUrls": []
+    },
+    "ocd-person_8d581a25-a2ea-46ee-be26-3c6698559b78": {
+      "displayName": "Ryan Spiegel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/spiegel01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8d581a25-a2ea-46ee-be26-3c6698559b78",
+      "email": "ryan.spiegel@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8d581a25-a2ea-46ee-be26-3c6698559b78"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8d581a25-a2ea-46ee-be26-3c6698559b78",
+      "profileUrls": []
+    },
+    "ocd-person_9ec0fe7d-36ae-437b-9bcf-754da8e4e247": {
+      "displayName": "Sandy Rosenberg",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2022RS/images/rosenberg.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ec0fe7d-36ae-437b-9bcf-754da8e4e247",
+      "email": "samuel.rosenberg@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ec0fe7d-36ae-437b-9bcf-754da8e4e247"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9ec0fe7d-36ae-437b-9bcf-754da8e4e247",
+      "profileUrls": []
+    },
+    "ocd-person_b9f21b96-4bb5-43e8-a5d8-19cec0332315": {
+      "displayName": "Sara Love",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2024RS/images/love02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b9f21b96-4bb5-43e8-a5d8-19cec0332315",
+      "email": "sara.love@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b9f21b96-4bb5-43e8-a5d8-19cec0332315"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b9f21b96-4bb5-43e8-a5d8-19cec0332315",
+      "profileUrls": []
+    },
+    "ocd-person_80095967-58e7-4c8b-a675-eb1c461104fc": {
+      "displayName": "Sarah Wolek",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/wolek01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80095967-58e7-4c8b-a675-eb1c461104fc",
+      "email": "sarah.wolek@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80095967-58e7-4c8b-a675-eb1c461104fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80095967-58e7-4c8b-a675-eb1c461104fc",
+      "profileUrls": []
+    },
+    "ocd-person_1dcca9f3-9880-4ed6-95fc-c8a8435f63fd": {
+      "displayName": "Sean Stinnett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/stinnett01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1dcca9f3-9880-4ed6-95fc-c8a8435f63fd",
+      "email": "sean.stinnett@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1dcca9f3-9880-4ed6-95fc-c8a8435f63fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1dcca9f3-9880-4ed6-95fc-c8a8435f63fd",
+      "profileUrls": []
+    },
+    "ocd-person_32a0f09e-394f-446c-93c7-9cff2ea28b83": {
+      "displayName": "Seth Howard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "30B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/howard01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32a0f09e-394f-446c-93c7-9cff2ea28b83",
+      "email": "seth.howard@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32a0f09e-394f-446c-93c7-9cff2ea28b83"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32a0f09e-394f-446c-93c7-9cff2ea28b83",
+      "profileUrls": []
+    },
+    "ocd-person_be45d2a1-057a-49ea-a810-5317478c26b1": {
+      "displayName": "Shaneka Henson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/henson02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be45d2a1-057a-49ea-a810-5317478c26b1",
+      "email": "shaneka.henson@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be45d2a1-057a-49ea-a810-5317478c26b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be45d2a1-057a-49ea-a810-5317478c26b1",
+      "profileUrls": []
+    },
+    "ocd-person_4357a17f-f87b-4ae0-afe6-5d8ef9b3d7ed": {
+      "displayName": "Sheila Ruth",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "44B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2020RS/images/ruth01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4357a17f-f87b-4ae0-afe6-5d8ef9b3d7ed",
+      "email": "sheila.ruth@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4357a17f-f87b-4ae0-afe6-5d8ef9b3d7ed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4357a17f-f87b-4ae0-afe6-5d8ef9b3d7ed",
+      "profileUrls": []
+    },
+    "ocd-person_77cad368-7e81-4ff2-91d8-62ecacd38fe7": {
+      "displayName": "Shelly Hettleman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/hettleman02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77cad368-7e81-4ff2-91d8-62ecacd38fe7",
+      "email": "shelly.hettleman@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77cad368-7e81-4ff2-91d8-62ecacd38fe7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/77cad368-7e81-4ff2-91d8-62ecacd38fe7",
+      "profileUrls": []
+    },
+    "ocd-person_1bad5583-acbc-451b-9425-0a8936f1e7b5": {
+      "displayName": "Sheree Sample-Hughes",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "37A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/sample01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1bad5583-acbc-451b-9425-0a8936f1e7b5",
+      "email": "sheree.sample.hughes@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1bad5583-acbc-451b-9425-0a8936f1e7b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1bad5583-acbc-451b-9425-0a8936f1e7b5",
+      "profileUrls": []
+    },
+    "ocd-person_0f8f065b-2d2e-4da3-91d4-988f16c72ef1": {
+      "displayName": "Stephanie Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/smith03.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f8f065b-2d2e-4da3-91d4-988f16c72ef1",
+      "email": "stephanie.smith@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f8f065b-2d2e-4da3-91d4-988f16c72ef1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f8f065b-2d2e-4da3-91d4-988f16c72ef1",
+      "profileUrls": []
+    },
+    "ocd-person_8733ef57-5d09-47f2-9a16-d96cdc43485b": {
+      "displayName": "Steve Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "34A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/johnson01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8733ef57-5d09-47f2-9a16-d96cdc43485b",
+      "email": "steve.johnson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8733ef57-5d09-47f2-9a16-d96cdc43485b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8733ef57-5d09-47f2-9a16-d96cdc43485b",
+      "profileUrls": []
+    },
+    "ocd-person_15b13c83-9ee7-43b6-a32a-f26d76573d54": {
+      "displayName": "Steve Arentz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/arentz01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15b13c83-9ee7-43b6-a32a-f26d76573d54",
+      "email": "steven.arentz@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15b13c83-9ee7-43b6-a32a-f26d76573d54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15b13c83-9ee7-43b6-a32a-f26d76573d54",
+      "profileUrls": []
+    },
+    "ocd-person_f2511fcc-12a0-46e4-b831-803485efb5ea": {
+      "displayName": "Stuart Schmidt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "33B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/schmidt01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2511fcc-12a0-46e4-b831-803485efb5ea",
+      "email": "stuart.schmidt@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2511fcc-12a0-46e4-b831-803485efb5ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2511fcc-12a0-46e4-b831-803485efb5ea",
+      "profileUrls": []
+    },
+    "ocd-person_1cfdc0e8-7eed-411a-b931-cffa6479b51f": {
+      "displayName": "Susan McComas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "34B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/mccomas.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1cfdc0e8-7eed-411a-b931-cffa6479b51f",
+      "email": "susan.mccomas@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1cfdc0e8-7eed-411a-b931-cffa6479b51f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1cfdc0e8-7eed-411a-b931-cffa6479b51f",
+      "profileUrls": []
+    },
+    "ocd-person_ad9925ab-ab4a-46e9-a316-4d3a964736a3": {
+      "displayName": "Teresa Reilly",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "35A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/reilly01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ad9925ab-ab4a-46e9-a316-4d3a964736a3",
+      "email": "teresa.reilly@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ad9925ab-ab4a-46e9-a316-4d3a964736a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ad9925ab-ab4a-46e9-a316-4d3a964736a3",
+      "profileUrls": []
+    },
+    "ocd-person_3347216b-1b03-4426-b469-1f69a709de40": {
+      "displayName": "Teresa Woorman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2024RS/images/woorman01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3347216b-1b03-4426-b469-1f69a709de40",
+      "email": "teresa.woorman@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3347216b-1b03-4426-b469-1f69a709de40"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3347216b-1b03-4426-b469-1f69a709de40",
+      "profileUrls": []
+    },
+    "ocd-person_9b63f31e-5bc0-47bf-a901-0a8dcc2a67b7": {
+      "displayName": "Terri Hill",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "12A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/hill02.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b63f31e-5bc0-47bf-a901-0a8dcc2a67b7",
+      "email": "terri.hill@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b63f31e-5bc0-47bf-a901-0a8dcc2a67b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b63f31e-5bc0-47bf-a901-0a8dcc2a67b7",
+      "profileUrls": []
+    },
+    "ocd-person_e5f4fb79-fd8e-437d-9488-68fd47d430c6": {
+      "displayName": "Terry Baker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "1C",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://msa.maryland.gov/msa/mdmanual/36loc/wa/leg/images/1198-1-09528b.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e5f4fb79-fd8e-437d-9488-68fd47d430c6",
+      "email": "terry.baker@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e5f4fb79-fd8e-437d-9488-68fd47d430c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e5f4fb79-fd8e-437d-9488-68fd47d430c6",
+      "profileUrls": []
+    },
+    "ocd-person_bede8bef-3c7b-469d-809d-98ee3be92630": {
+      "displayName": "Tiffany Alston",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/alston01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bede8bef-3c7b-469d-809d-98ee3be92630",
+      "email": "tiffany.alston@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bede8bef-3c7b-469d-809d-98ee3be92630"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bede8bef-3c7b-469d-809d-98ee3be92630",
+      "profileUrls": []
+    },
+    "ocd-person_c08afca2-f312-4cb0-a9c5-58be80d81df1": {
+      "displayName": "Todd Morgan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "29C",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/morgan03.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c08afca2-f312-4cb0-a9c5-58be80d81df1",
+      "email": "todd.morgan@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c08afca2-f312-4cb0-a9c5-58be80d81df1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c08afca2-f312-4cb0-a9c5-58be80d81df1",
+      "profileUrls": []
+    },
+    "ocd-person_d8ab28c1-cdd0-4bef-80a6-9712887594b0": {
+      "displayName": "Tom Hutchinson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "37B",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2023RS/images/hutchinson01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d8ab28c1-cdd0-4bef-80a6-9712887594b0",
+      "email": "tom.hutchinson@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d8ab28c1-cdd0-4bef-80a6-9712887594b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d8ab28c1-cdd0-4bef-80a6-9712887594b0",
+      "profileUrls": []
+    },
+    "ocd-person_5d11064b-6757-42f7-86fa-3023fefb6c10": {
+      "displayName": "Vaughn Stewart",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2026RS/images/stewart01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d11064b-6757-42f7-86fa-3023fefb6c10",
+      "email": "vaughn.stewart@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d11064b-6757-42f7-86fa-3023fefb6c10"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5d11064b-6757-42f7-86fa-3023fefb6c10",
+      "profileUrls": []
+    },
+    "ocd-person_b982cab0-0d2e-46ae-8e22-51f68e7aac82": {
+      "displayName": "Veronica Turner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/turner01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b982cab0-0d2e-46ae-8e22-51f68e7aac82",
+      "email": "veronica.turner@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b982cab0-0d2e-46ae-8e22-51f68e7aac82"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b982cab0-0d2e-46ae-8e22-51f68e7aac82",
+      "profileUrls": []
+    },
+    "ocd-person_ed6c6e8e-a50c-4fce-86a8-0d9d7a75aa1f": {
+      "displayName": "Wayne Hartman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "38C",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2019RS/images/hartman01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed6c6e8e-a50c-4fce-86a8-0d9d7a75aa1f",
+      "email": "wayne.hartman@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed6c6e8e-a50c-4fce-86a8-0d9d7a75aa1f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed6c6e8e-a50c-4fce-86a8-0d9d7a75aa1f",
+      "profileUrls": []
+    },
+    "ocd-person_d8938e62-87cd-420e-a009-f78a418ed138": {
+      "displayName": "Bill Folden",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-md",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2016RS/images/folden01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d8938e62-87cd-420e-a009-f78a418ed138",
+      "email": "william.folden@senate.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d8938e62-87cd-420e-a009-f78a418ed138"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d8938e62-87cd-420e-a009-f78a418ed138",
+      "profileUrls": []
+    },
+    "ocd-person_7616b0d4-487f-4667-b92c-b09f628235d1": {
+      "displayName": "William Wivell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "2A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://mgaleg.maryland.gov/2025RS/images/wivell01.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7616b0d4-487f-4667-b92c-b09f628235d1",
+      "email": "william.wivell@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7616b0d4-487f-4667-b92c-b09f628235d1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7616b0d4-487f-4667-b92c-b09f628235d1",
+      "profileUrls": []
+    },
+    "ocd-person_943e92d3-98ad-490f-a93a-16182c624a1f": {
+      "displayName": "William Valentine",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-md",
+      "district": "2A",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/943e92d3-98ad-490f-a93a-16182c624a1f",
+      "email": "william.valentine@house.maryland.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/943e92d3-98ad-490f-a93a-16182c624a1f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/md.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/943e92d3-98ad-490f-a93a-16182c624a1f",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 188,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-md",
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,3766 @@
+{
+  "jurisdictionId": "us-in",
+  "generatedAt": "2026-11-30T04:08:18Z",
+  "count": 150,
+  "legislators": {
+    "ocd-person_b5e2b0b8-ae2a-4852-9c40-c9bf4a32fe1a": {
+      "displayName": "Aaron Freeman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5e2b0b8-ae2a-4852-9c40-c9bf4a32fe1a",
+      "email": "s32@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5e2b0b8-ae2a-4852-9c40-c9bf4a32fe1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b5e2b0b8-ae2a-4852-9c40-c9bf4a32fe1a",
+      "profileUrls": []
+    },
+    "ocd-person_3564d02c-d1d7-4c46-87b7-dbc1c5f1dc14": {
+      "displayName": "Alaina Shonkwiler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3564d02c-d1d7-4c46-87b7-dbc1c5f1dc14",
+      "email": "h29@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3564d02c-d1d7-4c46-87b7-dbc1c5f1dc14"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3564d02c-d1d7-4c46-87b7-dbc1c5f1dc14",
+      "profileUrls": []
+    },
+    "ocd-person_ea9905ae-ca94-4184-853c-d7d622dd46ee": {
+      "displayName": "Alex Burton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea9905ae-ca94-4184-853c-d7d622dd46ee",
+      "email": "h77@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea9905ae-ca94-4184-853c-d7d622dd46ee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ea9905ae-ca94-4184-853c-d7d622dd46ee",
+      "profileUrls": []
+    },
+    "ocd-person_7daef9db-7675-4d8e-8e78-b943a24fd5b7": {
+      "displayName": "Alex Zimmerman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7daef9db-7675-4d8e-8e78-b943a24fd5b7",
+      "email": "h67@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7daef9db-7675-4d8e-8e78-b943a24fd5b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7daef9db-7675-4d8e-8e78-b943a24fd5b7",
+      "profileUrls": []
+    },
+    "ocd-person_f22b3c5a-950d-4e0c-83c8-bf9a7c005c73": {
+      "displayName": "Andrea Hunley",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f22b3c5a-950d-4e0c-83c8-bf9a7c005c73",
+      "email": "s46@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f22b3c5a-950d-4e0c-83c8-bf9a7c005c73"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f22b3c5a-950d-4e0c-83c8-bf9a7c005c73",
+      "profileUrls": []
+    },
+    "ocd-person_27343a14-0487-4a7a-8ddd-1e0991c4a694": {
+      "displayName": "Andrew Ireland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/27343a14-0487-4a7a-8ddd-1e0991c4a694",
+      "email": "h90@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27343a14-0487-4a7a-8ddd-1e0991c4a694"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/27343a14-0487-4a7a-8ddd-1e0991c4a694",
+      "profileUrls": []
+    },
+    "ocd-person_a8ed53f7-00fb-428b-a629-7532efaf902d": {
+      "displayName": "Beau Baird",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a8ed53f7-00fb-428b-a629-7532efaf902d",
+      "email": "h44@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a8ed53f7-00fb-428b-a629-7532efaf902d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a8ed53f7-00fb-428b-a629-7532efaf902d",
+      "profileUrls": []
+    },
+    "ocd-person_172ba652-d80a-45cd-a387-f072925561f7": {
+      "displayName": "Becky Cash",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/172ba652-d80a-45cd-a387-f072925561f7",
+      "email": "h25@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/172ba652-d80a-45cd-a387-f072925561f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/172ba652-d80a-45cd-a387-f072925561f7",
+      "profileUrls": []
+    },
+    "ocd-person_ea2c35cb-7071-43de-8dc6-e91756d03f11": {
+      "displayName": "Ben Smaltz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea2c35cb-7071-43de-8dc6-e91756d03f11",
+      "email": "h52@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea2c35cb-7071-43de-8dc6-e91756d03f11"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ea2c35cb-7071-43de-8dc6-e91756d03f11",
+      "profileUrls": []
+    },
+    "ocd-person_a1002ff1-ffd8-4d82-8db9-3a8295ca5e06": {
+      "displayName": "Blake Doriot",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1002ff1-ffd8-4d82-8db9-3a8295ca5e06",
+      "email": "s12@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1002ff1-ffd8-4d82-8db9-3a8295ca5e06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a1002ff1-ffd8-4d82-8db9-3a8295ca5e06",
+      "profileUrls": []
+    },
+    "ocd-person_5fd5f8d8-b47c-4b69-ba1a-d89f0fb106a7": {
+      "displayName": "Blake Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5fd5f8d8-b47c-4b69-ba1a-d89f0fb106a7",
+      "email": "h100@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5fd5f8d8-b47c-4b69-ba1a-d89f0fb106a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5fd5f8d8-b47c-4b69-ba1a-d89f0fb106a7",
+      "profileUrls": []
+    },
+    "ocd-person_6629fcea-f482-4e63-872d-d2f8734502ca": {
+      "displayName": "Brad Barrett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6629fcea-f482-4e63-872d-d2f8734502ca",
+      "email": "h56@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6629fcea-f482-4e63-872d-d2f8734502ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6629fcea-f482-4e63-872d-d2f8734502ca",
+      "profileUrls": []
+    },
+    "ocd-person_08d4ca65-7f96-4df8-80cf-33b1cb156a47": {
+      "displayName": "Brett Clark",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/08d4ca65-7f96-4df8-80cf-33b1cb156a47",
+      "email": "s24@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08d4ca65-7f96-4df8-80cf-33b1cb156a47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/08d4ca65-7f96-4df8-80cf-33b1cb156a47",
+      "profileUrls": []
+    },
+    "ocd-person_0482a330-c9fb-4f41-b136-88a4aef2de6a": {
+      "displayName": "Brian Buchanan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0482a330-c9fb-4f41-b136-88a4aef2de6a",
+      "email": "s7@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0482a330-c9fb-4f41-b136-88a4aef2de6a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0482a330-c9fb-4f41-b136-88a4aef2de6a",
+      "profileUrls": []
+    },
+    "ocd-person_fe83212e-72d8-4d9c-80cb-338c7f318f09": {
+      "displayName": "Bruce Borders",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe83212e-72d8-4d9c-80cb-338c7f318f09",
+      "email": "h45@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe83212e-72d8-4d9c-80cb-338c7f318f09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fe83212e-72d8-4d9c-80cb-338c7f318f09",
+      "profileUrls": []
+    },
+    "ocd-person_ec6a3cce-3eca-4020-8809-a7a1875e1663": {
+      "displayName": "Carey Hamilton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec6a3cce-3eca-4020-8809-a7a1875e1663",
+      "email": "h87@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec6a3cce-3eca-4020-8809-a7a1875e1663"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ec6a3cce-3eca-4020-8809-a7a1875e1663",
+      "profileUrls": []
+    },
+    "ocd-person_16ded3c5-7034-4910-b5d1-76efa7b2f02f": {
+      "displayName": "Carolyn Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/16ded3c5-7034-4910-b5d1-76efa7b2f02f",
+      "email": "h1@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16ded3c5-7034-4910-b5d1-76efa7b2f02f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/16ded3c5-7034-4910-b5d1-76efa7b2f02f",
+      "profileUrls": []
+    },
+    "ocd-person_17fd494d-905d-4c82-a828-6d975cbf02f3": {
+      "displayName": "Chuck Moseley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/17fd494d-905d-4c82-a828-6d975cbf02f3",
+      "email": "h10@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17fd494d-905d-4c82-a828-6d975cbf02f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/17fd494d-905d-4c82-a828-6d975cbf02f3",
+      "profileUrls": []
+    },
+    "ocd-person_8db4d04c-3afe-44c1-940b-7761cd035800": {
+      "displayName": "Cherrish Pryor",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8db4d04c-3afe-44c1-940b-7761cd035800",
+      "email": "h94@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8db4d04c-3afe-44c1-940b-7761cd035800"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8db4d04c-3afe-44c1-940b-7761cd035800",
+      "profileUrls": []
+    },
+    "ocd-person_a2b2e61b-e27c-4ead-8c81-6703ea817037": {
+      "displayName": "Chris Campbell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a2b2e61b-e27c-4ead-8c81-6703ea817037",
+      "email": "h26@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a2b2e61b-e27c-4ead-8c81-6703ea817037"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a2b2e61b-e27c-4ead-8c81-6703ea817037",
+      "profileUrls": []
+    },
+    "ocd-person_dc07e0d2-7372-46c2-967c-878ec522879d": {
+      "displayName": "Chris Garten",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc07e0d2-7372-46c2-967c-878ec522879d",
+      "email": "s45@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc07e0d2-7372-46c2-967c-878ec522879d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/dc07e0d2-7372-46c2-967c-878ec522879d",
+      "profileUrls": []
+    },
+    "ocd-person_8f56f62b-e700-4fdc-b35a-bba408d3e6cf": {
+      "displayName": "Chris Jeter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f56f62b-e700-4fdc-b35a-bba408d3e6cf",
+      "email": "h88@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f56f62b-e700-4fdc-b35a-bba408d3e6cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8f56f62b-e700-4fdc-b35a-bba408d3e6cf",
+      "profileUrls": []
+    },
+    "ocd-person_35824e09-976c-44b7-9825-0787030f0e4e": {
+      "displayName": "Chris Judy",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/35824e09-976c-44b7-9825-0787030f0e4e",
+      "email": "h83@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/35824e09-976c-44b7-9825-0787030f0e4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/35824e09-976c-44b7-9825-0787030f0e4e",
+      "profileUrls": []
+    },
+    "ocd-person_f1571a79-9c64-42b2-82d2-ec9f512722eb": {
+      "displayName": "Chris May",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1571a79-9c64-42b2-82d2-ec9f512722eb",
+      "email": "h65@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1571a79-9c64-42b2-82d2-ec9f512722eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f1571a79-9c64-42b2-82d2-ec9f512722eb",
+      "profileUrls": []
+    },
+    "ocd-person_e3cfa300-8d75-4217-9cc4-371aca7f77dd": {
+      "displayName": "Cindy Ledbetter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e3cfa300-8d75-4217-9cc4-371aca7f77dd",
+      "email": "h75@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e3cfa300-8d75-4217-9cc4-371aca7f77dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e3cfa300-8d75-4217-9cc4-371aca7f77dd",
+      "profileUrls": []
+    },
+    "ocd-person_e4588f99-2084-4b0f-9260-f73a8f6aeb62": {
+      "displayName": "Cory Criswell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4588f99-2084-4b0f-9260-f73a8f6aeb62",
+      "email": "h54@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4588f99-2084-4b0f-9260-f73a8f6aeb62"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e4588f99-2084-4b0f-9260-f73a8f6aeb62",
+      "profileUrls": []
+    },
+    "ocd-person_006e6bcf-0a2c-4eef-92e3-44714f31aa4e": {
+      "displayName": "Craig Haggard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/006e6bcf-0a2c-4eef-92e3-44714f31aa4e",
+      "email": "h57@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/006e6bcf-0a2c-4eef-92e3-44714f31aa4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/006e6bcf-0a2c-4eef-92e3-44714f31aa4e",
+      "profileUrls": []
+    },
+    "ocd-person_d9c1cb89-9943-4afd-9353-8c771dcac356": {
+      "displayName": "Craig Snow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9c1cb89-9943-4afd-9353-8c771dcac356",
+      "email": "h22@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9c1cb89-9943-4afd-9353-8c771dcac356"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d9c1cb89-9943-4afd-9353-8c771dcac356",
+      "profileUrls": []
+    },
+    "ocd-person_f15e7d77-05df-4875-88a3-0a1aa40822ec": {
+      "displayName": "Cyndi Carrasco",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f15e7d77-05df-4875-88a3-0a1aa40822ec",
+      "email": "s36@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f15e7d77-05df-4875-88a3-0a1aa40822ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/f15e7d77-05df-4875-88a3-0a1aa40822ec",
+      "profileUrls": []
+    },
+    "ocd-person_da8afc87-2b9a-4544-8fb9-2f03f426a451": {
+      "displayName": "Dale DeVon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/da8afc87-2b9a-4544-8fb9-2f03f426a451",
+      "email": "h5@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da8afc87-2b9a-4544-8fb9-2f03f426a451"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/da8afc87-2b9a-4544-8fb9-2f03f426a451",
+      "profileUrls": []
+    },
+    "ocd-person_bb961150-43c0-4535-bc67-a63127c90047": {
+      "displayName": "Dan Dernulc",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bb961150-43c0-4535-bc67-a63127c90047",
+      "email": "s1@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bb961150-43c0-4535-bc67-a63127c90047"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bb961150-43c0-4535-bc67-a63127c90047",
+      "profileUrls": []
+    },
+    "ocd-person_7403f289-e044-47ad-b594-05d174ec486e": {
+      "displayName": "Danny Lopez",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7403f289-e044-47ad-b594-05d174ec486e",
+      "email": "h39@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7403f289-e044-47ad-b594-05d174ec486e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7403f289-e044-47ad-b594-05d174ec486e",
+      "profileUrls": []
+    },
+    "ocd-person_06fded2a-c138-46b5-9966-7662c0f28c41": {
+      "displayName": "Daryl Schmitt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "48",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/06fded2a-c138-46b5-9966-7662c0f28c41",
+      "email": "s48@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/06fded2a-c138-46b5-9966-7662c0f28c41"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/06fded2a-c138-46b5-9966-7662c0f28c41",
+      "profileUrls": []
+    },
+    "ocd-person_e1599f41-bd7d-45c4-8a43-c25d8b519f53": {
+      "displayName": "Dave Hall",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1599f41-bd7d-45c4-8a43-c25d8b519f53",
+      "email": "h62@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1599f41-bd7d-45c4-8a43-c25d8b519f53"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e1599f41-bd7d-45c4-8a43-c25d8b519f53",
+      "profileUrls": []
+    },
+    "ocd-person_ed771fd3-4bd9-4c99-bb42-4bd9f5d1ff8d": {
+      "displayName": "Dave Heine",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed771fd3-4bd9-4c99-bb42-4bd9f5d1ff8d",
+      "email": "h85@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed771fd3-4bd9-4c99-bb42-4bd9f5d1ff8d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ed771fd3-4bd9-4c99-bb42-4bd9f5d1ff8d",
+      "profileUrls": []
+    },
+    "ocd-person_a080b584-c899-4694-a797-73cca22610fe": {
+      "displayName": "David Abbott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a080b584-c899-4694-a797-73cca22610fe",
+      "email": "h18@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a080b584-c899-4694-a797-73cca22610fe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a080b584-c899-4694-a797-73cca22610fe",
+      "profileUrls": []
+    },
+    "ocd-person_1fad6d9f-7d2c-4b2e-a74f-26a2ea44f371": {
+      "displayName": "David Niezgodski",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1fad6d9f-7d2c-4b2e-a74f-26a2ea44f371",
+      "email": "s10@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1fad6d9f-7d2c-4b2e-a74f-26a2ea44f371"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1fad6d9f-7d2c-4b2e-a74f-26a2ea44f371",
+      "profileUrls": []
+    },
+    "ocd-person_5b58dd7d-acb3-4554-9e4e-c1281155f4ab": {
+      "displayName": "Doug Miller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5b58dd7d-acb3-4554-9e4e-c1281155f4ab",
+      "email": "h48@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5b58dd7d-acb3-4554-9e4e-c1281155f4ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5b58dd7d-acb3-4554-9e4e-c1281155f4ab",
+      "profileUrls": []
+    },
+    "ocd-person_e0aaea95-033f-49d8-9be6-3875fc3b8efe": {
+      "displayName": "Earl Harris",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0aaea95-033f-49d8-9be6-3875fc3b8efe",
+      "email": "h2@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0aaea95-033f-49d8-9be6-3875fc3b8efe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e0aaea95-033f-49d8-9be6-3875fc3b8efe",
+      "profileUrls": []
+    },
+    "ocd-person_ce2c81c3-e2d6-4394-b960-8787d896bfe5": {
+      "displayName": "Ed Charbonneau",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce2c81c3-e2d6-4394-b960-8787d896bfe5",
+      "email": "s5@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce2c81c3-e2d6-4394-b960-8787d896bfe5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ce2c81c3-e2d6-4394-b960-8787d896bfe5",
+      "profileUrls": []
+    },
+    "ocd-person_3fbcc2a9-c620-456c-b38f-03e0f9063c3f": {
+      "displayName": "Ed Soliday",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3fbcc2a9-c620-456c-b38f-03e0f9063c3f",
+      "email": "h4@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3fbcc2a9-c620-456c-b38f-03e0f9063c3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3fbcc2a9-c620-456c-b38f-03e0f9063c3f",
+      "profileUrls": []
+    },
+    "ocd-person_d01b6bbc-9c5e-4479-afd6-3e7410946367": {
+      "displayName": "Ed Clere",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d01b6bbc-9c5e-4479-afd6-3e7410946367",
+      "email": "h72@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d01b6bbc-9c5e-4479-afd6-3e7410946367"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d01b6bbc-9c5e-4479-afd6-3e7410946367",
+      "profileUrls": []
+    },
+    "ocd-person_45d8ea46-0d3f-4a80-bf4e-ca016bd458a8": {
+      "displayName": "Ed DeLaney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/45d8ea46-0d3f-4a80-bf4e-ca016bd458a8",
+      "email": "h86@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45d8ea46-0d3f-4a80-bf4e-ca016bd458a8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/45d8ea46-0d3f-4a80-bf4e-ca016bd458a8",
+      "profileUrls": []
+    },
+    "ocd-person_fafeb171-4592-4254-bb59-788745371b7b": {
+      "displayName": "Elizabeth Rowray",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fafeb171-4592-4254-bb59-788745371b7b",
+      "email": "h35@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fafeb171-4592-4254-bb59-788745371b7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fafeb171-4592-4254-bb59-788745371b7b",
+      "profileUrls": []
+    },
+    "ocd-person_2d517236-2a88-435f-bc1f-ce09de86c6f9": {
+      "displayName": "Eric Bassler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d517236-2a88-435f-bc1f-ce09de86c6f9",
+      "email": "s39@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d517236-2a88-435f-bc1f-ce09de86c6f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2d517236-2a88-435f-bc1f-ce09de86c6f9",
+      "profileUrls": []
+    },
+    "ocd-person_a7974310-0d01-4bc1-9c14-29561ec68a60": {
+      "displayName": "Eric Koch",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7974310-0d01-4bc1-9c14-29561ec68a60",
+      "email": "s44@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7974310-0d01-4bc1-9c14-29561ec68a60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a7974310-0d01-4bc1-9c14-29561ec68a60",
+      "profileUrls": []
+    },
+    "ocd-person_bab7e849-4075-4199-b251-34d5f35cc157": {
+      "displayName": "Ethan Lawson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bab7e849-4075-4199-b251-34d5f35cc157",
+      "email": "h53@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bab7e849-4075-4199-b251-34d5f35cc157"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bab7e849-4075-4199-b251-34d5f35cc157",
+      "profileUrls": []
+    },
+    "ocd-person_bdae77c7-d89e-426d-b6f6-52e1a48bc87a": {
+      "displayName": "Ethan Manning",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdae77c7-d89e-426d-b6f6-52e1a48bc87a",
+      "email": "h23@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdae77c7-d89e-426d-b6f6-52e1a48bc87a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/bdae77c7-d89e-426d-b6f6-52e1a48bc87a",
+      "profileUrls": []
+    },
+    "ocd-person_ba72879f-42bd-4735-a3e0-d5edd0358f98": {
+      "displayName": "Fady Qaddoura",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba72879f-42bd-4735-a3e0-d5edd0358f98",
+      "email": "s30@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba72879f-42bd-4735-a3e0-d5edd0358f98"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ba72879f-42bd-4735-a3e0-d5edd0358f98",
+      "profileUrls": []
+    },
+    "ocd-person_552456a4-62fc-4f94-a9f9-1c5dd8ebe57a": {
+      "displayName": "Garrett Bascom",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/552456a4-62fc-4f94-a9f9-1c5dd8ebe57a",
+      "email": "h68@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/552456a4-62fc-4f94-a9f9-1c5dd8ebe57a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/552456a4-62fc-4f94-a9f9-1c5dd8ebe57a",
+      "profileUrls": []
+    },
+    "ocd-person_aa12c3a4-7207-4474-af92-7a1f9dcf62a3": {
+      "displayName": "Gary Byrne",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa12c3a4-7207-4474-af92-7a1f9dcf62a3",
+      "email": "s47@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa12c3a4-7207-4474-af92-7a1f9dcf62a3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aa12c3a4-7207-4474-af92-7a1f9dcf62a3",
+      "profileUrls": []
+    },
+    "ocd-person_a5c26055-cf9f-4d9c-979a-f8964c48c4da": {
+      "displayName": "Greg Goode",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5c26055-cf9f-4d9c-979a-f8964c48c4da",
+      "email": "s38@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5c26055-cf9f-4d9c-979a-f8964c48c4da"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a5c26055-cf9f-4d9c-979a-f8964c48c4da",
+      "profileUrls": []
+    },
+    "ocd-person_39798614-3cb2-40b7-adad-4f5c53ff59e5": {
+      "displayName": "Greg Taylor",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/39798614-3cb2-40b7-adad-4f5c53ff59e5",
+      "email": "s33@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/39798614-3cb2-40b7-adad-4f5c53ff59e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/39798614-3cb2-40b7-adad-4f5c53ff59e5",
+      "profileUrls": []
+    },
+    "ocd-person_0bee6f8c-db8b-4e92-8bd4-799c71c55c2c": {
+      "displayName": "Greg Walker",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bee6f8c-db8b-4e92-8bd4-799c71c55c2c",
+      "email": "s41@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bee6f8c-db8b-4e92-8bd4-799c71c55c2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0bee6f8c-db8b-4e92-8bd4-799c71c55c2c",
+      "profileUrls": []
+    },
+    "ocd-person_6bc40502-e00f-4b16-8c1d-9f5a613a4e88": {
+      "displayName": "Gregory Porter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6bc40502-e00f-4b16-8c1d-9f5a613a4e88",
+      "email": "h96@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6bc40502-e00f-4b16-8c1d-9f5a613a4e88"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6bc40502-e00f-4b16-8c1d-9f5a613a4e88",
+      "profileUrls": []
+    },
+    "ocd-person_3ee97114-199a-4084-903f-5eaa231ca656": {
+      "displayName": "Greg Steuerwald",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ee97114-199a-4084-903f-5eaa231ca656",
+      "email": "h40@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ee97114-199a-4084-903f-5eaa231ca656"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3ee97114-199a-4084-903f-5eaa231ca656",
+      "profileUrls": []
+    },
+    "ocd-person_b71e9f3a-2c59-4e18-80e6-da0a7cc51648": {
+      "displayName": "Hal Slager",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b71e9f3a-2c59-4e18-80e6-da0a7cc51648",
+      "email": "h15@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b71e9f3a-2c59-4e18-80e6-da0a7cc51648"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b71e9f3a-2c59-4e18-80e6-da0a7cc51648",
+      "profileUrls": []
+    },
+    "ocd-person_113063ff-6e21-4bf7-b9d0-f06aafc349f2": {
+      "displayName": "Heath VanNatter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/113063ff-6e21-4bf7-b9d0-f06aafc349f2",
+      "email": "h38@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/113063ff-6e21-4bf7-b9d0-f06aafc349f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/113063ff-6e21-4bf7-b9d0-f06aafc349f2",
+      "profileUrls": []
+    },
+    "ocd-person_0950736c-1a85-4534-91dd-3538759e75cf": {
+      "displayName": "Hunter Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0950736c-1a85-4534-91dd-3538759e75cf",
+      "email": "h24@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0950736c-1a85-4534-91dd-3538759e75cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0950736c-1a85-4534-91dd-3538759e75cf",
+      "profileUrls": []
+    },
+    "ocd-person_85b8c0cf-3df4-45a1-8c38-d220b7122226": {
+      "displayName": "J.D. Ford",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/85b8c0cf-3df4-45a1-8c38-d220b7122226",
+      "email": "s29@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85b8c0cf-3df4-45a1-8c38-d220b7122226"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/85b8c0cf-3df4-45a1-8c38-d220b7122226",
+      "profileUrls": []
+    },
+    "ocd-person_dcba8890-86e8-4a0c-a4a5-77b2fa98a267": {
+      "displayName": "J.D. Prescott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcba8890-86e8-4a0c-a4a5-77b2fa98a267",
+      "email": "h33@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcba8890-86e8-4a0c-a4a5-77b2fa98a267"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/dcba8890-86e8-4a0c-a4a5-77b2fa98a267",
+      "profileUrls": []
+    },
+    "ocd-person_12a4df88-7cf2-453c-9cb8-dc5d4a2f6b55": {
+      "displayName": "Jack Jordan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/12a4df88-7cf2-453c-9cb8-dc5d4a2f6b55",
+      "email": "h17@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/12a4df88-7cf2-453c-9cb8-dc5d4a2f6b55"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/12a4df88-7cf2-453c-9cb8-dc5d4a2f6b55",
+      "profileUrls": []
+    },
+    "ocd-person_d0f113c5-ffad-4c18-867b-417fea0d0a52": {
+      "displayName": "Jake Teshka",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0f113c5-ffad-4c18-867b-417fea0d0a52",
+      "email": "h7@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0f113c5-ffad-4c18-867b-417fea0d0a52"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d0f113c5-ffad-4c18-867b-417fea0d0a52",
+      "profileUrls": []
+    },
+    "ocd-person_8c8f7869-329e-4063-ab55-30e4eca00529": {
+      "displayName": "Jim Buck",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c8f7869-329e-4063-ab55-30e4eca00529",
+      "email": "s21@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c8f7869-329e-4063-ab55-30e4eca00529"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8c8f7869-329e-4063-ab55-30e4eca00529",
+      "profileUrls": []
+    },
+    "ocd-person_c2c98fe8-fef2-4d38-93f6-9eff4d591bed": {
+      "displayName": "Jim Tomes",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "49",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2c98fe8-fef2-4d38-93f6-9eff4d591bed",
+      "email": "s49@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2c98fe8-fef2-4d38-93f6-9eff4d591bed"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c2c98fe8-fef2-4d38-93f6-9eff4d591bed",
+      "profileUrls": []
+    },
+    "ocd-person_40ea5143-d0ab-4b9a-a0bc-2cc04f984888": {
+      "displayName": "Jean Leising",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/40ea5143-d0ab-4b9a-a0bc-2cc04f984888",
+      "email": "s42@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/40ea5143-d0ab-4b9a-a0bc-2cc04f984888"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/40ea5143-d0ab-4b9a-a0bc-2cc04f984888",
+      "profileUrls": []
+    },
+    "ocd-person_4267823b-aec1-452a-a040-25b337f04c54": {
+      "displayName": "Jeff Raatz",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4267823b-aec1-452a-a040-25b337f04c54",
+      "email": "s27@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4267823b-aec1-452a-a040-25b337f04c54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4267823b-aec1-452a-a040-25b337f04c54",
+      "profileUrls": []
+    },
+    "ocd-person_6835c75a-05e6-44d8-9d8b-7ee4559892b2": {
+      "displayName": "Jeff Thompson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6835c75a-05e6-44d8-9d8b-7ee4559892b2",
+      "email": "h28@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6835c75a-05e6-44d8-9d8b-7ee4559892b2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6835c75a-05e6-44d8-9d8b-7ee4559892b2",
+      "profileUrls": []
+    },
+    "ocd-person_98849cb4-9559-40c1-bd56-414eaef4e22a": {
+      "displayName": "Jenny Meltzer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/98849cb4-9559-40c1-bd56-414eaef4e22a",
+      "email": "h73@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/98849cb4-9559-40c1-bd56-414eaef4e22a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/98849cb4-9559-40c1-bd56-414eaef4e22a",
+      "profileUrls": []
+    },
+    "ocd-person_70f005b9-1417-4132-9956-ad93942ca87d": {
+      "displayName": "Jim Lucas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/70f005b9-1417-4132-9956-ad93942ca87d",
+      "email": "h69@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/70f005b9-1417-4132-9956-ad93942ca87d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/70f005b9-1417-4132-9956-ad93942ca87d",
+      "profileUrls": []
+    },
+    "ocd-person_3918dc6e-fbf5-4ea0-b62a-376729b463ec": {
+      "displayName": "Jim Pressel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3918dc6e-fbf5-4ea0-b62a-376729b463ec",
+      "email": "h20@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3918dc6e-fbf5-4ea0-b62a-376729b463ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3918dc6e-fbf5-4ea0-b62a-376729b463ec",
+      "profileUrls": []
+    },
+    "ocd-person_e2a84cfb-4ec9-4c0c-879b-27e51dbd6674": {
+      "displayName": "Joanna King",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e2a84cfb-4ec9-4c0c-879b-27e51dbd6674",
+      "email": "h49@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e2a84cfb-4ec9-4c0c-879b-27e51dbd6674"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e2a84cfb-4ec9-4c0c-879b-27e51dbd6674",
+      "profileUrls": []
+    },
+    "ocd-person_5ceabc0e-ec47-41b5-b014-5eddcdc154f3": {
+      "displayName": "John Bartlett",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ceabc0e-ec47-41b5-b014-5eddcdc154f3",
+      "email": "h95@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ceabc0e-ec47-41b5-b014-5eddcdc154f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5ceabc0e-ec47-41b5-b014-5eddcdc154f3",
+      "profileUrls": []
+    },
+    "ocd-person_d88b76c4-5b6b-4f93-9347-6ae335208679": {
+      "displayName": "Julie McGuire",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d88b76c4-5b6b-4f93-9347-6ae335208679",
+      "email": "h93@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d88b76c4-5b6b-4f93-9347-6ae335208679"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d88b76c4-5b6b-4f93-9347-6ae335208679",
+      "profileUrls": []
+    },
+    "ocd-person_df8a1659-63b2-4e11-8dce-17bce11f8162": {
+      "displayName": "Julie Olthoff",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/df8a1659-63b2-4e11-8dce-17bce11f8162",
+      "email": "h19@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df8a1659-63b2-4e11-8dce-17bce11f8162"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/df8a1659-63b2-4e11-8dce-17bce11f8162",
+      "profileUrls": []
+    },
+    "ocd-person_fc270bf0-2220-476a-ad9c-15db82d62192": {
+      "displayName": "Justin Busch",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc270bf0-2220-476a-ad9c-15db82d62192",
+      "email": "s16@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc270bf0-2220-476a-ad9c-15db82d62192"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fc270bf0-2220-476a-ad9c-15db82d62192",
+      "profileUrls": []
+    },
+    "ocd-person_0f97edaa-0f48-4c61-82dd-c70aeb05a5ff": {
+      "displayName": "Justin Moed",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f97edaa-0f48-4c61-82dd-c70aeb05a5ff",
+      "email": "h97@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f97edaa-0f48-4c61-82dd-c70aeb05a5ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0f97edaa-0f48-4c61-82dd-c70aeb05a5ff",
+      "profileUrls": []
+    },
+    "ocd-person_efa78779-f35e-49fb-8b6b-5cccd00c870a": {
+      "displayName": "Karen Engleman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/efa78779-f35e-49fb-8b6b-5cccd00c870a",
+      "email": "h70@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/efa78779-f35e-49fb-8b6b-5cccd00c870a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/efa78779-f35e-49fb-8b6b-5cccd00c870a",
+      "profileUrls": []
+    },
+    "ocd-person_0b35c9d0-f21d-41a3-b7b6-15759df5bc59": {
+      "displayName": "Kendell Culp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b35c9d0-f21d-41a3-b7b6-15759df5bc59",
+      "email": "h16@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b35c9d0-f21d-41a3-b7b6-15759df5bc59"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0b35c9d0-f21d-41a3-b7b6-15759df5bc59",
+      "profileUrls": []
+    },
+    "ocd-person_a67ee82c-450c-49ed-8862-f58e34a3dfbb": {
+      "displayName": "Kyle Miller",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a67ee82c-450c-49ed-8862-f58e34a3dfbb",
+      "email": "h82@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a67ee82c-450c-49ed-8862-f58e34a3dfbb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a67ee82c-450c-49ed-8862-f58e34a3dfbb",
+      "profileUrls": []
+    },
+    "ocd-person_b5d0a278-d77b-49fe-88d4-2bd473055144": {
+      "displayName": "Kyle Pierce",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5d0a278-d77b-49fe-88d4-2bd473055144",
+      "email": "h36@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5d0a278-d77b-49fe-88d4-2bd473055144"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b5d0a278-d77b-49fe-88d4-2bd473055144",
+      "profileUrls": []
+    },
+    "ocd-person_da010a7d-0344-48cb-b9ba-2eca71007cc6": {
+      "displayName": "Kyle Walker",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/da010a7d-0344-48cb-b9ba-2eca71007cc6",
+      "email": "s31@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/da010a7d-0344-48cb-b9ba-2eca71007cc6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/da010a7d-0344-48cb-b9ba-2eca71007cc6",
+      "profileUrls": []
+    },
+    "ocd-person_6c8d86c3-4157-4673-a7d9-524c9d49f859": {
+      "displayName": "La Keisha Jackson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c8d86c3-4157-4673-a7d9-524c9d49f859",
+      "email": "s34@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c8d86c3-4157-4673-a7d9-524c9d49f859"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6c8d86c3-4157-4673-a7d9-524c9d49f859",
+      "profileUrls": []
+    },
+    "ocd-person_b5f001ff-6e60-49b9-b074-bb83139410b4": {
+      "displayName": "Linda Rogers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5f001ff-6e60-49b9-b074-bb83139410b4",
+      "email": "s11@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5f001ff-6e60-49b9-b074-bb83139410b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b5f001ff-6e60-49b9-b074-bb83139410b4",
+      "profileUrls": []
+    },
+    "ocd-person_62c64f60-2fb9-4edc-86ee-6c0d7cccff75": {
+      "displayName": "Lindsay Patterson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/62c64f60-2fb9-4edc-86ee-6c0d7cccff75",
+      "email": "h55@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/62c64f60-2fb9-4edc-86ee-6c0d7cccff75"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/62c64f60-2fb9-4edc-86ee-6c0d7cccff75",
+      "profileUrls": []
+    },
+    "ocd-person_d9013459-1dea-46ee-bdd5-5b2874b76e0a": {
+      "displayName": "Liz Brown",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9013459-1dea-46ee-bdd5-5b2874b76e0a",
+      "email": "s15@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9013459-1dea-46ee-bdd5-5b2874b76e0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d9013459-1dea-46ee-bdd5-5b2874b76e0a",
+      "profileUrls": []
+    },
+    "ocd-person_a48f9631-3436-4445-b8fc-87c143f373cd": {
+      "displayName": "Lonnie Randolph",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a48f9631-3436-4445-b8fc-87c143f373cd",
+      "email": "s2@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a48f9631-3436-4445-b8fc-87c143f373cd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a48f9631-3436-4445-b8fc-87c143f373cd",
+      "profileUrls": []
+    },
+    "ocd-person_4647c4f2-f1d1-4151-a85a-74db23a7fb5d": {
+      "displayName": "Lori Goss-Reaves",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4647c4f2-f1d1-4151-a85a-74db23a7fb5d",
+      "email": "h31@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4647c4f2-f1d1-4151-a85a-74db23a7fb5d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4647c4f2-f1d1-4151-a85a-74db23a7fb5d",
+      "profileUrls": []
+    },
+    "ocd-person_3568c1ff-87a5-4121-a468-ced11a824691": {
+      "displayName": "Lorissa Sweet",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3568c1ff-87a5-4121-a468-ced11a824691",
+      "email": "h50@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3568c1ff-87a5-4121-a468-ced11a824691"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3568c1ff-87a5-4121-a468-ced11a824691",
+      "profileUrls": []
+    },
+    "ocd-person_38ca634d-bbf0-42f3-bf01-4d6cdcb84bbd": {
+      "displayName": "Mark Genda",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/38ca634d-bbf0-42f3-bf01-4d6cdcb84bbd",
+      "email": "h41@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38ca634d-bbf0-42f3-bf01-4d6cdcb84bbd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/38ca634d-bbf0-42f3-bf01-4d6cdcb84bbd",
+      "profileUrls": []
+    },
+    "ocd-person_c553dcc6-1c2c-49d8-be04-e89e4d123d8b": {
+      "displayName": "Mark Spencer",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c553dcc6-1c2c-49d8-be04-e89e4d123d8b",
+      "email": "s3@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c553dcc6-1c2c-49d8-be04-e89e4d123d8b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c553dcc6-1c2c-49d8-be04-e89e4d123d8b",
+      "profileUrls": []
+    },
+    "ocd-person_1b9ddafb-fca9-4924-b565-d651c2ca133b": {
+      "displayName": "Martin Carbaugh",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b9ddafb-fca9-4924-b565-d651c2ca133b",
+      "email": "h81@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b9ddafb-fca9-4924-b565-d651c2ca133b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1b9ddafb-fca9-4924-b565-d651c2ca133b",
+      "profileUrls": []
+    },
+    "ocd-person_1f2380f8-be03-4499-a72a-8dac376d6aaa": {
+      "displayName": "Matt Commons",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f2380f8-be03-4499-a72a-8dac376d6aaa",
+      "email": "h13@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f2380f8-be03-4499-a72a-8dac376d6aaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/1f2380f8-be03-4499-a72a-8dac376d6aaa",
+      "profileUrls": []
+    },
+    "ocd-person_be7ad6b3-da1b-4b8d-b41b-6b6e48a9bdfa": {
+      "displayName": "Matt Hostettler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/be7ad6b3-da1b-4b8d-b41b-6b6e48a9bdfa",
+      "email": "h64@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be7ad6b3-da1b-4b8d-b41b-6b6e48a9bdfa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/be7ad6b3-da1b-4b8d-b41b-6b6e48a9bdfa",
+      "profileUrls": []
+    },
+    "ocd-person_423b3123-c1b6-4e2f-92f4-5610130de844": {
+      "displayName": "Matt Lehman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/423b3123-c1b6-4e2f-92f4-5610130de844",
+      "email": "h79@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/423b3123-c1b6-4e2f-92f4-5610130de844"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/423b3123-c1b6-4e2f-92f4-5610130de844",
+      "profileUrls": []
+    },
+    "ocd-person_c66bcc9b-d5e6-478b-b11e-25be7f4e0aaa": {
+      "displayName": "Matt Pierce",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c66bcc9b-d5e6-478b-b11e-25be7f4e0aaa",
+      "email": "h61@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c66bcc9b-d5e6-478b-b11e-25be7f4e0aaa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/c66bcc9b-d5e6-478b-b11e-25be7f4e0aaa",
+      "profileUrls": []
+    },
+    "ocd-person_7e493895-2f49-4a56-a4a3-f888373769b5": {
+      "displayName": "Maureen Bauer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e493895-2f49-4a56-a4a3-f888373769b5",
+      "email": "h06@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e493895-2f49-4a56-a4a3-f888373769b5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7e493895-2f49-4a56-a4a3-f888373769b5",
+      "profileUrls": []
+    },
+    "ocd-person_6ffd10c6-9fd6-4378-8841-63ce4ca88764": {
+      "displayName": "Michael Crider",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ffd10c6-9fd6-4378-8841-63ce4ca88764",
+      "email": "s28@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ffd10c6-9fd6-4378-8841-63ce4ca88764"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/6ffd10c6-9fd6-4378-8841-63ce4ca88764",
+      "profileUrls": []
+    },
+    "ocd-person_344cb784-deed-4671-94f1-0616555296e3": {
+      "displayName": "Mike Karickhoff",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/344cb784-deed-4671-94f1-0616555296e3",
+      "email": "h30@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/344cb784-deed-4671-94f1-0616555296e3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/344cb784-deed-4671-94f1-0616555296e3",
+      "profileUrls": []
+    },
+    "ocd-person_01bb6149-aa0f-457f-b759-1338b6c8ae5f": {
+      "displayName": "Mike Young",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/01bb6149-aa0f-457f-b759-1338b6c8ae5f",
+      "email": "s35@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01bb6149-aa0f-457f-b759-1338b6c8ae5f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/01bb6149-aa0f-457f-b759-1338b6c8ae5f",
+      "profileUrls": []
+    },
+    "ocd-person_7580d002-efd7-461a-80ee-06c82ab0db71": {
+      "displayName": "Michelle Davis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7580d002-efd7-461a-80ee-06c82ab0db71",
+      "email": "h58@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7580d002-efd7-461a-80ee-06c82ab0db71"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7580d002-efd7-461a-80ee-06c82ab0db71",
+      "profileUrls": []
+    },
+    "ocd-person_14aac431-636f-483e-ac39-bf45be53af2f": {
+      "displayName": "Mike Andrade",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/14aac431-636f-483e-ac39-bf45be53af2f",
+      "email": "h12@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/14aac431-636f-483e-ac39-bf45be53af2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/14aac431-636f-483e-ac39-bf45be53af2f",
+      "profileUrls": []
+    },
+    "ocd-person_2ca76c73-5db4-499b-b718-c83294b5f68e": {
+      "displayName": "Mike Aylesworth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ca76c73-5db4-499b-b718-c83294b5f68e",
+      "email": "h11@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ca76c73-5db4-499b-b718-c83294b5f68e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2ca76c73-5db4-499b-b718-c83294b5f68e",
+      "profileUrls": []
+    },
+    "ocd-person_9569c3da-b86b-4b33-a9ad-8d6174323569": {
+      "displayName": "Mike Bohacek",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/9569c3da-b86b-4b33-a9ad-8d6174323569",
+      "email": "s8@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9569c3da-b86b-4b33-a9ad-8d6174323569"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/9569c3da-b86b-4b33-a9ad-8d6174323569",
+      "profileUrls": []
+    },
+    "ocd-person_01cb22d6-e0f5-478e-99b2-801ffbf32d2b": {
+      "displayName": "Mike Gaskill",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/01cb22d6-e0f5-478e-99b2-801ffbf32d2b",
+      "email": "s25@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01cb22d6-e0f5-478e-99b2-801ffbf32d2b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/01cb22d6-e0f5-478e-99b2-801ffbf32d2b",
+      "profileUrls": []
+    },
+    "ocd-person_30a1de33-efbb-41e1-bf59-bf8171089a3a": {
+      "displayName": "Mitch Gore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/30a1de33-efbb-41e1-bf59-bf8171089a3a",
+      "email": "h89@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/30a1de33-efbb-41e1-bf59-bf8171089a3a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/30a1de33-efbb-41e1-bf59-bf8171089a3a",
+      "profileUrls": []
+    },
+    "ocd-person_b5f773c4-4e25-4fac-b905-5aca0023100d": {
+      "displayName": "Nick McKinley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5f773c4-4e25-4fac-b905-5aca0023100d",
+      "email": "s17@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5f773c4-4e25-4fac-b905-5aca0023100d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b5f773c4-4e25-4fac-b905-5aca0023100d",
+      "profileUrls": []
+    },
+    "ocd-person_0acb3367-1e1e-404e-89c8-82e3c6754235": {
+      "displayName": "Peggy Mayfield",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0acb3367-1e1e-404e-89c8-82e3c6754235",
+      "email": "h60@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0acb3367-1e1e-404e-89c8-82e3c6754235"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0acb3367-1e1e-404e-89c8-82e3c6754235",
+      "profileUrls": []
+    },
+    "ocd-person_d1e89034-ef4a-4a10-b16d-16dc617dcdf1": {
+      "displayName": "Phil GiaQuinta",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1e89034-ef4a-4a10-b16d-16dc617dcdf1",
+      "email": "h80@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1e89034-ef4a-4a10-b16d-16dc617dcdf1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d1e89034-ef4a-4a10-b16d-16dc617dcdf1",
+      "profileUrls": []
+    },
+    "ocd-person_4c9685ab-f2a4-46e0-980a-699bb01d26cf": {
+      "displayName": "Ragen Hatcher",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4c9685ab-f2a4-46e0-980a-699bb01d26cf",
+      "email": "h3@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4c9685ab-f2a4-46e0-980a-699bb01d26cf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4c9685ab-f2a4-46e0-980a-699bb01d26cf",
+      "profileUrls": []
+    },
+    "ocd-person_acd45b79-7930-459f-8118-70b9574ba481": {
+      "displayName": "Randy Maxwell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/acd45b79-7930-459f-8118-70b9574ba481",
+      "email": "s43@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/acd45b79-7930-459f-8118-70b9574ba481"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/acd45b79-7930-459f-8118-70b9574ba481",
+      "profileUrls": []
+    },
+    "ocd-person_74acd892-bd86-453a-8a48-87954ad68c19": {
+      "displayName": "Randy Novak",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/74acd892-bd86-453a-8a48-87954ad68c19",
+      "email": "h9@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/74acd892-bd86-453a-8a48-87954ad68c19"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/74acd892-bd86-453a-8a48-87954ad68c19",
+      "profileUrls": []
+    },
+    "ocd-person_8b2a92f1-4b70-4dfc-8f4f-789aca1b5e8b": {
+      "displayName": "Reneé Pack",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b2a92f1-4b70-4dfc-8f4f-789aca1b5e8b",
+      "email": "h92@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b2a92f1-4b70-4dfc-8f4f-789aca1b5e8b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/8b2a92f1-4b70-4dfc-8f4f-789aca1b5e8b",
+      "profileUrls": []
+    },
+    "ocd-person_0b243d61-c607-4711-bc54-aecc21281540": {
+      "displayName": "Rick Niemeyer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b243d61-c607-4711-bc54-aecc21281540",
+      "email": "s6@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b243d61-c607-4711-bc54-aecc21281540"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0b243d61-c607-4711-bc54-aecc21281540",
+      "profileUrls": []
+    },
+    "ocd-person_cd2f0bde-b248-4ba3-81ad-042acd7d60c8": {
+      "displayName": "Robb Greene",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd2f0bde-b248-4ba3-81ad-042acd7d60c8",
+      "email": "h47@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd2f0bde-b248-4ba3-81ad-042acd7d60c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/cd2f0bde-b248-4ba3-81ad-042acd7d60c8",
+      "profileUrls": []
+    },
+    "ocd-person_3d215bfb-c08a-47f0-91d3-eb114b33c56d": {
+      "displayName": "Bob Behning",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d215bfb-c08a-47f0-91d3-eb114b33c56d",
+      "email": "h91@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d215bfb-c08a-47f0-91d3-eb114b33c56d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/3d215bfb-c08a-47f0-91d3-eb114b33c56d",
+      "profileUrls": []
+    },
+    "ocd-person_791928fe-00bb-46bf-9b57-36b7a40e0250": {
+      "displayName": "Bob Heaton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/791928fe-00bb-46bf-9b57-36b7a40e0250",
+      "email": "h46@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/791928fe-00bb-46bf-9b57-36b7a40e0250"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/791928fe-00bb-46bf-9b57-36b7a40e0250",
+      "profileUrls": []
+    },
+    "ocd-person_20851625-bc7c-41ed-841e-27af062bc03e": {
+      "displayName": "Bob Morris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/20851625-bc7c-41ed-841e-27af062bc03e",
+      "email": "h84@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20851625-bc7c-41ed-841e-27af062bc03e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/20851625-bc7c-41ed-841e-27af062bc03e",
+      "profileUrls": []
+    },
+    "ocd-person_d15f8f7e-148b-47fc-858d-84ad23347f64": {
+      "displayName": "Robin Shackleford",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d15f8f7e-148b-47fc-858d-84ad23347f64",
+      "email": "h98@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d15f8f7e-148b-47fc-858d-84ad23347f64"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d15f8f7e-148b-47fc-858d-84ad23347f64",
+      "profileUrls": []
+    },
+    "ocd-person_4058ba4c-30a9-46a7-80a1-1f3de1e44a2f": {
+      "displayName": "Rodney Pol",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4058ba4c-30a9-46a7-80a1-1f3de1e44a2f",
+      "email": "s4@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4058ba4c-30a9-46a7-80a1-1f3de1e44a2f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/4058ba4c-30a9-46a7-80a1-1f3de1e44a2f",
+      "profileUrls": []
+    },
+    "ocd-person_766cf9c2-a001-49a1-8fba-075a0510767d": {
+      "displayName": "Rod Bray",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/766cf9c2-a001-49a1-8fba-075a0510767d",
+      "email": "s37@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/766cf9c2-a001-49a1-8fba-075a0510767d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/766cf9c2-a001-49a1-8fba-075a0510767d",
+      "profileUrls": []
+    },
+    "ocd-person_91572a47-dcdf-4be5-8fec-99630da33a39": {
+      "displayName": "Ron Alting",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/91572a47-dcdf-4be5-8fec-99630da33a39",
+      "email": "s22@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/91572a47-dcdf-4be5-8fec-99630da33a39"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/91572a47-dcdf-4be5-8fec-99630da33a39",
+      "profileUrls": []
+    },
+    "ocd-person_16b01fca-3a93-41a3-ad6a-f2bf9209ddf7": {
+      "displayName": "Ryan Dvorak",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/16b01fca-3a93-41a3-ad6a-f2bf9209ddf7",
+      "email": "h8@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16b01fca-3a93-41a3-ad6a-f2bf9209ddf7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/16b01fca-3a93-41a3-ad6a-f2bf9209ddf7",
+      "profileUrls": []
+    },
+    "ocd-person_d96c807a-9e72-4861-bca4-67d787cbf49f": {
+      "displayName": "Ryan Lauer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d96c807a-9e72-4861-bca4-67d787cbf49f",
+      "email": "h59@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d96c807a-9e72-4861-bca4-67d787cbf49f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d96c807a-9e72-4861-bca4-67d787cbf49f",
+      "profileUrls": []
+    },
+    "ocd-person_010e5ebe-683c-4fe2-9696-46f7f0b4bea6": {
+      "displayName": "Ryan Mishler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/010e5ebe-683c-4fe2-9696-46f7f0b4bea6",
+      "email": "s9@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/010e5ebe-683c-4fe2-9696-46f7f0b4bea6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/010e5ebe-683c-4fe2-9696-46f7f0b4bea6",
+      "profileUrls": []
+    },
+    "ocd-person_75d45200-93a5-45b7-90c2-9b3014d7f827": {
+      "displayName": "Scott Alexander",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/75d45200-93a5-45b7-90c2-9b3014d7f827",
+      "email": "s26@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75d45200-93a5-45b7-90c2-9b3014d7f827"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/75d45200-93a5-45b7-90c2-9b3014d7f827",
+      "profileUrls": []
+    },
+    "ocd-person_7aea558c-2623-446e-9870-9ee2b8fe5e47": {
+      "displayName": "Scott Baldwin",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/7aea558c-2623-446e-9870-9ee2b8fe5e47",
+      "email": "s20@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7aea558c-2623-446e-9870-9ee2b8fe5e47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/7aea558c-2623-446e-9870-9ee2b8fe5e47",
+      "profileUrls": []
+    },
+    "ocd-person_2a0b391a-a59d-4b7f-907b-87980c2714d8": {
+      "displayName": "Shane Lindauer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a0b391a-a59d-4b7f-907b-87980c2714d8",
+      "email": "h63@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a0b391a-a59d-4b7f-907b-87980c2714d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/2a0b391a-a59d-4b7f-907b-87980c2714d8",
+      "profileUrls": []
+    },
+    "ocd-person_68f44f31-ba0b-4641-a656-f05e91c02cd8": {
+      "displayName": "Sheila Klinker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/68f44f31-ba0b-4641-a656-f05e91c02cd8",
+      "email": "h27@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/68f44f31-ba0b-4641-a656-f05e91c02cd8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/68f44f31-ba0b-4641-a656-f05e91c02cd8",
+      "profileUrls": []
+    },
+    "ocd-person_872447dd-3b06-421e-af8c-25ea68aa5ae4": {
+      "displayName": "Shelli Yoder",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/872447dd-3b06-421e-af8c-25ea68aa5ae4",
+      "email": "s40@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/872447dd-3b06-421e-af8c-25ea68aa5ae4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/872447dd-3b06-421e-af8c-25ea68aa5ae4",
+      "profileUrls": []
+    },
+    "ocd-person_5f8f629e-daed-4a92-ab9b-98c4127d8a0e": {
+      "displayName": "Spencer Deery",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5f8f629e-daed-4a92-ab9b-98c4127d8a0e",
+      "email": "s23@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5f8f629e-daed-4a92-ab9b-98c4127d8a0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5f8f629e-daed-4a92-ab9b-98c4127d8a0e",
+      "profileUrls": []
+    },
+    "ocd-person_b2c735b9-54fb-4e12-9fef-36ffda822b43": {
+      "displayName": "Stacey Donato",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2c735b9-54fb-4e12-9fef-36ffda822b43",
+      "email": "s18@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2c735b9-54fb-4e12-9fef-36ffda822b43"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b2c735b9-54fb-4e12-9fef-36ffda822b43",
+      "profileUrls": []
+    },
+    "ocd-person_df749cfb-56e8-482f-bf4b-183a1fb52594": {
+      "displayName": "Steve Bartels",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/df749cfb-56e8-482f-bf4b-183a1fb52594",
+      "email": "h74@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df749cfb-56e8-482f-bf4b-183a1fb52594"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/df749cfb-56e8-482f-bf4b-183a1fb52594",
+      "profileUrls": []
+    },
+    "ocd-person_98feacbe-3be5-407e-a437-66d65a836a5e": {
+      "displayName": "Sue Errington",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/98feacbe-3be5-407e-a437-66d65a836a5e",
+      "email": "h34@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/98feacbe-3be5-407e-a437-66d65a836a5e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/98feacbe-3be5-407e-a437-66d65a836a5e",
+      "profileUrls": []
+    },
+    "ocd-person_a0b2ce58-2c2d-4b71-a9e2-7b8ae153d53f": {
+      "displayName": "Sue Glick",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0b2ce58-2c2d-4b71-a9e2-7b8ae153d53f",
+      "email": "s13@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0b2ce58-2c2d-4b71-a9e2-7b8ae153d53f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a0b2ce58-2c2d-4b71-a9e2-7b8ae153d53f",
+      "profileUrls": []
+    },
+    "ocd-person_87eb34dc-70d6-4614-a871-568a836ff552": {
+      "displayName": "Tim O'Brien",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/87eb34dc-70d6-4614-a871-568a836ff552",
+      "email": "h78@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/87eb34dc-70d6-4614-a871-568a836ff552"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/87eb34dc-70d6-4614-a871-568a836ff552",
+      "profileUrls": []
+    },
+    "ocd-person_fb16b382-4ca4-47c2-abaf-3c6e72f5a780": {
+      "displayName": "Tim Yocum",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb16b382-4ca4-47c2-abaf-3c6e72f5a780",
+      "email": "h42@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb16b382-4ca4-47c2-abaf-3c6e72f5a780"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fb16b382-4ca4-47c2-abaf-3c6e72f5a780",
+      "profileUrls": []
+    },
+    "ocd-person_fbcd4d2c-32c6-4c97-837b-4e4ed80c43df": {
+      "displayName": "Tim Wesco",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/fbcd4d2c-32c6-4c97-837b-4e4ed80c43df",
+      "email": "h21@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fbcd4d2c-32c6-4c97-837b-4e4ed80c43df"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/fbcd4d2c-32c6-4c97-837b-4e4ed80c43df",
+      "profileUrls": []
+    },
+    "ocd-person_d2667b82-c381-495d-b533-c70a9ae92ec0": {
+      "displayName": "Todd Huston",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d2667b82-c381-495d-b533-c70a9ae92ec0",
+      "email": "h37@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d2667b82-c381-495d-b533-c70a9ae92ec0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/d2667b82-c381-495d-b533-c70a9ae92ec0",
+      "profileUrls": []
+    },
+    "ocd-person_e75ceaff-b623-4887-90a3-2b5328d184c5": {
+      "displayName": "Tony Isa",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/e75ceaff-b623-4887-90a3-2b5328d184c5",
+      "email": "h51@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e75ceaff-b623-4887-90a3-2b5328d184c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/e75ceaff-b623-4887-90a3-2b5328d184c5",
+      "profileUrls": []
+    },
+    "ocd-person_0f97a586-0089-4eb8-86c1-40f42bc1f594": {
+      "displayName": "Tonya Pfaff",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f97a586-0089-4eb8-86c1-40f42bc1f594",
+      "email": "h43@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f97a586-0089-4eb8-86c1-40f42bc1f594"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0f97a586-0089-4eb8-86c1-40f42bc1f594",
+      "profileUrls": []
+    },
+    "ocd-person_aa948d0d-f7d1-4a11-a58b-986b0d61ebf7": {
+      "displayName": "Travis Holdman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa948d0d-f7d1-4a11-a58b-986b0d61ebf7",
+      "email": "s19@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa948d0d-f7d1-4a11-a58b-986b0d61ebf7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/aa948d0d-f7d1-4a11-a58b-986b0d61ebf7",
+      "profileUrls": []
+    },
+    "ocd-person_5e19b0fa-7bdc-4732-826c-adf5fbad4e21": {
+      "displayName": "Tyler Johnson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e19b0fa-7bdc-4732-826c-adf5fbad4e21",
+      "email": "s14@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e19b0fa-7bdc-4732-826c-adf5fbad4e21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/5e19b0fa-7bdc-4732-826c-adf5fbad4e21",
+      "profileUrls": []
+    },
+    "ocd-person_51d00dd2-d18c-4d77-9ad1-710016d30448": {
+      "displayName": "Vanessa Summers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/51d00dd2-d18c-4d77-9ad1-710016d30448",
+      "email": "h99@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51d00dd2-d18c-4d77-9ad1-710016d30448"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/51d00dd2-d18c-4d77-9ad1-710016d30448",
+      "profileUrls": []
+    },
+    "ocd-person_b6be97c1-d574-443d-b493-224dcb6e2a7f": {
+      "displayName": "Vaneta Becker",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-in",
+      "district": "50",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b6be97c1-d574-443d-b493-224dcb6e2a7f",
+      "email": "s50@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b6be97c1-d574-443d-b493-224dcb6e2a7f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/b6be97c1-d574-443d-b493-224dcb6e2a7f",
+      "profileUrls": []
+    },
+    "ocd-person_86b7914b-08e6-4ac7-bcd6-b4afa4dceb09": {
+      "displayName": "Vernon Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/86b7914b-08e6-4ac7-bcd6-b4afa4dceb09",
+      "email": "h14@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86b7914b-08e6-4ac7-bcd6-b4afa4dceb09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/86b7914b-08e6-4ac7-bcd6-b4afa4dceb09",
+      "profileUrls": []
+    },
+    "ocd-person_58922dd9-3295-4d8f-a1ca-60356b1b4ad8": {
+      "displayName": "Victoria Garcia Wilburn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/58922dd9-3295-4d8f-a1ca-60356b1b4ad8",
+      "email": "h32@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/58922dd9-3295-4d8f-a1ca-60356b1b4ad8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/58922dd9-3295-4d8f-a1ca-60356b1b4ad8",
+      "profileUrls": []
+    },
+    "ocd-person_0761bcc1-6fbf-4a37-8b52-46c2bc6912fa": {
+      "displayName": "Wendy Dant Chesser",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/0761bcc1-6fbf-4a37-8b52-46c2bc6912fa",
+      "email": "h71@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0761bcc1-6fbf-4a37-8b52-46c2bc6912fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/0761bcc1-6fbf-4a37-8b52-46c2bc6912fa",
+      "profileUrls": []
+    },
+    "ocd-person_ac2c89af-df39-4057-bdeb-15ca57b7ef9f": {
+      "displayName": "Wendy McNamara",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/ac2c89af-df39-4057-bdeb-15ca57b7ef9f",
+      "email": "h76@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ac2c89af-df39-4057-bdeb-15ca57b7ef9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/ac2c89af-df39-4057-bdeb-15ca57b7ef9f",
+      "profileUrls": []
+    },
+    "ocd-person_a74de022-873d-4a31-986c-66e81356a6f2": {
+      "displayName": "Zach Payne",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-in",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a74de022-873d-4a31-986c-66e81356a6f2",
+      "email": "h66@iga.in.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a74de022-873d-4a31-986c-66e81356a6f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/in.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:18Z",
+      "id": "ocd-person/a74de022-873d-4a31-986c-66e81356a6f2",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 150,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-in",
+      "enabled": false
+    }
+  }
+}

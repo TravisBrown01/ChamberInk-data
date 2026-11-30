@@ -1,0 +1,3516 @@
+{
+  "jurisdictionId": "us-al",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 140,
+  "legislators": {
+    "ocd-person_4cb1aeb5-d822-4f2c-a7e6-ae2a132acf17": {
+      "displayName": "Adline Clarke",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Clarke_97.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4cb1aeb5-d822-4f2c-a7e6-ae2a132acf17",
+      "email": "adline.clarke@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4cb1aeb5-d822-4f2c-a7e6-ae2a132acf17"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4cb1aeb5-d822-4f2c-a7e6-ae2a132acf17",
+      "profileUrls": []
+    },
+    "ocd-person_cb2488d5-f0b6-4e9f-948b-ff7e9f4e1907": {
+      "displayName": "Alan Baker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Baker_66.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cb2488d5-f0b6-4e9f-948b-ff7e9f4e1907",
+      "email": "staterep@co.escambia.al.us",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cb2488d5-f0b6-4e9f-948b-ff7e9f4e1907"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cb2488d5-f0b6-4e9f-948b-ff7e9f4e1907",
+      "profileUrls": []
+    },
+    "ocd-person_3f96a690-e9a3-4774-8484-49a5a079b18c": {
+      "displayName": "Allen Treadaway",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Treadaway_51.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f96a690-e9a3-4774-8484-49a5a079b18c",
+      "email": "allen.treadaway@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f96a690-e9a3-4774-8484-49a5a079b18c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3f96a690-e9a3-4774-8484-49a5a079b18c",
+      "profileUrls": []
+    },
+    "ocd-person_84d43460-8578-4b85-b2ee-7f6849e270d8": {
+      "displayName": "Andrew Jones",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Jones_10.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84d43460-8578-4b85-b2ee-7f6849e270d8",
+      "email": "andrew.jones@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84d43460-8578-4b85-b2ee-7f6849e270d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84d43460-8578-4b85-b2ee-7f6849e270d8",
+      "profileUrls": []
+    },
+    "ocd-person_c128ed12-dd1b-4b5f-8c64-9d86bf9d6580": {
+      "displayName": "Andy Whitt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Whitt_6.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c128ed12-dd1b-4b5f-8c64-9d86bf9d6580",
+      "email": "andy.whitt@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c128ed12-dd1b-4b5f-8c64-9d86bf9d6580"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c128ed12-dd1b-4b5f-8c64-9d86bf9d6580",
+      "profileUrls": []
+    },
+    "ocd-person_95f7541d-5429-41aa-85e5-7fc9cf33d688": {
+      "displayName": "Anthony Daniels",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Daniels_53.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95f7541d-5429-41aa-85e5-7fc9cf33d688",
+      "email": "anthony.daniels@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95f7541d-5429-41aa-85e5-7fc9cf33d688"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95f7541d-5429-41aa-85e5-7fc9cf33d688",
+      "profileUrls": []
+    },
+    "ocd-person_15ebe01e-1447-4bdb-8dfb-e9d5948b872d": {
+      "displayName": "April Weaver",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Weaver_14.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15ebe01e-1447-4bdb-8dfb-e9d5948b872d",
+      "email": "april.weaver@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15ebe01e-1447-4bdb-8dfb-e9d5948b872d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15ebe01e-1447-4bdb-8dfb-e9d5948b872d",
+      "profileUrls": []
+    },
+    "ocd-person_02655110-0839-4b2e-9f4b-b3a43788e275": {
+      "displayName": "Arnold Mooney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Mooney_43.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/02655110-0839-4b2e-9f4b-b3a43788e275",
+      "email": "arnold.mooney@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/02655110-0839-4b2e-9f4b-b3a43788e275"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/02655110-0839-4b2e-9f4b-b3a43788e275",
+      "profileUrls": []
+    },
+    "ocd-person_b38546ec-f8fb-4e99-8e0c-46715b2e8578": {
+      "displayName": "Arthur Orr",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Orr_3.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b38546ec-f8fb-4e99-8e0c-46715b2e8578",
+      "email": "arthur.orr@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b38546ec-f8fb-4e99-8e0c-46715b2e8578"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b38546ec-f8fb-4e99-8e0c-46715b2e8578",
+      "profileUrls": []
+    },
+    "ocd-person_474c3552-b3cd-4015-ac15-3c6301a0ce0e": {
+      "displayName": "A.J. McCampbell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/McCampbell_71.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/474c3552-b3cd-4015-ac15-3c6301a0ce0e",
+      "email": "artis.mccampbell@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/474c3552-b3cd-4015-ac15-3c6301a0ce0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/474c3552-b3cd-4015-ac15-3c6301a0ce0e",
+      "profileUrls": []
+    },
+    "ocd-person_a1033b9f-f53e-46b8-ab4e-508d87e0d8e8": {
+      "displayName": "Barbara Boyd",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Boyd_32.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1033b9f-f53e-46b8-ab4e-508d87e0d8e8",
+      "email": "barbara.boyd@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1033b9f-f53e-46b8-ab4e-508d87e0d8e8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a1033b9f-f53e-46b8-ab4e-508d87e0d8e8",
+      "profileUrls": []
+    },
+    "ocd-person_375419e1-4626-4a9a-92ed-15962de5be09": {
+      "displayName": "Barbara Drummond",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Drummond_103.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/375419e1-4626-4a9a-92ed-15962de5be09",
+      "email": "drummondbarbara@comcast.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/375419e1-4626-4a9a-92ed-15962de5be09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/375419e1-4626-4a9a-92ed-15962de5be09",
+      "profileUrls": []
+    },
+    "ocd-person_a2413268-fe7d-4a14-839c-14e9723da23a": {
+      "displayName": "Ben Harrison",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Harrison_2.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a2413268-fe7d-4a14-839c-14e9723da23a",
+      "email": "ben.harrison@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a2413268-fe7d-4a14-839c-14e9723da23a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a2413268-fe7d-4a14-839c-14e9723da23a",
+      "profileUrls": []
+    },
+    "ocd-person_7da5c799-bd67-458a-b3b1-a0cdda8f474e": {
+      "displayName": "Ben Robbins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Robbins_33.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7da5c799-bd67-458a-b3b1-a0cdda8f474e",
+      "email": "ben.robbins@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7da5c799-bd67-458a-b3b1-a0cdda8f474e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7da5c799-bd67-458a-b3b1-a0cdda8f474e",
+      "profileUrls": []
+    },
+    "ocd-person_a5d0ab78-e643-4ea1-86f2-2dad948b498a": {
+      "displayName": "Berry Forte",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Forte_84.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5d0ab78-e643-4ea1-86f2-2dad948b498a",
+      "email": "berry.forte@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5d0ab78-e643-4ea1-86f2-2dad948b498a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5d0ab78-e643-4ea1-86f2-2dad948b498a",
+      "profileUrls": []
+    },
+    "ocd-person_f470053d-6f95-4ed1-b641-5d0e7b236ed5": {
+      "displayName": "Bill Lamb",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Lamb_62.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f470053d-6f95-4ed1-b641-5d0e7b236ed5",
+      "email": "lambbama@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f470053d-6f95-4ed1-b641-5d0e7b236ed5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f470053d-6f95-4ed1-b641-5d0e7b236ed5",
+      "profileUrls": []
+    },
+    "ocd-person_03d6bca3-9630-4173-a3c0-4ab4b5aaaedb": {
+      "displayName": "Bob Fincher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Fincher_37.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03d6bca3-9630-4173-a3c0-4ab4b5aaaedb",
+      "email": "rsfincher77@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03d6bca3-9630-4173-a3c0-4ab4b5aaaedb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03d6bca3-9630-4173-a3c0-4ab4b5aaaedb",
+      "profileUrls": []
+    },
+    "ocd-person_6e6d5e12-363b-42dc-b0d1-191c82aa6493": {
+      "displayName": "Bobby Singleton",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Singleton_24.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e6d5e12-363b-42dc-b0d1-191c82aa6493",
+      "email": "bsingle362@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e6d5e12-363b-42dc-b0d1-191c82aa6493"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6e6d5e12-363b-42dc-b0d1-191c82aa6493",
+      "profileUrls": []
+    },
+    "ocd-person_def57a9e-a907-4e62-b990-41dc19661c06": {
+      "displayName": "Brett Easterbrook",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Easterbrook_65.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/def57a9e-a907-4e62-b990-41dc19661c06",
+      "email": "brett.easterbrook@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/def57a9e-a907-4e62-b990-41dc19661c06"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/def57a9e-a907-4e62-b990-41dc19661c06",
+      "profileUrls": []
+    },
+    "ocd-person_aaffbe89-25dd-4454-85f7-81e4ed89c749": {
+      "displayName": "Brock Colvin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Colvin_26.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aaffbe89-25dd-4454-85f7-81e4ed89c749",
+      "email": "brock.colvin@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aaffbe89-25dd-4454-85f7-81e4ed89c749"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aaffbe89-25dd-4454-85f7-81e4ed89c749",
+      "profileUrls": []
+    },
+    "ocd-person_ed6f9cbb-3180-4e8e-b9c1-c56dd888ce38": {
+      "displayName": "Bryan Brinyark",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Brinyark_16.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed6f9cbb-3180-4e8e-b9c1-c56dd888ce38",
+      "email": "bryan.brinyark@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed6f9cbb-3180-4e8e-b9c1-c56dd888ce38"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed6f9cbb-3180-4e8e-b9c1-c56dd888ce38",
+      "profileUrls": []
+    },
+    "ocd-person_60ec1e11-da78-43be-90e5-5d850bf3edc7": {
+      "displayName": "Chad Robertson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Robertson_40.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/60ec1e11-da78-43be-90e5-5d850bf3edc7",
+      "email": "chadrobertsond40@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60ec1e11-da78-43be-90e5-5d850bf3edc7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60ec1e11-da78-43be-90e5-5d850bf3edc7",
+      "profileUrls": []
+    },
+    "ocd-person_04a1794d-93f0-435f-8c68-1b435f2fc1a0": {
+      "displayName": "Chip Brown",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Brown_105.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04a1794d-93f0-435f-8c68-1b435f2fc1a0",
+      "email": "chip.brown@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04a1794d-93f0-435f-8c68-1b435f2fc1a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04a1794d-93f0-435f-8c68-1b435f2fc1a0",
+      "profileUrls": []
+    },
+    "ocd-person_6b644492-bb54-496c-8ad3-22ec002056d4": {
+      "displayName": "Chris Blackshear",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Blackshear_80.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6b644492-bb54-496c-8ad3-22ec002056d4",
+      "email": "chris.blackshear@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6b644492-bb54-496c-8ad3-22ec002056d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6b644492-bb54-496c-8ad3-22ec002056d4",
+      "profileUrls": []
+    },
+    "ocd-person_67479855-f23e-4119-b886-91dddc09a47a": {
+      "displayName": "Chris Elliott",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Elliott_32.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/67479855-f23e-4119-b886-91dddc09a47a",
+      "email": "chris.elliott@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/67479855-f23e-4119-b886-91dddc09a47a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/67479855-f23e-4119-b886-91dddc09a47a",
+      "profileUrls": []
+    },
+    "ocd-person_b57cc6b9-3627-431f-8a01-4c3c7ba973d4": {
+      "displayName": "Chris England",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/England_70.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b57cc6b9-3627-431f-8a01-4c3c7ba973d4",
+      "email": "cengland1@hotmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b57cc6b9-3627-431f-8a01-4c3c7ba973d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b57cc6b9-3627-431f-8a01-4c3c7ba973d4",
+      "profileUrls": []
+    },
+    "ocd-person_f4133b43-f822-4d95-b1e0-a0a524de56f6": {
+      "displayName": "Chris Pringle",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Pringle_101.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f4133b43-f822-4d95-b1e0-a0a524de56f6",
+      "email": "chris.pringle@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f4133b43-f822-4d95-b1e0-a0a524de56f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f4133b43-f822-4d95-b1e0-a0a524de56f6",
+      "profileUrls": []
+    },
+    "ocd-person_39a26498-6bb6-4627-8c49-d9c453c9aab8": {
+      "displayName": "Chris Sells",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Sells_90.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/39a26498-6bb6-4627-8c49-d9c453c9aab8",
+      "email": "repcsells@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/39a26498-6bb6-4627-8c49-d9c453c9aab8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/39a26498-6bb6-4627-8c49-d9c453c9aab8",
+      "profileUrls": []
+    },
+    "ocd-person_cbfd2b4e-f512-4176-b2f6-1df9d2d9c99c": {
+      "displayName": "Cindy Myrex",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://alison.legislature.state.al.us/files/pdf/house/members/Myrex_12.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbfd2b4e-f512-4176-b2f6-1df9d2d9c99c",
+      "email": "cindy.myrex@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbfd2b4e-f512-4176-b2f6-1df9d2d9c99c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cbfd2b4e-f512-4176-b2f6-1df9d2d9c99c",
+      "profileUrls": []
+    },
+    "ocd-person_d1307771-6d50-4d56-9995-b5d799917d7b": {
+      "displayName": "Clyde Chambliss",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Chambliss_30.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1307771-6d50-4d56-9995-b5d799917d7b",
+      "email": "clyde.chambliss@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1307771-6d50-4d56-9995-b5d799917d7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1307771-6d50-4d56-9995-b5d799917d7b",
+      "profileUrls": []
+    },
+    "ocd-person_3b1a631d-35d4-47bd-a37c-a98fed7a5bd4": {
+      "displayName": "Corley Ellis",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Ellis_41.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b1a631d-35d4-47bd-a37c-a98fed7a5bd4",
+      "email": "corley.ellis@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b1a631d-35d4-47bd-a37c-a98fed7a5bd4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b1a631d-35d4-47bd-a37c-a98fed7a5bd4",
+      "profileUrls": []
+    },
+    "ocd-person_63e7d9b8-136c-4ebc-bb87-19660eb7b624": {
+      "displayName": "Craig Lipscomb",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Lipscomb_30.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63e7d9b8-136c-4ebc-bb87-19660eb7b624",
+      "email": "craig.lipscomb@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63e7d9b8-136c-4ebc-bb87-19660eb7b624"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63e7d9b8-136c-4ebc-bb87-19660eb7b624",
+      "profileUrls": []
+    },
+    "ocd-person_583c130d-a97a-48c9-9a18-03e94aa93930": {
+      "displayName": "Curtis Travis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Travis_72.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/583c130d-a97a-48c9-9a18-03e94aa93930",
+      "email": "cltravis620@charter.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/583c130d-a97a-48c9-9a18-03e94aa93930"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/583c130d-a97a-48c9-9a18-03e94aa93930",
+      "profileUrls": []
+    },
+    "ocd-person_c58c02cd-0f5c-4454-b5d9-6eb0e604ea25": {
+      "displayName": "Dan Roberts",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Roberts_15.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c58c02cd-0f5c-4454-b5d9-6eb0e604ea25",
+      "email": "dan.roberts@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c58c02cd-0f5c-4454-b5d9-6eb0e604ea25"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c58c02cd-0f5c-4454-b5d9-6eb0e604ea25",
+      "profileUrls": []
+    },
+    "ocd-person_749e2cb2-e087-4920-aea3-b40d28f56db5": {
+      "displayName": "Danny Crawford",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Crawford_5.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/749e2cb2-e087-4920-aea3-b40d28f56db5",
+      "email": "danny.crawford@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/749e2cb2-e087-4920-aea3-b40d28f56db5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/749e2cb2-e087-4920-aea3-b40d28f56db5",
+      "profileUrls": []
+    },
+    "ocd-person_4aab5f96-d36a-4274-9591-9922a353c10b": {
+      "displayName": "Danny Garrett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Garrett_44.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4aab5f96-d36a-4274-9591-9922a353c10b",
+      "email": "dannygarrett44@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4aab5f96-d36a-4274-9591-9922a353c10b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4aab5f96-d36a-4274-9591-9922a353c10b",
+      "profileUrls": []
+    },
+    "ocd-person_9b9fd235-1045-4935-a097-bd5e51d2c592": {
+      "displayName": "David Faulkner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Faulkner_46.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b9fd235-1045-4935-a097-bd5e51d2c592",
+      "email": "david@davidfaulkneral46.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b9fd235-1045-4935-a097-bd5e51d2c592"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b9fd235-1045-4935-a097-bd5e51d2c592",
+      "profileUrls": []
+    },
+    "ocd-person_fa2c59ea-1a07-429d-85e4-9c60652919aa": {
+      "displayName": "David Sessions",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Sessions_35.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa2c59ea-1a07-429d-85e4-9c60652919aa",
+      "email": "d.r.sessions@att.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa2c59ea-1a07-429d-85e4-9c60652919aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa2c59ea-1a07-429d-85e4-9c60652919aa",
+      "profileUrls": []
+    },
+    "ocd-person_0efb60b3-60e6-4248-a264-41a2a1d35036": {
+      "displayName": "David Standridge",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Standridge_34.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0efb60b3-60e6-4248-a264-41a2a1d35036",
+      "email": "david.standridge@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0efb60b3-60e6-4248-a264-41a2a1d35036"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0efb60b3-60e6-4248-a264-41a2a1d35036",
+      "profileUrls": []
+    },
+    "ocd-person_ef19bb65-dc3c-4815-ac71-b1ffd9abf28b": {
+      "displayName": "Donna Givens",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Givens_64.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef19bb65-dc3c-4815-ac71-b1ffd9abf28b",
+      "email": "donnagivens55@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef19bb65-dc3c-4815-ac71-b1ffd9abf28b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef19bb65-dc3c-4815-ac71-b1ffd9abf28b",
+      "profileUrls": []
+    },
+    "ocd-person_c1ce8b3f-ea56-4c8f-ab74-2a02b8d10063": {
+      "displayName": "Donnie Chesteen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Chesteen_29.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1ce8b3f-ea56-4c8f-ab74-2a02b8d10063",
+      "email": "donnie.chesteen@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1ce8b3f-ea56-4c8f-ab74-2a02b8d10063"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1ce8b3f-ea56-4c8f-ab74-2a02b8d10063",
+      "profileUrls": []
+    },
+    "ocd-person_9ec989cb-f503-46c1-aa2a-2913e2bc16bd": {
+      "displayName": "Ed Oliver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Oliver_81.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9ec989cb-f503-46c1-aa2a-2913e2bc16bd",
+      "email": "ed.oliver@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9ec989cb-f503-46c1-aa2a-2913e2bc16bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9ec989cb-f503-46c1-aa2a-2913e2bc16bd",
+      "profileUrls": []
+    },
+    "ocd-person_5658aa05-6ffa-4774-a8a4-f49c169769d2": {
+      "displayName": "Ernie Yarbrough",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Yarbrough_7.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5658aa05-6ffa-4774-a8a4-f49c169769d2",
+      "email": "yarbrough4house@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5658aa05-6ffa-4774-a8a4-f49c169769d2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5658aa05-6ffa-4774-a8a4-f49c169769d2",
+      "profileUrls": []
+    },
+    "ocd-person_3bc2e263-71cf-41e2-80c5-3f97cad999ff": {
+      "displayName": "Frances Holk-Jones",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Holk-Jones_95.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3bc2e263-71cf-41e2-80c5-3f97cad999ff",
+      "email": "frances.holk-jones@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3bc2e263-71cf-41e2-80c5-3f97cad999ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3bc2e263-71cf-41e2-80c5-3f97cad999ff",
+      "profileUrls": []
+    },
+    "ocd-person_cf025dad-05a0-4a54-ba0b-bbeecb87c10e": {
+      "displayName": "Garlan Gudger",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Gudger_4.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf025dad-05a0-4a54-ba0b-bbeecb87c10e",
+      "email": "garlan.gudger@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf025dad-05a0-4a54-ba0b-bbeecb87c10e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cf025dad-05a0-4a54-ba0b-bbeecb87c10e",
+      "profileUrls": []
+    },
+    "ocd-person_adbf5614-9045-4cb7-86eb-2d88f25a357a": {
+      "displayName": "Gerald Allen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Allen_21.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/adbf5614-9045-4cb7-86eb-2d88f25a357a",
+      "email": "gerald.allen@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/adbf5614-9045-4cb7-86eb-2d88f25a357a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/adbf5614-9045-4cb7-86eb-2d88f25a357a",
+      "profileUrls": []
+    },
+    "ocd-person_08fce57e-b511-4572-bcb8-7c712d8e7d05": {
+      "displayName": "Ginny Shaver",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Shaver_39.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08fce57e-b511-4572-bcb8-7c712d8e7d05",
+      "email": "ginny.shaver@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08fce57e-b511-4572-bcb8-7c712d8e7d05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08fce57e-b511-4572-bcb8-7c712d8e7d05",
+      "profileUrls": []
+    },
+    "ocd-person_7b9adc85-fd70-470a-b1bf-44ed412f3ba0": {
+      "displayName": "Greg Albritton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Albritton_22.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7b9adc85-fd70-470a-b1bf-44ed412f3ba0",
+      "email": "greg.albritton@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7b9adc85-fd70-470a-b1bf-44ed412f3ba0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7b9adc85-fd70-470a-b1bf-44ed412f3ba0",
+      "profileUrls": []
+    },
+    "ocd-person_319cc74b-3113-4053-8bda-0e1903227207": {
+      "displayName": "Greg Barnes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://alison.legislature.state.al.us/files/pdf/house/members/Barnes_13.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/319cc74b-3113-4053-8bda-0e1903227207",
+      "email": "greg.barnes@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/319cc74b-3113-4053-8bda-0e1903227207"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/319cc74b-3113-4053-8bda-0e1903227207",
+      "profileUrls": []
+    },
+    "ocd-person_de4c986e-ec06-437e-8d3d-b7ca591606bc": {
+      "displayName": "Heath Allbright",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://alison.legislature.state.al.us/files/pdf/house/members/Allbright_11.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/de4c986e-ec06-437e-8d3d-b7ca591606bc",
+      "email": "heathallbright@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/de4c986e-ec06-437e-8d3d-b7ca591606bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/de4c986e-ec06-437e-8d3d-b7ca591606bc",
+      "profileUrls": []
+    },
+    "ocd-person_2e9b60b3-d931-412e-a9f6-803aa7c7b085": {
+      "displayName": "Van Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Smith_42.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2e9b60b3-d931-412e-a9f6-803aa7c7b085",
+      "email": "ivan.smith@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2e9b60b3-d931-412e-a9f6-803aa7c7b085"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2e9b60b3-d931-412e-a9f6-803aa7c7b085",
+      "profileUrls": []
+    },
+    "ocd-person_bdfa9580-2ce0-4828-8f9e-52e6f066fbce": {
+      "displayName": "Jabo Waggoner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Waggoner_16.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdfa9580-2ce0-4828-8f9e-52e6f066fbce",
+      "email": "jabo.waggoner@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdfa9580-2ce0-4828-8f9e-52e6f066fbce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bdfa9580-2ce0-4828-8f9e-52e6f066fbce",
+      "profileUrls": []
+    },
+    "ocd-person_a7e333c5-03f2-4343-9981-956bcc1ea38e": {
+      "displayName": "Jack Williams",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Williams_34.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a7e333c5-03f2-4343-9981-956bcc1ea38e",
+      "email": "jackwilliams55@icloud.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a7e333c5-03f2-4343-9981-956bcc1ea38e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a7e333c5-03f2-4343-9981-956bcc1ea38e",
+      "profileUrls": []
+    },
+    "ocd-person_d54b8dfc-7921-4f35-ad22-ad2efdaad100": {
+      "displayName": "James Lomax",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Lomax_20.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d54b8dfc-7921-4f35-ad22-ad2efdaad100",
+      "email": "jamesoliverlomax@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d54b8dfc-7921-4f35-ad22-ad2efdaad100"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d54b8dfc-7921-4f35-ad22-ad2efdaad100",
+      "profileUrls": []
+    },
+    "ocd-person_390ee0ed-0b5e-4f45-a740-63511c4fa3fd": {
+      "displayName": "Jamie Kiel",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Kiel_18.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/390ee0ed-0b5e-4f45-a740-63511c4fa3fd",
+      "email": "jamie.kiel@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/390ee0ed-0b5e-4f45-a740-63511c4fa3fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/390ee0ed-0b5e-4f45-a740-63511c4fa3fd",
+      "profileUrls": []
+    },
+    "ocd-person_d581a562-c33c-44c0-a707-c21dddf140aa": {
+      "displayName": "Jay Hovey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Hovey_27.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d581a562-c33c-44c0-a707-c21dddf140aa",
+      "email": "jay.hovey@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d581a562-c33c-44c0-a707-c21dddf140aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d581a562-c33c-44c0-a707-c21dddf140aa",
+      "profileUrls": []
+    },
+    "ocd-person_70d0256c-91eb-4338-b86d-181e1db4d8f7": {
+      "displayName": "Jeana Ross",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/70d0256c-91eb-4338-b86d-181e1db4d8f7",
+      "email": "jeana.ross@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/70d0256c-91eb-4338-b86d-181e1db4d8f7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/70d0256c-91eb-4338-b86d-181e1db4d8f7",
+      "profileUrls": []
+    },
+    "ocd-person_18af5645-53f2-4571-b24d-3173abf2b567": {
+      "displayName": "Jeff Sorrells",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Sorrells_87.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/18af5645-53f2-4571-b24d-3173abf2b567",
+      "email": "jeffs@fnbhartford.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18af5645-53f2-4571-b24d-3173abf2b567"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/18af5645-53f2-4571-b24d-3173abf2b567",
+      "profileUrls": []
+    },
+    "ocd-person_48d9f4e1-ec8b-4353-9207-a70db34449a9": {
+      "displayName": "Jennifer Fidler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Fidler_94.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/48d9f4e1-ec8b-4353-9207-a70db34449a9",
+      "email": "jennifer.fidler@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/48d9f4e1-ec8b-4353-9207-a70db34449a9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/48d9f4e1-ec8b-4353-9207-a70db34449a9",
+      "profileUrls": []
+    },
+    "ocd-person_15372a5d-6a78-40f2-aebf-fd7692c41cb0": {
+      "displayName": "Jeremy Gray",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Gray_83.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15372a5d-6a78-40f2-aebf-fd7692c41cb0",
+      "email": "jeremy.gray@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15372a5d-6a78-40f2-aebf-fd7692c41cb0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15372a5d-6a78-40f2-aebf-fd7692c41cb0",
+      "profileUrls": []
+    },
+    "ocd-person_8394a967-dcf1-4901-a8d5-9ca120da382e": {
+      "displayName": "Jerry Starnes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Starnes_88.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8394a967-dcf1-4901-a8d5-9ca120da382e",
+      "email": "jerry.starnes@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8394a967-dcf1-4901-a8d5-9ca120da382e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8394a967-dcf1-4901-a8d5-9ca120da382e",
+      "profileUrls": []
+    },
+    "ocd-person_0d7f5989-df17-4c90-8267-4914f5598712": {
+      "displayName": "Jim Carns",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Carns_48.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0d7f5989-df17-4c90-8267-4914f5598712",
+      "email": "jwcarns@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0d7f5989-df17-4c90-8267-4914f5598712"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0d7f5989-df17-4c90-8267-4914f5598712",
+      "profileUrls": []
+    },
+    "ocd-person_1fda4118-bfb1-4ffa-b71a-a9d131feec6b": {
+      "displayName": "Jim Hill",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Hill_50.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1fda4118-bfb1-4ffa-b71a-a9d131feec6b",
+      "email": "jim.hill@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1fda4118-bfb1-4ffa-b71a-a9d131feec6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1fda4118-bfb1-4ffa-b71a-a9d131feec6b",
+      "profileUrls": []
+    },
+    "ocd-person_972dcfd0-f2a2-438b-b5de-276ceb398a91": {
+      "displayName": "Joe Lovvorn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Lovvorn_79.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/972dcfd0-f2a2-438b-b5de-276ceb398a91",
+      "email": "joe.lovvorn@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/972dcfd0-f2a2-438b-b5de-276ceb398a91"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/972dcfd0-f2a2-438b-b5de-276ceb398a91",
+      "profileUrls": []
+    },
+    "ocd-person_51b33504-a943-4091-a3bd-f0b8feb124be": {
+      "displayName": "Josh Carnley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Carnley_31.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51b33504-a943-4091-a3bd-f0b8feb124be",
+      "email": "josh.carnley@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51b33504-a943-4091-a3bd-f0b8feb124be"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51b33504-a943-4091-a3bd-f0b8feb124be",
+      "profileUrls": []
+    },
+    "ocd-person_73cebf90-bf5a-444a-857e-b5bbddc374bf": {
+      "displayName": "Juandalynn Givan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Givan_60.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/73cebf90-bf5a-444a-857e-b5bbddc374bf",
+      "email": "juandalynn.givan@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/73cebf90-bf5a-444a-857e-b5bbddc374bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/73cebf90-bf5a-444a-857e-b5bbddc374bf",
+      "profileUrls": []
+    },
+    "ocd-person_e259674a-2a78-4423-b8d0-3d759ee90912": {
+      "displayName": "Keith Kelley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Kelley_12.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e259674a-2a78-4423-b8d0-3d759ee90912",
+      "email": "keith.kelley@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e259674a-2a78-4423-b8d0-3d759ee90912"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e259674a-2a78-4423-b8d0-3d759ee90912",
+      "profileUrls": []
+    },
+    "ocd-person_441922a8-63c1-498b-9de5-f5ee85d9dcf3": {
+      "displayName": "Kelvin Datcher",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/441922a8-63c1-498b-9de5-f5ee85d9dcf3",
+      "email": "kelvin.datcher@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/441922a8-63c1-498b-9de5-f5ee85d9dcf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/441922a8-63c1-498b-9de5-f5ee85d9dcf3",
+      "profileUrls": []
+    },
+    "ocd-person_0e1643ee-370a-499d-80df-96116d63c216": {
+      "displayName": "Kelvin Lawrence",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Lawrence_69.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e1643ee-370a-499d-80df-96116d63c216",
+      "email": "kelvinj73@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e1643ee-370a-499d-80df-96116d63c216"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e1643ee-370a-499d-80df-96116d63c216",
+      "profileUrls": []
+    },
+    "ocd-person_ab6d4114-8d0a-4439-934b-10197234473c": {
+      "displayName": "Kenneth Paschal",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Paschal_73.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab6d4114-8d0a-4439-934b-10197234473c",
+      "email": "kenneth.paschal@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab6d4114-8d0a-4439-934b-10197234473c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab6d4114-8d0a-4439-934b-10197234473c",
+      "profileUrls": []
+    },
+    "ocd-person_63c5bc01-757d-474a-9c75-286da0076e3e": {
+      "displayName": "Kenyatté Hassell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/kenyatte-hassell.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63c5bc01-757d-474a-9c75-286da0076e3e",
+      "email": "ken.hassell@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63c5bc01-757d-474a-9c75-286da0076e3e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63c5bc01-757d-474a-9c75-286da0076e3e",
+      "profileUrls": []
+    },
+    "ocd-person_3828d8e6-1f22-4cb1-be51-b3d3a0c36b98": {
+      "displayName": "Bubba Underwood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Underwood_3.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3828d8e6-1f22-4cb1-be51-b3d3a0c36b98",
+      "email": "kerryucpa@me.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3828d8e6-1f22-4cb1-be51-b3d3a0c36b98"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3828d8e6-1f22-4cb1-be51-b3d3a0c36b98",
+      "profileUrls": []
+    },
+    "ocd-person_e0a28b79-3df1-491b-af90-4c0414ba72c8": {
+      "displayName": "Kirk Hatcher",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Hatcher_26.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0a28b79-3df1-491b-af90-4c0414ba72c8",
+      "email": "kirk.hatcher@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0a28b79-3df1-491b-af90-4c0414ba72c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0a28b79-3df1-491b-af90-4c0414ba72c8",
+      "profileUrls": []
+    },
+    "ocd-person_730c7d27-9f0a-4a8b-839b-8de86f6b012e": {
+      "displayName": "Kristin Nelson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://alison.legislature.state.al.us/files/pdf/house/members/Nelson_38.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/730c7d27-9f0a-4a8b-839b-8de86f6b012e",
+      "email": "kristin.nelson@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/730c7d27-9f0a-4a8b-839b-8de86f6b012e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/730c7d27-9f0a-4a8b-839b-8de86f6b012e",
+      "profileUrls": []
+    },
+    "ocd-person_889eac7b-10b6-4f00-9bd6-e93a93d93211": {
+      "displayName": "Lance Bell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Bell_11.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/889eac7b-10b6-4f00-9bd6-e93a93d93211",
+      "email": "lance.bell@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/889eac7b-10b6-4f00-9bd6-e93a93d93211"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/889eac7b-10b6-4f00-9bd6-e93a93d93211",
+      "profileUrls": []
+    },
+    "ocd-person_abc69c3a-3f86-4880-a1ea-a2a52677b877": {
+      "displayName": "Larry Stutts",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Stutts_6.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/abc69c3a-3f86-4880-a1ea-a2a52677b877",
+      "email": "larry.stutts@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/abc69c3a-3f86-4880-a1ea-a2a52677b877"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/abc69c3a-3f86-4880-a1ea-a2a52677b877",
+      "profileUrls": []
+    },
+    "ocd-person_9314859d-000f-447c-9aa7-4993b13e8010": {
+      "displayName": "Laura Hall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Hall_19.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9314859d-000f-447c-9aa7-4993b13e8010",
+      "email": "annihall19@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9314859d-000f-447c-9aa7-4993b13e8010"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9314859d-000f-447c-9aa7-4993b13e8010",
+      "profileUrls": []
+    },
+    "ocd-person_f2489dbf-ac57-427f-8200-4cf6e6610980": {
+      "displayName": "Leigh Hulsey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Hulsey_15.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f2489dbf-ac57-427f-8200-4cf6e6610980",
+      "email": "leigh.hulsey@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f2489dbf-ac57-427f-8200-4cf6e6610980"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f2489dbf-ac57-427f-8200-4cf6e6610980",
+      "profileUrls": []
+    },
+    "ocd-person_8ffbb88c-c323-436f-aab0-91a41bf6c8dd": {
+      "displayName": "Linda Coleman-Madison",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Coleman-Madison_20.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ffbb88c-c323-436f-aab0-91a41bf6c8dd",
+      "email": "lcolemanmadison926@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ffbb88c-c323-436f-aab0-91a41bf6c8dd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ffbb88c-c323-436f-aab0-91a41bf6c8dd",
+      "profileUrls": []
+    },
+    "ocd-person_5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a": {
+      "displayName": "Mack Butler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Butler_28.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a",
+      "email": "mack.butler@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a",
+      "profileUrls": []
+    },
+    "ocd-person_723a971e-91d9-4717-8f19-45f16e18690f": {
+      "displayName": "Marcus Paramore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Paramore_89.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/723a971e-91d9-4717-8f19-45f16e18690f",
+      "email": "marcusforhouse@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/723a971e-91d9-4717-8f19-45f16e18690f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/723a971e-91d9-4717-8f19-45f16e18690f",
+      "profileUrls": []
+    },
+    "ocd-person_050e1a72-402d-46ae-a9c3-1c5dff003ee6": {
+      "displayName": "Margie Wilcox",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Wilcox_104.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/050e1a72-402d-46ae-a9c3-1c5dff003ee6",
+      "email": "margie.wilcox@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/050e1a72-402d-46ae-a9c3-1c5dff003ee6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/050e1a72-402d-46ae-a9c3-1c5dff003ee6",
+      "profileUrls": []
+    },
+    "ocd-person_eb947430-2674-4158-8290-0d973c59e834": {
+      "displayName": "Marilyn Lands",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/eb947430-2674-4158-8290-0d973c59e834",
+      "email": "marilyn.lands@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eb947430-2674-4158-8290-0d973c59e834"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eb947430-2674-4158-8290-0d973c59e834",
+      "profileUrls": []
+    },
+    "ocd-person_97514731-a41d-4328-841f-afdcaac1c6e2": {
+      "displayName": "Mark Gidley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Gidley_29.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/97514731-a41d-4328-841f-afdcaac1c6e2",
+      "email": "mark.gidley@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97514731-a41d-4328-841f-afdcaac1c6e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/97514731-a41d-4328-841f-afdcaac1c6e2",
+      "profileUrls": []
+    },
+    "ocd-person_41debaee-f705-453d-a46f-3e8282b8a4b0": {
+      "displayName": "Mark Shirey",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Shirey_100.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/41debaee-f705-453d-a46f-3e8282b8a4b0",
+      "email": "mark.shirey@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/41debaee-f705-453d-a46f-3e8282b8a4b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/41debaee-f705-453d-a46f-3e8282b8a4b0",
+      "profileUrls": []
+    },
+    "ocd-person_63c58557-7c03-41f5-934a-866daed33ec8": {
+      "displayName": "Mary Moore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Moore_59.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63c58557-7c03-41f5-934a-866daed33ec8",
+      "email": "mamoor48@bellsouth.net",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63c58557-7c03-41f5-934a-866daed33ec8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63c58557-7c03-41f5-934a-866daed33ec8",
+      "profileUrls": []
+    },
+    "ocd-person_52046189-0464-4140-9cdf-b6c66312d49d": {
+      "displayName": "Matt Simpson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Simpson_96.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/52046189-0464-4140-9cdf-b6c66312d49d",
+      "email": "mattsimpsonal96@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/52046189-0464-4140-9cdf-b6c66312d49d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/52046189-0464-4140-9cdf-b6c66312d49d",
+      "profileUrls": []
+    },
+    "ocd-person_e6c4edb0-48af-4db8-aa0a-57570f0aef1e": {
+      "displayName": "Matt Woods",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Woods_13.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e6c4edb0-48af-4db8-aa0a-57570f0aef1e",
+      "email": "matt.woods@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e6c4edb0-48af-4db8-aa0a-57570f0aef1e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e6c4edb0-48af-4db8-aa0a-57570f0aef1e",
+      "profileUrls": []
+    },
+    "ocd-person_ff14c161-755d-44c8-a1e5-c2e3930a5317": {
+      "displayName": "Matthew Hammett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Hammett_92.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ff14c161-755d-44c8-a1e5-c2e3930a5317",
+      "email": "matthew.hammett@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ff14c161-755d-44c8-a1e5-c2e3930a5317"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ff14c161-755d-44c8-a1e5-c2e3930a5317",
+      "profileUrls": []
+    },
+    "ocd-person_764f926b-598f-458e-84c4-5cc13c2302e5": {
+      "displayName": "Merika Coleman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Coleman_19.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/764f926b-598f-458e-84c4-5cc13c2302e5",
+      "email": "merika.coleman@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/764f926b-598f-458e-84c4-5cc13c2302e5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/764f926b-598f-458e-84c4-5cc13c2302e5",
+      "profileUrls": []
+    },
+    "ocd-person_c2e0fa74-36df-4d34-8203-962c546442fa": {
+      "displayName": "Mike Kirkland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Kirkland_23.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c2e0fa74-36df-4d34-8203-962c546442fa",
+      "email": "kirklandmike75@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c2e0fa74-36df-4d34-8203-962c546442fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c2e0fa74-36df-4d34-8203-962c546442fa",
+      "profileUrls": []
+    },
+    "ocd-person_cff09a3a-b81e-433d-80f5-45f6472f4642": {
+      "displayName": "Mike Shaw",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Shaw_47.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cff09a3a-b81e-433d-80f5-45f6472f4642",
+      "email": "mike.shaw@alabama47.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cff09a3a-b81e-433d-80f5-45f6472f4642"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cff09a3a-b81e-433d-80f5-45f6472f4642",
+      "profileUrls": []
+    },
+    "ocd-person_947c7906-7825-442f-9241-d777b9bbe999": {
+      "displayName": "Napoleon Bracy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Bracy_98.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/947c7906-7825-442f-9241-d777b9bbe999",
+      "email": "napoleon.bracy@alhouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/947c7906-7825-442f-9241-d777b9bbe999"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/947c7906-7825-442f-9241-d777b9bbe999",
+      "profileUrls": []
+    },
+    "ocd-person_097b764f-5d8c-462e-a962-3330c50721a4": {
+      "displayName": "Nathaniel Ledbetter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Ledbetter_24.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/097b764f-5d8c-462e-a962-3330c50721a4",
+      "email": "nathaniel.ledbetter@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/097b764f-5d8c-462e-a962-3330c50721a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/097b764f-5d8c-462e-a962-3330c50721a4",
+      "profileUrls": []
+    },
+    "ocd-person_dc6e41ae-d1b3-47c7-b225-1d5ec88a9fdc": {
+      "displayName": "Neil Rafferty",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Rafferty_54.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dc6e41ae-d1b3-47c7-b225-1d5ec88a9fdc",
+      "email": "reprafferty@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dc6e41ae-d1b3-47c7-b225-1d5ec88a9fdc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dc6e41ae-d1b3-47c7-b225-1d5ec88a9fdc",
+      "profileUrls": []
+    },
+    "ocd-person_3a86c192-f9b1-4b58-9f5b-2119d1fe4e0d": {
+      "displayName": "Norman Crow",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://alison.legislature.state.al.us/files/pdf/house/members/Crow_63.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3a86c192-f9b1-4b58-9f5b-2119d1fe4e0d",
+      "email": "norman.crow@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3a86c192-f9b1-4b58-9f5b-2119d1fe4e0d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3a86c192-f9b1-4b58-9f5b-2119d1fe4e0d",
+      "profileUrls": []
+    },
+    "ocd-person_a86c6f40-304e-49fd-a312-3aa30660fcdf": {
+      "displayName": "Ontario Tillman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Tillman_56.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a86c6f40-304e-49fd-a312-3aa30660fcdf",
+      "email": "ojtillman@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a86c6f40-304e-49fd-a312-3aa30660fcdf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a86c6f40-304e-49fd-a312-3aa30660fcdf",
+      "profileUrls": []
+    },
+    "ocd-person_95e63d6f-1815-4364-8817-0d26e360013f": {
+      "displayName": "Parker Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Moore_4.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/95e63d6f-1815-4364-8817-0d26e360013f",
+      "email": "parker.moore@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/95e63d6f-1815-4364-8817-0d26e360013f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/95e63d6f-1815-4364-8817-0d26e360013f",
+      "profileUrls": []
+    },
+    "ocd-person_c4b563a3-2b20-4c2d-8f54-2b7ed6a3af3f": {
+      "displayName": "Penni McClammy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/mcclammy.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c4b563a3-2b20-4c2d-8f54-2b7ed6a3af3f",
+      "email": "patrice.mcclammy@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c4b563a3-2b20-4c2d-8f54-2b7ed6a3af3f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c4b563a3-2b20-4c2d-8f54-2b7ed6a3af3f",
+      "profileUrls": []
+    },
+    "ocd-person_19244bfa-5953-4304-8955-cc58d0c5d16d": {
+      "displayName": "Patrick Sellers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Sellers_57.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/19244bfa-5953-4304-8955-cc58d0c5d16d",
+      "email": "sellersfor57@yahoo.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/19244bfa-5953-4304-8955-cc58d0c5d16d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/19244bfa-5953-4304-8955-cc58d0c5d16d",
+      "profileUrls": []
+    },
+    "ocd-person_37a5dfa8-e69f-4567-b8c0-3ea35a69f181": {
+      "displayName": "Paul Lee",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Lee_86.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37a5dfa8-e69f-4567-b8c0-3ea35a69f181",
+      "email": "pleed86@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37a5dfa8-e69f-4567-b8c0-3ea35a69f181"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37a5dfa8-e69f-4567-b8c0-3ea35a69f181",
+      "profileUrls": []
+    },
+    "ocd-person_7c93c20f-6b0b-4743-8118-3cb4e9194c26": {
+      "displayName": "Pebblin Warren",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Warren_82.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7c93c20f-6b0b-4743-8118-3cb4e9194c26",
+      "email": "pebblinwarren@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7c93c20f-6b0b-4743-8118-3cb4e9194c26"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7c93c20f-6b0b-4743-8118-3cb4e9194c26",
+      "profileUrls": []
+    },
+    "ocd-person_397cb6b4-54fe-42e2-9135-7b440d925649": {
+      "displayName": "Phillip Ensler",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Ensler_74.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/397cb6b4-54fe-42e2-9135-7b440d925649",
+      "email": "phillip.ensler@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/397cb6b4-54fe-42e2-9135-7b440d925649"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/397cb6b4-54fe-42e2-9135-7b440d925649",
+      "profileUrls": []
+    },
+    "ocd-person_a84a3fe8-5444-4db3-9f64-06ea0cba0e90": {
+      "displayName": "Phillip Pettus",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Pettus_1.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a84a3fe8-5444-4db3-9f64-06ea0cba0e90",
+      "email": "phillip.pettus@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a84a3fe8-5444-4db3-9f64-06ea0cba0e90"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a84a3fe8-5444-4db3-9f64-06ea0cba0e90",
+      "profileUrls": []
+    },
+    "ocd-person_78f07b0c-9939-4e03-81f8-f851511a46cb": {
+      "displayName": "Phillip Rigsby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Rigsby_25.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/78f07b0c-9939-4e03-81f8-f851511a46cb",
+      "email": "reprigsbydistrict25@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/78f07b0c-9939-4e03-81f8-f851511a46cb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/78f07b0c-9939-4e03-81f8-f851511a46cb",
+      "profileUrls": []
+    },
+    "ocd-person_b1e60061-fb98-4c20-8532-b734d08cdbc3": {
+      "displayName": "Prince Chestnut",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Chestnut_67.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b1e60061-fb98-4c20-8532-b734d08cdbc3",
+      "email": "chestnut4house@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b1e60061-fb98-4c20-8532-b734d08cdbc3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b1e60061-fb98-4c20-8532-b734d08cdbc3",
+      "profileUrls": []
+    },
+    "ocd-person_040b7935-b32a-4d6d-9fa4-ec86e5ffd303": {
+      "displayName": "Randy Price",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Price_13.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/040b7935-b32a-4d6d-9fa4-ec86e5ffd303",
+      "email": "randyprice.sd13@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/040b7935-b32a-4d6d-9fa4-ec86e5ffd303"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/040b7935-b32a-4d6d-9fa4-ec86e5ffd303",
+      "profileUrls": []
+    },
+    "ocd-person_451a4cb7-3585-46d3-86c7-61b345f7a601": {
+      "displayName": "Randy Wood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Wood_36.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/451a4cb7-3585-46d3-86c7-61b345f7a601",
+      "email": "strep36@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/451a4cb7-3585-46d3-86c7-61b345f7a601"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/451a4cb7-3585-46d3-86c7-61b345f7a601",
+      "profileUrls": []
+    },
+    "ocd-person_bd08d7a5-b1f3-484f-80c1-bddf2d636413": {
+      "displayName": "Reed Ingram",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Ingram_75.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd08d7a5-b1f3-484f-80c1-bddf2d636413",
+      "email": "reedingram75@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd08d7a5-b1f3-484f-80c1-bddf2d636413"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bd08d7a5-b1f3-484f-80c1-bddf2d636413",
+      "profileUrls": []
+    },
+    "ocd-person_e95b6e20-1207-4cdc-9875-15d14bfd72d2": {
+      "displayName": "Rex Reynolds",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Reynolds_21.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e95b6e20-1207-4cdc-9875-15d14bfd72d2",
+      "email": "rex.reynolds@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e95b6e20-1207-4cdc-9875-15d14bfd72d2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e95b6e20-1207-4cdc-9875-15d14bfd72d2",
+      "profileUrls": []
+    },
+    "ocd-person_d9d5a3a8-71f6-4c2e-8805-3fa715b315f4": {
+      "displayName": "Rhett Marques",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Marques_91.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9d5a3a8-71f6-4c2e-8805-3fa715b315f4",
+      "email": "rhett.marques@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9d5a3a8-71f6-4c2e-8805-3fa715b315f4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9d5a3a8-71f6-4c2e-8805-3fa715b315f4",
+      "profileUrls": []
+    },
+    "ocd-person_31629cc7-81e6-4422-9aa3-89e6b9073259": {
+      "displayName": "Rick Rehm",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Rehm_85.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/31629cc7-81e6-4422-9aa3-89e6b9073259",
+      "email": "rrehm46@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/31629cc7-81e6-4422-9aa3-89e6b9073259"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/31629cc7-81e6-4422-9aa3-89e6b9073259",
+      "profileUrls": []
+    },
+    "ocd-person_7e00e45e-24bf-4939-83b8-a56a90e3ea61": {
+      "displayName": "Ritchie Whorton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Whorton_22.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e00e45e-24bf-4939-83b8-a56a90e3ea61",
+      "email": "ritchie.whorton@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e00e45e-24bf-4939-83b8-a56a90e3ea61"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e00e45e-24bf-4939-83b8-a56a90e3ea61",
+      "profileUrls": []
+    },
+    "ocd-person_cd2d1a70-0bb3-49b3-871c-9e227392653d": {
+      "displayName": "Rob Stewart",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Stewart_23.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd2d1a70-0bb3-49b3-871c-9e227392653d",
+      "email": "robert.stewart@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd2d1a70-0bb3-49b3-871c-9e227392653d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cd2d1a70-0bb3-49b3-871c-9e227392653d",
+      "profileUrls": []
+    },
+    "ocd-person_3b925820-55f7-4d24-b4df-d924fd3d1bf7": {
+      "displayName": "Rodger Smitherman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Smitherman_18.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3b925820-55f7-4d24-b4df-d924fd3d1bf7",
+      "email": "rodger.smitherman@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3b925820-55f7-4d24-b4df-d924fd3d1bf7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3b925820-55f7-4d24-b4df-d924fd3d1bf7",
+      "profileUrls": []
+    },
+    "ocd-person_721421f8-e118-4163-bae9-72f3662696e9": {
+      "displayName": "Rolanda Hollis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Hollis_58.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/721421f8-e118-4163-bae9-72f3662696e9",
+      "email": "rolanda.hollis@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/721421f8-e118-4163-bae9-72f3662696e9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/721421f8-e118-4163-bae9-72f3662696e9",
+      "profileUrls": []
+    },
+    "ocd-person_b94526a8-1564-43f5-ad38-98b795e95f02": {
+      "displayName": "Ron Bolton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Bolton_61.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b94526a8-1564-43f5-ad38-98b795e95f02",
+      "email": "ronaldbolton1@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b94526a8-1564-43f5-ad38-98b795e95f02"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b94526a8-1564-43f5-ad38-98b795e95f02",
+      "profileUrls": []
+    },
+    "ocd-person_af4e689f-d9f8-4a90-a883-1ed68e476aa9": {
+      "displayName": "Russell Bedsole",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Bedsole_49.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af4e689f-d9f8-4a90-a883-1ed68e476aa9",
+      "email": "russell.bedsole@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af4e689f-d9f8-4a90-a883-1ed68e476aa9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/af4e689f-d9f8-4a90-a883-1ed68e476aa9",
+      "profileUrls": []
+    },
+    "ocd-person_21753744-c2a0-45d4-90f8-3d4082c794d4": {
+      "displayName": "Sam Givhan",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Givhan_7.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/21753744-c2a0-45d4-90f8-3d4082c794d4",
+      "email": "sam.givhan@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/21753744-c2a0-45d4-90f8-3d4082c794d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/21753744-c2a0-45d4-90f8-3d4082c794d4",
+      "profileUrls": []
+    },
+    "ocd-person_1c825e04-ad1e-4009-a8d8-157abc001f3e": {
+      "displayName": "Sam Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Jones_99.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c825e04-ad1e-4009-a8d8-157abc001f3e",
+      "email": "sam.jones@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c825e04-ad1e-4009-a8d8-157abc001f3e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c825e04-ad1e-4009-a8d8-157abc001f3e",
+      "profileUrls": []
+    },
+    "ocd-person_9877dd5b-c3ee-459f-bb8d-d9d954ae343c": {
+      "displayName": "Scott Stadthagen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Stadthagen_9.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9877dd5b-c3ee-459f-bb8d-d9d954ae343c",
+      "email": "scott.stadthagen@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9877dd5b-c3ee-459f-bb8d-d9d954ae343c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9877dd5b-c3ee-459f-bb8d-d9d954ae343c",
+      "profileUrls": []
+    },
+    "ocd-person_6a24df4b-b8e2-449a-8f18-d12d15f2bc5b": {
+      "displayName": "Shane Stringer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Stringer_102.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a24df4b-b8e2-449a-8f18-d12d15f2bc5b",
+      "email": "shane.stringer@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a24df4b-b8e2-449a-8f18-d12d15f2bc5b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6a24df4b-b8e2-449a-8f18-d12d15f2bc5b",
+      "profileUrls": []
+    },
+    "ocd-person_9487b441-352c-43be-a2bb-8abc45e20671": {
+      "displayName": "Shay Shelnutt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Shelnutt_17.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9487b441-352c-43be-a2bb-8abc45e20671",
+      "email": "shay.sd17@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9487b441-352c-43be-a2bb-8abc45e20671"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9487b441-352c-43be-a2bb-8abc45e20671",
+      "profileUrls": []
+    },
+    "ocd-person_6b191fda-698d-4061-8396-fef9771847ee": {
+      "displayName": "Steve Clouse",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Clouse_93.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6b191fda-698d-4061-8396-fef9771847ee",
+      "email": "steve.clouse@alhouse.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6b191fda-698d-4061-8396-fef9771847ee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6b191fda-698d-4061-8396-fef9771847ee",
+      "profileUrls": []
+    },
+    "ocd-person_4f0a4d5d-b27a-4f33-b394-f27d306f8a42": {
+      "displayName": "Steve Hurst",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Hurst_35.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f0a4d5d-b27a-4f33-b394-f27d306f8a42",
+      "email": "repstevehurst98@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f0a4d5d-b27a-4f33-b394-f27d306f8a42"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f0a4d5d-b27a-4f33-b394-f27d306f8a42",
+      "profileUrls": []
+    },
+    "ocd-person_dd765598-9bed-4301-9f49-7e06fffd7fce": {
+      "displayName": "Steve Livingston",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Livingston_8.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd765598-9bed-4301-9f49-7e06fffd7fce",
+      "email": "steve.livingston@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd765598-9bed-4301-9f49-7e06fffd7fce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dd765598-9bed-4301-9f49-7e06fffd7fce",
+      "profileUrls": []
+    },
+    "ocd-person_03612130-d61e-43dd-9768-ddca8f27d4ea": {
+      "displayName": "Susan DuBose",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/DuBose_45.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03612130-d61e-43dd-9768-ddca8f27d4ea",
+      "email": "susan.dubose@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03612130-d61e-43dd-9768-ddca8f27d4ea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03612130-d61e-43dd-9768-ddca8f27d4ea",
+      "profileUrls": []
+    },
+    "ocd-person_2ba6dc9a-31db-4371-9d69-7fa000e7a08a": {
+      "displayName": "TaShina Morris",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Morris_77.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ba6dc9a-31db-4371-9d69-7fa000e7a08a",
+      "email": "tashina.morris@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ba6dc9a-31db-4371-9d69-7fa000e7a08a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ba6dc9a-31db-4371-9d69-7fa000e7a08a",
+      "profileUrls": []
+    },
+    "ocd-person_902f0f81-a34c-4714-a3eb-bf563abbea96": {
+      "displayName": "Terri Collins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Collins_8.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/902f0f81-a34c-4714-a3eb-bf563abbea96",
+      "email": "terri@terricollins.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/902f0f81-a34c-4714-a3eb-bf563abbea96"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/902f0f81-a34c-4714-a3eb-bf563abbea96",
+      "profileUrls": []
+    },
+    "ocd-person_3d737a2a-6fdf-4939-838d-4f035a647e23": {
+      "displayName": "Thomas Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Jackson_68.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d737a2a-6fdf-4939-838d-4f035a647e23",
+      "email": "jthomase68@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d737a2a-6fdf-4939-838d-4f035a647e23"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3d737a2a-6fdf-4939-838d-4f035a647e23",
+      "profileUrls": []
+    },
+    "ocd-person_2f934a90-dc27-4289-b571-36e80ea4384b": {
+      "displayName": "Tim Melson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Melson_1.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f934a90-dc27-4289-b571-36e80ea4384b",
+      "email": "tim.melson@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f934a90-dc27-4289-b571-36e80ea4384b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f934a90-dc27-4289-b571-36e80ea4384b",
+      "profileUrls": []
+    },
+    "ocd-person_04f7bd8e-094b-433c-9e91-7ebe64c75604": {
+      "displayName": "Tim Wadsworth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Wadsworth_14.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/04f7bd8e-094b-433c-9e91-7ebe64c75604",
+      "email": "wadsworth.tim654321@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/04f7bd8e-094b-433c-9e91-7ebe64c75604"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/04f7bd8e-094b-433c-9e91-7ebe64c75604",
+      "profileUrls": []
+    },
+    "ocd-person_32e10f9c-d38c-472f-8fb0-03450c4b538a": {
+      "displayName": "Tom Butler",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Butler_2.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32e10f9c-d38c-472f-8fb0-03450c4b538a",
+      "email": "tom.butler@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32e10f9c-d38c-472f-8fb0-03450c4b538a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32e10f9c-d38c-472f-8fb0-03450c4b538a",
+      "profileUrls": []
+    },
+    "ocd-person_25308613-cda5-4e1c-aef7-821ada580575": {
+      "displayName": "Tracy Estes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Estes_17.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25308613-cda5-4e1c-aef7-821ada580575",
+      "email": "tracy.estes@alhouse.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25308613-cda5-4e1c-aef7-821ada580575"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25308613-cda5-4e1c-aef7-821ada580575",
+      "profileUrls": []
+    },
+    "ocd-person_03ab8e26-365c-4dab-8e49-df2a8b7613f8": {
+      "displayName": "Travis Hendrix",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Hendrix_55.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03ab8e26-365c-4dab-8e49-df2a8b7613f8",
+      "email": "hendrixfor55@gmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03ab8e26-365c-4dab-8e49-df2a8b7613f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/03ab8e26-365c-4dab-8e49-df2a8b7613f8",
+      "profileUrls": []
+    },
+    "ocd-person_82715f9c-12a1-4e99-8020-a47b37dfa92b": {
+      "displayName": "Troy Stubbs",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-al",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/house/members/Stubbs_31.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/82715f9c-12a1-4e99-8020-a47b37dfa92b",
+      "email": "troy.stubbs@hotmail.com",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82715f9c-12a1-4e99-8020-a47b37dfa92b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/82715f9c-12a1-4e99-8020-a47b37dfa92b",
+      "profileUrls": []
+    },
+    "ocd-person_63d0a35f-ec68-48e2-be94-d5e3cb60b3c3": {
+      "displayName": "Vivian Figures",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Figures_33.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63d0a35f-ec68-48e2-be94-d5e3cb60b3c3",
+      "email": "vivian.figures@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63d0a35f-ec68-48e2-be94-d5e3cb60b3c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63d0a35f-ec68-48e2-be94-d5e3cb60b3c3",
+      "profileUrls": []
+    },
+    "ocd-person_3f143edf-eac6-4bee-89b3-c5ac0b0b856e": {
+      "displayName": "Wes Kitchens",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Kitchens_9.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f143edf-eac6-4bee-89b3-c5ac0b0b856e",
+      "email": "wes.kitchens@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f143edf-eac6-4bee-89b3-c5ac0b0b856e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3f143edf-eac6-4bee-89b3-c5ac0b0b856e",
+      "profileUrls": []
+    },
+    "ocd-person_8cca1495-936e-4ac5-920a-cc4aa22e495e": {
+      "displayName": "Will Barfoot",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Barfoot_25.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8cca1495-936e-4ac5-920a-cc4aa22e495e",
+      "email": "will.barfoot@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8cca1495-936e-4ac5-920a-cc4aa22e495e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8cca1495-936e-4ac5-920a-cc4aa22e495e",
+      "profileUrls": []
+    },
+    "ocd-person_38c5b433-f53c-4073-a2da-a969e4c31696": {
+      "displayName": "Billy Beasley",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-al",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legislature.state.al.us/pdf/senate/members/Beasley_28.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38c5b433-f53c-4073-a2da-a969e4c31696",
+      "email": "billy.beasley@alsenate.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38c5b433-f53c-4073-a2da-a969e4c31696"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/al.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/38c5b433-f53c-4073-a2da-a969e4c31696",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 140,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-al",
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,1566 @@
+{
+  "jurisdictionId": "us-de",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 62,
+  "legislators": {
+    "ocd-person_e9301c44-8042-4031-8ed0-4731c64a5a66": {
+      "displayName": "Alonna Berry",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2025/08/Untitled-design-1-710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e9301c44-8042-4031-8ed0-4731c64a5a66",
+      "email": "alonna.berry@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e9301c44-8042-4031-8ed0-4731c64a5a66"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e9301c44-8042-4031-8ed0-4731c64a5a66",
+      "profileUrls": []
+    },
+    "ocd-person_8b5f6201-6c2f-4847-8d69-737ae776c44b": {
+      "displayName": "Brian Pettyjohn",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Pettyjohn_Brian_Member_Card-min-1.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8b5f6201-6c2f-4847-8d69-737ae776c44b",
+      "email": "brian.pettyjohn@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8b5f6201-6c2f-4847-8d69-737ae776c44b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8b5f6201-6c2f-4847-8d69-737ae776c44b",
+      "profileUrls": []
+    },
+    "ocd-person_f35b571a-d734-4086-b358-ff21382d802f": {
+      "displayName": "Bryan Townsend",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2022/09/Townsend-1-1-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f35b571a-d734-4086-b358-ff21382d802f",
+      "email": "bryan.townsend@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f35b571a-d734-4086-b358-ff21382d802f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f35b571a-d734-4086-b358-ff21382d802f",
+      "profileUrls": []
+    },
+    "ocd-person_11732933-9dce-46b4-8683-67e8449b315b": {
+      "displayName": "Bryan Shupe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Shupe_Bryan_Member_Card.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/11732933-9dce-46b4-8683-67e8449b315b",
+      "email": "bryan.shupe@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/11732933-9dce-46b4-8683-67e8449b315b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/11732933-9dce-46b4-8683-67e8449b315b",
+      "profileUrls": []
+    },
+    "ocd-person_5a29dfb1-14b5-4535-b8ee-da8f432d0727": {
+      "displayName": "Bryant Richardson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Richardson.Headshot.2023.Downsized-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a29dfb1-14b5-4535-b8ee-da8f432d0727",
+      "email": "bryant.richardson@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a29dfb1-14b5-4535-b8ee-da8f432d0727"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5a29dfb1-14b5-4535-b8ee-da8f432d0727",
+      "profileUrls": []
+    },
+    "ocd-person_4f6f337c-16e7-4d39-a503-6b4b36650d2d": {
+      "displayName": "Charles Postles",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Charlie_Postles_Member_Card_710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f6f337c-16e7-4d39-a503-6b4b36650d2d",
+      "email": "charles.postles@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f6f337c-16e7-4d39-a503-6b4b36650d2d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f6f337c-16e7-4d39-a503-6b4b36650d2d",
+      "profileUrls": []
+    },
+    "ocd-person_933a1f48-bea2-43f7-9ccb-a793ac4ac71d": {
+      "displayName": "Claire Snyder-Hall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/image-3-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/933a1f48-bea2-43f7-9ccb-a793ac4ac71d",
+      "email": "claire.snyder-hall@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/933a1f48-bea2-43f7-9ccb-a793ac4ac71d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/933a1f48-bea2-43f7-9ccb-a793ac4ac71d",
+      "profileUrls": []
+    },
+    "ocd-person_d187436c-b3d3-4512-9172-b7a868942fe4": {
+      "displayName": "Cyndie Romer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Romer.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d187436c-b3d3-4512-9172-b7a868942fe4",
+      "email": "cyndie.romer@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d187436c-b3d3-4512-9172-b7a868942fe4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d187436c-b3d3-4512-9172-b7a868942fe4",
+      "profileUrls": []
+    },
+    "ocd-person_2341b6b1-2501-4aae-908a-b83346da21eb": {
+      "displayName": "Dan Cruce",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2022/09/Cruce-Headshot-2025-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2341b6b1-2501-4aae-908a-b83346da21eb",
+      "email": "daniel.cruce@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2341b6b1-2501-4aae-908a-b83346da21eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2341b6b1-2501-4aae-908a-b83346da21eb",
+      "profileUrls": []
+    },
+    "ocd-person_947a912f-49e7-4697-896e-fbcd1bcf41d3": {
+      "displayName": "Danny Short",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Daniel_Short_Member_Card.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/947a912f-49e7-4697-896e-fbcd1bcf41d3",
+      "email": "daniel.short@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/947a912f-49e7-4697-896e-fbcd1bcf41d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/947a912f-49e7-4697-896e-fbcd1bcf41d3",
+      "profileUrls": []
+    },
+    "ocd-person_8c5ff346-9896-489e-be96-db9d46d846da": {
+      "displayName": "Darius Brown",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Brown.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8c5ff346-9896-489e-be96-db9d46d846da",
+      "email": "darius.brown@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8c5ff346-9896-489e-be96-db9d46d846da"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8c5ff346-9896-489e-be96-db9d46d846da",
+      "profileUrls": []
+    },
+    "ocd-person_44e38555-6698-43cb-aa8b-f47de87ba4e3": {
+      "displayName": "Dave Lawson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Lawson_Dave_Member_Card-min-1.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/44e38555-6698-43cb-aa8b-f47de87ba4e3",
+      "email": "dave.lawson@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/44e38555-6698-43cb-aa8b-f47de87ba4e3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/44e38555-6698-43cb-aa8b-f47de87ba4e3",
+      "profileUrls": []
+    },
+    "ocd-person_0b53dd28-648e-4fe1-a05a-36a21ec12e63": {
+      "displayName": "Dave Wilson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Wilson_David_Member_Card-min-1.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b53dd28-648e-4fe1-a05a-36a21ec12e63",
+      "email": "david.l.wilson@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b53dd28-648e-4fe1-a05a-36a21ec12e63"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0b53dd28-648e-4fe1-a05a-36a21ec12e63",
+      "profileUrls": []
+    },
+    "ocd-person_25071aeb-2a5c-4e8b-b166-4a313b3ac22d": {
+      "displayName": "Dave Sokola",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Sokola.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25071aeb-2a5c-4e8b-b166-4a313b3ac22d",
+      "email": "david.sokola@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25071aeb-2a5c-4e8b-b166-4a313b3ac22d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25071aeb-2a5c-4e8b-b166-4a313b3ac22d",
+      "profileUrls": []
+    },
+    "ocd-person_5c5f5bf8-d155-4911-8e06-eb6cc664859e": {
+      "displayName": "DeShanna Neal",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Neal.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5c5f5bf8-d155-4911-8e06-eb6cc664859e",
+      "email": "deshanna.neal@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5c5f5bf8-d155-4911-8e06-eb6cc664859e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5c5f5bf8-d155-4911-8e06-eb6cc664859e",
+      "profileUrls": []
+    },
+    "ocd-person_7e631da1-ef0f-4c6f-ba17-e5ae2860dad6": {
+      "displayName": "Debra Heffernan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Heffernan.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e631da1-ef0f-4c6f-ba17-e5ae2860dad6",
+      "email": "debra.heffernan@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e631da1-ef0f-4c6f-ba17-e5ae2860dad6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e631da1-ef0f-4c6f-ba17-e5ae2860dad6",
+      "profileUrls": []
+    },
+    "ocd-person_07cb3c97-de4e-4210-8c83-b7276c001024": {
+      "displayName": "Ed Osienski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Osienski.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07cb3c97-de4e-4210-8c83-b7276c001024",
+      "email": "edward.osienski@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07cb3c97-de4e-4210-8c83-b7276c001024"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07cb3c97-de4e-4210-8c83-b7276c001024",
+      "profileUrls": []
+    },
+    "ocd-person_fb743246-9c86-45f5-95eb-34bc1e11bef1": {
+      "displayName": "Eric Buckson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/11/Buckson.Headshot.2023.Downsized-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb743246-9c86-45f5-95eb-34bc1e11bef1",
+      "email": "eric.buckson@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb743246-9c86-45f5-95eb-34bc1e11bef1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb743246-9c86-45f5-95eb-34bc1e11bef1",
+      "profileUrls": []
+    },
+    "ocd-person_bfab3b33-30ff-45fc-a45f-ae796d43de68": {
+      "displayName": "Eric Morrison",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Morrison-NEW-1.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bfab3b33-30ff-45fc-a45f-ae796d43de68",
+      "email": "eric.morrison@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bfab3b33-30ff-45fc-a45f-ae796d43de68"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bfab3b33-30ff-45fc-a45f-ae796d43de68",
+      "profileUrls": []
+    },
+    "ocd-person_f94d59b8-6120-43d2-9788-b30fe945d8d2": {
+      "displayName": "Frank Burns",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/Untitled-design-5-710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f94d59b8-6120-43d2-9788-b30fe945d8d2",
+      "email": "frank.burns@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f94d59b8-6120-43d2-9788-b30fe945d8d2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f94d59b8-6120-43d2-9788-b30fe945d8d2",
+      "profileUrls": []
+    },
+    "ocd-person_0cac3293-534b-4188-93e3-37ef6cd333ae": {
+      "displayName": "Frank Cooke",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Cooke.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0cac3293-534b-4188-93e3-37ef6cd333ae",
+      "email": "franklind.cooke@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0cac3293-534b-4188-93e3-37ef6cd333ae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0cac3293-534b-4188-93e3-37ef6cd333ae",
+      "profileUrls": []
+    },
+    "ocd-person_7d5fb783-232d-4cc2-b7c7-fdbf4d06eb69": {
+      "displayName": "Gerald Hocker",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senategop.delaware.gov/wp-content/blogs.dir/216/files/sites/216/2022/10/Hocker_Gerald_Member_Card-min.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7d5fb783-232d-4cc2-b7c7-fdbf4d06eb69",
+      "email": "gerald.hocker@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7d5fb783-232d-4cc2-b7c7-fdbf4d06eb69"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7d5fb783-232d-4cc2-b7c7-fdbf4d06eb69",
+      "profileUrls": []
+    },
+    "ocd-person_aa0846e8-7d8d-46ed-b4c9-54c9c2243d16": {
+      "displayName": "Jeff Hilovsky",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/12/JeffHilovsky2023-square-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa0846e8-7d8d-46ed-b4c9-54c9c2243d16",
+      "email": "jeff.hilovsky@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa0846e8-7d8d-46ed-b4c9-54c9c2243d16"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aa0846e8-7d8d-46ed-b4c9-54c9c2243d16",
+      "profileUrls": []
+    },
+    "ocd-person_ef94fe15-3a43-405c-8ec6-d446784dfb32": {
+      "displayName": "Jeff Spiegelman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/spiegelman-headshot-compressed-jan-231.jpeg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef94fe15-3a43-405c-8ec6-d446784dfb32",
+      "email": "jeff.spiegelman@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef94fe15-3a43-405c-8ec6-d446784dfb32"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef94fe15-3a43-405c-8ec6-d446784dfb32",
+      "profileUrls": []
+    },
+    "ocd-person_4932afab-9381-40d2-837f-f735d1c14b88": {
+      "displayName": "Jesse Vanderwende",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Vanderwende_Jesse_Member_Card.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4932afab-9381-40d2-837f-f735d1c14b88",
+      "email": "jesse.vanderwende@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4932afab-9381-40d2-837f-f735d1c14b88"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4932afab-9381-40d2-837f-f735d1c14b88",
+      "profileUrls": []
+    },
+    "ocd-person_7188a518-8d78-42e8-b618-ee38a10d20a4": {
+      "displayName": "Jack Walsh",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Walsh.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7188a518-8d78-42e8-b618-ee38a10d20a4",
+      "email": "john.walsh@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7188a518-8d78-42e8-b618-ee38a10d20a4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7188a518-8d78-42e8-b618-ee38a10d20a4",
+      "profileUrls": []
+    },
+    "ocd-person_d020ca16-1926-4279-adc8-c0a6cddeac6e": {
+      "displayName": "Josue Ortega",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/474480597_4306272319612855_6829813080207680412_n-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d020ca16-1926-4279-adc8-c0a6cddeac6e",
+      "email": "josue.ortega@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d020ca16-1926-4279-adc8-c0a6cddeac6e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d020ca16-1926-4279-adc8-c0a6cddeac6e",
+      "profileUrls": []
+    },
+    "ocd-person_5b43a977-2fe9-49e8-b3de-6873eab0692c": {
+      "displayName": "Kam Smith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/image-4-710x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5b43a977-2fe9-49e8-b3de-6873eab0692c",
+      "email": "kamela.smith@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5b43a977-2fe9-49e8-b3de-6873eab0692c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5b43a977-2fe9-49e8-b3de-6873eab0692c",
+      "profileUrls": []
+    },
+    "ocd-person_b24cb06f-0cb1-4682-8038-d31b8ebc76fb": {
+      "displayName": "Kendra Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/K-Johnson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b24cb06f-0cb1-4682-8038-d31b8ebc76fb",
+      "email": "kendra.johnson@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b24cb06f-0cb1-4682-8038-d31b8ebc76fb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b24cb06f-0cb1-4682-8038-d31b8ebc76fb",
+      "profileUrls": []
+    },
+    "ocd-person_7ae371b6-0fd5-457a-af26-032432dd381b": {
+      "displayName": "Kerri Harris",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Harris.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ae371b6-0fd5-457a-af26-032432dd381b",
+      "email": "kerrievelyn.harris@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ae371b6-0fd5-457a-af26-032432dd381b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7ae371b6-0fd5-457a-af26-032432dd381b",
+      "profileUrls": []
+    },
+    "ocd-person_d1020a85-27a1-4458-9ae2-90b09367be2c": {
+      "displayName": "Kevin Hensley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/hensley-headshot-cropped-jan-231.jpeg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1020a85-27a1-4458-9ae2-90b09367be2c",
+      "email": "kevin.hensley@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1020a85-27a1-4458-9ae2-90b09367be2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1020a85-27a1-4458-9ae2-90b09367be2c",
+      "profileUrls": []
+    },
+    "ocd-person_80dfa709-d199-4950-a067-2dafc40241b9": {
+      "displayName": "Kim Williams",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Williams.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/80dfa709-d199-4950-a067-2dafc40241b9",
+      "email": "kimberly.williams@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/80dfa709-d199-4950-a067-2dafc40241b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/80dfa709-d199-4950-a067-2dafc40241b9",
+      "profileUrls": []
+    },
+    "ocd-person_0dc99b9c-115c-4da0-81b1-22aa5b6750e0": {
+      "displayName": "Krista Griffith",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2022/09/Griffith-headshot.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0dc99b9c-115c-4da0-81b1-22aa5b6750e0",
+      "email": "krista.griffith@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0dc99b9c-115c-4da0-81b1-22aa5b6750e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0dc99b9c-115c-4da0-81b1-22aa5b6750e0",
+      "profileUrls": []
+    },
+    "ocd-person_b5a52e58-da64-49a2-85b2-84f55427fa83": {
+      "displayName": "Kyra Hoffner",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2022/09/54321266879_820e6ac631_c-640x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5a52e58-da64-49a2-85b2-84f55427fa83",
+      "email": "kyra.hoffner@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5a52e58-da64-49a2-85b2-84f55427fa83"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b5a52e58-da64-49a2-85b2-84f55427fa83",
+      "profileUrls": []
+    },
+    "ocd-person_1e6f6e97-5c95-4351-afe2-d8843f7897bc": {
+      "displayName": "Larry Lambert",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Lambert.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e6f6e97-5c95-4351-afe2-d8843f7897bc",
+      "email": "larry.lambert@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e6f6e97-5c95-4351-afe2-d8843f7897bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e6f6e97-5c95-4351-afe2-d8843f7897bc",
+      "profileUrls": []
+    },
+    "ocd-person_e0bd9610-eafd-4e25-931a-6674762e4c03": {
+      "displayName": "Laura Sturgeon",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Sturgeon.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0bd9610-eafd-4e25-931a-6674762e4c03",
+      "email": "laura.sturgeon@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0bd9610-eafd-4e25-931a-6674762e4c03"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0bd9610-eafd-4e25-931a-6674762e4c03",
+      "profileUrls": []
+    },
+    "ocd-person_85f716aa-751a-4258-a68b-f6ed94b2daa0": {
+      "displayName": "Lyndon Yearick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Lyndon_D_Yearick_710x710-710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85f716aa-751a-4258-a68b-f6ed94b2daa0",
+      "email": "lyndon.yearick@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85f716aa-751a-4258-a68b-f6ed94b2daa0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/85f716aa-751a-4258-a68b-f6ed94b2daa0",
+      "profileUrls": []
+    },
+    "ocd-person_6c816294-3378-48c1-b2fd-bb5cd57a9deb": {
+      "displayName": "Madinah Wilson-Anton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Wilson-Anton.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c816294-3378-48c1-b2fd-bb5cd57a9deb",
+      "email": "madinah.wilson-anton@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c816294-3378-48c1-b2fd-bb5cd57a9deb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c816294-3378-48c1-b2fd-bb5cd57a9deb",
+      "profileUrls": []
+    },
+    "ocd-person_1f51da39-f7e2-4489-9307-f2121e9e8adf": {
+      "displayName": "Mara Gorman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f51da39-f7e2-4489-9307-f2121e9e8adf",
+      "email": "mara.gorman@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f51da39-f7e2-4489-9307-f2121e9e8adf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f51da39-f7e2-4489-9307-f2121e9e8adf",
+      "profileUrls": []
+    },
+    "ocd-person_eee736fd-ee29-403a-9bbc-713961c734b7": {
+      "displayName": "Marie Pinkney",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Pinkney.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/eee736fd-ee29-403a-9bbc-713961c734b7",
+      "email": "marie.pinkney@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/eee736fd-ee29-403a-9bbc-713961c734b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/eee736fd-ee29-403a-9bbc-713961c734b7",
+      "profileUrls": []
+    },
+    "ocd-person_ec594c77-7bbe-45c5-9ffd-0f6a3aad1e36": {
+      "displayName": "Melanie Ross Levin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2024/11/Untitled-design-2-1-710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec594c77-7bbe-45c5-9ffd-0f6a3aad1e36",
+      "email": "melanie.rosslevin@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec594c77-7bbe-45c5-9ffd-0f6a3aad1e36"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ec594c77-7bbe-45c5-9ffd-0f6a3aad1e36",
+      "profileUrls": []
+    },
+    "ocd-person_2ceeb021-8aee-405f-afd6-f53f0c3d0bb7": {
+      "displayName": "Melissa Minor-Brown",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Minor-Brown.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ceeb021-8aee-405f-afd6-f53f0c3d0bb7",
+      "email": "melissa.minorbrown@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ceeb021-8aee-405f-afd6-f53f0c3d0bb7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ceeb021-8aee-405f-afd6-f53f0c3d0bb7",
+      "profileUrls": []
+    },
+    "ocd-person_c9f1393e-01c8-4597-a6e5-6d43330264dc": {
+      "displayName": "Mike Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/RepSmith-headshot-jan-25-resized.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9f1393e-01c8-4597-a6e5-6d43330264dc",
+      "email": "michael.f.smith@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9f1393e-01c8-4597-a6e5-6d43330264dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c9f1393e-01c8-4597-a6e5-6d43330264dc",
+      "profileUrls": []
+    },
+    "ocd-person_5e54d79a-5ba8-4966-93aa-2e05788a3ddc": {
+      "displayName": "Nicole Poore",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Poore.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e54d79a-5ba8-4966-93aa-2e05788a3ddc",
+      "email": "nicole.poore@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e54d79a-5ba8-4966-93aa-2e05788a3ddc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5e54d79a-5ba8-4966-93aa-2e05788a3ddc",
+      "profileUrls": []
+    },
+    "ocd-person_fdf8cd7b-933f-469b-b1b7-119b39ba5e86": {
+      "displayName": "Nnamdi Chukwuocha",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Chukwuocha.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fdf8cd7b-933f-469b-b1b7-119b39ba5e86",
+      "email": "nnamdi.chukwuocha@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fdf8cd7b-933f-469b-b1b7-119b39ba5e86"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fdf8cd7b-933f-469b-b1b7-119b39ba5e86",
+      "profileUrls": []
+    },
+    "ocd-person_e841e17b-6ea1-4401-b3d3-9b99237b6366": {
+      "displayName": "Ray Seigfried",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2022/09/8344182d-3f96-487f-aee1-554e065f16c4-533x710.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e841e17b-6ea1-4401-b3d3-9b99237b6366",
+      "email": "ray.seigfried@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e841e17b-6ea1-4401-b3d3-9b99237b6366"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e841e17b-6ea1-4401-b3d3-9b99237b6366",
+      "profileUrls": []
+    },
+    "ocd-person_26490cf5-c29c-485e-bdc5-1e340a4c10f6": {
+      "displayName": "Rich Collins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Rich_Collins_Member_Card_710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26490cf5-c29c-485e-bdc5-1e340a4c10f6",
+      "email": "rich.collins@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26490cf5-c29c-485e-bdc5-1e340a4c10f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/26490cf5-c29c-485e-bdc5-1e340a4c10f6",
+      "profileUrls": []
+    },
+    "ocd-person_5cd844e2-9346-40d9-a804-7531aa49ccd4": {
+      "displayName": "Ron Gray",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2022/08/Ron_Gray_Member_Card.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5cd844e2-9346-40d9-a804-7531aa49ccd4",
+      "email": "ronald.gray@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5cd844e2-9346-40d9-a804-7531aa49ccd4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5cd844e2-9346-40d9-a804-7531aa49ccd4",
+      "profileUrls": []
+    },
+    "ocd-person_d96a4018-ca3f-40a6-a12c-cc38d757e9f0": {
+      "displayName": "Russ Huxtable",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Huxtable.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d96a4018-ca3f-40a6-a12c-cc38d757e9f0",
+      "email": "russell.huxtable@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d96a4018-ca3f-40a6-a12c-cc38d757e9f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d96a4018-ca3f-40a6-a12c-cc38d757e9f0",
+      "profileUrls": []
+    },
+    "ocd-person_ca88dc3b-bbc6-4eb8-af32-9821268ebda5": {
+      "displayName": "Tizzy Lockman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Lockman.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ca88dc3b-bbc6-4eb8-af32-9821268ebda5",
+      "email": "elizabeth.lockman@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ca88dc3b-bbc6-4eb8-af32-9821268ebda5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ca88dc3b-bbc6-4eb8-af32-9821268ebda5",
+      "profileUrls": []
+    },
+    "ocd-person_6fd6e720-822c-45ee-8fac-933b4eb9ccb5": {
+      "displayName": "Sean Lynn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2022/09/Lynn_Sean_Member_Card-min-710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6fd6e720-822c-45ee-8fac-933b4eb9ccb5",
+      "email": "sean.lynn@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6fd6e720-822c-45ee-8fac-933b4eb9ccb5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6fd6e720-822c-45ee-8fac-933b4eb9ccb5",
+      "profileUrls": []
+    },
+    "ocd-person_6a8995a4-deab-416f-89ce-987c8c6557aa": {
+      "displayName": "Rae Moore",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2022/09/Moore_Sheraea_Member_Card-min-710x710.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6a8995a4-deab-416f-89ce-987c8c6557aa",
+      "email": "rae.moore@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6a8995a4-deab-416f-89ce-987c8c6557aa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6a8995a4-deab-416f-89ce-987c8c6557aa",
+      "profileUrls": []
+    },
+    "ocd-person_0a452e37-d7e7-403d-97ff-740c1d257eda": {
+      "displayName": "Sophie Phillips",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Phillips.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0a452e37-d7e7-403d-97ff-740c1d257eda",
+      "email": "sophie.phillips@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0a452e37-d7e7-403d-97ff-740c1d257eda"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0a452e37-d7e7-403d-97ff-740c1d257eda",
+      "profileUrls": []
+    },
+    "ocd-person_a42132e6-9070-44a4-81be-70797c4ea2bb": {
+      "displayName": "Spiros Mantzavinos",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Mantzavinos.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a42132e6-9070-44a4-81be-70797c4ea2bb",
+      "email": "spiros.mantzavinos@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a42132e6-9070-44a4-81be-70797c4ea2bb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a42132e6-9070-44a4-81be-70797c4ea2bb",
+      "profileUrls": []
+    },
+    "ocd-person_24e001be-be7a-4110-8488-2e385315ff5b": {
+      "displayName": "Stephanie Hansen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Hansen.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/24e001be-be7a-4110-8488-2e385315ff5b",
+      "email": "stephanie.hansen@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/24e001be-be7a-4110-8488-2e385315ff5b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/24e001be-be7a-4110-8488-2e385315ff5b",
+      "profileUrls": []
+    },
+    "ocd-person_3ad8467d-5ec5-4626-aab5-11e42b62ad60": {
+      "displayName": "Stephanie Bolden",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Bolden.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3ad8467d-5ec5-4626-aab5-11e42b62ad60",
+      "email": "stephaniet.bolden@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3ad8467d-5ec5-4626-aab5-11e42b62ad60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3ad8467d-5ec5-4626-aab5-11e42b62ad60",
+      "profileUrls": []
+    },
+    "ocd-person_101c752d-fbe4-471c-ae50-f2b1409a328f": {
+      "displayName": "Tim Dukes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2023/01/dukes-headshot-compressed2-jan-23.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/101c752d-fbe4-471c-ae50-f2b1409a328f",
+      "email": "timothy.dukes@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/101c752d-fbe4-471c-ae50-f2b1409a328f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/101c752d-fbe4-471c-ae50-f2b1409a328f",
+      "profileUrls": []
+    },
+    "ocd-person_89be0266-5ecf-40ac-9f5c-3dba2ce79a0d": {
+      "displayName": "Trey Paradee",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-de",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senatedems.delaware.gov/wp-content/blogs.dir/219/files/sites/219/2023/03/Senator-Paradee.png",
+      "bioguide": null,
+      "openstatesId": "ocd-person/89be0266-5ecf-40ac-9f5c-3dba2ce79a0d",
+      "email": "trey.paradee@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89be0266-5ecf-40ac-9f5c-3dba2ce79a0d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/89be0266-5ecf-40ac-9f5c-3dba2ce79a0d",
+      "profileUrls": []
+    },
+    "ocd-person_312de86b-37d6-4ffe-a47c-63163e4177c0": {
+      "displayName": "Valerie Giltner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2024/01/RepJonesGiltner-headshot-jan-25-resized.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/312de86b-37d6-4ffe-a47c-63163e4177c0",
+      "email": "valerie.jonesgiltner@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/312de86b-37d6-4ffe-a47c-63163e4177c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/312de86b-37d6-4ffe-a47c-63163e4177c0",
+      "profileUrls": []
+    },
+    "ocd-person_1952d6d2-3cd8-4a2c-b663-f16052b948c3": {
+      "displayName": "Shannon Morris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housegop.delaware.gov/wp-content/blogs.dir/207/files/sites/207/2023/02/morris-headshot-compressed-jan-23.jpeg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1952d6d2-3cd8-4a2c-b663-f16052b948c3",
+      "email": "shannon.morris@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1952d6d2-3cd8-4a2c-b663-f16052b948c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1952d6d2-3cd8-4a2c-b663-f16052b948c3",
+      "profileUrls": []
+    },
+    "ocd-person_fccfb524-6aee-40a9-8469-081e961dd072": {
+      "displayName": "Bill Bush",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Bush.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fccfb524-6aee-40a9-8469-081e961dd072",
+      "email": "william.bush@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fccfb524-6aee-40a9-8469-081e961dd072"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fccfb524-6aee-40a9-8469-081e961dd072",
+      "profileUrls": []
+    },
+    "ocd-person_35bf376a-ffc2-4468-b6ab-0ef72cc8d05b": {
+      "displayName": "Bill Carson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-de",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://housedems.delaware.gov/wp-content/blogs.dir/210/files/sites/210/2023/02/Carson.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/35bf376a-ffc2-4468-b6ab-0ef72cc8d05b",
+      "email": "william.carson@delaware.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/35bf376a-ffc2-4468-b6ab-0ef72cc8d05b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/de.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/35bf376a-ffc2-4468-b6ab-0ef72cc8d05b",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 62,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-de",
+      "enabled": false
+    }
+  }
+}

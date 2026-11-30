@@ -1,0 +1,3716 @@
+{
+  "jurisdictionId": "us-ia",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 148,
+  "legislators": {
+    "ocd-person_c29c02a4-8429-4846-bc19-817f545f3935": {
+      "displayName": "Adam Zabner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33993",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c29c02a4-8429-4846-bc19-817f545f3935",
+      "email": "adam.zabner@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c29c02a4-8429-4846-bc19-817f545f3935"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c29c02a4-8429-4846-bc19-817f545f3935",
+      "profileUrls": []
+    },
+    "ocd-person_9788064e-fad9-4130-9084-69e829884d9c": {
+      "displayName": "Adrian Dickey",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "44",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=31094",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9788064e-fad9-4130-9084-69e829884d9c",
+      "email": "adrian.dickey@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9788064e-fad9-4130-9084-69e829884d9c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9788064e-fad9-4130-9084-69e829884d9c",
+      "profileUrls": []
+    },
+    "ocd-person_e0883366-eaba-4dc1-9a66-4c35cb1d0290": {
+      "displayName": "Aime Wichtendahl",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37390",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0883366-eaba-4dc1-9a66-4c35cb1d0290",
+      "email": "aime.wichtendahl@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0883366-eaba-4dc1-9a66-4c35cb1d0290"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0883366-eaba-4dc1-9a66-4c35cb1d0290",
+      "profileUrls": []
+    },
+    "ocd-person_0ed1d7f1-1471-4055-b674-582bf19c28b3": {
+      "displayName": "Amy Nielsen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18050",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0ed1d7f1-1471-4055-b674-582bf19c28b3",
+      "email": "amy.nielsen@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0ed1d7f1-1471-4055-b674-582bf19c28b3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0ed1d7f1-1471-4055-b674-582bf19c28b3",
+      "profileUrls": []
+    },
+    "ocd-person_8e969687-4903-4f3c-a76f-2e35a2232d09": {
+      "displayName": "Amy Sinclair",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10729",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8e969687-4903-4f3c-a76f-2e35a2232d09",
+      "email": "amy.sinclair@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8e969687-4903-4f3c-a76f-2e35a2232d09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8e969687-4903-4f3c-a76f-2e35a2232d09",
+      "profileUrls": []
+    },
+    "ocd-person_17e291e9-2484-4e94-a99f-0c12d6269349": {
+      "displayName": "Angel Ramirez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6145",
+      "bioguide": null,
+      "openstatesId": "ocd-person/17e291e9-2484-4e94-a99f-0c12d6269349",
+      "email": "angel.ramirez@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/17e291e9-2484-4e94-a99f-0c12d6269349"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/17e291e9-2484-4e94-a99f-0c12d6269349",
+      "profileUrls": []
+    },
+    "ocd-person_f8bf5332-b8b7-4d55-8652-e9b883cae35e": {
+      "displayName": "Ann Meyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27019",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8bf5332-b8b7-4d55-8652-e9b883cae35e",
+      "email": "ann.meyer@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8bf5332-b8b7-4d55-8652-e9b883cae35e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f8bf5332-b8b7-4d55-8652-e9b883cae35e",
+      "profileUrls": []
+    },
+    "ocd-person_79eacd35-8caf-466e-b75f-0d878dcf5221": {
+      "displayName": "Annette Sweeney",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6585",
+      "bioguide": null,
+      "openstatesId": "ocd-person/79eacd35-8caf-466e-b75f-0d878dcf5221",
+      "email": "annette.sweeney@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79eacd35-8caf-466e-b75f-0d878dcf5221"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/79eacd35-8caf-466e-b75f-0d878dcf5221",
+      "profileUrls": []
+    },
+    "ocd-person_57925a0b-3010-440d-a012-c8465535c13e": {
+      "displayName": "Art Staed",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10743",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57925a0b-3010-440d-a012-c8465535c13e",
+      "email": "art.staed@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57925a0b-3010-440d-a012-c8465535c13e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/57925a0b-3010-440d-a012-c8465535c13e",
+      "profileUrls": []
+    },
+    "ocd-person_9aa42801-ba2e-4f2e-9448-cf5e6114fba7": {
+      "displayName": "Austin Baeth",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33976",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9aa42801-ba2e-4f2e-9448-cf5e6114fba7",
+      "email": "austin.baeth@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9aa42801-ba2e-4f2e-9448-cf5e6114fba7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9aa42801-ba2e-4f2e-9448-cf5e6114fba7",
+      "profileUrls": []
+    },
+    "ocd-person_3dea807e-b6b5-4531-a5d6-d51ae8811aca": {
+      "displayName": "Austin Harris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33971",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3dea807e-b6b5-4531-a5d6-d51ae8811aca",
+      "email": "austin.harris@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3dea807e-b6b5-4531-a5d6-d51ae8811aca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3dea807e-b6b5-4531-a5d6-d51ae8811aca",
+      "profileUrls": []
+    },
+    "ocd-person_5aa1870f-0eb7-4a82-9788-7b159d28a287": {
+      "displayName": "Barb Kniff McCulla",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33977",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5aa1870f-0eb7-4a82-9788-7b159d28a287",
+      "email": "barb.kniffmcculla@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5aa1870f-0eb7-4a82-9788-7b159d28a287"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5aa1870f-0eb7-4a82-9788-7b159d28a287",
+      "profileUrls": []
+    },
+    "ocd-person_5c955d7c-30ce-4930-9d96-588735b89dc2": {
+      "displayName": "Beth Wessel-Kroeschell",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=774&pType=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5c955d7c-30ce-4930-9d96-588735b89dc2",
+      "email": "beth.wessel-kroeschell@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5c955d7c-30ce-4930-9d96-588735b89dc2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5c955d7c-30ce-4930-9d96-588735b89dc2",
+      "profileUrls": []
+    },
+    "ocd-person_7ebd4346-a560-458d-b010-3ddd82d1cf38": {
+      "displayName": "Bill Gustoff",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33978",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7ebd4346-a560-458d-b010-3ddd82d1cf38",
+      "email": "bill.gustoff@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7ebd4346-a560-458d-b010-3ddd82d1cf38"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7ebd4346-a560-458d-b010-3ddd82d1cf38",
+      "profileUrls": []
+    },
+    "ocd-person_16d3e647-2d71-4eb0-beb3-1c6e0294fd7d": {
+      "displayName": "Blaine Watkins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=28966",
+      "bioguide": null,
+      "openstatesId": "ocd-person/16d3e647-2d71-4eb0-beb3-1c6e0294fd7d",
+      "email": "blaine.watkins@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16d3e647-2d71-4eb0-beb3-1c6e0294fd7d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/16d3e647-2d71-4eb0-beb3-1c6e0294fd7d",
+      "profileUrls": []
+    },
+    "ocd-person_bdd055a7-677f-4df3-ba42-72c09d75a2ad": {
+      "displayName": "Bob Kressig",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=781",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdd055a7-677f-4df3-ba42-72c09d75a2ad",
+      "email": "bob.kressig@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdd055a7-677f-4df3-ba42-72c09d75a2ad"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bdd055a7-677f-4df3-ba42-72c09d75a2ad",
+      "profileUrls": []
+    },
+    "ocd-person_657c7d2d-2444-4809-93fb-d1701d77f528": {
+      "displayName": "Bobby Kaufmann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10756",
+      "bioguide": null,
+      "openstatesId": "ocd-person/657c7d2d-2444-4809-93fb-d1701d77f528",
+      "email": "bobby.kaufmann@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/657c7d2d-2444-4809-93fb-d1701d77f528"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/657c7d2d-2444-4809-93fb-d1701d77f528",
+      "profileUrls": []
+    },
+    "ocd-person_29efffba-9a8b-473f-a66e-8be5441cbb83": {
+      "displayName": "Brent Siegrist",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30646",
+      "bioguide": null,
+      "openstatesId": "ocd-person/29efffba-9a8b-473f-a66e-8be5441cbb83",
+      "email": "brent.siegrist@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/29efffba-9a8b-473f-a66e-8be5441cbb83"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/29efffba-9a8b-473f-a66e-8be5441cbb83",
+      "profileUrls": []
+    },
+    "ocd-person_e34f4bba-5e1f-4e99-8654-d35140a5470b": {
+      "displayName": "Brett Barker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37386",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e34f4bba-5e1f-4e99-8654-d35140a5470b",
+      "email": "brett.barker@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e34f4bba-5e1f-4e99-8654-d35140a5470b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e34f4bba-5e1f-4e99-8654-d35140a5470b",
+      "profileUrls": []
+    },
+    "ocd-person_e0d66082-fd49-47ff-acd7-2f8106bc9837": {
+      "displayName": "Brian Lohse",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27022",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0d66082-fd49-47ff-acd7-2f8106bc9837",
+      "email": "brian.lohse@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0d66082-fd49-47ff-acd7-2f8106bc9837"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0d66082-fd49-47ff-acd7-2f8106bc9837",
+      "profileUrls": []
+    },
+    "ocd-person_141dec61-26f0-4155-a86b-9b2179c9546c": {
+      "displayName": "Brian Meyer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6377",
+      "bioguide": null,
+      "openstatesId": "ocd-person/141dec61-26f0-4155-a86b-9b2179c9546c",
+      "email": "brian.meyer@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/141dec61-26f0-4155-a86b-9b2179c9546c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/141dec61-26f0-4155-a86b-9b2179c9546c",
+      "profileUrls": []
+    },
+    "ocd-person_942429d9-5b4a-4ad7-8da7-d43eb7828dff": {
+      "displayName": "Brooke Boden",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30648",
+      "bioguide": null,
+      "openstatesId": "ocd-person/942429d9-5b4a-4ad7-8da7-d43eb7828dff",
+      "email": "brooke.boden@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/942429d9-5b4a-4ad7-8da7-d43eb7828dff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/942429d9-5b4a-4ad7-8da7-d43eb7828dff",
+      "profileUrls": []
+    },
+    "ocd-person_9b68d2a2-ead2-401e-a225-1edae68f6099": {
+      "displayName": "Carrie Koelker",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27001",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9b68d2a2-ead2-401e-a225-1edae68f6099",
+      "email": "carrie.koelker@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9b68d2a2-ead2-401e-a225-1edae68f6099"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9b68d2a2-ead2-401e-a225-1edae68f6099",
+      "profileUrls": []
+    },
+    "ocd-person_e7b268b8-c922-4e66-8327-cc4c49854d5e": {
+      "displayName": "Carter Nordman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30647",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7b268b8-c922-4e66-8327-cc4c49854d5e",
+      "email": "carter.nordman@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7b268b8-c922-4e66-8327-cc4c49854d5e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e7b268b8-c922-4e66-8327-cc4c49854d5e",
+      "profileUrls": []
+    },
+    "ocd-person_96941816-29ce-4c03-ab43-efa1ef2930ab": {
+      "displayName": "Catelin Drey",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/96941816-29ce-4c03-ab43-efa1ef2930ab",
+      "email": "catelin.drey@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96941816-29ce-4c03-ab43-efa1ef2930ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/96941816-29ce-4c03-ab43-efa1ef2930ab",
+      "profileUrls": []
+    },
+    "ocd-person_3d113997-b440-47db-97d2-3dca3a2b431a": {
+      "displayName": "Chad Behn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37384",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d113997-b440-47db-97d2-3dca3a2b431a",
+      "email": "chad.behn@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d113997-b440-47db-97d2-3dca3a2b431a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3d113997-b440-47db-97d2-3dca3a2b431a",
+      "profileUrls": []
+    },
+    "ocd-person_623b4ac1-3411-4109-b0eb-31bec2780313": {
+      "displayName": "Chad Ingels",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30653",
+      "bioguide": null,
+      "openstatesId": "ocd-person/623b4ac1-3411-4109-b0eb-31bec2780313",
+      "email": "chad.ingels@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/623b4ac1-3411-4109-b0eb-31bec2780313"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/623b4ac1-3411-4109-b0eb-31bec2780313",
+      "profileUrls": []
+    },
+    "ocd-person_1a5372b1-e23d-4877-a614-a32f552c58b4": {
+      "displayName": "Charley Thomson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33983",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1a5372b1-e23d-4877-a614-a32f552c58b4",
+      "email": "charley.thomson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1a5372b1-e23d-4877-a614-a32f552c58b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1a5372b1-e23d-4877-a614-a32f552c58b4",
+      "profileUrls": []
+    },
+    "ocd-person_006bcadf-1173-4661-a28e-25fbf1a5c423": {
+      "displayName": "Charlie McClintock",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "42",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30657",
+      "bioguide": null,
+      "openstatesId": "ocd-person/006bcadf-1173-4661-a28e-25fbf1a5c423",
+      "email": "charlie.mcclintock@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/006bcadf-1173-4661-a28e-25fbf1a5c423"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/006bcadf-1173-4661-a28e-25fbf1a5c423",
+      "profileUrls": []
+    },
+    "ocd-person_f4803b48-80d4-43aa-86cd-fe78d268e77a": {
+      "displayName": "Cherielynn Westrich",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30654",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f4803b48-80d4-43aa-86cd-fe78d268e77a",
+      "email": "cherielynn.westrich@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f4803b48-80d4-43aa-86cd-fe78d268e77a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f4803b48-80d4-43aa-86cd-fe78d268e77a",
+      "profileUrls": []
+    },
+    "ocd-person_08e97c3c-42e2-47f7-b186-0b5099161d4e": {
+      "displayName": "Christian Hermanson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37387",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08e97c3c-42e2-47f7-b186-0b5099161d4e",
+      "email": "christian.hermanson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08e97c3c-42e2-47f7-b186-0b5099161d4e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/08e97c3c-42e2-47f7-b186-0b5099161d4e",
+      "profileUrls": []
+    },
+    "ocd-person_6729badd-57a5-484c-bb4c-23afa6e96cdf": {
+      "displayName": "Cindy Golding",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33990",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6729badd-57a5-484c-bb4c-23afa6e96cdf",
+      "email": "cindy.golding@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6729badd-57a5-484c-bb4c-23afa6e96cdf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6729badd-57a5-484c-bb4c-23afa6e96cdf",
+      "profileUrls": []
+    },
+    "ocd-person_84279bc7-04df-475e-8d6f-9f9703c73101": {
+      "displayName": "Cindy Winckler",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "49",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=44",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84279bc7-04df-475e-8d6f-9f9703c73101",
+      "email": "cindy.winckler@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84279bc7-04df-475e-8d6f-9f9703c73101"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84279bc7-04df-475e-8d6f-9f9703c73101",
+      "profileUrls": []
+    },
+    "ocd-person_63ec798f-401b-4512-9f56-b162eb96bfe9": {
+      "displayName": "Craig Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18075",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63ec798f-401b-4512-9f56-b162eb96bfe9",
+      "email": "craig.johnson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63ec798f-401b-4512-9f56-b162eb96bfe9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63ec798f-401b-4512-9f56-b162eb96bfe9",
+      "profileUrls": []
+    },
+    "ocd-person_cf98b8af-97b3-46d8-9cc8-4695aab1ae30": {
+      "displayName": "Craig Williams",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30545",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cf98b8af-97b3-46d8-9cc8-4695aab1ae30",
+      "email": "craig.williams@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cf98b8af-97b3-46d8-9cc8-4695aab1ae30"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cf98b8af-97b3-46d8-9cc8-4695aab1ae30",
+      "profileUrls": []
+    },
+    "ocd-person_79384252-69ca-43c7-bda1-46b6abe5873e": {
+      "displayName": "Dan Dawson",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18072",
+      "bioguide": null,
+      "openstatesId": "ocd-person/79384252-69ca-43c7-bda1-46b6abe5873e",
+      "email": "dan.dawson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79384252-69ca-43c7-bda1-46b6abe5873e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/79384252-69ca-43c7-bda1-46b6abe5873e",
+      "profileUrls": []
+    },
+    "ocd-person_d9b64ebb-2332-4ab8-b21f-e697f08759d3": {
+      "displayName": "Dan Gehlbach",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33980",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9b64ebb-2332-4ab8-b21f-e697f08759d3",
+      "email": "dan.gehlbach@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9b64ebb-2332-4ab8-b21f-e697f08759d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9b64ebb-2332-4ab8-b21f-e697f08759d3",
+      "profileUrls": []
+    },
+    "ocd-person_63c59e95-ff5f-40b3-871e-3569f6ad8425": {
+      "displayName": "Dan Gosa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37391",
+      "bioguide": null,
+      "openstatesId": "ocd-person/63c59e95-ff5f-40b3-871e-3569f6ad8425",
+      "email": "daniel.gosa@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/63c59e95-ff5f-40b3-871e-3569f6ad8425"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/63c59e95-ff5f-40b3-871e-3569f6ad8425",
+      "profileUrls": []
+    },
+    "ocd-person_3fa8bceb-666f-4480-a957-1928e2b5fec6": {
+      "displayName": "Dan Zumbach",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10733",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3fa8bceb-666f-4480-a957-1928e2b5fec6",
+      "email": "dan.zumbach@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3fa8bceb-666f-4480-a957-1928e2b5fec6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3fa8bceb-666f-4480-a957-1928e2b5fec6",
+      "profileUrls": []
+    },
+    "ocd-person_b261b6a8-cb30-4808-b750-df2e7963d6c8": {
+      "displayName": "Dave Sires",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37464",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b261b6a8-cb30-4808-b750-df2e7963d6c8",
+      "email": "dave.sires@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b261b6a8-cb30-4808-b750-df2e7963d6c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b261b6a8-cb30-4808-b750-df2e7963d6c8",
+      "profileUrls": []
+    },
+    "ocd-person_6c2b2d09-de80-47ca-af67-e646f20ba5fa": {
+      "displayName": "David Blom",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=25125",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c2b2d09-de80-47ca-af67-e646f20ba5fa",
+      "email": "david.blom@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c2b2d09-de80-47ca-af67-e646f20ba5fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c2b2d09-de80-47ca-af67-e646f20ba5fa",
+      "profileUrls": []
+    },
+    "ocd-person_93e9ba73-a053-4661-8b8b-e8e2f25d0596": {
+      "displayName": "Dave Rowley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=32458",
+      "bioguide": null,
+      "openstatesId": "ocd-person/93e9ba73-a053-4661-8b8b-e8e2f25d0596",
+      "email": "david.rowley@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/93e9ba73-a053-4661-8b8b-e8e2f25d0596"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/93e9ba73-a053-4661-8b8b-e8e2f25d0596",
+      "profileUrls": []
+    },
+    "ocd-person_e0df02a4-7910-4538-8c3b-8152fb8f657c": {
+      "displayName": "David Young",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33972",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e0df02a4-7910-4538-8c3b-8152fb8f657c",
+      "email": "david.young@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e0df02a4-7910-4538-8c3b-8152fb8f657c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e0df02a4-7910-4538-8c3b-8152fb8f657c",
+      "profileUrls": []
+    },
+    "ocd-person_55c46119-e6fa-4b22-ade6-18990aeacf0c": {
+      "displayName": "Dave Jacoby",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=320",
+      "bioguide": null,
+      "openstatesId": "ocd-person/55c46119-e6fa-4b22-ade6-18990aeacf0c",
+      "email": "david.jacoby@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/55c46119-e6fa-4b22-ade6-18990aeacf0c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/55c46119-e6fa-4b22-ade6-18990aeacf0c",
+      "profileUrls": []
+    },
+    "ocd-person_7e4913e9-9219-461f-9842-2a96813e009e": {
+      "displayName": "David Sieck",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=15920",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7e4913e9-9219-461f-9842-2a96813e009e",
+      "email": "david.sieck@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7e4913e9-9219-461f-9842-2a96813e009e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7e4913e9-9219-461f-9842-2a96813e009e",
+      "profileUrls": []
+    },
+    "ocd-person_fe90f2b2-0892-4abd-9d6d-4b2ac1dae632": {
+      "displayName": "Dawn Driscoll",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "46",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30548",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe90f2b2-0892-4abd-9d6d-4b2ac1dae632",
+      "email": "dawn.driscoll@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe90f2b2-0892-4abd-9d6d-4b2ac1dae632"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe90f2b2-0892-4abd-9d6d-4b2ac1dae632",
+      "profileUrls": []
+    },
+    "ocd-person_a4832927-060d-4e15-82d7-795f6f9cc78f": {
+      "displayName": "Dean Fisher",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10755",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a4832927-060d-4e15-82d7-795f6f9cc78f",
+      "email": "dean.fisher@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a4832927-060d-4e15-82d7-795f6f9cc78f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a4832927-060d-4e15-82d7-795f6f9cc78f",
+      "profileUrls": []
+    },
+    "ocd-person_1e11235a-f4c8-4124-9f3a-3bb7a219636d": {
+      "displayName": "Dennis Guth",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10726",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e11235a-f4c8-4124-9f3a-3bb7a219636d",
+      "email": "dennis.guth@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e11235a-f4c8-4124-9f3a-3bb7a219636d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1e11235a-f4c8-4124-9f3a-3bb7a219636d",
+      "profileUrls": []
+    },
+    "ocd-person_5dbb36a6-f191-4201-9cbe-20d7aada4d4c": {
+      "displayName": "Derek Wulf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33986",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5dbb36a6-f191-4201-9cbe-20d7aada4d4c",
+      "email": "derek.wulf@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5dbb36a6-f191-4201-9cbe-20d7aada4d4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5dbb36a6-f191-4201-9cbe-20d7aada4d4c",
+      "profileUrls": []
+    },
+    "ocd-person_60f3c355-fa56-48db-8379-14234d427148": {
+      "displayName": "Devon Wood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33968",
+      "bioguide": null,
+      "openstatesId": "ocd-person/60f3c355-fa56-48db-8379-14234d427148",
+      "email": "devon.wood@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/60f3c355-fa56-48db-8379-14234d427148"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/60f3c355-fa56-48db-8379-14234d427148",
+      "profileUrls": []
+    },
+    "ocd-person_a38725e7-bec0-4a5d-bc71-d039bcb8ec04": {
+      "displayName": "Doug Campbell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37463",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a38725e7-bec0-4a5d-bc71-d039bcb8ec04",
+      "email": "doug.campbell@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a38725e7-bec0-4a5d-bc71-d039bcb8ec04"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a38725e7-bec0-4a5d-bc71-d039bcb8ec04",
+      "profileUrls": []
+    },
+    "ocd-person_258e0f31-d71a-42b5-98ff-3f2263f95f65": {
+      "displayName": "Eddie Andrews",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30650",
+      "bioguide": null,
+      "openstatesId": "ocd-person/258e0f31-d71a-42b5-98ff-3f2263f95f65",
+      "email": "eddie.andrews@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/258e0f31-d71a-42b5-98ff-3f2263f95f65"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/258e0f31-d71a-42b5-98ff-3f2263f95f65",
+      "profileUrls": []
+    },
+    "ocd-person_6ce3e40a-3eee-4a3f-acf3-ddee38e37e6f": {
+      "displayName": "Elinor Levin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33992",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6ce3e40a-3eee-4a3f-acf3-ddee38e37e6f",
+      "email": "elinor.levin@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6ce3e40a-3eee-4a3f-acf3-ddee38e37e6f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6ce3e40a-3eee-4a3f-acf3-ddee38e37e6f",
+      "profileUrls": []
+    },
+    "ocd-person_75ee3e5c-bf95-4f36-8366-264872631c3c": {
+      "displayName": "Elizabeth Wilson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33985",
+      "bioguide": null,
+      "openstatesId": "ocd-person/75ee3e5c-bf95-4f36-8366-264872631c3c",
+      "email": "elizabeth.wilson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/75ee3e5c-bf95-4f36-8366-264872631c3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/75ee3e5c-bf95-4f36-8366-264872631c3c",
+      "profileUrls": []
+    },
+    "ocd-person_8e424b53-9531-4b76-bd44-a8008f34b539": {
+      "displayName": "Eric Gjerde",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30659",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8e424b53-9531-4b76-bd44-a8008f34b539",
+      "email": "eric.gjerde@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8e424b53-9531-4b76-bd44-a8008f34b539"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8e424b53-9531-4b76-bd44-a8008f34b539",
+      "profileUrls": []
+    },
+    "ocd-person_98672aab-5ba5-4994-964a-f53d8bcdd108": {
+      "displayName": "Gary Mohr",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "93",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18038",
+      "bioguide": null,
+      "openstatesId": "ocd-person/98672aab-5ba5-4994-964a-f53d8bcdd108",
+      "email": "gary.mohr@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/98672aab-5ba5-4994-964a-f53d8bcdd108"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/98672aab-5ba5-4994-964a-f53d8bcdd108",
+      "profileUrls": []
+    },
+    "ocd-person_831144f3-e67d-4706-a018-abec3c492269": {
+      "displayName": "Hans Wilz",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33970",
+      "bioguide": null,
+      "openstatesId": "ocd-person/831144f3-e67d-4706-a018-abec3c492269",
+      "email": "hans.wilz@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/831144f3-e67d-4706-a018-abec3c492269"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/831144f3-e67d-4706-a018-abec3c492269",
+      "profileUrls": []
+    },
+    "ocd-person_e927adb7-9b5c-41a8-8daf-c9a8620741f5": {
+      "displayName": "Heather Hora",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33995",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e927adb7-9b5c-41a8-8daf-c9a8620741f5",
+      "email": "heather.hora@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e927adb7-9b5c-41a8-8daf-c9a8620741f5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e927adb7-9b5c-41a8-8daf-c9a8620741f5",
+      "profileUrls": []
+    },
+    "ocd-person_ba713234-dc5e-4646-9f74-c25d84f648cc": {
+      "displayName": "Heather Matson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27023",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba713234-dc5e-4646-9f74-c25d84f648cc",
+      "email": "heather.matson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba713234-dc5e-4646-9f74-c25d84f648cc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba713234-dc5e-4646-9f74-c25d84f648cc",
+      "profileUrls": []
+    },
+    "ocd-person_64d7c18c-3a40-4a0c-a5b9-51ab85b37c81": {
+      "displayName": "Helena Hayes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33991",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64d7c18c-3a40-4a0c-a5b9-51ab85b37c81",
+      "email": "helena.hayes@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64d7c18c-3a40-4a0c-a5b9-51ab85b37c81"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64d7c18c-3a40-4a0c-a5b9-51ab85b37c81",
+      "profileUrls": []
+    },
+    "ocd-person_21405c5b-96dc-4c28-9b69-59c2cf00e9a5": {
+      "displayName": "Henry Stone",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30645",
+      "bioguide": null,
+      "openstatesId": "ocd-person/21405c5b-96dc-4c28-9b69-59c2cf00e9a5",
+      "email": "henry.stone@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/21405c5b-96dc-4c28-9b69-59c2cf00e9a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/21405c5b-96dc-4c28-9b69-59c2cf00e9a5",
+      "profileUrls": []
+    },
+    "ocd-person_d3b3bc8e-ab0c-4ee2-ba3d-de78040274af": {
+      "displayName": "Herman Quirmbach",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=161",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d3b3bc8e-ab0c-4ee2-ba3d-de78040274af",
+      "email": "herman.quirmbach@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d3b3bc8e-ab0c-4ee2-ba3d-de78040274af"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d3b3bc8e-ab0c-4ee2-ba3d-de78040274af",
+      "profileUrls": []
+    },
+    "ocd-person_0af01ef4-f982-4239-9ffc-56d33cee3b7b": {
+      "displayName": "Izaah Knox",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=34010",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0af01ef4-f982-4239-9ffc-56d33cee3b7b",
+      "email": "izaah.knox@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0af01ef4-f982-4239-9ffc-56d33cee3b7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0af01ef4-f982-4239-9ffc-56d33cee3b7b",
+      "profileUrls": []
+    },
+    "ocd-person_4483a8f0-d946-45b2-9a2e-00dbb4816816": {
+      "displayName": "J.D. Scholten",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33963",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4483a8f0-d946-45b2-9a2e-00dbb4816816",
+      "email": "j.d.scholten@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4483a8f0-d946-45b2-9a2e-00dbb4816816"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4483a8f0-d946-45b2-9a2e-00dbb4816816",
+      "profileUrls": []
+    },
+    "ocd-person_9da58039-06dd-451e-835c-c406a493a21c": {
+      "displayName": "Jack Whitver",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=9768",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9da58039-06dd-451e-835c-c406a493a21c",
+      "email": "jack.whitver@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9da58039-06dd-451e-835c-c406a493a21c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9da58039-06dd-451e-835c-c406a493a21c",
+      "profileUrls": []
+    },
+    "ocd-person_9c6428d6-af30-4a4f-bb9c-666d3d6d84c5": {
+      "displayName": "Jacob Bossman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=25497",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c6428d6-af30-4a4f-bb9c-666d3d6d84c5",
+      "email": "jacob.bossman@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c6428d6-af30-4a4f-bb9c-666d3d6d84c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c6428d6-af30-4a4f-bb9c-666d3d6d84c5",
+      "profileUrls": []
+    },
+    "ocd-person_37952941-d329-4c96-8458-654fa495ec76": {
+      "displayName": "Jane Bloomingdale",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18043",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37952941-d329-4c96-8458-654fa495ec76",
+      "email": "jane.bloomingdale@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37952941-d329-4c96-8458-654fa495ec76"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37952941-d329-4c96-8458-654fa495ec76",
+      "profileUrls": []
+    },
+    "ocd-person_3089e8af-0071-4298-822c-2d16ac01fe9f": {
+      "displayName": "Janet Petersen",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=72&pType=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3089e8af-0071-4298-822c-2d16ac01fe9f",
+      "email": "janet.petersen@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3089e8af-0071-4298-822c-2d16ac01fe9f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3089e8af-0071-4298-822c-2d16ac01fe9f",
+      "profileUrls": []
+    },
+    "ocd-person_1c841d58-bdbe-4021-9126-055184cecdd5": {
+      "displayName": "Janice Weiner",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "45",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=34011",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1c841d58-bdbe-4021-9126-055184cecdd5",
+      "email": "janice.weiner@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1c841d58-bdbe-4021-9126-055184cecdd5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1c841d58-bdbe-4021-9126-055184cecdd5",
+      "profileUrls": []
+    },
+    "ocd-person_2f1410fb-220d-46f7-a49c-2a96ac49e338": {
+      "displayName": "Jason Gearhart",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37388",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f1410fb-220d-46f7-a49c-2a96ac49e338",
+      "email": "jason.gearhart@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f1410fb-220d-46f7-a49c-2a96ac49e338"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f1410fb-220d-46f7-a49c-2a96ac49e338",
+      "profileUrls": []
+    },
+    "ocd-person_32126238-17ce-4338-923a-3867b6517039": {
+      "displayName": "Jason Schultz",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6588",
+      "bioguide": null,
+      "openstatesId": "ocd-person/32126238-17ce-4338-923a-3867b6517039",
+      "email": "jason.schultz@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32126238-17ce-4338-923a-3867b6517039"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/32126238-17ce-4338-923a-3867b6517039",
+      "profileUrls": []
+    },
+    "ocd-person_c8eeda58-6c95-4ac9-988f-1c9363b2e17c": {
+      "displayName": "Jeff Cooling",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33987",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c8eeda58-6c95-4ac9-988f-1c9363b2e17c",
+      "email": "jeff.cooling@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c8eeda58-6c95-4ac9-988f-1c9363b2e17c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c8eeda58-6c95-4ac9-988f-1c9363b2e17c",
+      "profileUrls": []
+    },
+    "ocd-person_54f49ddd-7a13-4639-87de-7db8760ed5c5": {
+      "displayName": "Jeff Reichman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "50",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30549",
+      "bioguide": null,
+      "openstatesId": "ocd-person/54f49ddd-7a13-4639-87de-7db8760ed5c5",
+      "email": "jeff.reichman@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/54f49ddd-7a13-4639-87de-7db8760ed5c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/54f49ddd-7a13-4639-87de-7db8760ed5c5",
+      "profileUrls": []
+    },
+    "ocd-person_11ceb3de-a680-4dc0-b140-edd37f04e75b": {
+      "displayName": "Jeff Shipley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27036",
+      "bioguide": null,
+      "openstatesId": "ocd-person/11ceb3de-a680-4dc0-b140-edd37f04e75b",
+      "email": "jeff.shipley@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/11ceb3de-a680-4dc0-b140-edd37f04e75b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/11ceb3de-a680-4dc0-b140-edd37f04e75b",
+      "profileUrls": []
+    },
+    "ocd-person_cc1cff7e-82d6-4947-a906-f467b4017285": {
+      "displayName": "Jeff Taylor",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30544",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cc1cff7e-82d6-4947-a906-f467b4017285",
+      "email": "jeff.taylor@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cc1cff7e-82d6-4947-a906-f467b4017285"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cc1cff7e-82d6-4947-a906-f467b4017285",
+      "profileUrls": []
+    },
+    "ocd-person_522b14b8-b82f-4336-a7fb-a0f782d5509a": {
+      "displayName": "Jennifer Konfrst",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27026",
+      "bioguide": null,
+      "openstatesId": "ocd-person/522b14b8-b82f-4336-a7fb-a0f782d5509a",
+      "email": "jennifer.konfrst@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/522b14b8-b82f-4336-a7fb-a0f782d5509a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/522b14b8-b82f-4336-a7fb-a0f782d5509a",
+      "profileUrls": []
+    },
+    "ocd-person_4b61e993-1cb9-4bd2-a383-46d264d298f9": {
+      "displayName": "Jennifer Smith",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37389",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b61e993-1cb9-4bd2-a383-46d264d298f9",
+      "email": "jennifer.smith@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b61e993-1cb9-4bd2-a383-46d264d298f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b61e993-1cb9-4bd2-a383-46d264d298f9",
+      "profileUrls": []
+    },
+    "ocd-person_d7083428-89b1-4a56-a4c8-4a40e80e30e8": {
+      "displayName": "Jerome Amos",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6174",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7083428-89b1-4a56-a4c8-4a40e80e30e8",
+      "email": "jerome.amosjr@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7083428-89b1-4a56-a4c8-4a40e80e30e8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7083428-89b1-4a56-a4c8-4a40e80e30e8",
+      "profileUrls": []
+    },
+    "ocd-person_c6cbc677-2d42-4497-ae57-989a30aaddae": {
+      "displayName": "Jesse Green",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30546",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6cbc677-2d42-4497-ae57-989a30aaddae",
+      "email": "jesse.green@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6cbc677-2d42-4497-ae57-989a30aaddae"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c6cbc677-2d42-4497-ae57-989a30aaddae",
+      "profileUrls": []
+    },
+    "ocd-person_955a4d7c-a378-4bd2-8a74-dac94f74ba52": {
+      "displayName": "John Wills",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=13794",
+      "bioguide": null,
+      "openstatesId": "ocd-person/955a4d7c-a378-4bd2-8a74-dac94f74ba52",
+      "email": "john.wills@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/955a4d7c-a378-4bd2-8a74-dac94f74ba52"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/955a4d7c-a378-4bd2-8a74-dac94f74ba52",
+      "profileUrls": []
+    },
+    "ocd-person_c9679bfc-5a21-405a-bae1-e2de9a85baf8": {
+      "displayName": "Josh Turek",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33969",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9679bfc-5a21-405a-bae1-e2de9a85baf8",
+      "email": "josh.turek@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9679bfc-5a21-405a-bae1-e2de9a85baf8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c9679bfc-5a21-405a-bae1-e2de9a85baf8",
+      "profileUrls": []
+    },
+    "ocd-person_b28ad297-8f6d-4f36-807e-0acfa35c7d4c": {
+      "displayName": "Josh Meggers",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33981",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b28ad297-8f6d-4f36-807e-0acfa35c7d4c",
+      "email": "joshua.meggers@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b28ad297-8f6d-4f36-807e-0acfa35c7d4c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b28ad297-8f6d-4f36-807e-0acfa35c7d4c",
+      "profileUrls": []
+    },
+    "ocd-person_69441bf5-e98f-4872-8bf0-5bca86e3c258": {
+      "displayName": "Judd Lawler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37392",
+      "bioguide": null,
+      "openstatesId": "ocd-person/69441bf5-e98f-4872-8bf0-5bca86e3c258",
+      "email": "judd.lawler@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69441bf5-e98f-4872-8bf0-5bca86e3c258"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/69441bf5-e98f-4872-8bf0-5bca86e3c258",
+      "profileUrls": []
+    },
+    "ocd-person_ef7b8c3c-3cd0-4f95-8b4f-9e4daa061479": {
+      "displayName": "Kara Warme",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37462",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef7b8c3c-3cd0-4f95-8b4f-9e4daa061479",
+      "email": "kara.warme@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef7b8c3c-3cd0-4f95-8b4f-9e4daa061479"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef7b8c3c-3cd0-4f95-8b4f-9e4daa061479",
+      "profileUrls": []
+    },
+    "ocd-person_3dd459aa-4a08-4a98-bce4-37536a9414fa": {
+      "displayName": "Ken Croken",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33997",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3dd459aa-4a08-4a98-bce4-37536a9414fa",
+      "email": "ken.croken@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3dd459aa-4a08-4a98-bce4-37536a9414fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3dd459aa-4a08-4a98-bce4-37536a9414fa",
+      "profileUrls": []
+    },
+    "ocd-person_1cfc824d-740a-4e35-a4e2-3728e2d43056": {
+      "displayName": "Ken Rozenboom",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10731",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1cfc824d-740a-4e35-a4e2-3728e2d43056",
+      "email": "ken.rozenboom@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1cfc824d-740a-4e35-a4e2-3728e2d43056"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1cfc824d-740a-4e35-a4e2-3728e2d43056",
+      "profileUrls": []
+    },
+    "ocd-person_1b7d56b0-f635-423c-9c09-5617322b1518": {
+      "displayName": "Kenan Judge",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27027",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b7d56b0-f635-423c-9c09-5617322b1518",
+      "email": "kenan.judge@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b7d56b0-f635-423c-9c09-5617322b1518"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1b7d56b0-f635-423c-9c09-5617322b1518",
+      "profileUrls": []
+    },
+    "ocd-person_2ff1622d-f1f4-4344-8821-57bcf8d99b83": {
+      "displayName": "Kerry Gruenhagen",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "41",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=34009",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ff1622d-f1f4-4344-8821-57bcf8d99b83",
+      "email": "kerry.gruenhagen@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ff1622d-f1f4-4344-8821-57bcf8d99b83"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2ff1622d-f1f4-4344-8821-57bcf8d99b83",
+      "profileUrls": []
+    },
+    "ocd-person_abad9c61-6eb9-484a-bf07-94cb9040a639": {
+      "displayName": "Kevin Alons",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33999",
+      "bioguide": null,
+      "openstatesId": "ocd-person/abad9c61-6eb9-484a-bf07-94cb9040a639",
+      "email": "kevin.alons@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/abad9c61-6eb9-484a-bf07-94cb9040a639"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/abad9c61-6eb9-484a-bf07-94cb9040a639",
+      "profileUrls": []
+    },
+    "ocd-person_dcd5b341-0a0b-4f2b-bb34-d7aab8539258": {
+      "displayName": "Larry McBurney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37383",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dcd5b341-0a0b-4f2b-bb34-d7aab8539258",
+      "email": "larry.mcburney@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dcd5b341-0a0b-4f2b-bb34-d7aab8539258"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dcd5b341-0a0b-4f2b-bb34-d7aab8539258",
+      "profileUrls": []
+    },
+    "ocd-person_2f43be90-4912-41fa-acf3-735e3a9ef557": {
+      "displayName": "Lindsay James",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27039",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2f43be90-4912-41fa-acf3-735e3a9ef557",
+      "email": "lindsay.james@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2f43be90-4912-41fa-acf3-735e3a9ef557"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2f43be90-4912-41fa-acf3-735e3a9ef557",
+      "profileUrls": []
+    },
+    "ocd-person_a5bbbe7f-202c-4427-89e1-da8d2786d1dc": {
+      "displayName": "Liz Bennett",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=34000",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5bbbe7f-202c-4427-89e1-da8d2786d1dc",
+      "email": "liz.bennett@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5bbbe7f-202c-4427-89e1-da8d2786d1dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5bbbe7f-202c-4427-89e1-da8d2786d1dc",
+      "profileUrls": []
+    },
+    "ocd-person_0f7d8e8f-ab3e-4a0f-bde0-2ef776cdb27d": {
+      "displayName": "Lynn Evans",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=34008",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f7d8e8f-ab3e-4a0f-bde0-2ef776cdb27d",
+      "email": "lynn.evans@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f7d8e8f-ab3e-4a0f-bde0-2ef776cdb27d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0f7d8e8f-ab3e-4a0f-bde0-2ef776cdb27d",
+      "profileUrls": []
+    },
+    "ocd-person_277c38cf-3dc5-419b-b072-df34adc214e6": {
+      "displayName": "Mark Cisneros",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30656",
+      "bioguide": null,
+      "openstatesId": "ocd-person/277c38cf-3dc5-419b-b072-df34adc214e6",
+      "email": "mark.cisneros@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/277c38cf-3dc5-419b-b072-df34adc214e6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/277c38cf-3dc5-419b-b072-df34adc214e6",
+      "profileUrls": []
+    },
+    "ocd-person_37b1879c-5435-4c28-bb62-fa71fbabbbdb": {
+      "displayName": "Mark Costello",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10749",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37b1879c-5435-4c28-bb62-fa71fbabbbdb",
+      "email": "mark.costello@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37b1879c-5435-4c28-bb62-fa71fbabbbdb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37b1879c-5435-4c28-bb62-fa71fbabbbdb",
+      "profileUrls": []
+    },
+    "ocd-person_967868e2-3ec5-425f-bc96-f41208809217": {
+      "displayName": "Mark Thompson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33982",
+      "bioguide": null,
+      "openstatesId": "ocd-person/967868e2-3ec5-425f-bc96-f41208809217",
+      "email": "mark.thompson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/967868e2-3ec5-425f-bc96-f41208809217"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/967868e2-3ec5-425f-bc96-f41208809217",
+      "profileUrls": []
+    },
+    "ocd-person_b1110000-b6c3-4348-8655-8a7b51c8a9db": {
+      "displayName": "Mark Lofgren",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "48",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=9406",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b1110000-b6c3-4348-8655-8a7b51c8a9db",
+      "email": "mark.lofgren@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b1110000-b6c3-4348-8655-8a7b51c8a9db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b1110000-b6c3-4348-8655-8a7b51c8a9db",
+      "profileUrls": []
+    },
+    "ocd-person_996db9b7-c251-478f-8852-0c5477013469": {
+      "displayName": "Mary Madison",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33974",
+      "bioguide": null,
+      "openstatesId": "ocd-person/996db9b7-c251-478f-8852-0c5477013469",
+      "email": "mary.madison@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/996db9b7-c251-478f-8852-0c5477013469"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/996db9b7-c251-478f-8852-0c5477013469",
+      "profileUrls": []
+    },
+    "ocd-person_4bb97641-21a7-4aaa-b4d8-7f0dfcacd3a0": {
+      "displayName": "Matt Blake",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37460",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4bb97641-21a7-4aaa-b4d8-7f0dfcacd3a0",
+      "email": "matt.blake@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4bb97641-21a7-4aaa-b4d8-7f0dfcacd3a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4bb97641-21a7-4aaa-b4d8-7f0dfcacd3a0",
+      "profileUrls": []
+    },
+    "ocd-person_be1898a3-30da-45c6-810f-4751158daefc": {
+      "displayName": "Matt Windschitl",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6282",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be1898a3-30da-45c6-810f-4751158daefc",
+      "email": "matt.windschitl@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be1898a3-30da-45c6-810f-4751158daefc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be1898a3-30da-45c6-810f-4751158daefc",
+      "profileUrls": []
+    },
+    "ocd-person_aec12ca2-6ad3-4026-9f01-7a691566c6fc": {
+      "displayName": "Matt Rinker",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33998",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aec12ca2-6ad3-4026-9f01-7a691566c6fc",
+      "email": "matthew.rinker@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aec12ca2-6ad3-4026-9f01-7a691566c6fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aec12ca2-6ad3-4026-9f01-7a691566c6fc",
+      "profileUrls": []
+    },
+    "ocd-person_65c3efb9-452e-4aae-a390-15db3f3ba707": {
+      "displayName": "Megan Jones",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10747",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65c3efb9-452e-4aae-a390-15db3f3ba707",
+      "email": "megan.jones@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65c3efb9-452e-4aae-a390-15db3f3ba707"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65c3efb9-452e-4aae-a390-15db3f3ba707",
+      "profileUrls": []
+    },
+    "ocd-person_84f3edbd-f0e1-4220-a670-f7d39d57bda5": {
+      "displayName": "Megan Srinivas",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33973",
+      "bioguide": null,
+      "openstatesId": "ocd-person/84f3edbd-f0e1-4220-a670-f7d39d57bda5",
+      "email": "megan.srinivas@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/84f3edbd-f0e1-4220-a670-f7d39d57bda5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/84f3edbd-f0e1-4220-a670-f7d39d57bda5",
+      "profileUrls": []
+    },
+    "ocd-person_bf9a43c8-3e2a-489f-94f6-b26035f7f9b9": {
+      "displayName": "Michael Bergan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18044",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bf9a43c8-3e2a-489f-94f6-b26035f7f9b9",
+      "email": "michael.bergan@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bf9a43c8-3e2a-489f-94f6-b26035f7f9b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bf9a43c8-3e2a-489f-94f6-b26035f7f9b9",
+      "profileUrls": []
+    },
+    "ocd-person_37784f85-492c-422c-93a3-9910867f68f9": {
+      "displayName": "Mike Bousselot",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=32076&pType=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37784f85-492c-422c-93a3-9910867f68f9",
+      "email": "mike.bousselot@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37784f85-492c-422c-93a3-9910867f68f9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37784f85-492c-422c-93a3-9910867f68f9",
+      "profileUrls": []
+    },
+    "ocd-person_cad5e110-d7b3-45b3-b7c3-9e8232e2dbc7": {
+      "displayName": "Mike Klimesh",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30547",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cad5e110-d7b3-45b3-b7c3-9e8232e2dbc7",
+      "email": "mike.klimesh@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cad5e110-d7b3-45b3-b7c3-9e8232e2dbc7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cad5e110-d7b3-45b3-b7c3-9e8232e2dbc7",
+      "profileUrls": []
+    },
+    "ocd-person_fdb8c40c-9f1e-4799-bc5f-0249d21f3811": {
+      "displayName": "Mike Pike",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37458",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fdb8c40c-9f1e-4799-bc5f-0249d21f3811",
+      "email": "mike.pike@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fdb8c40c-9f1e-4799-bc5f-0249d21f3811"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fdb8c40c-9f1e-4799-bc5f-0249d21f3811",
+      "profileUrls": []
+    },
+    "ocd-person_4416e207-bc39-4dee-b6fc-7e70e351aa54": {
+      "displayName": "Mike Vondran",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33996",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4416e207-bc39-4dee-b6fc-7e70e351aa54",
+      "email": "mike.vondran@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4416e207-bc39-4dee-b6fc-7e70e351aa54"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4416e207-bc39-4dee-b6fc-7e70e351aa54",
+      "profileUrls": []
+    },
+    "ocd-person_93034bcb-c3fa-4427-8a1a-d48b8485a8eb": {
+      "displayName": "Mike Zimmer",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37960",
+      "bioguide": null,
+      "openstatesId": "ocd-person/93034bcb-c3fa-4427-8a1a-d48b8485a8eb",
+      "email": "mike.zimmer@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/93034bcb-c3fa-4427-8a1a-d48b8485a8eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/93034bcb-c3fa-4427-8a1a-d48b8485a8eb",
+      "profileUrls": []
+    },
+    "ocd-person_d675a03b-f474-4e1c-b48a-b78b399488c4": {
+      "displayName": "Molly Donahue",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27031",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d675a03b-f474-4e1c-b48a-b78b399488c4",
+      "email": "molly.donahue@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d675a03b-f474-4e1c-b48a-b78b399488c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d675a03b-f474-4e1c-b48a-b78b399488c4",
+      "profileUrls": []
+    },
+    "ocd-person_c746f92f-f2d1-4dd9-aa76-f056fe026c32": {
+      "displayName": "Monica Kurth",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18614",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c746f92f-f2d1-4dd9-aa76-f056fe026c32",
+      "email": "monica.kurth@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c746f92f-f2d1-4dd9-aa76-f056fe026c32"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c746f92f-f2d1-4dd9-aa76-f056fe026c32",
+      "profileUrls": []
+    },
+    "ocd-person_e8a08a29-2cc5-4b0b-a461-61983aa0771c": {
+      "displayName": "Norlin Mommsen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=14810",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8a08a29-2cc5-4b0b-a461-61983aa0771c",
+      "email": "norlin.mommsen@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8a08a29-2cc5-4b0b-a461-61983aa0771c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e8a08a29-2cc5-4b0b-a461-61983aa0771c",
+      "profileUrls": []
+    },
+    "ocd-person_43530aa9-bb74-4e1b-845c-e9491c9a410c": {
+      "displayName": "Pat Grassley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6277",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43530aa9-bb74-4e1b-845c-e9491c9a410c",
+      "email": "pat.grassley@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43530aa9-bb74-4e1b-845c-e9491c9a410c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43530aa9-bb74-4e1b-845c-e9491c9a410c",
+      "profileUrls": []
+    },
+    "ocd-person_97a4ef03-4b50-4fcd-9ebc-3d76482f2150": {
+      "displayName": "Bubba Sorensen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27020",
+      "bioguide": null,
+      "openstatesId": "ocd-person/97a4ef03-4b50-4fcd-9ebc-3d76482f2150",
+      "email": "ray.sorensen@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97a4ef03-4b50-4fcd-9ebc-3d76482f2150"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/97a4ef03-4b50-4fcd-9ebc-3d76482f2150",
+      "profileUrls": []
+    },
+    "ocd-person_6d119d13-56ee-4aef-a7b0-602efef0b995": {
+      "displayName": "Renee Hardman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/6d119d13-56ee-4aef-a7b0-602efef0b995",
+      "email": "renee.hardman@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6d119d13-56ee-4aef-a7b0-602efef0b995"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6d119d13-56ee-4aef-a7b0-602efef0b995",
+      "profileUrls": []
+    },
+    "ocd-person_8ef407a5-2d80-4190-a656-a23d13fb5cb4": {
+      "displayName": "Rick Olson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=776",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ef407a5-2d80-4190-a656-a23d13fb5cb4",
+      "email": "rick.olson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ef407a5-2d80-4190-a656-a23d13fb5cb4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ef407a5-2d80-4190-a656-a23d13fb5cb4",
+      "profileUrls": []
+    },
+    "ocd-person_6c4e422c-1d04-48c1-8e75-7af2e6ad1002": {
+      "displayName": "Rob Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37381",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c4e422c-1d04-48c1-8e75-7af2e6ad1002",
+      "email": "rob.johnson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c4e422c-1d04-48c1-8e75-7af2e6ad1002"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c4e422c-1d04-48c1-8e75-7af2e6ad1002",
+      "profileUrls": []
+    },
+    "ocd-person_078e02d7-0d26-49f2-9176-8044701e540f": {
+      "displayName": "Bob Henderson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33964",
+      "bioguide": null,
+      "openstatesId": "ocd-person/078e02d7-0d26-49f2-9176-8044701e540f",
+      "email": "robert.henderson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/078e02d7-0d26-49f2-9176-8044701e540f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/078e02d7-0d26-49f2-9176-8044701e540f",
+      "profileUrls": []
+    },
+    "ocd-person_068a7290-ab67-4ff5-abe5-8e23a7715097": {
+      "displayName": "Ross Wilburn",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=28701",
+      "bioguide": null,
+      "openstatesId": "ocd-person/068a7290-ab67-4ff5-abe5-8e23a7715097",
+      "email": "ross.wilburn@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/068a7290-ab67-4ff5-abe5-8e23a7715097"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/068a7290-ab67-4ff5-abe5-8e23a7715097",
+      "profileUrls": []
+    },
+    "ocd-person_dad6bcf1-d56a-4a10-a969-2980dd3582d8": {
+      "displayName": "Ruth Ann Gaines",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=9413",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dad6bcf1-d56a-4a10-a969-2980dd3582d8",
+      "email": "ruth.ann.gaines@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dad6bcf1-d56a-4a10-a969-2980dd3582d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dad6bcf1-d56a-4a10-a969-2980dd3582d8",
+      "profileUrls": []
+    },
+    "ocd-person_3c21eb9b-0b5d-429e-9bb4-0d53adf4442c": {
+      "displayName": "Ryan Weldon",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37382",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3c21eb9b-0b5d-429e-9bb4-0d53adf4442c",
+      "email": "ryan.weldon@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3c21eb9b-0b5d-429e-9bb4-0d53adf4442c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3c21eb9b-0b5d-429e-9bb4-0d53adf4442c",
+      "profileUrls": []
+    },
+    "ocd-person_c9617375-c6c8-453d-8807-32714cd85c21": {
+      "displayName": "Sam Wengryn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37380",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9617375-c6c8-453d-8807-32714cd85c21",
+      "email": "sam.wengryn@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9617375-c6c8-453d-8807-32714cd85c21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c9617375-c6c8-453d-8807-32714cd85c21",
+      "profileUrls": []
+    },
+    "ocd-person_a629e45d-fc34-4751-9ca3-d70d2b8f332d": {
+      "displayName": "Samantha Fett",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37379",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a629e45d-fc34-4751-9ca3-d70d2b8f332d",
+      "email": "samantha.fett@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a629e45d-fc34-4751-9ca3-d70d2b8f332d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a629e45d-fc34-4751-9ca3-d70d2b8f332d",
+      "profileUrls": []
+    },
+    "ocd-person_b51c0843-c860-4568-a3a7-3d004a377fd4": {
+      "displayName": "Sandy Salmon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=10754",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b51c0843-c860-4568-a3a7-3d004a377fd4",
+      "email": "sandy.salmon@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b51c0843-c860-4568-a3a7-3d004a377fd4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b51c0843-c860-4568-a3a7-3d004a377fd4",
+      "profileUrls": []
+    },
+    "ocd-person_ce66871e-57e7-471d-b231-d772dd41eb63": {
+      "displayName": "Sarah Garriott",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30551",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ce66871e-57e7-471d-b231-d772dd41eb63",
+      "email": "sarah.trone.garriott@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ce66871e-57e7-471d-b231-d772dd41eb63"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ce66871e-57e7-471d-b231-d772dd41eb63",
+      "profileUrls": []
+    },
+    "ocd-person_5d6f21b7-11a6-4f5e-8661-abc9345f3623": {
+      "displayName": "Scott Webster",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "47",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=13574",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d6f21b7-11a6-4f5e-8661-abc9345f3623",
+      "email": "scott.webster@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d6f21b7-11a6-4f5e-8661-abc9345f3623"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5d6f21b7-11a6-4f5e-8661-abc9345f3623",
+      "profileUrls": []
+    },
+    "ocd-person_8ee06272-1977-4810-8c40-5d007fb31ac8": {
+      "displayName": "Sean Bagniewski",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33975",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ee06272-1977-4810-8c40-5d007fb31ac8",
+      "email": "sean.bagniewski@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ee06272-1977-4810-8c40-5d007fb31ac8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8ee06272-1977-4810-8c40-5d007fb31ac8",
+      "profileUrls": []
+    },
+    "ocd-person_90ea16da-2e10-470e-a004-a5e2688e6331": {
+      "displayName": "Shannon Latham",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30651",
+      "bioguide": null,
+      "openstatesId": "ocd-person/90ea16da-2e10-470e-a004-a5e2688e6331",
+      "email": "shannon.latham@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/90ea16da-2e10-470e-a004-a5e2688e6331"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/90ea16da-2e10-470e-a004-a5e2688e6331",
+      "profileUrls": []
+    },
+    "ocd-person_82dcdad5-7974-4b38-a44c-7007e8111a5c": {
+      "displayName": "Shannon Lundgren",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18046",
+      "bioguide": null,
+      "openstatesId": "ocd-person/82dcdad5-7974-4b38-a44c-7007e8111a5c",
+      "email": "shannon.lundgren@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82dcdad5-7974-4b38-a44c-7007e8111a5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/82dcdad5-7974-4b38-a44c-7007e8111a5c",
+      "profileUrls": []
+    },
+    "ocd-person_9d60676d-f50e-4117-8d22-681927e43a01": {
+      "displayName": "Skyler Wheeler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=18040",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d60676d-f50e-4117-8d22-681927e43a01",
+      "email": "skyler.wheeler@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d60676d-f50e-4117-8d22-681927e43a01"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9d60676d-f50e-4117-8d22-681927e43a01",
+      "profileUrls": []
+    },
+    "ocd-person_fca5c5d4-a5b0-40eb-ace9-24dfd50bc4a6": {
+      "displayName": "Steve Bradley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=30652",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fca5c5d4-a5b0-40eb-ace9-24dfd50bc4a6",
+      "email": "steven.bradley@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fca5c5d4-a5b0-40eb-ace9-24dfd50bc4a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fca5c5d4-a5b0-40eb-ace9-24dfd50bc4a6",
+      "profileUrls": []
+    },
+    "ocd-person_427b416b-eca9-4863-a8c2-c54ad2769bc1": {
+      "displayName": "Steven Holt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=14802",
+      "bioguide": null,
+      "openstatesId": "ocd-person/427b416b-eca9-4863-a8c2-c54ad2769bc1",
+      "email": "steven.holt@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/427b416b-eca9-4863-a8c2-c54ad2769bc1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/427b416b-eca9-4863-a8c2-c54ad2769bc1",
+      "profileUrls": []
+    },
+    "ocd-person_fb3a8905-a9a9-4016-97b3-94ce90308240": {
+      "displayName": "Taylor Collins",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27618",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fb3a8905-a9a9-4016-97b3-94ce90308240",
+      "email": "taylor.collins@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fb3a8905-a9a9-4016-97b3-94ce90308240"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fb3a8905-a9a9-4016-97b3-94ce90308240",
+      "profileUrls": []
+    },
+    "ocd-person_ed333b61-6734-49a2-b37d-a167f330bf09": {
+      "displayName": "Tom Gerhold",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27033",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ed333b61-6734-49a2-b37d-a167f330bf09",
+      "email": "thomas.gerhold@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ed333b61-6734-49a2-b37d-a167f330bf09"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ed333b61-6734-49a2-b37d-a167f330bf09",
+      "profileUrls": []
+    },
+    "ocd-person_293487d6-a28b-48a2-8cfc-c3daabb8abbe": {
+      "displayName": "Tim Kraayenbrink",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=14812",
+      "bioguide": null,
+      "openstatesId": "ocd-person/293487d6-a28b-48a2-8cfc-c3daabb8abbe",
+      "email": "tim.kraayenbrink@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/293487d6-a28b-48a2-8cfc-c3daabb8abbe"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/293487d6-a28b-48a2-8cfc-c3daabb8abbe",
+      "profileUrls": []
+    },
+    "ocd-person_7467e822-4c62-4cd2-b8e1-6f72a9204fce": {
+      "displayName": "Timi Brown-Powers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=14805",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7467e822-4c62-4cd2-b8e1-6f72a9204fce",
+      "email": "timi.brown-powers@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7467e822-4c62-4cd2-b8e1-6f72a9204fce"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7467e822-4c62-4cd2-b8e1-6f72a9204fce",
+      "profileUrls": []
+    },
+    "ocd-person_264c5cb9-f69f-4d07-ac58-231c98915233": {
+      "displayName": "Tom Determann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33984",
+      "bioguide": null,
+      "openstatesId": "ocd-person/264c5cb9-f69f-4d07-ac58-231c98915233",
+      "email": "tom.determann@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/264c5cb9-f69f-4d07-ac58-231c98915233"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/264c5cb9-f69f-4d07-ac58-231c98915233",
+      "profileUrls": []
+    },
+    "ocd-person_49fc2a54-b290-4f92-9fda-64893f09d29c": {
+      "displayName": "Tom Jeneary",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27018",
+      "bioguide": null,
+      "openstatesId": "ocd-person/49fc2a54-b290-4f92-9fda-64893f09d29c",
+      "email": "tom.jeneary@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/49fc2a54-b290-4f92-9fda-64893f09d29c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/49fc2a54-b290-4f92-9fda-64893f09d29c",
+      "profileUrls": []
+    },
+    "ocd-person_137108a7-0316-40f8-9624-08b2094fb723": {
+      "displayName": "Tom Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=17112",
+      "bioguide": null,
+      "openstatesId": "ocd-person/137108a7-0316-40f8-9624-08b2094fb723",
+      "email": "tom.moore@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/137108a7-0316-40f8-9624-08b2094fb723"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/137108a7-0316-40f8-9624-08b2094fb723",
+      "profileUrls": []
+    },
+    "ocd-person_d1167ce2-5a24-4eb8-bce8-3800ea24a4d0": {
+      "displayName": "Tom Shipley",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=14814",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d1167ce2-5a24-4eb8-bce8-3800ea24a4d0",
+      "email": "tom.shipley@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d1167ce2-5a24-4eb8-bce8-3800ea24a4d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d1167ce2-5a24-4eb8-bce8-3800ea24a4d0",
+      "profileUrls": []
+    },
+    "ocd-person_ba2c7b09-df43-4428-b268-1f5a4995282e": {
+      "displayName": "Tom Townsend",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37465",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba2c7b09-df43-4428-b268-1f5a4995282e",
+      "email": "thomas.townsend@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba2c7b09-df43-4428-b268-1f5a4995282e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba2c7b09-df43-4428-b268-1f5a4995282e",
+      "profileUrls": []
+    },
+    "ocd-person_be302cfd-09b1-4a29-974d-479aa24469eb": {
+      "displayName": "Tony Bisignano",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=906",
+      "bioguide": null,
+      "openstatesId": "ocd-person/be302cfd-09b1-4a29-974d-479aa24469eb",
+      "email": "tony.bisignano@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/be302cfd-09b1-4a29-974d-479aa24469eb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/be302cfd-09b1-4a29-974d-479aa24469eb",
+      "profileUrls": []
+    },
+    "ocd-person_0a7675f8-869f-4d49-9a14-c44201e8a8dc": {
+      "displayName": "Tracy Ehlert",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27032",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0a7675f8-869f-4d49-9a14-c44201e8a8dc",
+      "email": "tracy.ehlert@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0a7675f8-869f-4d49-9a14-c44201e8a8dc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0a7675f8-869f-4d49-9a14-c44201e8a8dc",
+      "profileUrls": []
+    },
+    "ocd-person_4b23e066-26f2-4b23-ac81-060462b2a956": {
+      "displayName": "Travis Sitzmann",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=37378",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b23e066-26f2-4b23-ac81-060462b2a956",
+      "email": "travis.sitzmann@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b23e066-26f2-4b23-ac81-060462b2a956"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b23e066-26f2-4b23-ac81-060462b2a956",
+      "profileUrls": []
+    },
+    "ocd-person_b385cd86-67bc-4cff-94cb-6e822f719ca7": {
+      "displayName": "Wendy Larson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=39538",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b385cd86-67bc-4cff-94cb-6e822f719ca7",
+      "email": "wendy.larson@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b385cd86-67bc-4cff-94cb-6e822f719ca7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b385cd86-67bc-4cff-94cb-6e822f719ca7",
+      "profileUrls": []
+    },
+    "ocd-person_c1174a56-68c9-4103-aaee-fa3f1a2b25ca": {
+      "displayName": "Bill Dotzler",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=157",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1174a56-68c9-4103-aaee-fa3f1a2b25ca",
+      "email": "bill.dotzler@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1174a56-68c9-4103-aaee-fa3f1a2b25ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c1174a56-68c9-4103-aaee-fa3f1a2b25ca",
+      "profileUrls": []
+    },
+    "ocd-person_ef26d757-2882-4047-a82e-0682cc638d05": {
+      "displayName": "Zach Dieken",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ia",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33965",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef26d757-2882-4047-a82e-0682cc638d05",
+      "email": "zachary.dieken@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef26d757-2882-4047-a82e-0682cc638d05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef26d757-2882-4047-a82e-0682cc638d05",
+      "profileUrls": []
+    },
+    "ocd-person_ab4528a8-eeca-4562-8475-967ce868eb68": {
+      "displayName": "Zach Wahls",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ia",
+      "district": "43",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27002",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab4528a8-eeca-4562-8475-967ce868eb68",
+      "email": "zach.wahls@legis.iowa.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab4528a8-eeca-4562-8475-967ce868eb68"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ia.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab4528a8-eeca-4562-8475-967ce868eb68",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 148,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-ia",
+      "enabled": false
+    }
+  }
+}

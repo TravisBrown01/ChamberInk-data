@@ -1,0 +1,4501 @@
+{
+  "jurisdictionId": "us-nj",
+  "generatedAt": "2026-11-30T04:20:17Z",
+  "count": 120,
+  "legislators": {
+    "ocd-person_d358cf84-b9ae-4bce-bb28-aa083fe082b4": {
+      "displayName": "Al Abdelaziz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/abdelaziz_al_2025.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d358cf84-b9ae-4bce-bb28-aa083fe082b4",
+      "email": "asmabdelaziz@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d358cf84-b9ae-4bce-bb28-aa083fe082b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:23Z",
+      "id": "ocd-person/d358cf84-b9ae-4bce-bb28-aa083fe082b4",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/498/assemblyman-abdelaziz",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/498/assemblyman-abdelaziz",
+      "phone": "(862) 264-2540",
+      "address": "680 Broadway, Suite 207, Paterson, NJ, 07514",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/498/assemblyman-abdelaziz"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(862) 264-2540",
+          "fax": null,
+          "address": "680 Broadway, Suite 207, Paterson, NJ, 07514"
+        }
+      ]
+    },
+    "ocd-person_525b3307-b007-4cfa-8166-efb0810fcda7": {
+      "displayName": "Al Barlas",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/barlas_al_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/525b3307-b007-4cfa-8166-efb0810fcda7",
+      "email": "asmbarlas@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/525b3307-b007-4cfa-8166-efb0810fcda7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:27Z",
+      "id": "ocd-person/525b3307-b007-4cfa-8166-efb0810fcda7",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/494/assemblyman-barlas",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/494/assemblyman-barlas",
+      "phone": "(862) 702-8458",
+      "address": "100 Passaic Avenue, Suite 155, Fairfield, NJ, 07004",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/494/assemblyman-barlas"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(862) 702-8458",
+          "fax": null,
+          "address": "100 Passaic Avenue, Suite 155, Fairfield, NJ, 07004"
+        }
+      ]
+    },
+    "ocd-person_fc986c0e-c1cd-422f-80c1-4d3691f34f28": {
+      "displayName": "Alex Sauickie",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/sauickie_alex_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fc986c0e-c1cd-422f-80c1-4d3691f34f28",
+      "email": "asmsauickie@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fc986c0e-c1cd-422f-80c1-4d3691f34f28"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:06Z",
+      "id": "ocd-person/fc986c0e-c1cd-422f-80c1-4d3691f34f28",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/454/assemblyman-sauickie",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/454/assemblyman-sauickie",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/454/assemblyman-sauickie"
+        }
+      ],
+      "phone": "(609) 758-0205",
+      "address": "405 Route 539, Cream Ridge, NJ, 08514",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 758-0205",
+          "fax": null,
+          "address": "405 Route 539, Cream Ridge, NJ, 08514"
+        }
+      ]
+    },
+    "ocd-person_b5f9d8c9-0f98-4d89-8a5f-82152f41687d": {
+      "displayName": "Alixon Collazos-Gill",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/collazos-gill_alixon_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b5f9d8c9-0f98-4d89-8a5f-82152f41687d",
+      "email": "aswcollazosgill@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b5f9d8c9-0f98-4d89-8a5f-82152f41687d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:36Z",
+      "id": "ocd-person/b5f9d8c9-0f98-4d89-8a5f-82152f41687d",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/480/assemblywoman-collazos-gill",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/480/assemblywoman-collazos-gill",
+      "phone": "(973) 509-0388",
+      "address": "39 South Fullerton Avenue, Second Floor, Suite 3, Montclair, NJ, 07042",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/480/assemblywoman-collazos-gill"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 509-0388",
+          "fax": null,
+          "address": "39 South Fullerton Avenue, Second Floor, Suite 3, Montclair, NJ, 07042"
+        }
+      ]
+    },
+    "ocd-person_acf3b54e-9725-4867-aaa5-9275ada21b37": {
+      "displayName": "Andrea Katz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/katz_andrea_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/acf3b54e-9725-4867-aaa5-9275ada21b37",
+      "email": "aswkatz@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/acf3b54e-9725-4867-aaa5-9275ada21b37"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:00Z",
+      "id": "ocd-person/acf3b54e-9725-4867-aaa5-9275ada21b37",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/496/assemblywoman-katz",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/496/assemblywoman-katz",
+      "phone": "(609) 850-2397",
+      "address": "100 High Street, Suite 101, Mount Holly, NJ, 08060",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/496/assemblywoman-katz"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 850-2397",
+          "fax": null,
+          "address": "100 High Street, Suite 101, Mount Holly, NJ, 08060"
+        }
+      ]
+    },
+    "ocd-person_bd2c37cd-6c84-406e-9e38-95bd83f20f0f": {
+      "displayName": "Andrew Macurdy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/macurdy_andrew_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bd2c37cd-6c84-406e-9e38-95bd83f20f0f",
+      "email": "asmmacurdy@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bd2c37cd-6c84-406e-9e38-95bd83f20f0f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:05Z",
+      "id": "ocd-person/bd2c37cd-6c84-406e-9e38-95bd83f20f0f",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/505/assemblyman-macurdy",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/505/assemblyman-macurdy",
+      "phone": "(908) 679-8499",
+      "address": "86 Summit Avenue, Suite 302, Summit, NJ, 07901",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/505/assemblyman-macurdy"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 679-8499",
+          "fax": null,
+          "address": "86 Summit Avenue, Suite 302, Summit, NJ, 07901"
+        }
+      ]
+    },
+    "ocd-person_7782ffcd-73df-41b5-9857-fd7b10953bf3": {
+      "displayName": "Andrew Zwicker",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/zwicker_andrew_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7782ffcd-73df-41b5-9857-fd7b10953bf3",
+      "email": "senzwicker@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7782ffcd-73df-41b5-9857-fd7b10953bf3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:21Z",
+      "id": "ocd-person/7782ffcd-73df-41b5-9857-fd7b10953bf3",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/436/senator-zwicker",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/436/senator-zwicker",
+      "phone": "(908) 308-8672",
+      "address": "2 Clerico Lane, Building 1, Hillsborough, NJ, 08844",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/436/senator-zwicker"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 308-8672",
+          "fax": null,
+          "address": "2 Clerico Lane, Building 1, Hillsborough, NJ, 08844"
+        }
+      ]
+    },
+    "ocd-person_d8c826c4-95c7-465b-8448-1f05495bfc45": {
+      "displayName": "Angela McKnight",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/members/memberphotos/mcknight_color.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d8c826c4-95c7-465b-8448-1f05495bfc45",
+      "email": "senmcknight@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d8c826c4-95c7-465b-8448-1f05495bfc45"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:59Z",
+      "id": "ocd-person/d8c826c4-95c7-465b-8448-1f05495bfc45",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/483/senator-mcknight",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/483/senator-mcknight",
+      "phone": "(201) 360-2502",
+      "address": "2324 John F. Kennedy Boulevard, Jersey City, NJ, 07304",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/483/senator-mcknight"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 360-2502",
+          "fax": null,
+          "address": "2324 John F. Kennedy Boulevard, Jersey City, NJ, 07304"
+        }
+      ]
+    },
+    "ocd-person_ec370db8-c51e-4022-9868-5cad9c38e97d": {
+      "displayName": "Annette Quijano",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/quijano_annette_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec370db8-c51e-4022-9868-5cad9c38e97d",
+      "email": "aswquijano@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec370db8-c51e-4022-9868-5cad9c38e97d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:59Z",
+      "id": "ocd-person/ec370db8-c51e-4022-9868-5cad9c38e97d",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/309/assemblywoman-quijano",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/309/assemblywoman-quijano",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/309/assemblywoman-quijano"
+        }
+      ],
+      "phone": "(908) 316-0266, (908) 327-9119",
+      "address": "70 Union Street, Elizabeth, NJ, 07202",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 316-0266, (908) 327-9119",
+          "fax": null,
+          "address": "70 Union Street, Elizabeth, NJ, 07202"
+        }
+      ]
+    },
+    "ocd-person_21b098a3-5f30-40c7-9169-1d4b92402a99": {
+      "displayName": "Anthony Angelozzi",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/angelozzi_anthony_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/21b098a3-5f30-40c7-9169-1d4b92402a99",
+      "email": "asmangelozzi@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/21b098a3-5f30-40c7-9169-1d4b92402a99"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:24Z",
+      "id": "ocd-person/21b098a3-5f30-40c7-9169-1d4b92402a99",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/502/assemblyman-angelozzi",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/502/assemblyman-angelozzi",
+      "phone": "(640) 600-4279",
+      "address": "135 Jackson Road, Suite 1B, Medford, NJ, 08055",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/502/assemblyman-angelozzi"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(640) 600-4279",
+          "fax": null,
+          "address": "135 Jackson Road, Suite 1B, Medford, NJ, 08055"
+        }
+      ]
+    },
+    "ocd-person_f321f20f-b8af-4d0b-85ba-e7b8dcf9ae03": {
+      "displayName": "Tony Bucco",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/f321f20f-b8af-4d0b-85ba-e7b8dcf9ae03",
+      "email": "senbucco@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f321f20f-b8af-4d0b-85ba-e7b8dcf9ae03"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/f321f20f-b8af-4d0b-85ba-e7b8dcf9ae03"
+    },
+    "ocd-person_c6d61a12-eeb5-4400-943d-68a81b0728f0": {
+      "displayName": "Anthony Verrelli",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c6d61a12-eeb5-4400-943d-68a81b0728f0",
+      "email": "asmverrelli@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c6d61a12-eeb5-4400-943d-68a81b0728f0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/c6d61a12-eeb5-4400-943d-68a81b0728f0",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/416/assemblyman-verrelli",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/416/assemblyman-verrelli",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/416/assemblyman-verrelli"
+        }
+      ]
+    },
+    "ocd-person_4ebe8d6e-9814-4f68-aa9f-148c0942eaab": {
+      "displayName": "Antwan McClellan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/members/memberphotos/mcclellan_antwan_2020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ebe8d6e-9814-4f68-aa9f-148c0942eaab",
+      "email": "asmmcclellan@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ebe8d6e-9814-4f68-aa9f-148c0942eaab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:06Z",
+      "id": "ocd-person/4ebe8d6e-9814-4f68-aa9f-148c0942eaab",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/425/assemblyman-mcclellan",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/425/assemblyman-mcclellan",
+      "phone": "(609) 778-2012",
+      "address": "School House Office Park, 211 South Main Street, Suite 104, Cape May Court House, NJ, 08210",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/425/assemblyman-mcclellan"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 778-2012",
+          "fax": null,
+          "address": "School House Office Park, 211 South Main Street, Suite 104, Cape May Court House, NJ, 08210"
+        }
+      ]
+    },
+    "ocd-person_03aa8bec-9d7e-41e7-ad20-b5ba1991cab6": {
+      "displayName": "Aura Dunn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/dunn_aura_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03aa8bec-9d7e-41e7-ad20-b5ba1991cab6",
+      "email": "aswdunn@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03aa8bec-9d7e-41e7-ad20-b5ba1991cab6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:47Z",
+      "id": "ocd-person/03aa8bec-9d7e-41e7-ad20-b5ba1991cab6",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/428/assemblywoman-dunn",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/428/assemblywoman-dunn",
+      "phone": "(973) 206-1876",
+      "address": "60 Washington Street, Suite 303, Morristown, NJ, 07960",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/428/assemblywoman-dunn"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 206-1876",
+          "fax": null,
+          "address": "60 Washington Street, Suite 303, Morristown, NJ, 07960"
+        }
+      ]
+    },
+    "ocd-person_4dab8e3a-93be-4ad7-8cb1-5009e4c7d232": {
+      "displayName": "Avi Schnall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/schnall_alexander_2024a.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4dab8e3a-93be-4ad7-8cb1-5009e4c7d232",
+      "email": "asmschnall@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4dab8e3a-93be-4ad7-8cb1-5009e4c7d232"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/4dab8e3a-93be-4ad7-8cb1-5009e4c7d232"
+    },
+    "ocd-person_a189187b-df3f-4f10-8e5c-744ad7071787": {
+      "displayName": "Balvir Singh",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/singh_balvir_2025a.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a189187b-df3f-4f10-8e5c-744ad7071787",
+      "email": "asmsingh@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a189187b-df3f-4f10-8e5c-744ad7071787"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:14Z",
+      "id": "ocd-person/a189187b-df3f-4f10-8e5c-744ad7071787",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/500/assemblyman-singh",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/500/assemblyman-singh",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/500/assemblyman-singh"
+        }
+      ],
+      "phone": "(856) 461-3997",
+      "address": "Delran Professional Center, 8008 Route 130 North, Building C, Suite 450, Delran, NJ, 08075",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 461-3997",
+          "fax": null,
+          "address": "Delran Professional Center, 8008 Route 130 North, Building C, Suite 450, Delran, NJ, 08075"
+        }
+      ]
+    },
+    "ocd-person_18fa38fc-954e-43d9-a294-a2068828216e": {
+      "displayName": "Benjie Wimberly",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "35",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/wimberly_benjie_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/18fa38fc-954e-43d9-a294-a2068828216e",
+      "email": "senwimberly@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/18fa38fc-954e-43d9-a294-a2068828216e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:20Z",
+      "id": "ocd-person/18fa38fc-954e-43d9-a294-a2068828216e",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/499/senator-wimberly",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/499/senator-wimberly",
+      "phone": "(973) 925-7061",
+      "address": "301 Main Street, Suite 360, Paterson, NJ, 07505",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/499/senator-wimberly"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 925-7061",
+          "fax": null,
+          "address": "301 Main Street, Suite 360, Paterson, NJ, 07505"
+        }
+      ]
+    },
+    "ocd-person_177d44ba-0c93-4e26-b245-84aa2239f7b4": {
+      "displayName": "Bob Smith",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/smith_bob_2021_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/177d44ba-0c93-4e26-b245-84aa2239f7b4",
+      "email": "senbsmith@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/177d44ba-0c93-4e26-b245-84aa2239f7b4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:11Z",
+      "id": "ocd-person/177d44ba-0c93-4e26-b245-84aa2239f7b4",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/53/senator-smith",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/53/senator-smith",
+      "phone": "(732) 752-0770",
+      "address": "216 Stelton Road, Suite E-5, Piscataway, NJ, 08854",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/53/senator-smith"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 752-0770",
+          "fax": null,
+          "address": "216 Stelton Road, Suite E-5, Piscataway, NJ, 08854"
+        }
+      ]
+    },
+    "ocd-person_006c1bd9-54e9-49be-9d02-12dda1119149": {
+      "displayName": "Brian Bergen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/bergen_brian_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/006c1bd9-54e9-49be-9d02-12dda1119149",
+      "email": "asmbergen@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/006c1bd9-54e9-49be-9d02-12dda1119149"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:29Z",
+      "id": "ocd-person/006c1bd9-54e9-49be-9d02-12dda1119149",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/423/assemblyman-bergen",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/423/assemblyman-bergen",
+      "phone": "(973) 539-8113",
+      "address": "5 East Main Street, Suite 22B, Denville, NJ, 07834",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/423/assemblyman-bergen"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 539-8113",
+          "fax": null,
+          "address": "5 East Main Street, Suite 22B, Denville, NJ, 07834"
+        }
+      ]
+    },
+    "ocd-person_d6731a7f-a22e-48dd-8bba-fd2c155c16c3": {
+      "displayName": "Brian Rumpf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/rumpf_brian_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6731a7f-a22e-48dd-8bba-fd2c155c16c3",
+      "email": "asmrumpf@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6731a7f-a22e-48dd-8bba-fd2c155c16c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:05Z",
+      "id": "ocd-person/d6731a7f-a22e-48dd-8bba-fd2c155c16c3",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/228/assemblyman-rumpf",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/228/assemblyman-rumpf",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/228/assemblyman-rumpf"
+        }
+      ],
+      "phone": "(609) 693-6700",
+      "address": "400 North Main Street, Building 1, Suites 1 and 2, Manahawkin, NJ, 08050",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 693-6700",
+          "fax": null,
+          "address": "400 North Main Street, Building 1, Suites 1 and 2, Manahawkin, NJ, 08050"
+        }
+      ]
+    },
+    "ocd-person_6f616307-dafe-44ca-a6b3-5f9516d21f89": {
+      "displayName": "Brian Stack",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "33",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/stack_brian_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6f616307-dafe-44ca-a6b3-5f9516d21f89",
+      "email": "senstack@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6f616307-dafe-44ca-a6b3-5f9516d21f89"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:14Z",
+      "id": "ocd-person/6f616307-dafe-44ca-a6b3-5f9516d21f89",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/306/senator-stack",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/306/senator-stack",
+      "phone": "(201) 721-5263",
+      "address": "323 60th Street, West New York, NJ, 07093",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/306/senator-stack"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 721-5263",
+          "fax": null,
+          "address": "323 60th Street, West New York, NJ, 07093"
+        }
+      ]
+    },
+    "ocd-person_707e3027-d06f-4346-8c11-3ff1becbe725": {
+      "displayName": "Britnee Timberlake",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "34",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/timberlake_britnee_2018_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/707e3027-d06f-4346-8c11-3ff1becbe725",
+      "email": "sentimberlake@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/707e3027-d06f-4346-8c11-3ff1becbe725"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:15Z",
+      "id": "ocd-person/707e3027-d06f-4346-8c11-3ff1becbe725",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/490/senator-timberlake",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/490/senator-timberlake",
+      "phone": "(973) 395-1166",
+      "address": "520 Main Street, Suite 1, East Orange, NJ, 07018",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/490/senator-timberlake"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 395-1166",
+          "fax": null,
+          "address": "520 Main Street, Suite 1, East Orange, NJ, 07018"
+        }
+      ]
+    },
+    "ocd-person_0f0e1edc-6ab5-4fca-8999-2db3229c5d19": {
+      "displayName": "Carmen Amato",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/amato_carmen_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0f0e1edc-6ab5-4fca-8999-2db3229c5d19",
+      "email": "senamato@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0f0e1edc-6ab5-4fca-8999-2db3229c5d19"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/0f0e1edc-6ab5-4fca-8999-2db3229c5d19",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/465/senator-amato",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/465/senator-amato",
+      "phone": "(732) 678-1355",
+      "address": "800 Atlantic City Boulevard, Suites 2 and 3, Bayville, NJ, 08721",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/465/senator-amato"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 678-1355",
+          "fax": null,
+          "address": "800 Atlantic City Boulevard, Suites 2 and 3, Bayville, NJ, 08721"
+        }
+      ]
+    },
+    "ocd-person_38f2061a-a83f-45bc-92a2-817f44d6b377": {
+      "displayName": "Carmen Morales",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/morales_carmen_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/38f2061a-a83f-45bc-92a2-817f44d6b377",
+      "email": "aswmorales@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/38f2061a-a83f-45bc-92a2-817f44d6b377"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:48Z",
+      "id": "ocd-person/38f2061a-a83f-45bc-92a2-817f44d6b377",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/491/assemblywoman-morales",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/491/assemblywoman-morales",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/491/assemblywoman-morales"
+        }
+      ],
+      "phone": "(973) 450-0484",
+      "address": "152 Franklin Street, Belleville, NJ, 07109",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 450-0484",
+          "fax": null,
+          "address": "152 Franklin Street, Belleville, NJ, 07109"
+        }
+      ]
+    },
+    "ocd-person_c33b5f2b-0494-414f-aa84-d2286ae46095": {
+      "displayName": "Carol Murphy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/murphy_carol_2021_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c33b5f2b-0494-414f-aa84-d2286ae46095",
+      "email": "aswmurphy@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c33b5f2b-0494-414f-aa84-d2286ae46095"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:50Z",
+      "id": "ocd-person/c33b5f2b-0494-414f-aa84-d2286ae46095",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/397/assemblywoman-murphy",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/397/assemblywoman-murphy",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/397/assemblywoman-murphy"
+        }
+      ],
+      "phone": "(856) 242-2018",
+      "address": "750 Centerton Road, Mount Laurel, NJ, 08054",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 242-2018",
+          "fax": null,
+          "address": "750 Centerton Road, Mount Laurel, NJ, 08054"
+        }
+      ]
+    },
+    "ocd-person_383fdfc0-c14a-433f-8f1d-a29e6350c5ca": {
+      "displayName": "Chigozie Onyema",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/onyema_chigozie_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/383fdfc0-c14a-433f-8f1d-a29e6350c5ca",
+      "email": "asmonyema@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/383fdfc0-c14a-433f-8f1d-a29e6350c5ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:51Z",
+      "id": "ocd-person/383fdfc0-c14a-433f-8f1d-a29e6350c5ca",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/507/assemblyman-onyema",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/507/assemblyman-onyema",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/507/assemblyman-onyema"
+        }
+      ],
+      "phone": "(973) 762-1886",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 762-1886",
+          "fax": null,
+          "address": null
+        }
+      ]
+    },
+    "ocd-person_33050562-f29d-4c4f-9e21-022822792a5c": {
+      "displayName": "Chris DePhillips",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/33050562-f29d-4c4f-9e21-022822792a5c",
+      "email": "asmdephillips@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33050562-f29d-4c4f-9e21-022822792a5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/33050562-f29d-4c4f-9e21-022822792a5c"
+    },
+    "ocd-person_c5469bd6-29bd-4054-9ac0-3577d17422d4": {
+      "displayName": "Cleopatra Tucker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/c5469bd6-29bd-4054-9ac0-3577d17422d4",
+      "email": "aswtucker@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c5469bd6-29bd-4054-9ac0-3577d17422d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/c5469bd6-29bd-4054-9ac0-3577d17422d4",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/285/assemblywoman-tucker",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/285/assemblywoman-tucker",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/285/assemblywoman-tucker"
+        }
+      ]
+    },
+    "ocd-person_5475b510-25ec-4354-abb5-f1f03c3ea2c3": {
+      "displayName": "Clinton Calabrese",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/calabrese_clinton_2025.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5475b510-25ec-4354-abb5-f1f03c3ea2c3",
+      "email": "asmcalabrese@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5475b510-25ec-4354-abb5-f1f03c3ea2c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:33Z",
+      "id": "ocd-person/5475b510-25ec-4354-abb5-f1f03c3ea2c3",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/408/assemblyman-calabrese",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/408/assemblyman-calabrese",
+      "phone": "(201) 943-0615",
+      "address": "613 Bergen Boulevard, Ridgefield, NJ, 07657",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/408/assemblyman-calabrese"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 943-0615",
+          "fax": null,
+          "address": "613 Bergen Boulevard, Ridgefield, NJ, 07657"
+        }
+      ]
+    },
+    "ocd-person_fab6547d-4f37-4c02-a738-dc4fb0b707e7": {
+      "displayName": "Cody Miller",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/miller_cody_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fab6547d-4f37-4c02-a738-dc4fb0b707e7",
+      "email": "asmmiller@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fab6547d-4f37-4c02-a738-dc4fb0b707e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/fab6547d-4f37-4c02-a738-dc4fb0b707e7",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/463/assemblyman-miller",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/463/assemblyman-miller",
+      "phone": "(856) 232-6700",
+      "address": "129 Johnson Road, Suite 1, Turnersville, NJ, 08012",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/463/assemblyman-miller"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 232-6700",
+          "fax": null,
+          "address": "129 Johnson Road, Suite 1, Turnersville, NJ, 08012"
+        }
+      ]
+    },
+    "ocd-person_9d1ae08a-66b3-4d68-bafe-956d4eaeb57f": {
+      "displayName": "Craig Coughlin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/coughlin_craig_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d1ae08a-66b3-4d68-bafe-956d4eaeb57f",
+      "email": "asmcoughlin@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d1ae08a-66b3-4d68-bafe-956d4eaeb57f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:38Z",
+      "id": "ocd-person/9d1ae08a-66b3-4d68-bafe-956d4eaeb57f",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/319/assemblyman-coughlin",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/319/assemblyman-coughlin",
+      "phone": "(732) 855-7441",
+      "address": "569 Rahway Avenue, Woodbridge, NJ, 07095",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/319/assemblyman-coughlin"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 855-7441",
+          "fax": null,
+          "address": "569 Rahway Avenue, Woodbridge, NJ, 07095"
+        }
+      ]
+    },
+    "ocd-person_fa6aa5c6-0479-4d12-88c0-75480bfbe3a5": {
+      "displayName": "Dan Hutchison",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/hutchison_dan_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa6aa5c6-0479-4d12-88c0-75480bfbe3a5",
+      "email": "asmhutchison@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa6aa5c6-0479-4d12-88c0-75480bfbe3a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:54Z",
+      "id": "ocd-person/fa6aa5c6-0479-4d12-88c0-75480bfbe3a5",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/462/assemblyman-hutchison",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/462/assemblyman-hutchison",
+      "phone": "(856) 401-3073",
+      "address": "1379 Chews Landing Road, Laurel Springs, NJ, 08021",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/462/assemblyman-hutchison"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 401-3073",
+          "fax": null,
+          "address": "1379 Chews Landing Road, Laurel Springs, NJ, 08021"
+        }
+      ]
+    },
+    "ocd-person_64a8c09d-24a2-4d4c-a071-d09f0a30c79f": {
+      "displayName": "Dave Bailey",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/bailey_dave_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64a8c09d-24a2-4d4c-a071-d09f0a30c79f",
+      "email": "asmbailey@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64a8c09d-24a2-4d4c-a071-d09f0a30c79f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/64a8c09d-24a2-4d4c-a071-d09f0a30c79f"
+    },
+    "ocd-person_790ac0bd-71fa-4446-b1fa-b013e4b4f33e": {
+      "displayName": "Dawn Fantasia",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/fantasia_dawn_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/790ac0bd-71fa-4446-b1fa-b013e4b4f33e",
+      "email": "aswfantasia@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/790ac0bd-71fa-4446-b1fa-b013e4b4f33e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:50Z",
+      "id": "ocd-person/790ac0bd-71fa-4446-b1fa-b013e4b4f33e",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/474/assemblywoman-fantasia",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/474/assemblywoman-fantasia",
+      "phone": "(973) 300-0200",
+      "address": "One Wilson Drive, Suite 2B, Sparta, NJ, 07871",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/474/assemblywoman-fantasia"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 300-0200",
+          "fax": null,
+          "address": "One Wilson Drive, Suite 2B, Sparta, NJ, 07871"
+        }
+      ]
+    },
+    "ocd-person_ac044b70-7745-435a-9c38-c4af013d0b0e": {
+      "displayName": "Declan O'Scanlon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/oscanlon_declan_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ac044b70-7745-435a-9c38-c4af013d0b0e",
+      "email": "senoscanlon@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ac044b70-7745-435a-9c38-c4af013d0b0e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:03Z",
+      "id": "ocd-person/ac044b70-7745-435a-9c38-c4af013d0b0e",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/394/senator-o'scanlon",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/394/senator-o'scanlon",
+      "phone": "(732) 444-1838",
+      "address": "101 Crawfords Corner Road, Suite 4332, Holmdel, NJ, 07733",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/394/senator-o'scanlon"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 444-1838",
+          "fax": null,
+          "address": "101 Crawfords Corner Road, Suite 4332, Holmdel, NJ, 07733"
+        }
+      ]
+    },
+    "ocd-person_df880b40-1e96-49d0-92bc-70732a1cce32": {
+      "displayName": "Don Guardian",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/guardian_don_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df880b40-1e96-49d0-92bc-70732a1cce32",
+      "email": "asmguardian@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df880b40-1e96-49d0-92bc-70732a1cce32"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/df880b40-1e96-49d0-92bc-70732a1cce32"
+    },
+    "ocd-person_2798197f-1516-44ef-9933-99e5b23f19c8": {
+      "displayName": "Doug Steinhardt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/steinhardt_douglas_2023_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2798197f-1516-44ef-9933-99e5b23f19c8",
+      "email": "sensteinhardt@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2798197f-1516-44ef-9933-99e5b23f19c8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/2798197f-1516-44ef-9933-99e5b23f19c8"
+    },
+    "ocd-person_c17427d2-58a7-45f5-aa6c-a70ca914f8de": {
+      "displayName": "Ed Rodriguez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/rodriguez_ed_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c17427d2-58a7-45f5-aa6c-a70ca914f8de",
+      "email": "asmrodriguez@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c17427d2-58a7-45f5-aa6c-a70ca914f8de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:02Z",
+      "id": "ocd-person/c17427d2-58a7-45f5-aa6c-a70ca914f8de",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/503/assemblyman-rodriguez",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/503/assemblyman-rodriguez",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/503/assemblyman-rodriguez"
+        }
+      ],
+      "phone": "(908) 445-7154",
+      "address": "129 East 1st Avenue, Roselle, NJ, 07203",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 445-7154",
+          "fax": null,
+          "address": "129 East 1st Avenue, Roselle, NJ, 07203"
+        }
+      ]
+    },
+    "ocd-person_6056438b-65d3-4db4-b0ad-c367074bd47e": {
+      "displayName": "Eliana Pintor Marin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/pintor_marin_eliana_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6056438b-65d3-4db4-b0ad-c367074bd47e",
+      "email": "aswpintormarin@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6056438b-65d3-4db4-b0ad-c367074bd47e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:57Z",
+      "id": "ocd-person/6056438b-65d3-4db4-b0ad-c367074bd47e",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/362/assemblywoman-pintor-marin",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/362/assemblywoman-pintor-marin",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/362/assemblywoman-pintor-marin"
+        }
+      ],
+      "phone": "(973) 589-0713",
+      "address": "263 Lafayette Street, First Floor, Newark, NJ, 07105",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 589-0713",
+          "fax": null,
+          "address": "263 Lafayette Street, First Floor, Newark, NJ, 07105"
+        }
+      ]
+    },
+    "ocd-person_e5da04d8-e25f-4ab3-a453-84e692fe89c4": {
+      "displayName": "Ellen Park",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/park_ellen_2024_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e5da04d8-e25f-4ab3-a453-84e692fe89c4",
+      "email": "aswpark@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e5da04d8-e25f-4ab3-a453-84e692fe89c4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:53Z",
+      "id": "ocd-person/e5da04d8-e25f-4ab3-a453-84e692fe89c4",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/453/assemblywoman-park",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/453/assemblywoman-park",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/453/assemblywoman-park"
+        }
+      ],
+      "phone": "(201) 308-7062",
+      "address": "96 Engle Street, Englewood, NJ, 07631",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 308-7062",
+          "fax": null,
+          "address": "96 Engle Street, Englewood, NJ, 07631"
+        }
+      ]
+    },
+    "ocd-person_df6d2d1f-3fb0-4e93-93cf-26665cae9a23": {
+      "displayName": "Erik Peterson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/peterson_erik_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df6d2d1f-3fb0-4e93-93cf-26665cae9a23",
+      "email": "asmpeterson@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df6d2d1f-3fb0-4e93-93cf-26665cae9a23"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:56Z",
+      "id": "ocd-person/df6d2d1f-3fb0-4e93-93cf-26665cae9a23",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/320/assemblyman-peterson",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/320/assemblyman-peterson",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/320/assemblyman-peterson"
+        }
+      ],
+      "phone": "(908) 238-0251",
+      "address": "389 Pittstown Road, Pittstown, NJ, 08867",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 238-0251",
+          "fax": null,
+          "address": "389 Pittstown Road, Pittstown, NJ, 08867"
+        }
+      ]
+    },
+    "ocd-person_7f9ebe1c-d4fa-4dd0-8948-7cf6248ffb6d": {
+      "displayName": "Erik Simonsen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/members/memberphotos/simonsen_erik_2020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f9ebe1c-d4fa-4dd0-8948-7cf6248ffb6d",
+      "email": "asmsimonsen@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f9ebe1c-d4fa-4dd0-8948-7cf6248ffb6d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:12Z",
+      "id": "ocd-person/7f9ebe1c-d4fa-4dd0-8948-7cf6248ffb6d",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/426/assemblyman-simonsen",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/426/assemblyman-simonsen",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/426/assemblyman-simonsen"
+        }
+      ],
+      "phone": "(609) 778-2012",
+      "address": "School House Office Park, 211 South Main Street, Suite 104, Cape May Court House, NJ, 08210",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 778-2012",
+          "fax": null,
+          "address": "School House Office Park, 211 South Main Street, Suite 104, Cape May Court House, NJ, 08210"
+        }
+      ]
+    },
+    "ocd-person_2078f4b2-3e69-4e01-aada-3ccf21ba6173": {
+      "displayName": "Gabe Rodriguez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/rodriguez_gabriel_2024b.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2078f4b2-3e69-4e01-aada-3ccf21ba6173",
+      "email": "asmrodriguez@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2078f4b2-3e69-4e01-aada-3ccf21ba6173"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/2078f4b2-3e69-4e01-aada-3ccf21ba6173"
+    },
+    "ocd-person_93a1a3ce-eb52-4e71-b01c-346f41b6bde4": {
+      "displayName": "Gary Schaer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/schaer_gary_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/93a1a3ce-eb52-4e71-b01c-346f41b6bde4",
+      "email": "asmschaer@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/93a1a3ce-eb52-4e71-b01c-346f41b6bde4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:08Z",
+      "id": "ocd-person/93a1a3ce-eb52-4e71-b01c-346f41b6bde4",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/258/assemblyman-schaer",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/258/assemblyman-schaer",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/258/assemblyman-schaer"
+        }
+      ],
+      "phone": "(973) 249-3665",
+      "address": "1 Howe Avenue, Suite 401, Passaic, NJ, 07055",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 249-3665",
+          "fax": null,
+          "address": "1 Howe Avenue, Suite 401, Passaic, NJ, 07055"
+        }
+      ]
+    },
+    "ocd-person_4323bf03-63e6-4f8b-9b2e-3554df7723bf": {
+      "displayName": "Gerry Scharfenberger",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/members/memberphotos/scharfenberger_gerard_2020a.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4323bf03-63e6-4f8b-9b2e-3554df7723bf",
+      "email": "asmscharfenberger@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4323bf03-63e6-4f8b-9b2e-3554df7723bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:09Z",
+      "id": "ocd-person/4323bf03-63e6-4f8b-9b2e-3554df7723bf",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/422/assemblyman-scharfenberger",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/422/assemblyman-scharfenberger",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/422/assemblyman-scharfenberger"
+        }
+      ],
+      "phone": "(732) 856-9294",
+      "address": "1715 Highway 35 North., Suite 306, Middletown, NJ, 07748",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 856-9294",
+          "fax": null,
+          "address": "1715 Highway 35 North., Suite 306, Middletown, NJ, 07748"
+        }
+      ]
+    },
+    "ocd-person_53fe6716-2bdb-4926-993f-4a2cf002ad51": {
+      "displayName": "Gordon Johnson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "37",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/johnson_gordon_2023_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53fe6716-2bdb-4926-993f-4a2cf002ad51",
+      "email": "senjohnson@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53fe6716-2bdb-4926-993f-4a2cf002ad51"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:56Z",
+      "id": "ocd-person/53fe6716-2bdb-4926-993f-4a2cf002ad51",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/434/senator-johnson",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/434/senator-johnson",
+      "phone": "(201) 308-7060",
+      "address": "96 Engle Street, Englewood, NJ, 07631",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/434/senator-johnson"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 308-7060",
+          "fax": null,
+          "address": "96 Engle Street, Englewood, NJ, 07631"
+        }
+      ]
+    },
+    "ocd-person_85863833-b5e6-40f2-aafc-5a0fc5f790d0": {
+      "displayName": "Greg Myhre",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/myrhe_gregory_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85863833-b5e6-40f2-aafc-5a0fc5f790d0",
+      "email": "asmmyhre@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85863833-b5e6-40f2-aafc-5a0fc5f790d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/85863833-b5e6-40f2-aafc-5a0fc5f790d0"
+    },
+    "ocd-person_2ac520a3-ae36-4936-a9c3-6842401b6c83": {
+      "displayName": "Greg McGuckin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ac520a3-ae36-4936-a9c3-6842401b6c83",
+      "email": "asmmcguckin@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ac520a3-ae36-4936-a9c3-6842401b6c83"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/2ac520a3-ae36-4936-a9c3-6842401b6c83"
+    },
+    "ocd-person_5d619c98-5127-433c-99c6-adb888ab407b": {
+      "displayName": "Heather Simmons",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/simmons_heather_2024a.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d619c98-5127-433c-99c6-adb888ab407b",
+      "email": "aswsimmons@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d619c98-5127-433c-99c6-adb888ab407b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:11Z",
+      "id": "ocd-person/5d619c98-5127-433c-99c6-adb888ab407b",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/460/assemblywoman-simmons",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/460/assemblywoman-simmons",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/460/assemblywoman-simmons"
+        }
+      ],
+      "phone": "(856) 226-3530",
+      "address": "711 North Main Street, Glassboro, NJ, 08028",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 226-3530",
+          "fax": null,
+          "address": "711 North Main Street, Glassboro, NJ, 08028"
+        }
+      ]
+    },
+    "ocd-person_57fe7d05-af12-4f44-b143-e19814f2cfa2": {
+      "displayName": "Holly Schepisi",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "39",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/schepisi_holly_2025.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57fe7d05-af12-4f44-b143-e19814f2cfa2",
+      "email": "senschepisi@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57fe7d05-af12-4f44-b143-e19814f2cfa2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:08Z",
+      "id": "ocd-person/57fe7d05-af12-4f44-b143-e19814f2cfa2",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/430/senator-schepisi",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/430/senator-schepisi",
+      "phone": "(201) 666-0881",
+      "address": "28 West Grand Avenue, Suite 15, Montvale, NJ, 07645",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/430/senator-schepisi"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 666-0881",
+          "fax": null,
+          "address": "28 West Grand Avenue, Suite 15, Montvale, NJ, 07645"
+        }
+      ]
+    },
+    "ocd-person_87714b2b-1868-4d3f-aa3f-a3d25db0fbc6": {
+      "displayName": "Jim Beach",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/87714b2b-1868-4d3f-aa3f-a3d25db0fbc6",
+      "email": "senbeach@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/87714b2b-1868-4d3f-aa3f-a3d25db0fbc6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/87714b2b-1868-4d3f-aa3f-a3d25db0fbc6"
+    },
+    "ocd-person_d80f0df2-57cd-436b-a250-7413ec11fe27": {
+      "displayName": "Jim Kennedy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/d80f0df2-57cd-436b-a250-7413ec11fe27",
+      "email": "asmkennedy@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d80f0df2-57cd-436b-a250-7413ec11fe27"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/d80f0df2-57cd-436b-a250-7413ec11fe27"
+    },
+    "ocd-person_32e625c0-5e22-40b4-a6a3-4040d10e6ff0": {
+      "displayName": "Jim Holzapfel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/32e625c0-5e22-40b4-a6a3-4040d10e6ff0",
+      "email": "senholzapfel@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/32e625c0-5e22-40b4-a6a3-4040d10e6ff0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/32e625c0-5e22-40b4-a6a3-4040d10e6ff0"
+    },
+    "ocd-person_dbe67894-e4cd-46ea-bb59-877a8b4f26d0": {
+      "displayName": "Jay Webber",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/dbe67894-e4cd-46ea-bb59-877a8b4f26d0",
+      "email": "asmwebber@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dbe67894-e4cd-46ea-bb59-877a8b4f26d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/dbe67894-e4cd-46ea-bb59-877a8b4f26d0",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/283/assemblyman-webber",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/283/assemblyman-webber",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/283/assemblyman-webber"
+        }
+      ]
+    },
+    "ocd-person_cbdafb85-539d-4ef4-a3ee-30f4985969fa": {
+      "displayName": "Jerry Walker",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/walker_jerry_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cbdafb85-539d-4ef4-a3ee-30f4985969fa",
+      "email": "asmwalker@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cbdafb85-539d-4ef4-a3ee-30f4985969fa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/cbdafb85-539d-4ef4-a3ee-30f4985969fa",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/508/assemblyman-walker",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/508/assemblyman-walker",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/508/assemblyman-walker"
+        }
+      ]
+    },
+    "ocd-person_03acbfd3-a81b-4461-aff4-db7ecf5e8e48": {
+      "displayName": "Joe Danielsen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/danielsen_joe_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/03acbfd3-a81b-4461-aff4-db7ecf5e8e48",
+      "email": "asmdanielsen@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/03acbfd3-a81b-4461-aff4-db7ecf5e8e48"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:39Z",
+      "id": "ocd-person/03acbfd3-a81b-4461-aff4-db7ecf5e8e48",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/370/assemblyman-danielsen",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/370/assemblyman-danielsen",
+      "phone": "(732) 247-3999",
+      "address": "334 Elizabeth Avenue, Somerset, NJ, 08873",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/370/assemblyman-danielsen"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 247-3999",
+          "fax": null,
+          "address": "334 Elizabeth Avenue, Somerset, NJ, 08873"
+        }
+      ]
+    },
+    "ocd-person_86641d6d-4538-453d-974f-aec40c42a33d": {
+      "displayName": "John Azzariti",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/azzariti_john_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/86641d6d-4538-453d-974f-aec40c42a33d",
+      "email": "asmazzariti@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/86641d6d-4538-453d-974f-aec40c42a33d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:26Z",
+      "id": "ocd-person/86641d6d-4538-453d-974f-aec40c42a33d",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/493/assemblyman-azzariti-jr.",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/493/assemblyman-azzariti-jr.",
+      "phone": "(201) 666-0881",
+      "address": "28 West Grand Avenue, Suite 15, Montvale, NJ, 07645",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/493/assemblyman-azzariti-jr."
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 666-0881",
+          "fax": null,
+          "address": "28 West Grand Avenue, Suite 15, Montvale, NJ, 07645"
+        }
+      ]
+    },
+    "ocd-person_dce6ec3a-7d62-4b33-8693-259364c85285": {
+      "displayName": "John DiMaio",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/dimaio_john_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dce6ec3a-7d62-4b33-8693-259364c85285",
+      "email": "asmdimaio@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dce6ec3a-7d62-4b33-8693-259364c85285"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:42Z",
+      "id": "ocd-person/dce6ec3a-7d62-4b33-8693-259364c85285",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/313/assemblyman-dimaio",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/313/assemblyman-dimaio",
+      "phone": "(908) 684-9550",
+      "address": "208 Mountain Avenue, Suite 3, Hackettstown, NJ, 07840",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/313/assemblyman-dimaio"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 684-9550",
+          "fax": null,
+          "address": "208 Mountain Avenue, Suite 3, Hackettstown, NJ, 07840"
+        }
+      ]
+    },
+    "ocd-person_1fec06e0-00df-4d84-8c9a-18e80a6f29e2": {
+      "displayName": "John McKeon",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/members/memberphotos/mckeon_color.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1fec06e0-00df-4d84-8c9a-18e80a6f29e2",
+      "email": "senmckeon@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1fec06e0-00df-4d84-8c9a-18e80a6f29e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:57Z",
+      "id": "ocd-person/1fec06e0-00df-4d84-8c9a-18e80a6f29e2",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/478/senator-mckeon",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/478/senator-mckeon",
+      "phone": "(862) 930-7071",
+      "address": "555 Northfield Avenue, Suite C, West Orange, NJ, 07052",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/478/senator-mckeon"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(862) 930-7071",
+          "fax": null,
+          "address": "555 Northfield Avenue, Suite C, West Orange, NJ, 07052"
+        }
+      ]
+    },
+    "ocd-person_1b726d76-851a-487b-a6e6-42ee4fa5c050": {
+      "displayName": "John Burzichelli",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/burzichelli_john_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1b726d76-851a-487b-a6e6-42ee4fa5c050",
+      "email": "senburzichelli@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1b726d76-851a-487b-a6e6-42ee4fa5c050"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:45Z",
+      "id": "ocd-person/1b726d76-851a-487b-a6e6-42ee4fa5c050",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/458/senator-burzichelli",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/458/senator-burzichelli",
+      "phone": "(856) 226-3530",
+      "address": "711 North Main Street, Glassboro, NJ, 08028",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/458/senator-burzichelli"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 226-3530",
+          "fax": null,
+          "address": "711 North Main Street, Glassboro, NJ, 08028"
+        }
+      ]
+    },
+    "ocd-person_08a758f9-92fb-4e59-ac8f-edc75aaf3390": {
+      "displayName": "Jon Bramnick",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/bramnick_jon_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08a758f9-92fb-4e59-ac8f-edc75aaf3390",
+      "email": "senbramnick@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08a758f9-92fb-4e59-ac8f-edc75aaf3390"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:42Z",
+      "id": "ocd-person/08a758f9-92fb-4e59-ac8f-edc75aaf3390",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/433/senator-bramnick",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/433/senator-bramnick",
+      "phone": "(908) 232-2073",
+      "address": "251 North Avenue West, Second Floor, Westfield, NJ, 07090",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/433/senator-bramnick"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 232-2073",
+          "fax": null,
+          "address": "251 North Avenue West, Second Floor, Westfield, NJ, 07090"
+        }
+      ]
+    },
+    "ocd-person_90a0a109-2ce3-4a55-8761-1e07ff875703": {
+      "displayName": "Joe Lagana",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "38",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/90a0a109-2ce3-4a55-8761-1e07ff875703",
+      "email": "senlagana@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/90a0a109-2ce3-4a55-8761-1e07ff875703"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/90a0a109-2ce3-4a55-8761-1e07ff875703"
+    },
+    "ocd-person_97fba3ff-adc8-4323-bf77-37acfe18b735": {
+      "displayName": "Joe Vitale",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/97fba3ff-adc8-4323-bf77-37acfe18b735",
+      "email": "senvitale@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97fba3ff-adc8-4323-bf77-37acfe18b735"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/97fba3ff-adc8-4323-bf77-37acfe18b735"
+    },
+    "ocd-person_5dcef6ac-7dbe-4c65-a53b-670c89a615e7": {
+      "displayName": "Joe Cryan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5dcef6ac-7dbe-4c65-a53b-670c89a615e7",
+      "email": "sencryan@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5dcef6ac-7dbe-4c65-a53b-670c89a615e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/5dcef6ac-7dbe-4c65-a53b-670c89a615e7"
+    },
+    "ocd-person_4bf4c8e4-5a97-4100-b34d-cb01da6ab266": {
+      "displayName": "Joe Pennacchio",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4bf4c8e4-5a97-4100-b34d-cb01da6ab266",
+      "email": "senpennacchio@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4bf4c8e4-5a97-4100-b34d-cb01da6ab266"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/4bf4c8e4-5a97-4100-b34d-cb01da6ab266"
+    },
+    "ocd-person_a04dc132-6a91-4e1b-a336-ede062d06884": {
+      "displayName": "Katie Brennan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/brennan_katie_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a04dc132-6a91-4e1b-a336-ede062d06884",
+      "email": "aswbrennan@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a04dc132-6a91-4e1b-a336-ede062d06884"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:32Z",
+      "id": "ocd-person/a04dc132-6a91-4e1b-a336-ede062d06884",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/510/assemblywoman-brennan",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/510/assemblywoman-brennan",
+      "phone": "(551) 256-7022",
+      "address": "35 Journal Square, Suite 528, Jersey City, NJ, 07306",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/510/assemblywoman-brennan"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(551) 256-7022",
+          "fax": null,
+          "address": "35 Journal Square, Suite 528, Jersey City, NJ, 07306"
+        }
+      ]
+    },
+    "ocd-person_0bf3c2a3-9004-40cb-8d3a-eeeca4b0b967": {
+      "displayName": "Kenyatta Stewart",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/stewart_kenyatta_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0bf3c2a3-9004-40cb-8d3a-eeeca4b0b967",
+      "email": "asmstewart@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0bf3c2a3-9004-40cb-8d3a-eeeca4b0b967"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/0bf3c2a3-9004-40cb-8d3a-eeeca4b0b967",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/512/assemblyman-stewart",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/512/assemblyman-stewart",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/512/assemblyman-stewart"
+        }
+      ]
+    },
+    "ocd-person_59c25089-5752-4eb9-a96b-a005c1c46743": {
+      "displayName": "Kevin Egan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/egan_kevin_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/59c25089-5752-4eb9-a96b-a005c1c46743",
+      "email": "asmegan@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/59c25089-5752-4eb9-a96b-a005c1c46743"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:48Z",
+      "id": "ocd-person/59c25089-5752-4eb9-a96b-a005c1c46743",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/495/assemblyman-egan",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/495/assemblyman-egan",
+      "phone": "(732) 249-4550",
+      "address": "144 Livingston Avenue, Second Floor, New Brunswick, NJ, 08901",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/495/assemblyman-egan"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 249-4550",
+          "fax": null,
+          "address": "144 Livingston Avenue, Second Floor, New Brunswick, NJ, 08901"
+        }
+      ]
+    },
+    "ocd-person_0880a4b0-8e91-484b-aa12-6e0444838c44": {
+      "displayName": "Kristin Corrado",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "40",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/corrado_kristin_2017_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0880a4b0-8e91-484b-aa12-6e0444838c44",
+      "email": "sencorrado@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0880a4b0-8e91-484b-aa12-6e0444838c44"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:47Z",
+      "id": "ocd-person/0880a4b0-8e91-484b-aa12-6e0444838c44",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/392/senator-corrado",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/392/senator-corrado",
+      "phone": "(973) 237-1360",
+      "address": "999 Riverview Drive, Suite 350, Totowa, NJ, 07512",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/392/senator-corrado"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 237-1360",
+          "fax": null,
+          "address": "999 Riverview Drive, Suite 350, Totowa, NJ, 07512"
+        }
+      ]
+    },
+    "ocd-person_036d00b8-5e0b-4bc0-ae46-f0bf5e1b9a73": {
+      "displayName": "Larry Wainstein",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/wainstein_larry_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/036d00b8-5e0b-4bc0-ae46-f0bf5e1b9a73",
+      "email": "asmwainstein@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/036d00b8-5e0b-4bc0-ae46-f0bf5e1b9a73"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/036d00b8-5e0b-4bc0-ae46-f0bf5e1b9a73",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/511/assemblyman-wainstein",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/511/assemblyman-wainstein",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/511/assemblyman-wainstein"
+        }
+      ]
+    },
+    "ocd-person_0e989cd5-91f8-4595-8346-bbac4f3d2c9e": {
+      "displayName": "Latham Tiver",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/tiver_latham_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e989cd5-91f8-4595-8346-bbac4f3d2c9e",
+      "email": "sentiver@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e989cd5-91f8-4595-8346-bbac4f3d2c9e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:17Z",
+      "id": "ocd-person/0e989cd5-91f8-4595-8346-bbac4f3d2c9e",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/464/senator-tiver",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/464/senator-tiver",
+      "phone": "(856) 817-2143",
+      "address": "Elmwood Business Park, Suite B-101, Evesham, NJ, 08053",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/464/senator-tiver"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 817-2143",
+          "fax": null,
+          "address": "Elmwood Business Park, Suite B-101, Evesham, NJ, 08053"
+        }
+      ]
+    },
+    "ocd-person_27646653-40e2-4c79-b608-0f2edcaa0322": {
+      "displayName": "Linda Greenstein",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/members/memberphotos/greenstein_color.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27646653-40e2-4c79-b608-0f2edcaa0322",
+      "email": "sengreenstein@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27646653-40e2-4c79-b608-0f2edcaa0322"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:53Z",
+      "id": "ocd-person/27646653-40e2-4c79-b608-0f2edcaa0322",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/329/senator-greenstein",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/329/senator-greenstein",
+      "phone": "(609) 395-9911",
+      "address": "1249 South River Road, Suite 105, Cranbury, NJ, 08512",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/329/senator-greenstein"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 395-9911",
+          "fax": null,
+          "address": "1249 South River Road, Suite 105, Cranbury, NJ, 08512"
+        }
+      ]
+    },
+    "ocd-person_199dd5c8-3ef1-4a2c-9585-9de5def27e98": {
+      "displayName": "Linda Carter",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/carter_linda_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/199dd5c8-3ef1-4a2c-9585-9de5def27e98",
+      "email": "aswcarter@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/199dd5c8-3ef1-4a2c-9585-9de5def27e98"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:35Z",
+      "id": "ocd-person/199dd5c8-3ef1-4a2c-9585-9de5def27e98",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/414/assemblywoman-carter",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/414/assemblywoman-carter",
+      "phone": "(908) 561-5757",
+      "address": "200 West Second Street, Suite 102, Plainfield, NJ, 07060",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/414/assemblywoman-carter"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 561-5757",
+          "fax": null,
+          "address": "200 West Second Street, Suite 102, Plainfield, NJ, 07060"
+        }
+      ]
+    },
+    "ocd-person_28b4c7d2-d1c3-4735-b321-0f348ec27299": {
+      "displayName": "Lisa Swain",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/28b4c7d2-d1c3-4735-b321-0f348ec27299",
+      "email": "aswswain@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28b4c7d2-d1c3-4735-b321-0f348ec27299"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/28b4c7d2-d1c3-4735-b321-0f348ec27299",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/413/assemblywoman-swain",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/413/assemblywoman-swain",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/413/assemblywoman-swain"
+        }
+      ]
+    },
+    "ocd-person_a27823aa-f5a9-4d6c-8089-1d8ceee6f8e0": {
+      "displayName": "Lou Greenwald",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a27823aa-f5a9-4d6c-8089-1d8ceee6f8e0",
+      "email": "asmgreenwald@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a27823aa-f5a9-4d6c-8089-1d8ceee6f8e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/a27823aa-f5a9-4d6c-8089-1d8ceee6f8e0"
+    },
+    "ocd-person_589a73bd-a164-472a-8b50-4b4d0846cd24": {
+      "displayName": "Luanne Peterpaul",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/peterpaul_luanne_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/589a73bd-a164-472a-8b50-4b4d0846cd24",
+      "email": "aswpeterpaul@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/589a73bd-a164-472a-8b50-4b4d0846cd24"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:19:54Z",
+      "id": "ocd-person/589a73bd-a164-472a-8b50-4b4d0846cd24",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/469/assemblywoman-peterpaul",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/469/assemblywoman-peterpaul",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/469/assemblywoman-peterpaul"
+        }
+      ],
+      "phone": "(732) 704-3808",
+      "address": "766 Shrewsbury Avenue, Suite 100, Tinton Falls, NJ, 07724",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 704-3808",
+          "fax": null,
+          "address": "766 Shrewsbury Avenue, Suite 100, Tinton Falls, NJ, 07724"
+        }
+      ]
+    },
+    "ocd-person_907aae0b-1026-405a-9429-cadd01efd79d": {
+      "displayName": "Teresa Ruiz",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/ruiz_teresa_2021_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/907aae0b-1026-405a-9429-cadd01efd79d",
+      "email": "senruiz@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/907aae0b-1026-405a-9429-cadd01efd79d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:05Z",
+      "id": "ocd-person/907aae0b-1026-405a-9429-cadd01efd79d",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/287/senator-ruiz",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/287/senator-ruiz",
+      "phone": "(973) 484-1000",
+      "address": "475 Bloomfield Avenue, Newark, NJ, 07107",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/287/senator-ruiz"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 484-1000",
+          "fax": null,
+          "address": "475 Bloomfield Avenue, Newark, NJ, 07107"
+        }
+      ]
+    },
+    "ocd-person_78ee83b9-ead4-4a03-89e7-f976d0454408": {
+      "displayName": "Margie Donlon",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/donlon_margie_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/78ee83b9-ead4-4a03-89e7-f976d0454408",
+      "email": "aswdonlon@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/78ee83b9-ead4-4a03-89e7-f976d0454408"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:44Z",
+      "id": "ocd-person/78ee83b9-ead4-4a03-89e7-f976d0454408",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/468/assemblywoman-donlon",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/468/assemblywoman-donlon",
+      "phone": "(732) 704-3808",
+      "address": "766 Shrewsbury Avenue, Suite 100, Tinton Falls, NJ, 07724",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/468/assemblywoman-donlon"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 704-3808",
+          "fax": null,
+          "address": "766 Shrewsbury Avenue, Suite 100, Tinton Falls, NJ, 07724"
+        }
+      ]
+    },
+    "ocd-person_028a440f-10cb-49cc-9417-1dfd0cff83e2": {
+      "displayName": "Marisa Sweeney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/sweeney_marisa_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/028a440f-10cb-49cc-9417-1dfd0cff83e2",
+      "email": "aswsweeney@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/028a440f-10cb-49cc-9417-1dfd0cff83e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/028a440f-10cb-49cc-9417-1dfd0cff83e2",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/506/assemblywoman-sweeney",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/506/assemblywoman-sweeney",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/506/assemblywoman-sweeney"
+        }
+      ]
+    },
+    "ocd-person_af1dfa82-2c03-4b0c-bf63-1eef9e8b6616": {
+      "displayName": "Maureen Rowan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/rowan_maureen_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/af1dfa82-2c03-4b0c-bf63-1eef9e8b6616",
+      "email": "aswrowan@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/af1dfa82-2c03-4b0c-bf63-1eef9e8b6616"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:03Z",
+      "id": "ocd-person/af1dfa82-2c03-4b0c-bf63-1eef9e8b6616",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/501/assemblywoman-rowan",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/501/assemblywoman-rowan",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/501/assemblywoman-rowan"
+        }
+      ],
+      "phone": "(609) 241-1905",
+      "address": "8025 Black Horse Pike, Suite 490, Egg Harbor Township, NJ, 08232",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 241-1905",
+          "fax": null,
+          "address": "8025 Black Horse Pike, Suite 490, Egg Harbor Township, NJ, 08232"
+        }
+      ]
+    },
+    "ocd-person_a33ec105-c8ff-446b-ae8b-1a79f402f983": {
+      "displayName": "Melinda Kane",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/kane_melinda_2025.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a33ec105-c8ff-446b-ae8b-1a79f402f983",
+      "email": "aswkane@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a33ec105-c8ff-446b-ae8b-1a79f402f983"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:56Z",
+      "id": "ocd-person/a33ec105-c8ff-446b-ae8b-1a79f402f983",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/497/assemblywoman-kane",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/497/assemblywoman-kane",
+      "phone": "(856) 435-1247",
+      "address": "1101 Laurel Oak Road, Suite 150, Voorhees, NJ, 08043",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/497/assemblywoman-kane"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 435-1247",
+          "fax": null,
+          "address": "1101 Laurel Oak Road, Suite 150, Voorhees, NJ, 08043"
+        }
+      ]
+    },
+    "ocd-person_4cb8db73-8982-4b4f-9c90-f86b20b217bc": {
+      "displayName": "Mike Testa",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4cb8db73-8982-4b4f-9c90-f86b20b217bc",
+      "email": "sentesta@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4cb8db73-8982-4b4f-9c90-f86b20b217bc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/4cb8db73-8982-4b4f-9c90-f86b20b217bc"
+    },
+    "ocd-person_9228b053-be5e-4490-aadc-ece59b7421fd": {
+      "displayName": "Mike Inganamort",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/inganamort_michael_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9228b053-be5e-4490-aadc-ece59b7421fd",
+      "email": "asminganamort@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9228b053-be5e-4490-aadc-ece59b7421fd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/9228b053-be5e-4490-aadc-ece59b7421fd"
+    },
+    "ocd-person_96eb992c-0f0c-4db5-b146-76349604f4d3": {
+      "displayName": "Mike Venezia",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/venezia_michael_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96eb992c-0f0c-4db5-b146-76349604f4d3",
+      "email": "asmvenezia@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96eb992c-0f0c-4db5-b146-76349604f4d3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/96eb992c-0f0c-4db5-b146-76349604f4d3"
+    },
+    "ocd-person_97251dd4-e275-4347-a757-a05366fa5013": {
+      "displayName": "Mitchelle Drulis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/drulis_mitchelle_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/97251dd4-e275-4347-a757-a05366fa5013",
+      "email": "aswdrulis@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97251dd4-e275-4347-a757-a05366fa5013"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:45Z",
+      "id": "ocd-person/97251dd4-e275-4347-a757-a05366fa5013",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/472/assemblywoman-drulis",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/472/assemblywoman-drulis",
+      "phone": "(908) 968-4329",
+      "address": "50 Main Street, Second Floor, Flemington, NJ, 08822",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/472/assemblywoman-drulis"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 968-4329",
+          "fax": null,
+          "address": "50 Main Street, Second Floor, Flemington, NJ, 08822"
+        }
+      ]
+    },
+    "ocd-person_4d47b297-b5f4-4d83-94e6-bb95eb91ecd7": {
+      "displayName": "Nick Scutari",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "22",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/4d47b297-b5f4-4d83-94e6-bb95eb91ecd7",
+      "email": "senscutari@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4d47b297-b5f4-4d83-94e6-bb95eb91ecd7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/4d47b297-b5f4-4d83-94e6-bb95eb91ecd7"
+    },
+    "ocd-person_b656905a-de58-4d36-b433-276788233b1f": {
+      "displayName": "Nilsa Cruz-Perez",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/cruz-perez_nilsa_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b656905a-de58-4d36-b433-276788233b1f",
+      "email": "sencruzperez@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b656905a-de58-4d36-b433-276788233b1f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:48Z",
+      "id": "ocd-person/b656905a-de58-4d36-b433-276788233b1f",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/371/senator-cruz-perez",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/371/senator-cruz-perez",
+      "phone": "(856) 541-1251",
+      "address": "231-L Market Street, Camden, NJ, 08102",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/371/senator-cruz-perez"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 541-1251",
+          "fax": null,
+          "address": "231-L Market Street, Camden, NJ, 08102"
+        }
+      ]
+    },
+    "ocd-person_fee23b32-9f92-4951-889e-6d09749a78b9": {
+      "displayName": "Owen Henry",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/henry_owen_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fee23b32-9f92-4951-889e-6d09749a78b9",
+      "email": "senhenry@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fee23b32-9f92-4951-889e-6d09749a78b9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:54Z",
+      "id": "ocd-person/fee23b32-9f92-4951-889e-6d09749a78b9",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/470/senator-henry",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/470/senator-henry",
+      "phone": "(732) 607-7580",
+      "address": "2501 Highway 516, Old Bridge, NJ, 08857",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/470/senator-henry"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 607-7580",
+          "fax": null,
+          "address": "2501 Highway 516, Old Bridge, NJ, 08857"
+        }
+      ]
+    },
+    "ocd-person_934c3022-709b-4768-b2df-635d25579128": {
+      "displayName": "Chris Tully",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/934c3022-709b-4768-b2df-635d25579128",
+      "email": "asmtully@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/934c3022-709b-4768-b2df-635d25579128"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:09Z",
+      "id": "ocd-person/934c3022-709b-4768-b2df-635d25579128",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/412/assemblyman-tully",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/412/assemblyman-tully",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/412/assemblyman-tully"
+        }
+      ]
+    },
+    "ocd-person_1dde507a-70ed-4f89-95f8-cd11748a753c": {
+      "displayName": "Parker Space",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/space_parker_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1dde507a-70ed-4f89-95f8-cd11748a753c",
+      "email": "senspace@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1dde507a-70ed-4f89-95f8-cd11748a753c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:12Z",
+      "id": "ocd-person/1dde507a-70ed-4f89-95f8-cd11748a753c",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/473/senator-space",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/473/senator-space",
+      "phone": "(973) 300-0200",
+      "address": "One Wilson Drive, Suite 2B, Sparta, NJ, 07871",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/473/senator-space"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(973) 300-0200",
+          "fax": null,
+          "address": "One Wilson Drive, Suite 2B, Sparta, NJ, 07871"
+        }
+      ]
+    },
+    "ocd-person_16048732-130c-4102-b6e7-2d8faa0c3f52": {
+      "displayName": "Patrick Diegnan",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/diegnan_patrick_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/16048732-130c-4102-b6e7-2d8faa0c3f52",
+      "email": "sendiegnan@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/16048732-130c-4102-b6e7-2d8faa0c3f52"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:50Z",
+      "id": "ocd-person/16048732-130c-4102-b6e7-2d8faa0c3f52",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/387/senator-diegnan",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/387/senator-diegnan",
+      "phone": "(908) 757-1677",
+      "address": "908 Oak Tree Avenue, Unit P, South Plainfield, NJ, 07080",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/387/senator-diegnan"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 757-1677",
+          "fax": null,
+          "address": "908 Oak Tree Avenue, Unit P, South Plainfield, NJ, 07080"
+        }
+      ]
+    },
+    "ocd-person_1d8eb6cf-cff2-4948-ba03-7f31fcadd4ec": {
+      "displayName": "Paul Sarlo",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "36",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/sarlo_paul_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1d8eb6cf-cff2-4948-ba03-7f31fcadd4ec",
+      "email": "sensarlo@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1d8eb6cf-cff2-4948-ba03-7f31fcadd4ec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:06Z",
+      "id": "ocd-person/1d8eb6cf-cff2-4948-ba03-7f31fcadd4ec",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/223/senator-sarlo",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/223/senator-sarlo",
+      "phone": "(201) 804-8118",
+      "address": "496 Columbia Boulevard, First Floor, Wood-Ridge, NJ, 07075",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/223/senator-sarlo"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 804-8118",
+          "fax": null,
+          "address": "496 Columbia Boulevard, First Floor, Wood-Ridge, NJ, 07075"
+        }
+      ]
+    },
+    "ocd-person_f15f8b7e-96ee-41e8-b59c-b277927985c0": {
+      "displayName": "Paul Moriarty",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/members/memberphotos/moriarty_color.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f15f8b7e-96ee-41e8-b59c-b277927985c0",
+      "email": "senmoriarty@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f15f8b7e-96ee-41e8-b59c-b277927985c0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:00Z",
+      "id": "ocd-person/f15f8b7e-96ee-41e8-b59c-b277927985c0",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/461/senator-moriarty",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/461/senator-moriarty",
+      "phone": "(856) 232-6700",
+      "address": "129 Johnson Road, Suite 1, Turnersville, NJ, 08012",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/461/senator-moriarty"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 232-6700",
+          "fax": null,
+          "address": "129 Johnson Road, Suite 1, Turnersville, NJ, 08012"
+        }
+      ]
+    },
+    "ocd-person_e4c2301b-6812-423e-b27a-c40919f4bd5d": {
+      "displayName": "Paul Kanitra",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/kanitra_paul_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e4c2301b-6812-423e-b27a-c40919f4bd5d",
+      "email": "asmkanitra@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e4c2301b-6812-423e-b27a-c40919f4bd5d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:57Z",
+      "id": "ocd-person/e4c2301b-6812-423e-b27a-c40919f4bd5d",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/467/assemblyman-kanitra",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/467/assemblyman-kanitra",
+      "phone": "(732) 840-9028",
+      "address": "852 Highway 70, Brick, NJ, 08724",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/467/assemblyman-kanitra"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 840-9028",
+          "fax": null,
+          "address": "852 Highway 70, Brick, NJ, 08724"
+        }
+      ]
+    },
+    "ocd-person_fe8bf5e4-85ed-423b-b2d8-301f29d3faea": {
+      "displayName": "Raj Mukherji",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "32",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/mukherji_raj_2025.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+      "email": "senmukherji@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe8bf5e4-85ed-423b-b2d8-301f29d3faea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:02Z",
+      "id": "ocd-person/fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/485/senator-mukherji",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/485/senator-mukherji",
+      "phone": "(201) 626-4000",
+      "address": "121 Newark Avenue, First Floor, Jersey City, NJ, 07302",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/485/senator-mukherji"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 626-4000",
+          "fax": null,
+          "address": "121 Newark Avenue, First Floor, Jersey City, NJ, 07302"
+        }
+      ]
+    },
+    "ocd-person_27b085de-d164-466e-845b-fc1de27a2da9": {
+      "displayName": "Ravi Bhalla",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/bhalla_ravi_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/27b085de-d164-466e-845b-fc1de27a2da9",
+      "email": "asmbhalla@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/27b085de-d164-466e-845b-fc1de27a2da9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:30Z",
+      "id": "ocd-person/27b085de-d164-466e-845b-fc1de27a2da9",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/509/assemblyman-bhalla",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/509/assemblyman-bhalla",
+      "phone": "(201) 683-7917",
+      "address": "80 River Street, 2nd Floor, Hoboken, NJ, 07030",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/509/assemblyman-bhalla"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 683-7917",
+          "fax": null,
+          "address": "80 River Street, 2nd Floor, Hoboken, NJ, 07030"
+        }
+      ]
+    },
+    "ocd-person_b8495630-20f7-4f9e-bf84-2a13a6da3794": {
+      "displayName": "Renee Burgess",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/burgess_renee_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b8495630-20f7-4f9e-bf84-2a13a6da3794",
+      "email": "senburgess@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b8495630-20f7-4f9e-bf84-2a13a6da3794"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:44Z",
+      "id": "ocd-person/b8495630-20f7-4f9e-bf84-2a13a6da3794",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/455/senator-burgess",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/455/senator-burgess",
+      "phone": "(862) 231-6577",
+      "address": "660 Stuyvesant Avenue, Irvington, NJ, 07111",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/455/senator-burgess"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(862) 231-6577",
+          "fax": null,
+          "address": "660 Stuyvesant Avenue, Irvington, NJ, 07111"
+        }
+      ]
+    },
+    "ocd-person_acff039b-0a83-4184-8b6b-7b051cfcdc77": {
+      "displayName": "Bob Auth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/acff039b-0a83-4184-8b6b-7b051cfcdc77",
+      "email": "asmauth@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/acff039b-0a83-4184-8b6b-7b051cfcdc77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/acff039b-0a83-4184-8b6b-7b051cfcdc77"
+    },
+    "ocd-person_b94db48b-9083-48c9-8b27-3603db14fa3e": {
+      "displayName": "Rob Clifton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/b94db48b-9083-48c9-8b27-3603db14fa3e",
+      "email": "asmclifton@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b94db48b-9083-48c9-8b27-3603db14fa3e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/b94db48b-9083-48c9-8b27-3603db14fa3e"
+    },
+    "ocd-person_d6732f77-1c72-4ee6-8d52-5c9b79987976": {
+      "displayName": "Robert Karabinchak",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/karabinchak_robert_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6732f77-1c72-4ee6-8d52-5c9b79987976",
+      "email": "asmkarabinchak@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6732f77-1c72-4ee6-8d52-5c9b79987976"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:59Z",
+      "id": "ocd-person/d6732f77-1c72-4ee6-8d52-5c9b79987976",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/388/assemblyman-karabinchak",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/388/assemblyman-karabinchak",
+      "phone": "(732) 548-1406",
+      "address": "3 Stephenville Parkway, Suite 2D, Edison, NJ, 08820",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/388/assemblyman-karabinchak"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 548-1406",
+          "fax": null,
+          "address": "3 Stephenville Parkway, Suite 2D, Edison, NJ, 08820"
+        }
+      ]
+    },
+    "ocd-person_45219a29-080f-4452-9b05-92488e96f2f1": {
+      "displayName": "Bob Singer",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/45219a29-080f-4452-9b05-92488e96f2f1",
+      "email": "sensinger@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45219a29-080f-4452-9b05-92488e96f2f1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/45219a29-080f-4452-9b05-92488e96f2f1"
+    },
+    "ocd-person_f152f2d6-e4ff-4958-996d-532c310ddef1": {
+      "displayName": "Rosy Bagolie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/bagolie_rosy_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f152f2d6-e4ff-4958-996d-532c310ddef1",
+      "email": "aswbagolie@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f152f2d6-e4ff-4958-996d-532c310ddef1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/f152f2d6-e4ff-4958-996d-532c310ddef1"
+    },
+    "ocd-person_77b80e3f-bfdd-4c81-b92e-866c17abd398": {
+      "displayName": "Roy Freiman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/freiman_roy_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/77b80e3f-bfdd-4c81-b92e-866c17abd398",
+      "email": "asmfreiman@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/77b80e3f-bfdd-4c81-b92e-866c17abd398"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:51Z",
+      "id": "ocd-person/77b80e3f-bfdd-4c81-b92e-866c17abd398",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/400/assemblyman-freiman",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/400/assemblyman-freiman",
+      "phone": "(908) 829-4191",
+      "address": "390 Amwell Road, Suite 301, Hillsborough, NJ, 08844",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/400/assemblyman-freiman"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(908) 829-4191",
+          "fax": null,
+          "address": "390 Amwell Road, Suite 301, Hillsborough, NJ, 08844"
+        }
+      ]
+    },
+    "ocd-person_ac95c4e3-057b-43bc-8bee-752137bb2d12": {
+      "displayName": "Sean Kean",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/kean_sean_2020_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ac95c4e3-057b-43bc-8bee-752137bb2d12",
+      "email": "asmskean@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ac95c4e3-057b-43bc-8bee-752137bb2d12"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:02Z",
+      "id": "ocd-person/ac95c4e3-057b-43bc-8bee-752137bb2d12",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/333/assemblyman-kean",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/333/assemblyman-kean",
+      "phone": "(732) 974-0400",
+      "address": "1967 Highway 34, Building C, Suite 202, Wall Township, NJ, 07719",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/333/assemblyman-kean"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 974-0400",
+          "fax": null,
+          "address": "1967 Highway 34, Building C, Suite 202, Wall Township, NJ, 07719"
+        }
+      ]
+    },
+    "ocd-person_49be7512-9343-4189-8769-4497ed129a92": {
+      "displayName": "Shama Haider",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/haider_shama_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/49be7512-9343-4189-8769-4497ed129a92",
+      "email": "aswhaider@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/49be7512-9343-4189-8769-4497ed129a92"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:53Z",
+      "id": "ocd-person/49be7512-9343-4189-8769-4497ed129a92",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/452/assemblywoman-haider",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/452/assemblywoman-haider",
+      "phone": "(201) 308-7061",
+      "address": "96 Engle Street, Englewood, NJ, 07631",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/452/assemblywoman-haider"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(201) 308-7061",
+          "fax": null,
+          "address": "96 Engle Street, Englewood, NJ, 07631"
+        }
+      ]
+    },
+    "ocd-person_304c7552-b833-4b9c-b125-39030b8376ff": {
+      "displayName": "Shanique Speight",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/speight_shanique_2017_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/304c7552-b833-4b9c-b125-39030b8376ff",
+      "email": "aswspeight@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/304c7552-b833-4b9c-b125-39030b8376ff"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:15Z",
+      "id": "ocd-person/304c7552-b833-4b9c-b125-39030b8376ff",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/403/assemblywoman-speight",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/403/assemblywoman-speight",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/403/assemblywoman-speight"
+        }
+      ],
+      "phone": "(862) 237-9752",
+      "address": "50 Park Place, Lobby 5, Newark, NJ, 07102",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(862) 237-9752",
+          "fax": null,
+          "address": "50 Park Place, Lobby 5, Newark, NJ, 07102"
+        }
+      ]
+    },
+    "ocd-person_26eb8b3c-59a5-49ca-841c-13a569444994": {
+      "displayName": "Shirley Turner",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/turner_shirley_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26eb8b3c-59a5-49ca-841c-13a569444994",
+      "email": "senturner@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26eb8b3c-59a5-49ca-841c-13a569444994"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:18Z",
+      "id": "ocd-person/26eb8b3c-59a5-49ca-841c-13a569444994",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/47/senator-turner",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/47/senator-turner",
+      "phone": "(609) 323-7239",
+      "address": "850 Bear Tavern Road, Suite 101, Ewing Township, NJ, 08628",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/47/senator-turner"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 323-7239",
+          "fax": null,
+          "address": "850 Bear Tavern Road, Suite 101, Ewing Township, NJ, 08628"
+        }
+      ]
+    },
+    "ocd-person_901f85af-77c2-4cff-8626-ac510fdc425f": {
+      "displayName": "Sterley Stanley",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/stanley_sterley_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/901f85af-77c2-4cff-8626-ac510fdc425f",
+      "email": "asmstanley@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/901f85af-77c2-4cff-8626-ac510fdc425f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:17Z",
+      "id": "ocd-person/901f85af-77c2-4cff-8626-ac510fdc425f",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/429/assemblyman-stanley",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/429/assemblyman-stanley",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/429/assemblyman-stanley"
+        }
+      ],
+      "phone": "(732) 875-3833",
+      "address": "197 State Highway 18, Suite 102 North, East Brunswick, NJ, 08816",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 875-3833",
+          "fax": null,
+          "address": "197 State Highway 18, Suite 102 North, East Brunswick, NJ, 08816"
+        }
+      ]
+    },
+    "ocd-person_c05a0080-95df-4576-a81c-d509fb4a5063": {
+      "displayName": "Tennille McCoy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/mccoy_tennille_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c05a0080-95df-4576-a81c-d509fb4a5063",
+      "email": "aswmccoy@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c05a0080-95df-4576-a81c-d509fb4a5063"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:08Z",
+      "id": "ocd-person/c05a0080-95df-4576-a81c-d509fb4a5063",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/471/assemblywoman-mccoy",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/471/assemblywoman-mccoy",
+      "phone": "(609) 631-0198",
+      "address": "3691A Nottingham Way, Hamilton Square, NJ, 08690",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/471/assemblywoman-mccoy"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 631-0198",
+          "fax": null,
+          "address": "3691A Nottingham Way, Hamilton Square, NJ, 08690"
+        }
+      ]
+    },
+    "ocd-person_a1c9ec59-4127-4973-b100-f35c30bb817c": {
+      "displayName": "Troy Singleton",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/singleton_troy_2023_250a.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1c9ec59-4127-4973-b100-f35c30bb817c",
+      "email": "sensingleton@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1c9ec59-4127-4973-b100-f35c30bb817c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:09Z",
+      "id": "ocd-person/a1c9ec59-4127-4973-b100-f35c30bb817c",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/395/senator-singleton",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/395/senator-singleton",
+      "phone": "(856) 234-2790",
+      "address": "400 North Church Street, Suite 260, Moorestown, NJ, 08057",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/395/senator-singleton"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(856) 234-2790",
+          "fax": null,
+          "address": "400 North Church Street, Suite 260, Moorestown, NJ, 08057"
+        }
+      ]
+    },
+    "ocd-person_b432ec8c-f914-47dc-addd-740dfc95daaf": {
+      "displayName": "Verlina Reynolds-Jackson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/reynolds-jackson_verlina_2018_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b432ec8c-f914-47dc-addd-740dfc95daaf",
+      "email": "aswreynoldsjackson@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b432ec8c-f914-47dc-addd-740dfc95daaf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:20:00Z",
+      "id": "ocd-person/b432ec8c-f914-47dc-addd-740dfc95daaf",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/409/assemblywoman-reynolds-jackson",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/409/assemblywoman-reynolds-jackson",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/409/assemblywoman-reynolds-jackson"
+        }
+      ],
+      "phone": "(609) 571-9638",
+      "address": "150 West State Street, Suite 100A, Trenton, NJ, 08608",
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 571-9638",
+          "fax": null,
+          "address": "150 West State Street, Suite 100A, Trenton, NJ, 08608"
+        }
+      ]
+    },
+    "ocd-person_379945ef-55af-4b76-96ce-fcddbcb0c1c6": {
+      "displayName": "Vicky Flynn",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/flynn_victoria_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/379945ef-55af-4b76-96ce-fcddbcb0c1c6",
+      "email": "aswflynn@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/379945ef-55af-4b76-96ce-fcddbcb0c1c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/379945ef-55af-4b76-96ce-fcddbcb0c1c6"
+    },
+    "ocd-person_76afbcca-bed8-4e2e-bc3a-0fd6d53158a5": {
+      "displayName": "Vin Gopal",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/gopal_vin_2021_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+      "email": "sengopal@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/76afbcca-bed8-4e2e-bc3a-0fd6d53158a5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:51Z",
+      "id": "ocd-person/76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/405/senator-gopal",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/405/senator-gopal",
+      "phone": "(732) 704-3808",
+      "address": "766 Shrewsbury Avenue, Suite 100, Tinton Falls, NJ, 07724",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/405/senator-gopal"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 704-3808",
+          "fax": null,
+          "address": "766 Shrewsbury Avenue, Suite 100, Tinton Falls, NJ, 07724"
+        }
+      ]
+    },
+    "ocd-person_5a6bf64a-7731-4e80-8208-e1a18f09762b": {
+      "displayName": "Vince Polistina",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-nj",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/5a6bf64a-7731-4e80-8208-e1a18f09762b",
+      "email": "senpolistina@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5a6bf64a-7731-4e80-8208-e1a18f09762b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/5a6bf64a-7731-4e80-8208-e1a18f09762b"
+    },
+    "ocd-person_3d57728e-0da2-4df4-891e-9cc8e0e9b219": {
+      "displayName": "Vinnie Kearney",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/kearney_vincent_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d57728e-0da2-4df4-891e-9cc8e0e9b219",
+      "email": "asmkearney@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d57728e-0da2-4df4-891e-9cc8e0e9b219"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/3d57728e-0da2-4df4-891e-9cc8e0e9b219"
+    },
+    "ocd-person_08016f74-f5d6-4554-91b4-385fdbd558a7": {
+      "displayName": "Wayne DeAngelo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/deangelo_wayne_2024.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/08016f74-f5d6-4554-91b4-385fdbd558a7",
+      "email": "asmdeangelo@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/08016f74-f5d6-4554-91b4-385fdbd558a7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:07:41Z",
+      "id": "ocd-person/08016f74-f5d6-4554-91b4-385fdbd558a7",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/279/assemblyman-deangelo",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/279/assemblyman-deangelo",
+      "phone": "(609) 631-7501",
+      "address": "4621A Nottingham Way, Hamilton Square, NJ, 08690",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/279/assemblyman-deangelo"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(609) 631-7501",
+          "fax": null,
+          "address": "4621A Nottingham Way, Hamilton Square, NJ, 08690"
+        }
+      ]
+    },
+    "ocd-person_d624fdfb-366e-41f1-83a7-2a8421350d3c": {
+      "displayName": "Will Sampson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/sampson_william_b_2022_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d624fdfb-366e-41f1-83a7-2a8421350d3c",
+      "email": "asmsampson@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d624fdfb-366e-41f1-83a7-2a8421350d3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/d624fdfb-366e-41f1-83a7-2a8421350d3c"
+    },
+    "ocd-person_1e9cd368-349e-4ddc-a34d-8301d0ac4841": {
+      "displayName": "Bill Moen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://pub.njleg.gov/publications/members/moen_william_2019_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1e9cd368-349e-4ddc-a34d-8301d0ac4841",
+      "email": "asmmoen@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1e9cd368-349e-4ddc-a34d-8301d0ac4841"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/1e9cd368-349e-4ddc-a34d-8301d0ac4841"
+    },
+    "ocd-person_3d5d3c07-70ed-481a-91ba-a19fce581561": {
+      "displayName": "Bill Spearman",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3d5d3c07-70ed-481a-91ba-a19fce581561",
+      "email": "asmspearman@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3d5d3c07-70ed-481a-91ba-a19fce581561"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:06:41Z",
+      "id": "ocd-person/3d5d3c07-70ed-481a-91ba-a19fce581561"
+    },
+    "ocd-person_a0d9e9ac-6ede-4e36-8c9e-f7bd83cc704a": {
+      "displayName": "Yvonne Lopez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-nj",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.njleg.state.nj.us/publications/members/lopez_yvonne_2017_250.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a0d9e9ac-6ede-4e36-8c9e-f7bd83cc704a",
+      "email": "aswlopez@njleg.org",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a0d9e9ac-6ede-4e36-8c9e-f7bd83cc704a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/nj.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:03Z",
+      "id": "ocd-person/a0d9e9ac-6ede-4e36-8c9e-f7bd83cc704a",
+      "capitolUrl": "https://www.njleg.state.nj.us/legislative-roster/401/assemblywoman-lopez",
+      "sourceUrl": "https://www.njleg.state.nj.us/legislative-roster/401/assemblywoman-lopez",
+      "phone": "(732) 638-5057",
+      "address": "211 Front Street, Perth Amboy, NJ, 08861",
+      "profileUrls": [
+        {
+          "label": "Official page",
+          "url": "https://www.njleg.state.nj.us/legislative-roster/401/assemblywoman-lopez"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "(732) 638-5057",
+          "fax": null,
+          "address": "211 Front Street, Perth Amboy, NJ, 08861"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "pack-fresh-skip",
+    "count": 120,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-nj",
+      "enabled": true,
+      "newJersey": {
+        "matched": 89,
+        "updated": 20,
+        "directoryRows": 120,
+        "detailsFetched": 80,
+        "error": null,
+        "budget": {
+          "budget": 80,
+          "used": 80,
+          "remaining": 0,
+          "skippedBudget": 9,
+          "minIntervalS": 1.5
+        }
+      }
+    }
+  }
+}

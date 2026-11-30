@@ -1,0 +1,4466 @@
+{
+  "jurisdictionId": "us-tx",
+  "generatedAt": "2026-11-30T04:08:17Z",
+  "count": 178,
+  "legislators": {
+    "ocd-person_dd3e49ca-2b2b-4a83-ae63-0ade6ccef73f": {
+      "displayName": "A.J. Louderback",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4620.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dd3e49ca-2b2b-4a83-ae63-0ade6ccef73f",
+      "email": "aj.louderback@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dd3e49ca-2b2b-4a83-ae63-0ade6ccef73f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dd3e49ca-2b2b-4a83-ae63-0ade6ccef73f",
+      "profileUrls": []
+    },
+    "ocd-person_7f748f58-e6f2-4c86-ad01-52c7ca3435ca": {
+      "displayName": "Adam Hinojosa",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "27",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d27/img/Hinojosa_Adam-88-0913D-005-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f748f58-e6f2-4c86-ad01-52c7ca3435ca",
+      "email": "adam.hinojosa@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f748f58-e6f2-4c86-ad01-52c7ca3435ca"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f748f58-e6f2-4c86-ad01-52c7ca3435ca",
+      "profileUrls": []
+    },
+    "ocd-person_c55d85ff-7172-42d4-9c8f-da2f258dc19b": {
+      "displayName": "Aicha Davis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "109",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4465.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c55d85ff-7172-42d4-9c8f-da2f258dc19b",
+      "email": "aicha.davis@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c55d85ff-7172-42d4-9c8f-da2f258dc19b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c55d85ff-7172-42d4-9c8f-da2f258dc19b",
+      "profileUrls": []
+    },
+    "ocd-person_1493b76f-b77d-48db-9ecd-26d0e2dfc843": {
+      "displayName": "Alan Schoolcraft",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "44",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4745.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1493b76f-b77d-48db-9ecd-26d0e2dfc843",
+      "email": "alan.schoolcraft@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1493b76f-b77d-48db-9ecd-26d0e2dfc843"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1493b76f-b77d-48db-9ecd-26d0e2dfc843",
+      "profileUrls": []
+    },
+    "ocd-person_2fd6fcd3-9676-42a4-b879-e317576ff18f": {
+      "displayName": "Alma Allen",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "131",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2100.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2fd6fcd3-9676-42a4-b879-e317576ff18f",
+      "email": "alma.allen@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2fd6fcd3-9676-42a4-b879-e317576ff18f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2fd6fcd3-9676-42a4-b879-e317576ff18f",
+      "profileUrls": []
+    },
+    "ocd-person_4f98520b-d88b-4053-acc5-3cb2fff14660": {
+      "displayName": "Ana Hernandez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "143",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3155.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4f98520b-d88b-4053-acc5-3cb2fff14660",
+      "email": "ana.hernandez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4f98520b-d88b-4053-acc5-3cb2fff14660"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4f98520b-d88b-4053-acc5-3cb2fff14660",
+      "profileUrls": []
+    },
+    "ocd-person_7f893a20-0547-4ad9-9a94-1084a9ef6469": {
+      "displayName": "Ana-Maria Rodriguez Ramos",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "102",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3735.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7f893a20-0547-4ad9-9a94-1084a9ef6469",
+      "email": "ana-maria.ramos@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7f893a20-0547-4ad9-9a94-1084a9ef6469"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7f893a20-0547-4ad9-9a94-1084a9ef6469",
+      "profileUrls": []
+    },
+    "ocd-person_ee8cc382-84b7-47e3-824f-e05cf6455161": {
+      "displayName": "Andy Hopper",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "64",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4555.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ee8cc382-84b7-47e3-824f-e05cf6455161",
+      "email": "andy.hopper@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ee8cc382-84b7-47e3-824f-e05cf6455161"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ee8cc382-84b7-47e3-824f-e05cf6455161",
+      "profileUrls": []
+    },
+    "ocd-person_895887ba-73cd-4321-827d-bb06d4eedfdf": {
+      "displayName": "Angela Paxton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "8",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d08/img/Paxton_2026.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/895887ba-73cd-4321-827d-bb06d4eedfdf",
+      "email": "angela.paxton@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/895887ba-73cd-4321-827d-bb06d4eedfdf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/895887ba-73cd-4321-827d-bb06d4eedfdf",
+      "profileUrls": []
+    },
+    "ocd-person_aa0d12c3-c318-4c97-a0d4-c63795ec50d9": {
+      "displayName": "Angelia Orr",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4340.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa0d12c3-c318-4c97-a0d4-c63795ec50d9",
+      "email": "angelia.orr@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa0d12c3-c318-4c97-a0d4-c63795ec50d9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aa0d12c3-c318-4c97-a0d4-c63795ec50d9",
+      "profileUrls": []
+    },
+    "ocd-person_2a9478ef-b573-4de6-ab96-bb3f6091346f": {
+      "displayName": "Angie Button",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "112",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2510.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a9478ef-b573-4de6-ab96-bb3f6091346f",
+      "email": "angie.button@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a9478ef-b573-4de6-ab96-bb3f6091346f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2a9478ef-b573-4de6-ab96-bb3f6091346f",
+      "profileUrls": []
+    },
+    "ocd-person_45f3ddfb-5994-4f05-b2c8-e0e3b2a99c47": {
+      "displayName": "Ann Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "134",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3985.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/45f3ddfb-5994-4f05-b2c8-e0e3b2a99c47",
+      "email": "ann.johnson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45f3ddfb-5994-4f05-b2c8-e0e3b2a99c47"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/45f3ddfb-5994-4f05-b2c8-e0e3b2a99c47",
+      "profileUrls": []
+    },
+    "ocd-person_e2d786e9-5e46-4807-be42-546203016996": {
+      "displayName": "Mando Martinez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3780.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e2d786e9-5e46-4807-be42-546203016996",
+      "email": "mando.martinez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e2d786e9-5e46-4807-be42-546203016996"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e2d786e9-5e46-4807-be42-546203016996",
+      "profileUrls": []
+    },
+    "ocd-person_3caafbc8-6561-4bf8-8247-aaf398573ba8": {
+      "displayName": "Armando Walle",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "140",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4930.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3caafbc8-6561-4bf8-8247-aaf398573ba8",
+      "email": "armando.walle@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3caafbc8-6561-4bf8-8247-aaf398573ba8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3caafbc8-6561-4bf8-8247-aaf398573ba8",
+      "profileUrls": []
+    },
+    "ocd-person_9c37e80d-af10-4433-a78a-408b2b798fb6": {
+      "displayName": "Barbara Gervin-Hawkins",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "120",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3445.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9c37e80d-af10-4433-a78a-408b2b798fb6",
+      "email": "barbara.gervin-hawkins@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9c37e80d-af10-4433-a78a-408b2b798fb6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9c37e80d-af10-4433-a78a-408b2b798fb6",
+      "profileUrls": []
+    },
+    "ocd-person_ba43365e-63dc-4bdc-aadc-e3939aa7465b": {
+      "displayName": "Ben Bumgarner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "63",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4125.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ba43365e-63dc-4bdc-aadc-e3939aa7465b",
+      "email": "ben.bumgarner@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ba43365e-63dc-4bdc-aadc-e3939aa7465b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ba43365e-63dc-4bdc-aadc-e3939aa7465b",
+      "profileUrls": []
+    },
+    "ocd-person_013d69b7-a958-490c-a4a2-7224a30efa08": {
+      "displayName": "Bob Hall",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "2",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d02/img/headshot.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/013d69b7-a958-490c-a4a2-7224a30efa08",
+      "email": "bob.hall@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/013d69b7-a958-490c-a4a2-7224a30efa08"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/013d69b7-a958-490c-a4a2-7224a30efa08",
+      "profileUrls": []
+    },
+    "ocd-person_51591894-e9ff-48d3-81c5-897ec1c5e600": {
+      "displayName": "Bobby Guerra",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "41",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2325.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51591894-e9ff-48d3-81c5-897ec1c5e600",
+      "email": "bobby.guerra@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51591894-e9ff-48d3-81c5-897ec1c5e600"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51591894-e9ff-48d3-81c5-897ec1c5e600",
+      "profileUrls": []
+    },
+    "ocd-person_3475b324-1c9b-4513-90e6-063aba5ac04e": {
+      "displayName": "Borris Miles",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "13",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d13/img/Sen-Miles-2025-Headshot-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3475b324-1c9b-4513-90e6-063aba5ac04e",
+      "email": "borris.miles@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3475b324-1c9b-4513-90e6-063aba5ac04e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3475b324-1c9b-4513-90e6-063aba5ac04e",
+      "profileUrls": []
+    },
+    "ocd-person_e3533cbc-f3ab-46bc-a591-c68657f82527": {
+      "displayName": "Brad Buckley",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "54",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3585.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e3533cbc-f3ab-46bc-a591-c68657f82527",
+      "email": "brad.buckley@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e3533cbc-f3ab-46bc-a591-c68657f82527"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e3533cbc-f3ab-46bc-a591-c68657f82527",
+      "profileUrls": []
+    },
+    "ocd-person_c15c9bf3-f28a-4c01-9a10-383bc7a05cb9": {
+      "displayName": "Brent Hagenbuch",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "30",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://www.senate.texas.gov/members/d30/img/Hagenbuch_89-0029-009-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c15c9bf3-f28a-4c01-9a10-383bc7a05cb9",
+      "email": "brent.hagenbuch@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c15c9bf3-f28a-4c01-9a10-383bc7a05cb9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c15c9bf3-f28a-4c01-9a10-383bc7a05cb9",
+      "profileUrls": []
+    },
+    "ocd-person_469f1932-49dc-4a46-8341-b2cd9bc0f96d": {
+      "displayName": "Brent Money",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4670.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/469f1932-49dc-4a46-8341-b2cd9bc0f96d",
+      "email": "brent.money@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/469f1932-49dc-4a46-8341-b2cd9bc0f96d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/469f1932-49dc-4a46-8341-b2cd9bc0f96d",
+      "profileUrls": []
+    },
+    "ocd-person_6fde08be-f7c0-464a-83a7-430c60617beb": {
+      "displayName": "Brett Ligon",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "4",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d04/img/Ligon_Brett_Headshot_web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6fde08be-f7c0-464a-83a7-430c60617beb",
+      "email": "brett.ligon@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6fde08be-f7c0-464a-83a7-430c60617beb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6fde08be-f7c0-464a-83a7-430c60617beb",
+      "profileUrls": []
+    },
+    "ocd-person_b1bf46ac-e99e-49f6-8f40-cf07aca12187": {
+      "displayName": "Brian Harrison",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4085.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b1bf46ac-e99e-49f6-8f40-cf07aca12187",
+      "email": "brian.harrison@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b1bf46ac-e99e-49f6-8f40-cf07aca12187"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b1bf46ac-e99e-49f6-8f40-cf07aca12187",
+      "profileUrls": []
+    },
+    "ocd-person_065c24a0-401a-4dc5-a19c-e7d96dcbffc5": {
+      "displayName": "Briscoe Cain",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "128",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3265.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/065c24a0-401a-4dc5-a19c-e7d96dcbffc5",
+      "email": "briscoe.cain@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/065c24a0-401a-4dc5-a19c-e7d96dcbffc5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/065c24a0-401a-4dc5-a19c-e7d96dcbffc5",
+      "profileUrls": []
+    },
+    "ocd-person_83030f8b-5f1f-4475-b564-a07ae42f6d98": {
+      "displayName": "Brooks Landgraf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "81",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3040.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/83030f8b-5f1f-4475-b564-a07ae42f6d98",
+      "email": "brooks.landgraf@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/83030f8b-5f1f-4475-b564-a07ae42f6d98"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/83030f8b-5f1f-4475-b564-a07ae42f6d98",
+      "profileUrls": []
+    },
+    "ocd-person_8326538c-c907-43b2-a6db-76434036afd7": {
+      "displayName": "Bryan Hughes",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "1",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d01/img/Hughes_86-0702D-030-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8326538c-c907-43b2-a6db-76434036afd7",
+      "email": "bryan.hughes@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8326538c-c907-43b2-a6db-76434036afd7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8326538c-c907-43b2-a6db-76434036afd7",
+      "profileUrls": []
+    },
+    "ocd-person_f4976334-0e0e-4474-b5b4-3264e8d73f1d": {
+      "displayName": "Candy Noble",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "89",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3740.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f4976334-0e0e-4474-b5b4-3264e8d73f1d",
+      "email": "candy.noble@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f4976334-0e0e-4474-b5b4-3264e8d73f1d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f4976334-0e0e-4474-b5b4-3264e8d73f1d",
+      "profileUrls": []
+    },
+    "ocd-person_8f7f161e-6ef4-4c12-8eea-de88a313b36c": {
+      "displayName": "Carl Tepper",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "84",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4360.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8f7f161e-6ef4-4c12-8eea-de88a313b36c",
+      "email": "carl.tepper@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8f7f161e-6ef4-4c12-8eea-de88a313b36c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8f7f161e-6ef4-4c12-8eea-de88a313b36c",
+      "profileUrls": []
+    },
+    "ocd-person_e78373de-6d96-44db-b552-6da34ed992fc": {
+      "displayName": "Carol Alvarado",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "6",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d06/img/CA-2018_web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e78373de-6d96-44db-b552-6da34ed992fc",
+      "email": "carol.alvarado@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e78373de-6d96-44db-b552-6da34ed992fc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e78373de-6d96-44db-b552-6da34ed992fc",
+      "profileUrls": []
+    },
+    "ocd-person_5c40c2b0-07c1-4c73-b15b-14d0ef6df40e": {
+      "displayName": "Caroline Dunmoyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "87",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4480.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e",
+      "email": "caroline.fairly@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e",
+      "profileUrls": []
+    },
+    "ocd-person_72920206-cbe7-4429-b42b-c6fc746a1d56": {
+      "displayName": "Caroline Harris Davila",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "52",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4205.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72920206-cbe7-4429-b42b-c6fc746a1d56",
+      "email": "caroline.harrisdavila@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72920206-cbe7-4429-b42b-c6fc746a1d56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72920206-cbe7-4429-b42b-c6fc746a1d56",
+      "profileUrls": []
+    },
+    "ocd-person_64221b86-e3ca-4b67-b2bb-3f4f9641e133": {
+      "displayName": "Carrie Isaac",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "73",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4265.jpg?v=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/64221b86-e3ca-4b67-b2bb-3f4f9641e133",
+      "email": "carrie.isaac@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/64221b86-e3ca-4b67-b2bb-3f4f9641e133"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/64221b86-e3ca-4b67-b2bb-3f4f9641e133",
+      "profileUrls": []
+    },
+    "ocd-person_f331962f-370b-4b74-876e-aa6a8e2e58e2": {
+      "displayName": "Cas Garcia Hernandez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "115",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4495.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f331962f-370b-4b74-876e-aa6a8e2e58e2",
+      "email": "cassandra.garciahernandez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f331962f-370b-4b74-876e-aa6a8e2e58e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f331962f-370b-4b74-876e-aa6a8e2e58e2",
+      "profileUrls": []
+    },
+    "ocd-person_33f871c9-15a6-4094-9181-ff822cd9eca4": {
+      "displayName": "Cecil Bell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2335.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/33f871c9-15a6-4094-9181-ff822cd9eca4",
+      "email": "cecil.bell@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/33f871c9-15a6-4094-9181-ff822cd9eca4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/33f871c9-15a6-4094-9181-ff822cd9eca4",
+      "profileUrls": []
+    },
+    "ocd-person_e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05": {
+      "displayName": "Charlene Ward Johnson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "139",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4785.jpg?v=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
+      "email": "charlene.wardjohnson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
+      "profileUrls": []
+    },
+    "ocd-person_41f4a5e2-a2d5-4e54-aae3-9c99f9ea5eba": {
+      "displayName": "Charles Cunningham",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "127",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4130.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/41f4a5e2-a2d5-4e54-aae3-9c99f9ea5eba",
+      "email": "charles.cunningham@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/41f4a5e2-a2d5-4e54-aae3-9c99f9ea5eba"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/41f4a5e2-a2d5-4e54-aae3-9c99f9ea5eba",
+      "profileUrls": []
+    },
+    "ocd-person_6522ba2d-f263-455a-9470-cec0aa03033b": {
+      "displayName": "Charles Perry",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "28",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d28/img/Perry-Headshot-2019.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6522ba2d-f263-455a-9470-cec0aa03033b",
+      "email": "charles.perry@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6522ba2d-f263-455a-9470-cec0aa03033b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6522ba2d-f263-455a-9470-cec0aa03033b",
+      "profileUrls": []
+    },
+    "ocd-person_d7d0bd69-2615-4d0c-84df-4cdb75809343": {
+      "displayName": "Charles Schwertner",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "5",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d05/img/headshot.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7d0bd69-2615-4d0c-84df-4cdb75809343",
+      "email": "charles.schwertner@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7d0bd69-2615-4d0c-84df-4cdb75809343"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d7d0bd69-2615-4d0c-84df-4cdb75809343",
+      "profileUrls": []
+    },
+    "ocd-person_65a42043-6243-4f79-b1e0-69b3b8b4af29": {
+      "displayName": "Charlie Geren",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "99",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2945.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/65a42043-6243-4f79-b1e0-69b3b8b4af29",
+      "email": "charlie.geren@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/65a42043-6243-4f79-b1e0-69b3b8b4af29"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/65a42043-6243-4f79-b1e0-69b3b8b4af29",
+      "profileUrls": []
+    },
+    "ocd-person_a5e2021c-8221-41ba-b45c-cc89d13b2af2": {
+      "displayName": "Chris Turner",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "101",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4680.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5e2021c-8221-41ba-b45c-cc89d13b2af2",
+      "email": "chris.turner@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5e2021c-8221-41ba-b45c-cc89d13b2af2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a5e2021c-8221-41ba-b45c-cc89d13b2af2",
+      "profileUrls": []
+    },
+    "ocd-person_26090510-8782-4d64-b981-3d1cde573090": {
+      "displayName": "Christian Manuel",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4255.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26090510-8782-4d64-b981-3d1cde573090",
+      "email": "christian.manuel@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26090510-8782-4d64-b981-3d1cde573090"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/26090510-8782-4d64-b981-3d1cde573090",
+      "profileUrls": []
+    },
+    "ocd-person_791e4399-56bb-4d4c-8561-71f0979fb999": {
+      "displayName": "Christina Morales",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "145",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3910.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/791e4399-56bb-4d4c-8561-71f0979fb999",
+      "email": "christina.morales@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/791e4399-56bb-4d4c-8561-71f0979fb999"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/791e4399-56bb-4d4c-8561-71f0979fb999",
+      "profileUrls": []
+    },
+    "ocd-person_6feda596-fd20-429b-ae4e-bedab7e5a1c5": {
+      "displayName": "Claudia Ordaz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "79",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4015.jpg?v=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6feda596-fd20-429b-ae4e-bedab7e5a1c5",
+      "email": "claudia.ordaz@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6feda596-fd20-429b-ae4e-bedab7e5a1c5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6feda596-fd20-429b-ae4e-bedab7e5a1c5",
+      "profileUrls": []
+    },
+    "ocd-person_baafecd4-6f74-4a97-b564-691c1e938291": {
+      "displayName": "Cody Harris",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3580.jpg?v=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/baafecd4-6f74-4a97-b564-691c1e938291",
+      "email": "cody.harris@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/baafecd4-6f74-4a97-b564-691c1e938291"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/baafecd4-6f74-4a97-b564-691c1e938291",
+      "profileUrls": []
+    },
+    "ocd-person_3194ee5e-f4d8-4449-8ff6-ec47c0822a3d": {
+      "displayName": "Cody Vasut",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4065.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3194ee5e-f4d8-4449-8ff6-ec47c0822a3d",
+      "email": "cody.vasut@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3194ee5e-f4d8-4449-8ff6-ec47c0822a3d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3194ee5e-f4d8-4449-8ff6-ec47c0822a3d",
+      "profileUrls": []
+    },
+    "ocd-person_43bbf34a-6bc4-41f9-9bdc-3e944c5b8495": {
+      "displayName": "Cole Hefner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3505.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/43bbf34a-6bc4-41f9-9bdc-3e944c5b8495",
+      "email": "cole.hefner@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/43bbf34a-6bc4-41f9-9bdc-3e944c5b8495"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/43bbf34a-6bc4-41f9-9bdc-3e944c5b8495",
+      "profileUrls": []
+    },
+    "ocd-person_3e0f0e51-20c0-4da4-82b5-ff81606148d0": {
+      "displayName": "César Blanco",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "29",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d29/img/SCBBio88th-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e0f0e51-20c0-4da4-82b5-ff81606148d0",
+      "email": "cesar.blanco@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e0f0e51-20c0-4da4-82b5-ff81606148d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e0f0e51-20c0-4da4-82b5-ff81606148d0",
+      "profileUrls": []
+    },
+    "ocd-person_7952d7d7-0fe5-4712-9967-6cb9bcedff05": {
+      "displayName": "Dade Phelan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2905.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7952d7d7-0fe5-4712-9967-6cb9bcedff05",
+      "email": "dade.phelan@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7952d7d7-0fe5-4712-9967-6cb9bcedff05"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7952d7d7-0fe5-4712-9967-6cb9bcedff05",
+      "profileUrls": []
+    },
+    "ocd-person_f602a657-8951-4dcb-9bd8-c04bcce4ba56": {
+      "displayName": "Daniel Alders",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4395.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f602a657-8951-4dcb-9bd8-c04bcce4ba56",
+      "email": "daniel.alders@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f602a657-8951-4dcb-9bd8-c04bcce4ba56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f602a657-8951-4dcb-9bd8-c04bcce4ba56",
+      "profileUrls": []
+    },
+    "ocd-person_2d5f629c-76a7-455b-aff7-262d8c1c23f6": {
+      "displayName": "David Cook",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "96",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3960.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6",
+      "email": "david.cook@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6",
+      "profileUrls": []
+    },
+    "ocd-person_15ce6502-645c-4031-994d-b228e1c69bb4": {
+      "displayName": "David Lowe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "91",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4643.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/15ce6502-645c-4031-994d-b228e1c69bb4",
+      "email": "david.lowe@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/15ce6502-645c-4031-994d-b228e1c69bb4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/15ce6502-645c-4031-994d-b228e1c69bb4",
+      "profileUrls": []
+    },
+    "ocd-person_36338558-c2b0-4b43-b656-261dccbee871": {
+      "displayName": "David Spiller",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "68",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4075.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/36338558-c2b0-4b43-b656-261dccbee871",
+      "email": "david.spiller@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/36338558-c2b0-4b43-b656-261dccbee871"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/36338558-c2b0-4b43-b656-261dccbee871",
+      "profileUrls": []
+    },
+    "ocd-person_42c40e86-b355-4724-8582-995125377240": {
+      "displayName": "Denise Villalobos",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4770.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/42c40e86-b355-4724-8582-995125377240",
+      "email": "denise.villalobos@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/42c40e86-b355-4724-8582-995125377240"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/42c40e86-b355-4724-8582-995125377240",
+      "profileUrls": []
+    },
+    "ocd-person_e05f502a-0d27-4c51-8cad-d3b5eca585b1": {
+      "displayName": "Dennis Paul",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "129",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3090.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e05f502a-0d27-4c51-8cad-d3b5eca585b1",
+      "email": "dennis.paul@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e05f502a-0d27-4c51-8cad-d3b5eca585b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e05f502a-0d27-4c51-8cad-d3b5eca585b1",
+      "profileUrls": []
+    },
+    "ocd-person_7847295c-78f3-4f8c-adb6-3536fca2782e": {
+      "displayName": "Diego Bernal",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "123",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3110.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7847295c-78f3-4f8c-adb6-3536fca2782e",
+      "email": "diego.bernal@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7847295c-78f3-4f8c-adb6-3536fca2782e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7847295c-78f3-4f8c-adb6-3536fca2782e",
+      "profileUrls": []
+    },
+    "ocd-person_0941f4bf-2ac8-48d0-8675-191514e06850": {
+      "displayName": "Don McLaughlin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "80",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4655.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0941f4bf-2ac8-48d0-8675-191514e06850",
+      "email": "don.mclaughlin@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0941f4bf-2ac8-48d0-8675-191514e06850"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0941f4bf-2ac8-48d0-8675-191514e06850",
+      "profileUrls": []
+    },
+    "ocd-person_9f80cd7f-1067-4322-8777-62bc129cd6f2": {
+      "displayName": "Donna Campbell",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "25",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d25/img/headshot.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9f80cd7f-1067-4322-8777-62bc129cd6f2",
+      "email": "donna.campbell@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9f80cd7f-1067-4322-8777-62bc129cd6f2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9f80cd7f-1067-4322-8777-62bc129cd6f2",
+      "profileUrls": []
+    },
+    "ocd-person_349071fd-3c36-43c6-aaca-6d7f9d04322d": {
+      "displayName": "Donna Howard",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "48",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3310.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/349071fd-3c36-43c6-aaca-6d7f9d04322d",
+      "email": "donna.howard@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/349071fd-3c36-43c6-aaca-6d7f9d04322d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/349071fd-3c36-43c6-aaca-6d7f9d04322d",
+      "profileUrls": []
+    },
+    "ocd-person_40f0e868-e021-4453-8675-a9d2357e41e1": {
+      "displayName": "Drew Darby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "72",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2645.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/40f0e868-e021-4453-8675-a9d2357e41e1",
+      "email": "drew.darby@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/40f0e868-e021-4453-8675-a9d2357e41e1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/40f0e868-e021-4453-8675-a9d2357e41e1",
+      "profileUrls": []
+    },
+    "ocd-person_fff5eb4f-2c41-4d00-a1c5-e566a15b063e": {
+      "displayName": "Dustin Burrows",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "83",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3055.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fff5eb4f-2c41-4d00-a1c5-e566a15b063e",
+      "email": "dustin.burrows@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fff5eb4f-2c41-4d00-a1c5-e566a15b063e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fff5eb4f-2c41-4d00-a1c5-e566a15b063e",
+      "profileUrls": []
+    },
+    "ocd-person_c84056d0-47e0-4a0c-94e1-9f90c2d90a15": {
+      "displayName": "Eddie Morales",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "74",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4000.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c84056d0-47e0-4a0c-94e1-9f90c2d90a15",
+      "email": "eddie.morales@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c84056d0-47e0-4a0c-94e1-9f90c2d90a15"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c84056d0-47e0-4a0c-94e1-9f90c2d90a15",
+      "profileUrls": []
+    },
+    "ocd-person_b91e1420-1732-4063-9f3d-edcc5e71d416": {
+      "displayName": "Liz Campos",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "119",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3950.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b91e1420-1732-4063-9f3d-edcc5e71d416",
+      "email": "elizabeth.campos@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b91e1420-1732-4063-9f3d-edcc5e71d416"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b91e1420-1732-4063-9f3d-edcc5e71d416",
+      "profileUrls": []
+    },
+    "ocd-person_34590156-1109-4ab6-84bc-bbe07764f365": {
+      "displayName": "Ellen Troxclair",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4385.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/34590156-1109-4ab6-84bc-bbe07764f365",
+      "email": "ellen.troxclair@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/34590156-1109-4ab6-84bc-bbe07764f365"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/34590156-1109-4ab6-84bc-bbe07764f365",
+      "profileUrls": []
+    },
+    "ocd-person_2cadcb59-210a-4a71-af9f-7dba9ab06112": {
+      "displayName": "Erin Gámez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4095.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2cadcb59-210a-4a71-af9f-7dba9ab06112",
+      "email": "erin.gamez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2cadcb59-210a-4a71-af9f-7dba9ab06112"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2cadcb59-210a-4a71-af9f-7dba9ab06112",
+      "profileUrls": []
+    },
+    "ocd-person_b55d57f4-bd06-4487-8860-0b6eeb9a1dea": {
+      "displayName": "Erin Zwiener",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "45",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3710.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b55d57f4-bd06-4487-8860-0b6eeb9a1dea",
+      "email": "erin.zwiener@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b55d57f4-bd06-4487-8860-0b6eeb9a1dea"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b55d57f4-bd06-4487-8860-0b6eeb9a1dea",
+      "profileUrls": []
+    },
+    "ocd-person_5ff88048-ebd8-4ac3-af9c-d02e1305ef37": {
+      "displayName": "Gary Gates",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3920.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ff88048-ebd8-4ac3-af9c-d02e1305ef37",
+      "email": "gary.gates@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ff88048-ebd8-4ac3-af9c-d02e1305ef37"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5ff88048-ebd8-4ac3-af9c-d02e1305ef37",
+      "profileUrls": []
+    },
+    "ocd-person_5556a81a-eca2-451d-bb29-74cfb00d1959": {
+      "displayName": "Gene Wu",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "137",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2865.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5556a81a-eca2-451d-bb29-74cfb00d1959",
+      "email": "gene.wu@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5556a81a-eca2-451d-bb29-74cfb00d1959"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5556a81a-eca2-451d-bb29-74cfb00d1959",
+      "profileUrls": []
+    },
+    "ocd-person_1f9ed42e-27de-4cd1-b2bf-f890ee33cb49": {
+      "displayName": "Gina Hinojosa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "49",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3210.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1f9ed42e-27de-4cd1-b2bf-f890ee33cb49",
+      "email": "gina.hinojosa@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1f9ed42e-27de-4cd1-b2bf-f890ee33cb49"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1f9ed42e-27de-4cd1-b2bf-f890ee33cb49",
+      "profileUrls": []
+    },
+    "ocd-person_40ecf6ee-92a4-4daf-b950-ac70b6cdfeee": {
+      "displayName": "Giovanni Capriglione",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "98",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2345.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/40ecf6ee-92a4-4daf-b950-ac70b6cdfeee",
+      "email": "giovanni.capriglione@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/40ecf6ee-92a4-4daf-b950-ac70b6cdfeee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/40ecf6ee-92a4-4daf-b950-ac70b6cdfeee",
+      "profileUrls": []
+    },
+    "ocd-person_d0fbfb15-2f0c-4167-b8b4-d6135bbb6616": {
+      "displayName": "Greg Bonnen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2875.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d0fbfb15-2f0c-4167-b8b4-d6135bbb6616",
+      "email": "greg.bonnen@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d0fbfb15-2f0c-4167-b8b4-d6135bbb6616"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d0fbfb15-2f0c-4167-b8b4-d6135bbb6616",
+      "profileUrls": []
+    },
+    "ocd-person_85d064ed-6f3d-4a81-93ee-1baf49c7f2c3": {
+      "displayName": "Harold Dutton",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "142",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2650.jpg?v=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/85d064ed-6f3d-4a81-93ee-1baf49c7f2c3",
+      "email": "harold.dutton@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/85d064ed-6f3d-4a81-93ee-1baf49c7f2c3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/85d064ed-6f3d-4a81-93ee-1baf49c7f2c3",
+      "profileUrls": []
+    },
+    "ocd-person_92b45572-c15c-4270-8356-6c3db1846c7b": {
+      "displayName": "Helen Kerwin",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "58",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4575.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/92b45572-c15c-4270-8356-6c3db1846c7b",
+      "email": "helen.kerwin@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/92b45572-c15c-4270-8356-6c3db1846c7b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/92b45572-c15c-4270-8356-6c3db1846c7b",
+      "profileUrls": []
+    },
+    "ocd-person_ef5a2ea8-61b0-484c-bbe1-b52c5ad2f075": {
+      "displayName": "Hillary Hickland",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "55",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4520.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ef5a2ea8-61b0-484c-bbe1-b52c5ad2f075",
+      "email": "hillary.hickland@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ef5a2ea8-61b0-484c-bbe1-b52c5ad2f075"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ef5a2ea8-61b0-484c-bbe1-b52c5ad2f075",
+      "profileUrls": []
+    },
+    "ocd-person_5c2743d2-fe0e-41d6-969d-de830d5787f8": {
+      "displayName": "Hubert Vo",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "149",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4900.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5c2743d2-fe0e-41d6-969d-de830d5787f8",
+      "email": "hubert.vo@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5c2743d2-fe0e-41d6-969d-de830d5787f8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5c2743d2-fe0e-41d6-969d-de830d5787f8",
+      "profileUrls": []
+    },
+    "ocd-person_a43f2db5-4b24-4dfa-af7f-a2c7cbc5ea21": {
+      "displayName": "J.M. Lozano",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "43",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2065.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a43f2db5-4b24-4dfa-af7f-a2c7cbc5ea21",
+      "email": "jm.lozano@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a43f2db5-4b24-4dfa-af7f-a2c7cbc5ea21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a43f2db5-4b24-4dfa-af7f-a2c7cbc5ea21",
+      "profileUrls": []
+    },
+    "ocd-person_6cbb02e6-5876-47a1-86aa-98566fe0073a": {
+      "displayName": "James Frank",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "69",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2385.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6cbb02e6-5876-47a1-86aa-98566fe0073a",
+      "email": "james.frank@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6cbb02e6-5876-47a1-86aa-98566fe0073a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6cbb02e6-5876-47a1-86aa-98566fe0073a",
+      "profileUrls": []
+    },
+    "ocd-person_5e4e2fd2-e8a9-46f3-aab5-ffbc782afa8b": {
+      "displayName": "James Talarico",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "50",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3685.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5e4e2fd2-e8a9-46f3-aab5-ffbc782afa8b",
+      "email": "james.talarico@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5e4e2fd2-e8a9-46f3-aab5-ffbc782afa8b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5e4e2fd2-e8a9-46f3-aab5-ffbc782afa8b",
+      "profileUrls": []
+    },
+    "ocd-person_a732704e-9b03-449c-b24f-f4c567b5acdd": {
+      "displayName": "Janie Lopez",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4295.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a732704e-9b03-449c-b24f-f4c567b5acdd",
+      "email": "janie.lopez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a732704e-9b03-449c-b24f-f4c567b5acdd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a732704e-9b03-449c-b24f-f4c567b5acdd",
+      "profileUrls": []
+    },
+    "ocd-person_0deb3053-0d5d-46b4-93d2-8eb9de0c4ffd": {
+      "displayName": "Janis Holt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4535.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0deb3053-0d5d-46b4-93d2-8eb9de0c4ffd",
+      "email": "janis.holt@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0deb3053-0d5d-46b4-93d2-8eb9de0c4ffd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0deb3053-0d5d-46b4-93d2-8eb9de0c4ffd",
+      "profileUrls": []
+    },
+    "ocd-person_e926ca11-64dd-4e15-97bd-1f7b0915de36": {
+      "displayName": "Jared Patterson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "106",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3655.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e926ca11-64dd-4e15-97bd-1f7b0915de36",
+      "email": "jared.patterson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e926ca11-64dd-4e15-97bd-1f7b0915de36"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e926ca11-64dd-4e15-97bd-1f7b0915de36",
+      "profileUrls": []
+    },
+    "ocd-person_37886d81-901f-43b4-841b-f3ffbfeeb257": {
+      "displayName": "Jay Dean",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3515.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/37886d81-901f-43b4-841b-f3ffbfeeb257",
+      "email": "jay.dean@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/37886d81-901f-43b4-841b-f3ffbfeeb257"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/37886d81-901f-43b4-841b-f3ffbfeeb257",
+      "profileUrls": []
+    },
+    "ocd-person_988efb07-ace2-4419-ac40-ccec69ebe875": {
+      "displayName": "Jeff Barry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4405.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/988efb07-ace2-4419-ac40-ccec69ebe875",
+      "email": "jeff.barry@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/988efb07-ace2-4419-ac40-ccec69ebe875"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/988efb07-ace2-4419-ac40-ccec69ebe875",
+      "profileUrls": []
+    },
+    "ocd-person_40a678a3-7d85-486e-bf38-5d070142aa83": {
+      "displayName": "Jeff Leach",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "67",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2475.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/40a678a3-7d85-486e-bf38-5d070142aa83",
+      "email": "jeff.leach@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/40a678a3-7d85-486e-bf38-5d070142aa83"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/40a678a3-7d85-486e-bf38-5d070142aa83",
+      "profileUrls": []
+    },
+    "ocd-person_8eeb1aad-24b6-487b-bbc0-31c2238b1ccd": {
+      "displayName": "Jessica González",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "104",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3335.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8eeb1aad-24b6-487b-bbc0-31c2238b1ccd",
+      "email": "jessica.gonzalez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8eeb1aad-24b6-487b-bbc0-31c2238b1ccd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8eeb1aad-24b6-487b-bbc0-31c2238b1ccd",
+      "profileUrls": []
+    },
+    "ocd-person_1997b231-45f7-4f29-a435-9f52e60ebea4": {
+      "displayName": "Joan Huffman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "17",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d17/img/Huffman_9S5A0096-2021web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1997b231-45f7-4f29-a435-9f52e60ebea4",
+      "email": "joan.huffman@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1997b231-45f7-4f29-a435-9f52e60ebea4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1997b231-45f7-4f29-a435-9f52e60ebea4",
+      "profileUrls": []
+    },
+    "ocd-person_b39cf891-a259-422c-945a-94b65430ea0a": {
+      "displayName": "Joanne Shofner",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4755.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b39cf891-a259-422c-945a-94b65430ea0a",
+      "email": "joanne.shofner@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b39cf891-a259-422c-945a-94b65430ea0a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b39cf891-a259-422c-945a-94b65430ea0a",
+      "profileUrls": []
+    },
+    "ocd-person_5898294d-5b10-4aaf-a084-b8522e69623c": {
+      "displayName": "Joe Moody",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "78",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3850.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5898294d-5b10-4aaf-a084-b8522e69623c",
+      "email": "joe.moody@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5898294d-5b10-4aaf-a084-b8522e69623c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5898294d-5b10-4aaf-a084-b8522e69623c",
+      "profileUrls": []
+    },
+    "ocd-person_4e07d8dc-f5b5-47e7-a1de-83f36d3b734f": {
+      "displayName": "John Bryant",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "114",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4120.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4e07d8dc-f5b5-47e7-a1de-83f36d3b734f",
+      "email": "john.bryant@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4e07d8dc-f5b5-47e7-a1de-83f36d3b734f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4e07d8dc-f5b5-47e7-a1de-83f36d3b734f",
+      "profileUrls": []
+    },
+    "ocd-person_53b19d1e-5b07-4f6e-87a9-27baecddaf70": {
+      "displayName": "John Bucy",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "136",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3595.jpg?v=5",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53b19d1e-5b07-4f6e-87a9-27baecddaf70",
+      "email": "john.bucy@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53b19d1e-5b07-4f6e-87a9-27baecddaf70"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/53b19d1e-5b07-4f6e-87a9-27baecddaf70",
+      "profileUrls": []
+    },
+    "ocd-person_fbd66d9f-2a93-4cbf-b75d-b51cb01e955e": {
+      "displayName": "John Lujan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "118",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3145.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fbd66d9f-2a93-4cbf-b75d-b51cb01e955e",
+      "email": "john.lujan@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fbd66d9f-2a93-4cbf-b75d-b51cb01e955e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fbd66d9f-2a93-4cbf-b75d-b51cb01e955e",
+      "profileUrls": []
+    },
+    "ocd-person_f926d7a8-7ec7-4020-9e18-5a475565fd41": {
+      "displayName": "John McQueeney",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "97",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4665.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f926d7a8-7ec7-4020-9e18-5a475565fd41",
+      "email": "john.mcqueeney@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f926d7a8-7ec7-4020-9e18-5a475565fd41"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f926d7a8-7ec7-4020-9e18-5a475565fd41",
+      "profileUrls": []
+    },
+    "ocd-person_3cac81cd-62ca-41d6-aa4a-8e4156244dec": {
+      "displayName": "John Smithee",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "86",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4530.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3cac81cd-62ca-41d6-aa4a-8e4156244dec",
+      "email": "john.smithee@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3cac81cd-62ca-41d6-aa4a-8e4156244dec"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3cac81cd-62ca-41d6-aa4a-8e4156244dec",
+      "profileUrls": []
+    },
+    "ocd-person_45cd43ff-77b3-467c-aa61-890ebee8ece5": {
+      "displayName": "Jo Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "147",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4105.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/45cd43ff-77b3-467c-aa61-890ebee8ece5",
+      "email": "jolanda.jones@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/45cd43ff-77b3-467c-aa61-890ebee8ece5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/45cd43ff-77b3-467c-aa61-890ebee8ece5",
+      "profileUrls": []
+    },
+    "ocd-person_ab211984-06a9-447c-9ded-564d200bee60": {
+      "displayName": "Jon Rosenthal",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "135",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3635.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab211984-06a9-447c-9ded-564d200bee60",
+      "email": "jon.rosenthal@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab211984-06a9-447c-9ded-564d200bee60"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab211984-06a9-447c-9ded-564d200bee60",
+      "profileUrls": []
+    },
+    "ocd-person_8bb90ee9-e764-44da-b27f-b5bc3cdb394e": {
+      "displayName": "José Menéndez",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "26",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d26/img/headshot.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8bb90ee9-e764-44da-b27f-b5bc3cdb394e",
+      "email": "jose.menendez@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8bb90ee9-e764-44da-b27f-b5bc3cdb394e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/8bb90ee9-e764-44da-b27f-b5bc3cdb394e",
+      "profileUrls": []
+    },
+    "ocd-person_1ec50565-379f-4a8b-ab18-c54d31df9929": {
+      "displayName": "Josey Garcia",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "124",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4170.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ec50565-379f-4a8b-ab18-c54d31df9929",
+      "email": "josey.garcia@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ec50565-379f-4a8b-ab18-c54d31df9929"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ec50565-379f-4a8b-ab18-c54d31df9929",
+      "profileUrls": []
+    },
+    "ocd-person_72766791-084c-4a20-a12c-6e809b51e95c": {
+      "displayName": "Chuy Hinojosa",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "20",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d20/img/Hinojosa_84-0784D-006.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72766791-084c-4a20-a12c-6e809b51e95c",
+      "email": "juan.hinojosa@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72766791-084c-4a20-a12c-6e809b51e95c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72766791-084c-4a20-a12c-6e809b51e95c",
+      "profileUrls": []
+    },
+    "ocd-person_c7aad3b7-ca16-4989-bf68-87ed72498a6b": {
+      "displayName": "Judith Zaffirini",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "21",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d21/img/Zaffirini_2017.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c7aad3b7-ca16-4989-bf68-87ed72498a6b",
+      "email": "judith.zaffirini@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c7aad3b7-ca16-4989-bf68-87ed72498a6b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c7aad3b7-ca16-4989-bf68-87ed72498a6b",
+      "profileUrls": []
+    },
+    "ocd-person_1205faf4-7ced-4d21-aa8c-aad9239e3157": {
+      "displayName": "Katrina Pierson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4715.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1205faf4-7ced-4d21-aa8c-aad9239e3157",
+      "email": "katrina.pierson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1205faf4-7ced-4d21-aa8c-aad9239e3157"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1205faf4-7ced-4d21-aa8c-aad9239e3157",
+      "profileUrls": []
+    },
+    "ocd-person_fe47f6d5-2db3-495b-8da6-5cd12e0dc677": {
+      "displayName": "Keith Bell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3695.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fe47f6d5-2db3-495b-8da6-5cd12e0dc677",
+      "email": "keith.bell@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fe47f6d5-2db3-495b-8da6-5cd12e0dc677"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fe47f6d5-2db3-495b-8da6-5cd12e0dc677",
+      "profileUrls": []
+    },
+    "ocd-person_d9f32e07-7835-4edf-b986-7a2cf16d608b": {
+      "displayName": "Ken King",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "88",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2455.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d9f32e07-7835-4edf-b986-7a2cf16d608b",
+      "email": "ken.king@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d9f32e07-7835-4edf-b986-7a2cf16d608b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d9f32e07-7835-4edf-b986-7a2cf16d608b",
+      "profileUrls": []
+    },
+    "ocd-person_2b79c268-eaf3-4915-a0e0-faec03b652d8": {
+      "displayName": "Keresa Richardson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "61",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4735.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2b79c268-eaf3-4915-a0e0-faec03b652d8",
+      "email": "keresa.richardson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2b79c268-eaf3-4915-a0e0-faec03b652d8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2b79c268-eaf3-4915-a0e0-faec03b652d8",
+      "profileUrls": []
+    },
+    "ocd-person_aa6deb86-b21b-4ed2-ad67-bd6217238afc": {
+      "displayName": "Kevin Sparks",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "31",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d31/img/Sparks_88-0063D-012-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aa6deb86-b21b-4ed2-ad67-bd6217238afc",
+      "email": "kevin.sparks@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aa6deb86-b21b-4ed2-ad67-bd6217238afc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/aa6deb86-b21b-4ed2-ad67-bd6217238afc",
+      "profileUrls": []
+    },
+    "ocd-person_2609ba13-abf1-40b5-9f4c-a4c1135e56e2": {
+      "displayName": "Lacey Hull",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "138",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3975.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2609ba13-abf1-40b5-9f4c-a4c1135e56e2",
+      "email": "lacey.hull@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2609ba13-abf1-40b5-9f4c-a4c1135e56e2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2609ba13-abf1-40b5-9f4c-a4c1135e56e2",
+      "profileUrls": []
+    },
+    "ocd-person_9dc31ea5-fd89-4909-a9bf-d732ea02282a": {
+      "displayName": "Lauren Simmons",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "146",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4765.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9dc31ea5-fd89-4909-a9bf-d732ea02282a",
+      "email": "laurena.simmons@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9dc31ea5-fd89-4909-a9bf-d732ea02282a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9dc31ea5-fd89-4909-a9bf-d732ea02282a",
+      "profileUrls": []
+    },
+    "ocd-person_5d3626bb-c865-4c92-a717-a72036c6ce5a": {
+      "displayName": "Linda Garcia",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "107",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4485.jpg?v=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5d3626bb-c865-4c92-a717-a72036c6ce5a",
+      "email": "linda.garcia@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5d3626bb-c865-4c92-a717-a72036c6ce5a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5d3626bb-c865-4c92-a717-a72036c6ce5a",
+      "profileUrls": []
+    },
+    "ocd-person_28eb71be-bce7-4b32-908d-289ecc265c3c": {
+      "displayName": "Lois Kolkhorst",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "18",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d18/img/LWK_2020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/28eb71be-bce7-4b32-908d-289ecc265c3c",
+      "email": "lois.kolkhorst@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/28eb71be-bce7-4b32-908d-289ecc265c3c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/28eb71be-bce7-4b32-908d-289ecc265c3c",
+      "profileUrls": []
+    },
+    "ocd-person_ab3ddc65-0fb9-476b-993f-b3dc4050127e": {
+      "displayName": "Lulu Flores",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "51",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4150.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ab3ddc65-0fb9-476b-993f-b3dc4050127e",
+      "email": "lulu.flores@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ab3ddc65-0fb9-476b-993f-b3dc4050127e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ab3ddc65-0fb9-476b-993f-b3dc4050127e",
+      "profileUrls": []
+    },
+    "ocd-person_a61b0fd1-9fdf-4b4c-abe6-b790cc856023": {
+      "displayName": "Mano DeAyala",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "133",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4135.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a61b0fd1-9fdf-4b4c-abe6-b790cc856023",
+      "email": "mano.deayala@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a61b0fd1-9fdf-4b4c-abe6-b790cc856023"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a61b0fd1-9fdf-4b4c-abe6-b790cc856023",
+      "profileUrls": []
+    },
+    "ocd-person_d34eead2-bd19-49ce-8131-6d314d58e6a1": {
+      "displayName": "Marc LaHood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "121",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4595.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d34eead2-bd19-49ce-8131-6d314d58e6a1",
+      "email": "marc.lahood@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d34eead2-bd19-49ce-8131-6d314d58e6a1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d34eead2-bd19-49ce-8131-6d314d58e6a1",
+      "profileUrls": []
+    },
+    "ocd-person_2c0a4352-9871-4122-97fd-832ec998e907": {
+      "displayName": "Mark Dorazio",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "122",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4145.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2c0a4352-9871-4122-97fd-832ec998e907",
+      "email": "mark.dorazio@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2c0a4352-9871-4122-97fd-832ec998e907"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2c0a4352-9871-4122-97fd-832ec998e907",
+      "profileUrls": []
+    },
+    "ocd-person_26244d6a-f0d5-4dbe-b9ed-a38df74a7bac": {
+      "displayName": "Mary Ann Perez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "144",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2535.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26244d6a-f0d5-4dbe-b9ed-a38df74a7bac",
+      "email": "maryann.perez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26244d6a-f0d5-4dbe-b9ed-a38df74a7bac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/26244d6a-f0d5-4dbe-b9ed-a38df74a7bac",
+      "profileUrls": []
+    },
+    "ocd-person_93379bbe-5fb3-400f-853a-d0b3553e7772": {
+      "displayName": "Mary González",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "75",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2410.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/93379bbe-5fb3-400f-853a-d0b3553e7772",
+      "email": "mary.gonzalez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/93379bbe-5fb3-400f-853a-d0b3553e7772"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/93379bbe-5fb3-400f-853a-d0b3553e7772",
+      "profileUrls": []
+    },
+    "ocd-person_07951419-b5d5-430b-a3e6-678e1d4aec21": {
+      "displayName": "Matt Morgan",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4675.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07951419-b5d5-430b-a3e6-678e1d4aec21",
+      "email": "matt.morgan@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07951419-b5d5-430b-a3e6-678e1d4aec21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07951419-b5d5-430b-a3e6-678e1d4aec21",
+      "profileUrls": []
+    },
+    "ocd-person_71555c46-28b0-4887-98a1-997dc7482e75": {
+      "displayName": "Matt Shaheen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "66",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2995.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/71555c46-28b0-4887-98a1-997dc7482e75",
+      "email": "matt.shaheen@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/71555c46-28b0-4887-98a1-997dc7482e75"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/71555c46-28b0-4887-98a1-997dc7482e75",
+      "profileUrls": []
+    },
+    "ocd-person_1399b6ba-cbfa-45ca-bf91-6ba89fe777bf": {
+      "displayName": "Mayes Middleton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "11",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d11/img/Middleton_87-0662D-009.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1399b6ba-cbfa-45ca-bf91-6ba89fe777bf",
+      "email": "mayes.middleton@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1399b6ba-cbfa-45ca-bf91-6ba89fe777bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1399b6ba-cbfa-45ca-bf91-6ba89fe777bf",
+      "profileUrls": []
+    },
+    "ocd-person_b69579f7-74de-4a71-86ba-033264cc5bc7": {
+      "displayName": "Mihaela Pleșa",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "70",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4345.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b69579f7-74de-4a71-86ba-033264cc5bc7",
+      "email": "mihaela.plesa@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b69579f7-74de-4a71-86ba-033264cc5bc7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b69579f7-74de-4a71-86ba-033264cc5bc7",
+      "profileUrls": []
+    },
+    "ocd-person_4b70019b-d7c1-4414-bcb1-7bf917081ed5": {
+      "displayName": "Mike Olcott",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "60",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4705.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4b70019b-d7c1-4414-bcb1-7bf917081ed5",
+      "email": "mike.olcott@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4b70019b-d7c1-4414-bcb1-7bf917081ed5"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4b70019b-d7c1-4414-bcb1-7bf917081ed5",
+      "profileUrls": []
+    },
+    "ocd-person_df010291-7350-4262-9220-4c576730b2db": {
+      "displayName": "Mike Schofield",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "132",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3095.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/df010291-7350-4262-9220-4c576730b2db",
+      "email": "mike.schofield@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/df010291-7350-4262-9220-4c576730b2db"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/df010291-7350-4262-9220-4c576730b2db",
+      "profileUrls": []
+    },
+    "ocd-person_96dfe856-d5b0-4f7a-86f6-06c2175a4d4a": {
+      "displayName": "Mitch Little",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "65",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4615.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/96dfe856-d5b0-4f7a-86f6-06c2175a4d4a",
+      "email": "mitch.little@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/96dfe856-d5b0-4f7a-86f6-06c2175a4d4a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/96dfe856-d5b0-4f7a-86f6-06c2175a4d4a",
+      "profileUrls": []
+    },
+    "ocd-person_06aed58e-f403-43a5-b4b9-8785a4acf981": {
+      "displayName": "Molly Cook",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "15",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d15/img/Cook_88-0807D-014-2025.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/06aed58e-f403-43a5-b4b9-8785a4acf981",
+      "email": "molly.cook@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/06aed58e-f403-43a5-b4b9-8785a4acf981"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/06aed58e-f403-43a5-b4b9-8785a4acf981",
+      "profileUrls": []
+    },
+    "ocd-person_2639e096-d327-4c4d-823f-759b1ce373e0": {
+      "displayName": "Morgan Meyer",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "108",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3075.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2639e096-d327-4c4d-823f-759b1ce373e0",
+      "email": "morgan.meyer@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2639e096-d327-4c4d-823f-759b1ce373e0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2639e096-d327-4c4d-823f-759b1ce373e0",
+      "profileUrls": []
+    },
+    "ocd-person_dee454b1-6da0-4b1b-a232-033e7de8551f": {
+      "displayName": "Nathan Johnson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "16",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d16/img/SNJ-Headshot-2023-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/dee454b1-6da0-4b1b-a232-033e7de8551f",
+      "email": "nathan.johnson@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/dee454b1-6da0-4b1b-a232-033e7de8551f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/dee454b1-6da0-4b1b-a232-033e7de8551f",
+      "profileUrls": []
+    },
+    "ocd-person_ea169f77-0bd8-4ca0-ac59-f894c9a09e71": {
+      "displayName": "Nicole Collier",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "95",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2360.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ea169f77-0bd8-4ca0-ac59-f894c9a09e71",
+      "email": "nicole.collier@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ea169f77-0bd8-4ca0-ac59-f894c9a09e71"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ea169f77-0bd8-4ca0-ac59-f894c9a09e71",
+      "profileUrls": []
+    },
+    "ocd-person_896e8f9c-7dca-4f7d-8554-c0324cfa7265": {
+      "displayName": "Oscar Longoria",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2485.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/896e8f9c-7dca-4f7d-8554-c0324cfa7265",
+      "email": "oscar.longoria@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/896e8f9c-7dca-4f7d-8554-c0324cfa7265"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/896e8f9c-7dca-4f7d-8554-c0324cfa7265",
+      "profileUrls": []
+    },
+    "ocd-person_0e79cc57-2894-432e-9aca-505a41d4de2c": {
+      "displayName": "Pat Curry",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "56",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4415.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0e79cc57-2894-432e-9aca-505a41d4de2c",
+      "email": "pat.curry@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0e79cc57-2894-432e-9aca-505a41d4de2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0e79cc57-2894-432e-9aca-505a41d4de2c",
+      "profileUrls": []
+    },
+    "ocd-person_a9f861bf-1a13-4d3b-816a-69589e9b25e7": {
+      "displayName": "Paul Bettencourt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "7",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d07/img/action.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a9f861bf-1a13-4d3b-816a-69589e9b25e7",
+      "email": "paul.bettencourt@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a9f861bf-1a13-4d3b-816a-69589e9b25e7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a9f861bf-1a13-4d3b-816a-69589e9b25e7",
+      "profileUrls": []
+    },
+    "ocd-person_89b43853-82e0-434c-9946-4fd9057e1842": {
+      "displayName": "Paul Dyson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4475.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/89b43853-82e0-434c-9946-4fd9057e1842",
+      "email": "paul.dyson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89b43853-82e0-434c-9946-4fd9057e1842"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/89b43853-82e0-434c-9946-4fd9057e1842",
+      "profileUrls": []
+    },
+    "ocd-person_51a281ff-2983-4b4b-baf4-63ee17812835": {
+      "displayName": "Penny Morales Shaw",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "148",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4035.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51a281ff-2983-4b4b-baf4-63ee17812835",
+      "email": "penny.moralesshaw@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51a281ff-2983-4b4b-baf4-63ee17812835"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51a281ff-2983-4b4b-baf4-63ee17812835",
+      "profileUrls": []
+    },
+    "ocd-person_682e8ef8-8fc1-4490-a04d-63a7c6d92185": {
+      "displayName": "Pete Flores",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "24",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d24/img/Flores_86-0634D-001-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/682e8ef8-8fc1-4490-a04d-63a7c6d92185",
+      "email": "pete.flores@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/682e8ef8-8fc1-4490-a04d-63a7c6d92185"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/682e8ef8-8fc1-4490-a04d-63a7c6d92185",
+      "profileUrls": []
+    },
+    "ocd-person_98bef50a-73c7-4139-9b8e-628d0e89d659": {
+      "displayName": "Phil King",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "10",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d10/img/King_88-0550D-004-WEB.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/98bef50a-73c7-4139-9b8e-628d0e89d659",
+      "email": "phil.king@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/98bef50a-73c7-4139-9b8e-628d0e89d659"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/98bef50a-73c7-4139-9b8e-628d0e89d659",
+      "profileUrls": []
+    },
+    "ocd-person_12d67093-ab4c-425d-afa3-e5777db09d1c": {
+      "displayName": "Philip Cortez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "117",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2365.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/12d67093-ab4c-425d-afa3-e5777db09d1c",
+      "email": "philip.cortez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/12d67093-ab4c-425d-afa3-e5777db09d1c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/12d67093-ab4c-425d-afa3-e5777db09d1c",
+      "profileUrls": []
+    },
+    "ocd-person_f72eb41b-2ff9-434f-96cf-75b9724289ab": {
+      "displayName": "Rafael Anchía",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "103",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2150.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f72eb41b-2ff9-434f-96cf-75b9724289ab",
+      "email": "rafael.anchia@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f72eb41b-2ff9-434f-96cf-75b9724289ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f72eb41b-2ff9-434f-96cf-75b9724289ab",
+      "profileUrls": []
+    },
+    "ocd-person_c0fc4283-3ed5-4165-a066-80de16f492b7": {
+      "displayName": "Ramon Romero",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "90",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3060.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c0fc4283-3ed5-4165-a066-80de16f492b7",
+      "email": "ramon.romero@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c0fc4283-3ed5-4165-a066-80de16f492b7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/c0fc4283-3ed5-4165-a066-80de16f492b7",
+      "profileUrls": []
+    },
+    "ocd-person_01ce2f6b-0500-4baa-a47f-386f9c6286b0": {
+      "displayName": "Ray Lopez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "125",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3915.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/01ce2f6b-0500-4baa-a47f-386f9c6286b0",
+      "email": "ray.lopez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/01ce2f6b-0500-4baa-a47f-386f9c6286b0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/01ce2f6b-0500-4baa-a47f-386f9c6286b0",
+      "profileUrls": []
+    },
+    "ocd-person_69ef7d69-9a5e-42be-b463-8873cb52ad10": {
+      "displayName": "Rhetta Bowers",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "113",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3565.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/69ef7d69-9a5e-42be-b463-8873cb52ad10",
+      "email": "rhetta.bowers@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/69ef7d69-9a5e-42be-b463-8873cb52ad10"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/69ef7d69-9a5e-42be-b463-8873cb52ad10",
+      "profileUrls": []
+    },
+    "ocd-person_f8e0a89e-889a-4fcf-8a0a-1e0e091d89d0": {
+      "displayName": "Richard Hayes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "57",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4165.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f8e0a89e-889a-4fcf-8a0a-1e0e091d89d0",
+      "email": "richard.hayes@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f8e0a89e-889a-4fcf-8a0a-1e0e091d89d0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f8e0a89e-889a-4fcf-8a0a-1e0e091d89d0",
+      "profileUrls": []
+    },
+    "ocd-person_d4a94a68-02a7-44c0-901f-9cd57350229a": {
+      "displayName": "Richard Raymond",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "42",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4215.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4a94a68-02a7-44c0-901f-9cd57350229a",
+      "email": "richard.raymond@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4a94a68-02a7-44c0-901f-9cd57350229a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4a94a68-02a7-44c0-901f-9cd57350229a",
+      "profileUrls": []
+    },
+    "ocd-person_26b83cfe-10c0-4ac6-ae02-dac30e2856b1": {
+      "displayName": "Robert Nichols",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "3",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d03/img/headshot.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/26b83cfe-10c0-4ac6-ae02-dac30e2856b1",
+      "email": "robert.nichols@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/26b83cfe-10c0-4ac6-ae02-dac30e2856b1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/26b83cfe-10c0-4ac6-ae02-dac30e2856b1",
+      "profileUrls": []
+    },
+    "ocd-person_68767ec3-151c-413f-aeb8-f35dd6c5f35c": {
+      "displayName": "Roland Gutierrez",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "19",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d19/img/Gutierrez_87-0522D-016-Web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/68767ec3-151c-413f-aeb8-f35dd6c5f35c",
+      "email": "roland.gutierrez@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/68767ec3-151c-413f-aeb8-f35dd6c5f35c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/68767ec3-151c-413f-aeb8-f35dd6c5f35c",
+      "profileUrls": []
+    },
+    "ocd-person_72bad853-b403-49c2-9a99-32c5fb3222c7": {
+      "displayName": "Ron Reynolds",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2040.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/72bad853-b403-49c2-9a99-32c5fb3222c7",
+      "email": "ron.reynolds@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/72bad853-b403-49c2-9a99-32c5fb3222c7"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/72bad853-b403-49c2-9a99-32c5fb3222c7",
+      "profileUrls": []
+    },
+    "ocd-person_d6f40682-7b90-4735-980c-7c95ef402a78": {
+      "displayName": "Royce West",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "23",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d23/img/West_87-0474D-015-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d6f40682-7b90-4735-980c-7c95ef402a78",
+      "email": "royce.west@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d6f40682-7b90-4735-980c-7c95ef402a78"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d6f40682-7b90-4735-980c-7c95ef402a78",
+      "profileUrls": []
+    },
+    "ocd-person_f0ede995-2253-4f7b-a922-6da34e4de194": {
+      "displayName": "Ryan Guillen",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3045.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f0ede995-2253-4f7b-a922-6da34e4de194",
+      "email": "ryan.guillen@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f0ede995-2253-4f7b-a922-6da34e4de194"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/f0ede995-2253-4f7b-a922-6da34e4de194",
+      "profileUrls": []
+    },
+    "ocd-person_4fb2e1fd-fbb3-4a55-8417-761da2f6048e": {
+      "displayName": "Salman Bhojani",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "92",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4115.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4fb2e1fd-fbb3-4a55-8417-761da2f6048e",
+      "email": "salman.bhojani@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4fb2e1fd-fbb3-4a55-8417-761da2f6048e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/4fb2e1fd-fbb3-4a55-8417-761da2f6048e",
+      "profileUrls": []
+    },
+    "ocd-person_2db06a9d-ae17-4881-98b4-5172fdfca19f": {
+      "displayName": "Sam Harless",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "126",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3775.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2db06a9d-ae17-4881-98b4-5172fdfca19f",
+      "email": "sam.harless@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2db06a9d-ae17-4881-98b4-5172fdfca19f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2db06a9d-ae17-4881-98b4-5172fdfca19f",
+      "profileUrls": []
+    },
+    "ocd-person_20cda9bf-a1e6-4427-8115-e5655ddd8eb0": {
+      "displayName": "Sarah Eckhardt",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "14",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d14/img/SE_headshot_2020.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/20cda9bf-a1e6-4427-8115-e5655ddd8eb0",
+      "email": "sarah.eckhardt@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/20cda9bf-a1e6-4427-8115-e5655ddd8eb0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/20cda9bf-a1e6-4427-8115-e5655ddd8eb0",
+      "profileUrls": []
+    },
+    "ocd-person_ace50d18-fc98-4460-9d90-928c0e88c79a": {
+      "displayName": "Senfronia Thompson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "141",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4630.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ace50d18-fc98-4460-9d90-928c0e88c79a",
+      "email": "senfronia.thompson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ace50d18-fc98-4460-9d90-928c0e88c79a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ace50d18-fc98-4460-9d90-928c0e88c79a",
+      "profileUrls": []
+    },
+    "ocd-person_b7c4e0e7-4949-4dff-bc4c-fdaaada3f37d": {
+      "displayName": "Sergio Muñoz",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2060.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b7c4e0e7-4949-4dff-bc4c-fdaaada3f37d",
+      "email": "sergio.munoz@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b7c4e0e7-4949-4dff-bc4c-fdaaada3f37d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/b7c4e0e7-4949-4dff-bc4c-fdaaada3f37d",
+      "profileUrls": []
+    },
+    "ocd-person_ddebb940-33f9-4b5c-a8fa-e22c63a594e9": {
+      "displayName": "Shelby Slawson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "59",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4055.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ddebb940-33f9-4b5c-a8fa-e22c63a594e9",
+      "email": "shelby.slawson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ddebb940-33f9-4b5c-a8fa-e22c63a594e9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ddebb940-33f9-4b5c-a8fa-e22c63a594e9",
+      "profileUrls": []
+    },
+    "ocd-person_89e814c4-6091-4156-b3b5-42a7980f8b4d": {
+      "displayName": "Shelley Luther",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "62",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4645.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/89e814c4-6091-4156-b3b5-42a7980f8b4d",
+      "email": "shelley.luther@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/89e814c4-6091-4156-b3b5-42a7980f8b4d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/89e814c4-6091-4156-b3b5-42a7980f8b4d",
+      "profileUrls": []
+    },
+    "ocd-person_97805dd7-1f42-482c-bac3-049dfccda311": {
+      "displayName": "Sheryl Cole",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "46",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3625.jpg?v=2",
+      "bioguide": null,
+      "openstatesId": "ocd-person/97805dd7-1f42-482c-bac3-049dfccda311",
+      "email": "sheryl.cole@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97805dd7-1f42-482c-bac3-049dfccda311"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/97805dd7-1f42-482c-bac3-049dfccda311",
+      "profileUrls": []
+    },
+    "ocd-person_97fc1e34-35fb-470f-a098-4ba8f0c3c8d4": {
+      "displayName": "Stan Gerdes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4195.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/97fc1e34-35fb-470f-a098-4ba8f0c3c8d4",
+      "email": "stan.gerdes@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/97fc1e34-35fb-470f-a098-4ba8f0c3c8d4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/97fc1e34-35fb-470f-a098-4ba8f0c3c8d4",
+      "profileUrls": []
+    },
+    "ocd-person_2662f888-95e0-4de3-be5b-3d023623c447": {
+      "displayName": "Stan Kitzman",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "85",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4280.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2662f888-95e0-4de3-be5b-3d023623c447",
+      "email": "stan.kitzman@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2662f888-95e0-4de3-be5b-3d023623c447"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/2662f888-95e0-4de3-be5b-3d023623c447",
+      "profileUrls": []
+    },
+    "ocd-person_a4e4115b-d488-4e93-8354-80e361c0c260": {
+      "displayName": "Stan Lambert",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "71",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3225.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a4e4115b-d488-4e93-8354-80e361c0c260",
+      "email": "stan.lambert@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a4e4115b-d488-4e93-8354-80e361c0c260"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/a4e4115b-d488-4e93-8354-80e361c0c260",
+      "profileUrls": []
+    },
+    "ocd-person_6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9": {
+      "displayName": "Steve Toth",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2825.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9",
+      "email": "steve.toth@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9",
+      "profileUrls": []
+    },
+    "ocd-person_51927936-c6fc-453b-8afd-5f0b53de7d46": {
+      "displayName": "Suleman Lalani",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "76",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4285.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/51927936-c6fc-453b-8afd-5f0b53de7d46",
+      "email": "suleman.lalani@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/51927936-c6fc-453b-8afd-5f0b53de7d46"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/51927936-c6fc-453b-8afd-5f0b53de7d46",
+      "profileUrls": []
+    },
+    "ocd-person_fa4817bf-6dc6-4deb-9965-cf3f208ec976": {
+      "displayName": "Tan Parker",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "12",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d12/img/86_20190619_SAM_0008.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fa4817bf-6dc6-4deb-9965-cf3f208ec976",
+      "email": "tan.parker@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fa4817bf-6dc6-4deb-9965-cf3f208ec976"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/fa4817bf-6dc6-4deb-9965-cf3f208ec976",
+      "profileUrls": []
+    },
+    "ocd-person_9647d335-a650-4aa7-b11f-973c4e86b5a6": {
+      "displayName": "Taylor Rehmet",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-tx",
+      "district": "9",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://senate.texas.gov/members/d09/img/Rehmet-89-0739D-017-web.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9647d335-a650-4aa7-b11f-973c4e86b5a6",
+      "email": "taylor.rehmet@senate.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9647d335-a650-4aa7-b11f-973c4e86b5a6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9647d335-a650-4aa7-b11f-973c4e86b5a6",
+      "profileUrls": []
+    },
+    "ocd-person_cee6cb7a-8d88-4c34-be27-dd10d1f31768": {
+      "displayName": "Terri Leo-Wilson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4290.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cee6cb7a-8d88-4c34-be27-dd10d1f31768",
+      "email": "terri.leo-wilson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cee6cb7a-8d88-4c34-be27-dd10d1f31768"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/cee6cb7a-8d88-4c34-be27-dd10d1f31768",
+      "profileUrls": []
+    },
+    "ocd-person_3e4ae7d4-dbb2-4991-8b44-8ada6023d7da": {
+      "displayName": "Terry Canales",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2340.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3e4ae7d4-dbb2-4991-8b44-8ada6023d7da",
+      "email": "terry.canales@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3e4ae7d4-dbb2-4991-8b44-8ada6023d7da"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3e4ae7d4-dbb2-4991-8b44-8ada6023d7da",
+      "profileUrls": []
+    },
+    "ocd-person_ec19bc97-3146-4100-8294-329b88aec0e8": {
+      "displayName": "Terry Wilson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3525.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ec19bc97-3146-4100-8294-329b88aec0e8",
+      "email": "terry.wilson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ec19bc97-3146-4100-8294-329b88aec0e8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/ec19bc97-3146-4100-8294-329b88aec0e8",
+      "profileUrls": []
+    },
+    "ocd-person_bdecc388-4028-48e2-b211-75c59c1c5ec2": {
+      "displayName": "Terry Meza",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "105",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3455.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bdecc388-4028-48e2-b211-75c59c1c5ec2",
+      "email": "terry.meza@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bdecc388-4028-48e2-b211-75c59c1c5ec2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/bdecc388-4028-48e2-b211-75c59c1c5ec2",
+      "profileUrls": []
+    },
+    "ocd-person_9447575b-d8a1-45dd-bd68-77b12fe347ab": {
+      "displayName": "Todd Hunter",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3365.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9447575b-d8a1-45dd-bd68-77b12fe347ab",
+      "email": "todd.hunter@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9447575b-d8a1-45dd-bd68-77b12fe347ab"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/9447575b-d8a1-45dd-bd68-77b12fe347ab",
+      "profileUrls": []
+    },
+    "ocd-person_d4d5c127-1ef6-445d-a89b-d9f02c812365": {
+      "displayName": "Tom Craddick",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "82",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2610.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d4d5c127-1ef6-445d-a89b-d9f02c812365",
+      "email": "tom.craddick@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d4d5c127-1ef6-445d-a89b-d9f02c812365"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/d4d5c127-1ef6-445d-a89b-d9f02c812365",
+      "profileUrls": []
+    },
+    "ocd-person_79ffab1c-4d79-4cfa-89b4-5f7ee95ca1bf": {
+      "displayName": "Tom Oliverson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "130",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3535.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/79ffab1c-4d79-4cfa-89b4-5f7ee95ca1bf",
+      "email": "tom.oliverson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/79ffab1c-4d79-4cfa-89b4-5f7ee95ca1bf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/79ffab1c-4d79-4cfa-89b4-5f7ee95ca1bf",
+      "profileUrls": []
+    },
+    "ocd-person_0acfbb85-b501-45ce-9a9b-90537090a455": {
+      "displayName": "Toni Rose",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "110",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2555.jpg?v=3",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0acfbb85-b501-45ce-9a9b-90537090a455",
+      "email": "toni.rose@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0acfbb85-b501-45ce-9a9b-90537090a455"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/0acfbb85-b501-45ce-9a9b-90537090a455",
+      "profileUrls": []
+    },
+    "ocd-person_1ca78d00-1ede-4486-b14e-16bd81ba73e4": {
+      "displayName": "Tony Tinderholt",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "94",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3065.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ca78d00-1ede-4486-b14e-16bd81ba73e4",
+      "email": "tony.tinderholt@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ca78d00-1ede-4486-b14e-16bd81ba73e4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/1ca78d00-1ede-4486-b14e-16bd81ba73e4",
+      "profileUrls": []
+    },
+    "ocd-person_68f05872-16c8-4d3a-ab5f-ea667ca52b27": {
+      "displayName": "Trent Ashby",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2330.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/68f05872-16c8-4d3a-ab5f-ea667ca52b27",
+      "email": "trent.ashby@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/68f05872-16c8-4d3a-ab5f-ea667ca52b27"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/68f05872-16c8-4d3a-ab5f-ea667ca52b27",
+      "profileUrls": []
+    },
+    "ocd-person_07f5e898-8d5d-435a-bf97-7bfb26fce5ac": {
+      "displayName": "Trey Martinez Fischer",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "116",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2835.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/07f5e898-8d5d-435a-bf97-7bfb26fce5ac",
+      "email": "trey.martinezfischer@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/07f5e898-8d5d-435a-bf97-7bfb26fce5ac"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/07f5e898-8d5d-435a-bf97-7bfb26fce5ac",
+      "profileUrls": []
+    },
+    "ocd-person_afd236d4-4266-4777-8d3d-be7616a7e43f": {
+      "displayName": "Trey Wharton",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4795.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/afd236d4-4266-4777-8d3d-be7616a7e43f",
+      "email": "trey.wharton@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/afd236d4-4266-4777-8d3d-be7616a7e43f"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/afd236d4-4266-4777-8d3d-be7616a7e43f",
+      "profileUrls": []
+    },
+    "ocd-person_7298c6a9-c6be-41cd-a2ba-0cc79c851373": {
+      "displayName": "Valoree Swanson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "150",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3425.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7298c6a9-c6be-41cd-a2ba-0cc79c851373",
+      "email": "valoree.swanson@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7298c6a9-c6be-41cd-a2ba-0cc79c851373"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/7298c6a9-c6be-41cd-a2ba-0cc79c851373",
+      "profileUrls": []
+    },
+    "ocd-person_6b2d7f89-d7e0-44d1-b861-3167915f6925": {
+      "displayName": "Venton Jones",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "100",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/4275.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6b2d7f89-d7e0-44d1-b861-3167915f6925",
+      "email": "venton.jones@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6b2d7f89-d7e0-44d1-b861-3167915f6925"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/6b2d7f89-d7e0-44d1-b861-3167915f6925",
+      "profileUrls": []
+    },
+    "ocd-person_25157308-7474-4600-8b83-173d79e16a21": {
+      "displayName": "Vikki Goodwin",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "47",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/3820.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/25157308-7474-4600-8b83-173d79e16a21",
+      "email": "vikki.goodwin@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/25157308-7474-4600-8b83-173d79e16a21"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/25157308-7474-4600-8b83-173d79e16a21",
+      "profileUrls": []
+    },
+    "ocd-person_5236ee6e-a57c-4d81-90b4-50a9abde8e5e": {
+      "displayName": "Vince Perez",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "77",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4710.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5236ee6e-a57c-4d81-90b4-50a9abde8e5e",
+      "email": "vincent.perez@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5236ee6e-a57c-4d81-90b4-50a9abde8e5e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/5236ee6e-a57c-4d81-90b4-50a9abde8e5e",
+      "profileUrls": []
+    },
+    "ocd-person_436ab2a5-12ca-4a9c-b8ec-73b1bae4ee68": {
+      "displayName": "Wes Virdell",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "53",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://www.house.texas.gov/images/members/4775.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/436ab2a5-12ca-4a9c-b8ec-73b1bae4ee68",
+      "email": "wes.virdell@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/436ab2a5-12ca-4a9c-b8ec-73b1bae4ee68"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/436ab2a5-12ca-4a9c-b8ec-73b1bae4ee68",
+      "profileUrls": []
+    },
+    "ocd-person_e7a379ec-9de2-48a2-918b-5ba58e1fd3f3": {
+      "displayName": "Will Metcalf",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://house.texas.gov/images/members/2900.jpg?v=1",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e7a379ec-9de2-48a2-918b-5ba58e1fd3f3",
+      "email": "will.metcalf@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e7a379ec-9de2-48a2-918b-5ba58e1fd3f3"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/e7a379ec-9de2-48a2-918b-5ba58e1fd3f3",
+      "profileUrls": []
+    },
+    "ocd-person_3f38bf62-86ba-4833-9737-2e084ae6255d": {
+      "displayName": "Yvonne Davis",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-tx",
+      "district": "111",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f38bf62-86ba-4833-9737-2e084ae6255d",
+      "email": "yvonne.davis@house.texas.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f38bf62-86ba-4833-9737-2e084ae6255d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/tx.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:17Z",
+      "id": "ocd-person/3f38bf62-86ba-4833-9737-2e084ae6255d",
+      "profileUrls": []
+    }
+  },
+  "meta": {
+    "source": "openstates-people-csv",
+    "count": 178,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-tx",
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,2534 @@
+{
+  "jurisdictionId": "us-ak",
+  "generatedAt": "2026-11-30T04:18:18Z",
+  "count": 60,
+  "legislators": {
+    "ocd-person_2a1a6b8f-1f9c-4a1b-9059-7b2f8cc93ed9": {
+      "displayName": "Alyse Galvin",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "14",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/GAL.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2a1a6b8f-1f9c-4a1b-9059-7b2f8cc93ed9",
+      "email": "representative.alyse.galvin@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2a1a6b8f-1f9c-4a1b-9059-7b2f8cc93ed9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:42Z",
+      "id": "ocd-person/2a1a6b8f-1f9c-4a1b-9059-7b2f8cc93ed9",
+      "phone": "907-465-3875",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gal",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gal",
+      "address": "Capitol Room 502, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=gal"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3875",
+          "fax": null,
+          "address": "Capitol Room 502, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_7db414a5-dd7e-48a9-aba2-9c0204f93a5c": {
+      "displayName": "Andi Story",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "3",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/STO.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7db414a5-dd7e-48a9-aba2-9c0204f93a5c",
+      "email": "representative.andi.story@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7db414a5-dd7e-48a9-aba2-9c0204f93a5c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:12Z",
+      "id": "ocd-person/7db414a5-dd7e-48a9-aba2-9c0204f93a5c",
+      "phone": "907-465-3744",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=sto",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=sto",
+      "address": "Capitol Room 403, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=sto"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3744",
+          "fax": null,
+          "address": "Capitol Room 403, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_822df52b-f962-478d-8bf5-3bbe3c9dd811": {
+      "displayName": "Andrew Gray",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "20",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/GRY.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/822df52b-f962-478d-8bf5-3bbe3c9dd811",
+      "email": "representative.andrew.gray@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/822df52b-f962-478d-8bf5-3bbe3c9dd811"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:44Z",
+      "id": "ocd-person/822df52b-f962-478d-8bf5-3bbe3c9dd811",
+      "phone": "907-465-4940",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gry",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gry",
+      "address": "Capitol Room 118, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=gry"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4940",
+          "fax": null,
+          "address": "Capitol Room 118, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_e1989648-fdd3-4e88-a0f0-9e27e75c0f03": {
+      "displayName": "Andy Josephson",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "13",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/JOS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1989648-fdd3-4e88-a0f0-9e27e75c0f03",
+      "email": "representative.andy.josephson@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1989648-fdd3-4e88-a0f0-9e27e75c0f03"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:53Z",
+      "id": "ocd-person/e1989648-fdd3-4e88-a0f0-9e27e75c0f03",
+      "phone": "907-465-4939",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=jos",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=jos",
+      "address": "Capitol Room 505, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=jos"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4939",
+          "fax": null,
+          "address": "Capitol Room 505, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_1ac31dd3-6e42-43b1-91b0-4da4a1399543": {
+      "displayName": "Ashley Carrick",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "35",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/CAI.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ac31dd3-6e42-43b1-91b0-4da4a1399543",
+      "email": "representative.ashley.carrick@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ac31dd3-6e42-43b1-91b0-4da4a1399543"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:29Z",
+      "id": "ocd-person/1ac31dd3-6e42-43b1-91b0-4da4a1399543",
+      "phone": "907-465-4976",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cai",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cai",
+      "address": "Capitol Room 406, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=cai"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4976",
+          "fax": null,
+          "address": "Capitol Room 406, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_a160c8f2-f8a9-4429-9bc2-e14831545503": {
+      "displayName": "Becky Schwanke",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "36",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/a160c8f2-f8a9-4429-9bc2-e14831545503",
+      "email": "representative.rebecca.schwanke@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a160c8f2-f8a9-4429-9bc2-e14831545503"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:11Z",
+      "id": "ocd-person/a160c8f2-f8a9-4429-9bc2-e14831545503"
+    },
+    "ocd-person_bfdc2ee2-7760-4119-9d68-4962f1e1a285": {
+      "displayName": "Bert Stedman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "A",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/SMN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/bfdc2ee2-7760-4119-9d68-4962f1e1a285",
+      "email": "senator.bert.stedman@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/bfdc2ee2-7760-4119-9d68-4962f1e1a285"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:17Z",
+      "id": "ocd-person/bfdc2ee2-7760-4119-9d68-4962f1e1a285",
+      "phone": "907-465-3873",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=smn",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=smn",
+      "address": "Capitol Room 516, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=smn"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3873",
+          "fax": null,
+          "address": "Capitol Room 516, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_354dc869-cbaf-4298-89cd-c691c0f52a1e": {
+      "displayName": "Bill Elam",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "8",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/ELA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/354dc869-cbaf-4298-89cd-c691c0f52a1e",
+      "email": "representative.bill.elam@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/354dc869-cbaf-4298-89cd-c691c0f52a1e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:36Z",
+      "id": "ocd-person/354dc869-cbaf-4298-89cd-c691c0f52a1e",
+      "phone": "907-465-3779",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ela",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ela",
+      "address": "Capitol Room 422, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=ela"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3779",
+          "fax": null,
+          "address": "Capitol Room 422, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_57554431-caac-4074-a8d8-40a4e6289ec1": {
+      "displayName": "Bill Wielechowski",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "K",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/WIE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/57554431-caac-4074-a8d8-40a4e6289ec1",
+      "email": "senator.bill.wielechowski@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/57554431-caac-4074-a8d8-40a4e6289ec1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:20Z",
+      "id": "ocd-person/57554431-caac-4074-a8d8-40a4e6289ec1",
+      "phone": "907-465-2435",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=wie",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=wie",
+      "address": "Capitol Room 103, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=wie"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2435",
+          "fax": null,
+          "address": "Capitol Room 103, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_b097e069-345d-42da-b821-0c2c9747ccfc": {
+      "displayName": "Bryce Edgmon",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "37",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/EDG.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
+      "email": "representative.bryce.edgmon@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:23Z",
+      "id": "ocd-person/b097e069-345d-42da-b821-0c2c9747ccfc",
+      "phone": "907-465-4451",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=edg",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=edg",
+      "address": "Capitol Room 208, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=edg"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4451",
+          "fax": null,
+          "address": "Capitol Room 208, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_8ed150a0-45be-4844-abe5-d921c9f5a435": {
+      "displayName": "Calvin Schrage",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "12",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/SCG.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/8ed150a0-45be-4844-abe5-d921c9f5a435",
+      "email": "representative.calvin.schrage@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/8ed150a0-45be-4844-abe5-d921c9f5a435"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:08Z",
+      "id": "ocd-person/8ed150a0-45be-4844-abe5-d921c9f5a435",
+      "phone": "907-465-4931",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=scg",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=scg",
+      "address": "Capitol Room 410, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=scg"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4931",
+          "fax": null,
+          "address": "Capitol Room 410, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_c9bf1b47-3ed8-49e8-9535-2a7094c52d1a": {
+      "displayName": "Carolyn Hall",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "16",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/HLL.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c9bf1b47-3ed8-49e8-9535-2a7094c52d1a",
+      "email": "representative.carolyn.hall@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c9bf1b47-3ed8-49e8-9535-2a7094c52d1a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:45Z",
+      "id": "ocd-person/c9bf1b47-3ed8-49e8-9535-2a7094c52d1a",
+      "phone": "907-465-4968",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hll",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hll",
+      "address": "Capitol Room 434, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=hll"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4968",
+          "fax": null,
+          "address": "Capitol Room 434, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_4ac9a4bf-e2d9-4257-a360-9e91dc234deb": {
+      "displayName": "Cathy Giessel",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "E",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/GIE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4ac9a4bf-e2d9-4257-a360-9e91dc234deb",
+      "email": "senator.cathy.giessel@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4ac9a4bf-e2d9-4257-a360-9e91dc234deb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:16:56Z",
+      "id": "ocd-person/4ac9a4bf-e2d9-4257-a360-9e91dc234deb",
+      "phone": "907-465-4843",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gie",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gie",
+      "address": "Capitol Room 121, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=gie"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4843",
+          "fax": null,
+          "address": "Capitol Room 121, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_f1816065-31d1-4757-b8b9-714e15daeccf": {
+      "displayName": "Cathy Tilton",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "M",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/TLT.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f1816065-31d1-4757-b8b9-714e15daeccf",
+      "email": "senator.cathy.tilton@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f1816065-31d1-4757-b8b9-714e15daeccf"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:18Z",
+      "id": "ocd-person/f1816065-31d1-4757-b8b9-714e15daeccf",
+      "phone": "907-465-2199",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=TTN",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=TTN",
+      "address": "Capitol Room 9, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=TTN"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2199",
+          "fax": null,
+          "address": "Capitol Room 9, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_7474d172-6c90-47f9-aae1-9f66c9518be2": {
+      "displayName": "Chuck Kopp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "10",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/kop.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2",
+      "email": "representative.chuck.kopp@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:21Z",
+      "id": "ocd-person/7474d172-6c90-47f9-aae1-9f66c9518be2",
+      "phone": "907-465-3892",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kop",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kop",
+      "address": "Capitol Room 204, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=kop"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3892",
+          "fax": null,
+          "address": "Capitol Room 204, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_7dcdf7b8-530a-4b81-85b6-745af9224eb1": {
+      "displayName": "Dan Saddler",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "24",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/SAD.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/7dcdf7b8-530a-4b81-85b6-745af9224eb1",
+      "email": "representative.dan.saddler@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/7dcdf7b8-530a-4b81-85b6-745af9224eb1"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:06Z",
+      "id": "ocd-person/7dcdf7b8-530a-4b81-85b6-745af9224eb1",
+      "phone": "907-465-3783",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=sad",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=sad",
+      "address": "Capitol Room 104, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=sad"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3783",
+          "fax": null,
+          "address": "Capitol Room 104, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_e1a32811-98f9-484f-8d4b-12df7eab4183": {
+      "displayName": "David Nelson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "18",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/NED.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e1a32811-98f9-484f-8d4b-12df7eab4183",
+      "email": "representative.david.nelson@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e1a32811-98f9-484f-8d4b-12df7eab4183"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:01Z",
+      "id": "ocd-person/e1a32811-98f9-484f-8d4b-12df7eab4183",
+      "phone": "907-465-4998",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ned",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ned",
+      "address": "Capitol Room 426, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=ned"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4998",
+          "fax": null,
+          "address": "Capitol Room 426, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_d7d4a21d-942e-46f7-92b6-237f1741b025": {
+      "displayName": "DeLena Johnson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "25",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/JHS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025",
+      "email": "representative.delena.johnson@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:25Z",
+      "id": "ocd-person/d7d4a21d-942e-46f7-92b6-237f1741b025",
+      "phone": "907-465-4958",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=jhs",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=jhs",
+      "address": "Capitol Room 404, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=jhs"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4958",
+          "fax": null,
+          "address": "Capitol Room 404, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_fbe52f5e-1dd2-4d44-9205-b2ebbbe39eee": {
+      "displayName": "Donna Mears",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "21",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/MEA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/fbe52f5e-1dd2-4d44-9205-b2ebbbe39eee",
+      "email": "representative.donna.mears@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/fbe52f5e-1dd2-4d44-9205-b2ebbbe39eee"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:56Z",
+      "id": "ocd-person/fbe52f5e-1dd2-4d44-9205-b2ebbbe39eee",
+      "phone": "907-465-3438",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mea",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mea",
+      "address": "Capitol Room 102, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=mea"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3438",
+          "fax": null,
+          "address": "Capitol Room 102, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_cd3ca264-553d-4e21-a993-e3f5097b1b77": {
+      "displayName": "Donny Olson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "T",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/OLS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/cd3ca264-553d-4e21-a993-e3f5097b1b77",
+      "email": "senator.donald.olson@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/cd3ca264-553d-4e21-a993-e3f5097b1b77"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:14Z",
+      "id": "ocd-person/cd3ca264-553d-4e21-a993-e3f5097b1b77",
+      "phone": "907-465-3707",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ols",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ols",
+      "address": "Capitol Room 508, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=ols"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3707",
+          "fax": null,
+          "address": "Capitol Room 508, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_6e6762ad-37ca-4166-982c-75aab9701d0c": {
+      "displayName": "Elexie Moore",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "28",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/MOO.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6e6762ad-37ca-4166-982c-75aab9701d0c",
+      "email": "representative.elexie.moore@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6e6762ad-37ca-4166-982c-75aab9701d0c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:59Z",
+      "id": "ocd-person/6e6762ad-37ca-4166-982c-75aab9701d0c",
+      "phone": "907-465-4833",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=moo",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=moo",
+      "address": "Capitol Room 430, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=moo"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4833",
+          "fax": null,
+          "address": "Capitol Room 430, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_2ba2d14f-a08a-4f05-a9d4-5ca63d09561e": {
+      "displayName": "Elvi Gray-Jackson",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "G",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/GRA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2ba2d14f-a08a-4f05-a9d4-5ca63d09561e",
+      "email": "senator.elvi.gray-jackson@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2ba2d14f-a08a-4f05-a9d4-5ca63d09561e"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:05Z",
+      "id": "ocd-person/2ba2d14f-a08a-4f05-a9d4-5ca63d09561e",
+      "phone": "907-465-4930",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gra",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=gra",
+      "address": "Capitol Room 30, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=gra"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4930",
+          "fax": null,
+          "address": "Capitol Room 30, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_4511370e-1ac8-4135-a622-d5b533faeb43": {
+      "displayName": "Forrest Dunbar",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "J",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/DNB.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/4511370e-1ac8-4135-a622-d5b533faeb43",
+      "email": "senator.forrest.dunbar@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/4511370e-1ac8-4135-a622-d5b533faeb43"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:03Z",
+      "id": "ocd-person/4511370e-1ac8-4135-a622-d5b533faeb43",
+      "phone": "907-465-6944",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=dnb",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=dnb",
+      "address": "Capitol Room 125, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=dnb"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-6944",
+          "fax": null,
+          "address": "Capitol Room 125, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_498eadb3-9999-4055-9358-84ccfe64f788": {
+      "displayName": "Frank Tomaszewski",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "34",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/TMZ.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/498eadb3-9999-4055-9358-84ccfe64f788",
+      "email": "representative.frank.tomaszewski@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/498eadb3-9999-4055-9358-84ccfe64f788"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:15Z",
+      "id": "ocd-person/498eadb3-9999-4055-9358-84ccfe64f788",
+      "phone": "907-465-4457",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=tmz",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=tmz",
+      "address": "Capitol Room 405, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=tmz"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4457",
+          "fax": null,
+          "address": "Capitol Room 405, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_abb33c56-f4ba-4c95-938e-658677368ca4": {
+      "displayName": "Garret Nelson",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "29",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/NEG.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/abb33c56-f4ba-4c95-938e-658677368ca4",
+      "email": "representative.garret.nelson@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/abb33c56-f4ba-4c95-938e-658677368ca4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:02Z",
+      "id": "ocd-person/abb33c56-f4ba-4c95-938e-658677368ca4",
+      "phone": "907-465-6600",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=neg",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=neg",
+      "address": "Capitol Room 430, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=neg"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-6600",
+          "fax": null,
+          "address": "Capitol Room 430, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_f5c83068-a809-4f57-8b77-1e77c87ee93b": {
+      "displayName": "Gary Stevens",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "C",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/STG.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f5c83068-a809-4f57-8b77-1e77c87ee93b",
+      "email": "senator.gary.stevens@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f5c83068-a809-4f57-8b77-1e77c87ee93b"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:16:57Z",
+      "id": "ocd-person/f5c83068-a809-4f57-8b77-1e77c87ee93b",
+      "phone": "907-465-4925",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=stg",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=stg",
+      "address": "Capitol Room 111, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=stg"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4925",
+          "fax": null,
+          "address": "Capitol Room 111, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_a1adb2e5-3c63-4032-81e8-9e787976ca63": {
+      "displayName": "Genevieve Mina",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "19",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/MNA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a1adb2e5-3c63-4032-81e8-9e787976ca63",
+      "email": "representative.genevieve.mina@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a1adb2e5-3c63-4032-81e8-9e787976ca63"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:58Z",
+      "id": "ocd-person/a1adb2e5-3c63-4032-81e8-9e787976ca63",
+      "phone": "907-465-3424",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mna",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mna",
+      "address": "Capitol Room 416, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=mna"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3424",
+          "fax": null,
+          "address": "Capitol Room 416, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_627922d3-e631-4c32-841f-148f061b0c75": {
+      "displayName": "George Rauscher",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "O",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/RAU.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/627922d3-e631-4c32-841f-148f061b0c75",
+      "email": "senator.george.rauscher@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/627922d3-e631-4c32-841f-148f061b0c75"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:15Z",
+      "id": "ocd-person/627922d3-e631-4c32-841f-148f061b0c75",
+      "phone": "907-465-4859",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=rac",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=rac",
+      "address": "Capitol Room 419, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=rac"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4859",
+          "fax": null,
+          "address": "Capitol Room 419, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_f6cd7b64-a3f3-44ec-89a1-68c17fa6d4c9": {
+      "displayName": "James Kaufman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "F",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/KAU.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/f6cd7b64-a3f3-44ec-89a1-68c17fa6d4c9",
+      "email": "senator.james.kaufman@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/f6cd7b64-a3f3-44ec-89a1-68c17fa6d4c9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:08Z",
+      "id": "ocd-person/f6cd7b64-a3f3-44ec-89a1-68c17fa6d4c9",
+      "phone": "907-465-4949",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kau",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kau",
+      "address": "Capitol Room 510, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=kau"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4949",
+          "fax": null,
+          "address": "Capitol Room 510, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_9d56634b-f2d0-43fe-b20e-ed2465b0ad9c": {
+      "displayName": "Jamie Allard",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "23",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/ALR.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/9d56634b-f2d0-43fe-b20e-ed2465b0ad9c",
+      "email": "representative.jamie.allard@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/9d56634b-f2d0-43fe-b20e-ed2465b0ad9c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:26Z",
+      "id": "ocd-person/9d56634b-f2d0-43fe-b20e-ed2465b0ad9c",
+      "phone": "907-465-2995",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=alr",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=alr",
+      "address": "Capitol Room 415, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=alr"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2995",
+          "fax": null,
+          "address": "Capitol Room 415, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_b2eaa848-d651-4521-9abb-21b68da5d5c6": {
+      "displayName": "Jeremy Bynum",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "1",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/BYN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/b2eaa848-d651-4521-9abb-21b68da5d5c6",
+      "email": "representative.jeremy.bynum@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/b2eaa848-d651-4521-9abb-21b68da5d5c6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:28Z",
+      "id": "ocd-person/b2eaa848-d651-4521-9abb-21b68da5d5c6",
+      "phone": "907-465-3824",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=byn",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=byn",
+      "address": "Capitol Room 400, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=byn"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3824",
+          "fax": null,
+          "address": "Capitol Room 400, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_e14b5980-9a38-4420-8903-70738802edf6": {
+      "displayName": "Jesse Bjorkman",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "D",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/BJK.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e14b5980-9a38-4420-8903-70738802edf6",
+      "email": "senator.jesse.bjorkman@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e14b5980-9a38-4420-8903-70738802edf6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:00Z",
+      "id": "ocd-person/e14b5980-9a38-4420-8903-70738802edf6",
+      "phone": "907-465-2828",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=bjk",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=bjk",
+      "address": "Capitol Room 427, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=bjk"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2828",
+          "fax": null,
+          "address": "Capitol Room 427, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_1ae3974e-660d-4526-b351-fff9b689b51a": {
+      "displayName": "Jesse Kiehl",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "B",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/KIE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1ae3974e-660d-4526-b351-fff9b689b51a",
+      "email": "senator.jesse.kiehl@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1ae3974e-660d-4526-b351-fff9b689b51a"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:11Z",
+      "id": "ocd-person/1ae3974e-660d-4526-b351-fff9b689b51a",
+      "phone": "907-465-4947",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kie",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kie",
+      "address": "Capitol Room 514, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=kie"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4947",
+          "fax": null,
+          "address": "Capitol Room 514, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_a5fc1d39-03f4-427f-9266-8baf789b6ac6": {
+      "displayName": "Jubilee Underwood",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "27",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/UND.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a5fc1d39-03f4-427f-9266-8baf789b6ac6",
+      "email": "representative.jubilee.underwood@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a5fc1d39-03f4-427f-9266-8baf789b6ac6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:17Z",
+      "id": "ocd-person/a5fc1d39-03f4-427f-9266-8baf789b6ac6",
+      "phone": "907-465-2186",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=und",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=und",
+      "address": "Capitol Room 112, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=und"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2186",
+          "fax": null,
+          "address": "Capitol Room 112, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_a66f1539-56d3-458c-8ac0-3aff6907a69d": {
+      "displayName": "Julie Coulombe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "11",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/COU.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a66f1539-56d3-458c-8ac0-3aff6907a69d",
+      "email": "representative.julie.coulombe@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a66f1539-56d3-458c-8ac0-3aff6907a69d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:32Z",
+      "id": "ocd-person/a66f1539-56d3-458c-8ac0-3aff6907a69d",
+      "phone": "907-465-3879",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cou",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cou",
+      "address": "Capitol Room 420, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=cou"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3879",
+          "fax": null,
+          "address": "Capitol Room 420, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_722ec3e9-7e0d-4dda-bf19-11d873df7031": {
+      "displayName": "Justin Ruffridge",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "7",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/RUF.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/722ec3e9-7e0d-4dda-bf19-11d873df7031",
+      "email": "representative.justin.ruffridge@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/722ec3e9-7e0d-4dda-bf19-11d873df7031"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:05Z",
+      "id": "ocd-person/722ec3e9-7e0d-4dda-bf19-11d873df7031",
+      "phone": "907-465-2693",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ruf",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=ruf",
+      "address": "Capitol Room 424, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=ruf"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2693",
+          "fax": null,
+          "address": "Capitol Room 424, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_ddad148b-d8ed-4eff-826d-3861709eb500": {
+      "displayName": "Kelly Merrick",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "L",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/MRR.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ddad148b-d8ed-4eff-826d-3861709eb500",
+      "email": "senator.kelly.merrick@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ddad148b-d8ed-4eff-826d-3861709eb500"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:12Z",
+      "id": "ocd-person/ddad148b-d8ed-4eff-826d-3861709eb500",
+      "phone": "907-465-3777",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mrr",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mrr",
+      "address": "Capitol Room 504, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=mrr"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3777",
+          "fax": null,
+          "address": "Capitol Room 504, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_0160c6d2-4090-4143-8e23-f8501501bdd0": {
+      "displayName": "Kevin McCabe",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "30",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/MCA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0160c6d2-4090-4143-8e23-f8501501bdd0",
+      "email": "representative.kevin.mccabe@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0160c6d2-4090-4143-8e23-f8501501bdd0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:55Z",
+      "id": "ocd-person/0160c6d2-4090-4143-8e23-f8501501bdd0",
+      "phone": "907-465-2679",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mca",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=mca",
+      "address": "Capitol Room 13, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=mca"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2679",
+          "fax": null,
+          "address": "Capitol Room 13, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_a669e6fd-ba4c-42db-b2e8-079600a60f58": {
+      "displayName": "Ky Holland",
+      "party": "Nonpartisan",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "9",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/HLA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/a669e6fd-ba4c-42db-b2e8-079600a60f58",
+      "email": "representative.ky.holland@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/a669e6fd-ba4c-42db-b2e8-079600a60f58"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:50Z",
+      "id": "ocd-person/a669e6fd-ba4c-42db-b2e8-079600a60f58",
+      "phone": "907-465-4945",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hla",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hla",
+      "address": "Capitol Room 418, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=hla"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4945",
+          "fax": null,
+          "address": "Capitol Room 418, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_c66c309d-1612-4eab-863c-59e34b643e2c": {
+      "displayName": "Löki Tobin",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "I",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/TOB.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c66c309d-1612-4eab-863c-59e34b643e2c",
+      "email": "senator.loki.tobin@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c66c309d-1612-4eab-863c-59e34b643e2c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:11Z",
+      "id": "ocd-person/c66c309d-1612-4eab-863c-59e34b643e2c"
+    },
+    "ocd-person_2d74c456-7818-42bc-a284-63026fbbfc56": {
+      "displayName": "Louise Stutes",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "5",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/STS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56",
+      "email": "representative.louise.stutes@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:14Z",
+      "id": "ocd-person/2d74c456-7818-42bc-a284-63026fbbfc56",
+      "phone": "907-465-2487",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=sts",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=sts",
+      "address": "Capitol Room 216, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=sts"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2487",
+          "fax": null,
+          "address": "Capitol Room 216, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_e187d603-9202-4f64-80b0-6366702aec11": {
+      "displayName": "Lyman Hoffman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "S",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/HOF.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e187d603-9202-4f64-80b0-6366702aec11",
+      "email": "senator.lyman.hoffman@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e187d603-9202-4f64-80b0-6366702aec11"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:06Z",
+      "id": "ocd-person/e187d603-9202-4f64-80b0-6366702aec11",
+      "phone": "907-465-4453",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hof",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hof",
+      "address": "Capitol Room 518, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=hof"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4453",
+          "fax": null,
+          "address": "Capitol Room 518, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_0b2d5ec3-c1b2-4b09-8444-144c92125cc4": {
+      "displayName": "Matt Claman",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "H",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/CLA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/0b2d5ec3-c1b2-4b09-8444-144c92125cc4",
+      "email": "senator.matt.claman@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/0b2d5ec3-c1b2-4b09-8444-144c92125cc4"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:02Z",
+      "id": "ocd-person/0b2d5ec3-c1b2-4b09-8444-144c92125cc4",
+      "phone": "907-465-4919",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cla",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cla",
+      "address": "Capitol Room 429, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=cla"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4919",
+          "fax": null,
+          "address": "Capitol Room 429, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_5ef3ef20-0fd1-41a3-be56-7844d169bba8": {
+      "displayName": "Maxine Dibert",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "31",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/DIB.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5ef3ef20-0fd1-41a3-be56-7844d169bba8",
+      "email": "representative.maxine.dibert@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5ef3ef20-0fd1-41a3-be56-7844d169bba8"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:33Z",
+      "id": "ocd-person/5ef3ef20-0fd1-41a3-be56-7844d169bba8",
+      "phone": "907-465-2138",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=dib",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=dib",
+      "address": "Capitol Room 126, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=dib"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2138",
+          "fax": null,
+          "address": "Capitol Room 126, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_aea19844-4572-4086-9462-e50ad3ff4b76": {
+      "displayName": "Mia Costello",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "15",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/cos.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/aea19844-4572-4086-9462-e50ad3ff4b76",
+      "email": "representative.mia.costello@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/aea19844-4572-4086-9462-e50ad3ff4b76"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:30Z",
+      "id": "ocd-person/aea19844-4572-4086-9462-e50ad3ff4b76",
+      "phone": "907-465-4993",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cos",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=cos",
+      "address": "Capitol Room 421, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=cos"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4993",
+          "fax": null,
+          "address": "Capitol Room 421, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_c50de9c3-90a3-4c6d-9003-50e12c6c5246": {
+      "displayName": "Mike Cronk",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "R",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/CRN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c50de9c3-90a3-4c6d-9003-50e12c6c5246",
+      "email": "senator.mike.cronk@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c50de9c3-90a3-4c6d-9003-50e12c6c5246"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:16:59Z",
+      "id": "ocd-person/c50de9c3-90a3-4c6d-9003-50e12c6c5246",
+      "phone": "907-465-4527",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=crn",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=crn",
+      "address": "Capitol Room 11, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=crn"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4527",
+          "fax": null,
+          "address": "Capitol Room 11, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_3f4670ef-c5b7-4a5b-bd91-9f8605a0affa": {
+      "displayName": "Mike Prax",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "33",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/PRA.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/3f4670ef-c5b7-4a5b-bd91-9f8605a0affa",
+      "email": "representative.mike.prax@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/3f4670ef-c5b7-4a5b-bd91-9f8605a0affa"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:03Z",
+      "id": "ocd-person/3f4670ef-c5b7-4a5b-bd91-9f8605a0affa",
+      "phone": "907-465-4797",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=pra",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=pra",
+      "address": "Capitol Room 428, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=pra"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4797",
+          "fax": null,
+          "address": "Capitol Room 428, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_14f39e67-1604-4eb4-8000-99c699f196a0": {
+      "displayName": "Neal Foster",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "39",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/FON.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/14f39e67-1604-4eb4-8000-99c699f196a0",
+      "email": "representative.neal.foster@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/14f39e67-1604-4eb4-8000-99c699f196a0"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:39Z",
+      "id": "ocd-person/14f39e67-1604-4eb4-8000-99c699f196a0",
+      "phone": "907-465-3789",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=fon",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=fon",
+      "address": "Capitol Room 511, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=fon"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3789",
+          "fax": null,
+          "address": "Capitol Room 511, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_1454451c-f821-4b6d-903e-07bef45ab0de": {
+      "displayName": "Nellie Jimmie",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "38",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/JIM.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/1454451c-f821-4b6d-903e-07bef45ab0de",
+      "email": "representative.nellie.unangiq.jimmie@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/1454451c-f821-4b6d-903e-07bef45ab0de"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:51Z",
+      "id": "ocd-person/1454451c-f821-4b6d-903e-07bef45ab0de",
+      "phone": "907-465-4942",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=jim",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=jim",
+      "address": "Capitol Room 513, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=jim"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4942",
+          "fax": null,
+          "address": "Capitol Room 513, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_5637be3f-7a59-48cc-8f8a-ad7a8bac8ee9": {
+      "displayName": "Rebecca Himschoot",
+      "party": "Independent",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "2",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/HMS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/5637be3f-7a59-48cc-8f8a-ad7a8bac8ee9",
+      "email": "representative.rebecca.himschoot@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/5637be3f-7a59-48cc-8f8a-ad7a8bac8ee9"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:49Z",
+      "id": "ocd-person/5637be3f-7a59-48cc-8f8a-ad7a8bac8ee9",
+      "phone": "907-465-3732",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hms",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hms",
+      "address": "Capitol Room 411, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=hms"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3732",
+          "fax": null,
+          "address": "Capitol Room 411, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_82334f7b-8119-4494-bf3e-a7ddb09536bd": {
+      "displayName": "Rob Yundt",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "N",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": null,
+      "bioguide": null,
+      "openstatesId": "ocd-person/82334f7b-8119-4494-bf3e-a7ddb09536bd",
+      "email": "senator.robert.yundt@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/82334f7b-8119-4494-bf3e-a7ddb09536bd"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:11Z",
+      "id": "ocd-person/82334f7b-8119-4494-bf3e-a7ddb09536bd"
+    },
+    "ocd-person_697cb834-6aa1-44f1-9c6e-9cf57ad30774": {
+      "displayName": "Robb Myers",
+      "party": "Republican",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "Q",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/MYE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/697cb834-6aa1-44f1-9c6e-9cf57ad30774",
+      "email": "senator.robert.myers@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/697cb834-6aa1-44f1-9c6e-9cf57ad30774"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:08:11Z",
+      "id": "ocd-person/697cb834-6aa1-44f1-9c6e-9cf57ad30774"
+    },
+    "ocd-person_c3b004d2-d62a-45de-a212-382396a20b59": {
+      "displayName": "Robyn Frier",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "40",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/BUR.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c3b004d2-d62a-45de-a212-382396a20b59",
+      "email": "representative.robyn.frier@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c3b004d2-d62a-45de-a212-382396a20b59"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:41Z",
+      "id": "ocd-person/c3b004d2-d62a-45de-a212-382396a20b59",
+      "phone": "907-465-3473",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=frb",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=frb",
+      "address": "Capitol Room 108, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=frb"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3473",
+          "fax": null,
+          "address": "Capitol Room 108, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_6cec7228-ed13-47f6-b896-59f927789f6d": {
+      "displayName": "Sara Hannan",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "4",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/HNN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6cec7228-ed13-47f6-b896-59f927789f6d",
+      "email": "representative.sara.hannan@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6cec7228-ed13-47f6-b896-59f927789f6d"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:47Z",
+      "id": "ocd-person/6cec7228-ed13-47f6-b896-59f927789f6d",
+      "phone": "907-465-4766",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hnn",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=hnn",
+      "address": "Capitol Room 501, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=hnn"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-4766",
+          "fax": null,
+          "address": "Capitol Room 501, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_e8756722-e9e9-4246-95e3-13019cb3bd50": {
+      "displayName": "Sarah Vance",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "6",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/VAN.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/e8756722-e9e9-4246-95e3-13019cb3bd50",
+      "email": "representative.sarah.vance@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/e8756722-e9e9-4246-95e3-13019cb3bd50"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:18Z",
+      "id": "ocd-person/e8756722-e9e9-4246-95e3-13019cb3bd50",
+      "phone": "907-465-2689",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=van",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=van",
+      "address": "Capitol Room 114, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=van"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2689",
+          "fax": null,
+          "address": "Capitol Room 114, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_53f7b86b-ce31-4199-86ef-f566ae9aa02c": {
+      "displayName": "Scott Kawasaki",
+      "party": "Democratic",
+      "chamber": "upper",
+      "jurisdictionId": "us-ak",
+      "district": "P",
+      "roleTitle": "State Senator",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/KAW.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/53f7b86b-ce31-4199-86ef-f566ae9aa02c",
+      "email": "senator.scott.kawasaki@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/53f7b86b-ce31-4199-86ef-f566ae9aa02c"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:09Z",
+      "id": "ocd-person/53f7b86b-ce31-4199-86ef-f566ae9aa02c",
+      "phone": "907-465-3466",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kaw",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=kaw",
+      "address": "Capitol Room 119, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=kaw"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3466",
+          "fax": null,
+          "address": "Capitol Room 119, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_6692f2e6-2ad5-4b9c-a3f5-a0243c087064": {
+      "displayName": "Steve St. Clair",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "26",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/STC.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/6692f2e6-2ad5-4b9c-a3f5-a0243c087064",
+      "email": "representative.steve.st.clair@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/6692f2e6-2ad5-4b9c-a3f5-a0243c087064"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:09Z",
+      "id": "ocd-person/6692f2e6-2ad5-4b9c-a3f5-a0243c087064",
+      "phone": "907-465-3743",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=stc",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=stc",
+      "address": "Capitol Room 110, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=stc"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3743",
+          "fax": null,
+          "address": "Capitol Room 110, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_132c5970-0ed3-4a8c-baa9-2917196daedb": {
+      "displayName": "Ted Eischeid",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "22",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/EIS.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/132c5970-0ed3-4a8c-baa9-2917196daedb",
+      "email": "representative.ted.eischeid@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/132c5970-0ed3-4a8c-baa9-2917196daedb"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:35Z",
+      "id": "ocd-person/132c5970-0ed3-4a8c-baa9-2917196daedb",
+      "phone": "907-465-2095",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=eis",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=eis",
+      "address": "Capitol Room 412, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=eis"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2095",
+          "fax": null,
+          "address": "Capitol Room 412, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_ede005ce-9d29-4b8e-8b24-b2136d05edf6": {
+      "displayName": "Will Stapp",
+      "party": "Republican",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "32",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/SPP.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/ede005ce-9d29-4b8e-8b24-b2136d05edf6",
+      "email": "representative.will.stapp@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/ede005ce-9d29-4b8e-8b24-b2136d05edf6"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:18:11Z",
+      "id": "ocd-person/ede005ce-9d29-4b8e-8b24-b2136d05edf6",
+      "phone": "907-465-3004",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=spp",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=spp",
+      "address": "Capitol Room 500, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=spp"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-3004",
+          "fax": null,
+          "address": "Capitol Room 500, Juneau AK, 99801"
+        }
+      ]
+    },
+    "ocd-person_c1d170a4-d099-43cb-b7e5-5a9db63ae716": {
+      "displayName": "Zack Fields",
+      "party": "Democratic",
+      "chamber": "lower",
+      "jurisdictionId": "us-ak",
+      "district": "17",
+      "roleTitle": "State Representative",
+      "isCurrent": true,
+      "photoURL": "https://akleg.gov/images/legislators/450x600/FIE.jpg",
+      "bioguide": null,
+      "openstatesId": "ocd-person/c1d170a4-d099-43cb-b7e5-5a9db63ae716",
+      "email": "representative.zack.fields@akleg.gov",
+      "capitolPhone": null,
+      "capitolAddress": null,
+      "ids": {
+        "openstates": "ocd-person/c1d170a4-d099-43cb-b7e5-5a9db63ae716"
+      },
+      "source": {
+        "kind": "openstates/people-csv",
+        "url": "https://data.openstates.org/people/current/ak.csv"
+      },
+      "updatedAt": "2026-11-30T04:17:38Z",
+      "id": "ocd-person/c1d170a4-d099-43cb-b7e5-5a9db63ae716",
+      "phone": "907-465-2647",
+      "capitolUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=fie",
+      "sourceUrl": "https://www.akleg.gov/basis/Member/Detail/34?code=fie",
+      "address": "Capitol Room 24, Juneau AK, 99801",
+      "profileUrls": [
+        {
+          "label": "Alaska Legislature",
+          "url": "https://www.akleg.gov/basis/Member/Detail/34?code=fie"
+        }
+      ],
+      "offices": [
+        {
+          "name": "Capitol Office",
+          "classification": "capitol",
+          "phone": "907-465-2647",
+          "fax": null,
+          "address": "Capitol Room 24, Juneau AK, 99801"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "pack-fresh-skip",
+    "count": 60,
+    "capitolScrape": null,
+    "capitolApi": {
+      "jid": "us-ak",
+      "enabled": true,
+      "alaska": {
+        "directoryRows": 60,
+        "matched": 56,
+        "updated": 56,
+        "detailsFetched": 56,
+        "error": null,
+        "budget": {
+          "budget": 80,
+          "used": 58,
+          "remaining": 22,
+          "skippedBudget": 0,
+          "minIntervalS": 1.5
+        }
+      }
+    }
+  }
+}
