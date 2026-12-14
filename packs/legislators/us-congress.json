@@ -1,6 +1,6 @@
 {
   "jurisdictionId": "us-congress",
-  "generatedAt": "2026-12-14T05:19:12Z",
+  "generatedAt": "2026-12-14T05:20:20Z",
   "count": 539,
   "legislators": {
     "C000127": {
@@ -25,7 +25,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000367": {
       "displayName": "Amy Klobuchar",
@@ -49,7 +49,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000033": {
       "displayName": "Bernard Sanders",
@@ -73,7 +73,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000802": {
       "displayName": "Sheldon Whitehouse",
@@ -97,7 +97,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001261": {
       "displayName": "John Barrasso",
@@ -121,7 +121,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000437": {
       "displayName": "Roger F. Wicker",
@@ -145,7 +145,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001035": {
       "displayName": "Susan M. Collins",
@@ -169,7 +169,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001056": {
       "displayName": "John Cornyn",
@@ -193,7 +193,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000563": {
       "displayName": "Richard J. Durbin",
@@ -217,7 +217,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000355": {
       "displayName": "Mitch McConnell",
@@ -241,7 +241,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001176": {
       "displayName": "Jeff Merkley",
@@ -265,7 +265,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000122": {
       "displayName": "Jack Reed",
@@ -289,7 +289,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000584": {
       "displayName": "James E. Risch",
@@ -313,7 +313,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001181": {
       "displayName": "Jeanne Shaheen",
@@ -337,7 +337,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000805": {
       "displayName": "Mark R. Warner",
@@ -361,7 +361,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000555": {
       "displayName": "Kirsten E. Gillibrand",
@@ -385,7 +385,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001088": {
       "displayName": "Christopher A. Coons",
@@ -409,7 +409,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000055": {
       "displayName": "Robert B. Aderholt",
@@ -432,7 +432,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001230": {
       "displayName": "Tammy Baldwin",
@@ -456,7 +456,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001267": {
       "displayName": "Michael F. Bennet",
@@ -480,7 +480,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001257": {
       "displayName": "Gus M. Bilirakis",
@@ -503,7 +503,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B000490": {
       "displayName": "Sanford D. Bishop, Jr.",
@@ -526,7 +526,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001243": {
       "displayName": "Marsha Blackburn",
@@ -550,7 +550,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001277": {
       "displayName": "Richard Blumenthal",
@@ -574,7 +574,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001236": {
       "displayName": "John Boozman",
@@ -598,7 +598,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001260": {
       "displayName": "Vern Buchanan",
@@ -621,7 +621,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C000059": {
       "displayName": "Ken Calvert",
@@ -644,7 +644,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001047": {
       "displayName": "Shelley Moore Capito",
@@ -668,7 +668,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001072": {
       "displayName": "André Carson",
@@ -691,7 +691,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001051": {
       "displayName": "John R. Carter",
@@ -714,7 +714,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001075": {
       "displayName": "Bill Cassidy",
@@ -738,7 +738,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001066": {
       "displayName": "Kathy Castor",
@@ -761,7 +761,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001080": {
       "displayName": "Judy Chu",
@@ -784,7 +784,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001067": {
       "displayName": "Yvette D. Clarke",
@@ -807,7 +807,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001061": {
       "displayName": "Emanuel Cleaver",
@@ -830,7 +830,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C000537": {
       "displayName": "James E. Clyburn",
@@ -853,7 +853,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001068": {
       "displayName": "Steve Cohen",
@@ -876,7 +876,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001053": {
       "displayName": "Tom Cole",
@@ -899,7 +899,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001059": {
       "displayName": "Jim Costa",
@@ -922,7 +922,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001069": {
       "displayName": "Joe Courtney",
@@ -945,7 +945,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C000880": {
       "displayName": "Mike Crapo",
@@ -969,7 +969,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001087": {
       "displayName": "Eric A. \"Rick\" Crawford",
@@ -992,7 +992,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001063": {
       "displayName": "Henry Cuellar",
@@ -1015,7 +1015,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000096": {
       "displayName": "Danny K. Davis",
@@ -1038,7 +1038,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000197": {
       "displayName": "Diana DeGette",
@@ -1061,7 +1061,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000216": {
       "displayName": "Rosa L. DeLauro",
@@ -1084,7 +1084,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000616": {
       "displayName": "Scott DesJarlais",
@@ -1107,7 +1107,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000600": {
       "displayName": "Mario Diaz-Balart",
@@ -1130,7 +1130,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000399": {
       "displayName": "Lloyd Doggett",
@@ -1153,7 +1153,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000459": {
       "displayName": "Charles J. \"Chuck\" Fleischmann",
@@ -1176,7 +1176,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000450": {
       "displayName": "Virginia Foxx",
@@ -1199,7 +1199,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000559": {
       "displayName": "John Garamendi",
@@ -1222,7 +1222,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000565": {
       "displayName": "Paul A. Gosar",
@@ -1245,7 +1245,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000386": {
       "displayName": "Chuck Grassley",
@@ -1269,7 +1269,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000546": {
       "displayName": "Sam Graves",
@@ -1292,7 +1292,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000553": {
       "displayName": "Al Green",
@@ -1315,7 +1315,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000568": {
       "displayName": "H. Morgan Griffith",
@@ -1338,7 +1338,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000558": {
       "displayName": "Brett Guthrie",
@@ -1361,7 +1361,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001052": {
       "displayName": "Andy Harris",
@@ -1384,7 +1384,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001046": {
       "displayName": "Martin Heinrich",
@@ -1408,7 +1408,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001047": {
       "displayName": "James A. Himes",
@@ -1431,7 +1431,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001042": {
       "displayName": "Mazie K. Hirono",
@@ -1455,7 +1455,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001061": {
       "displayName": "John Hoeven",
@@ -1479,7 +1479,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H000874": {
       "displayName": "Steny H. Hoyer",
@@ -1502,7 +1502,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001058": {
       "displayName": "Bill Huizenga",
@@ -1525,7 +1525,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000288": {
       "displayName": "Henry C. \"Hank\" Johnson, Jr.",
@@ -1548,7 +1548,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000293": {
       "displayName": "Ron Johnson",
@@ -1572,7 +1572,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000289": {
       "displayName": "Jim Jordan",
@@ -1595,7 +1595,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000009": {
       "displayName": "Marcy Kaptur",
@@ -1618,7 +1618,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000375": {
       "displayName": "William R. Keating",
@@ -1641,7 +1641,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000376": {
       "displayName": "Mike Kelly",
@@ -1664,7 +1664,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000575": {
       "displayName": "James Lankford",
@@ -1688,7 +1688,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000560": {
       "displayName": "Rick Larsen",
@@ -1711,7 +1711,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000557": {
       "displayName": "John B. Larson",
@@ -1734,7 +1734,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000566": {
       "displayName": "Robert E. Latta",
@@ -1757,7 +1757,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000577": {
       "displayName": "Mike Lee",
@@ -1781,7 +1781,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000397": {
       "displayName": "Zoe Lofgren",
@@ -1804,7 +1804,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000491": {
       "displayName": "Frank D. Lucas",
@@ -1827,7 +1827,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000570": {
       "displayName": "Ben Ray Luján",
@@ -1851,7 +1851,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000562": {
       "displayName": "Stephen F. Lynch",
@@ -1874,7 +1874,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000133": {
       "displayName": "Edward J. Markey",
@@ -1898,7 +1898,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001163": {
       "displayName": "Doris O. Matsui",
@@ -1921,7 +1921,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001157": {
       "displayName": "Michael T. McCaul",
@@ -1944,7 +1944,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001177": {
       "displayName": "Tom McClintock",
@@ -1967,7 +1967,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001143": {
       "displayName": "Betty McCollum",
@@ -1990,7 +1990,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000312": {
       "displayName": "James P. McGovern",
@@ -2013,7 +2013,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001137": {
       "displayName": "Gregory W. Meeks",
@@ -2036,7 +2036,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001160": {
       "displayName": "Gwen Moore",
@@ -2059,7 +2059,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000934": {
       "displayName": "Jerry Moran",
@@ -2083,7 +2083,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001153": {
       "displayName": "Lisa Murkowski",
@@ -2107,7 +2107,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001169": {
       "displayName": "Christopher Murphy",
@@ -2131,7 +2131,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001111": {
       "displayName": "Patty Murray",
@@ -2155,7 +2155,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000002": {
       "displayName": "Jerrold Nadler",
@@ -2178,7 +2178,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000015": {
       "displayName": "Richard E. Neal",
@@ -2201,7 +2201,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000147": {
       "displayName": "Eleanor Holmes Norton",
@@ -2224,7 +2224,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000034": {
       "displayName": "Frank Pallone, Jr.",
@@ -2247,7 +2247,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000603": {
       "displayName": "Rand Paul",
@@ -2271,7 +2271,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000197": {
       "displayName": "Nancy Pelosi",
@@ -2294,7 +2294,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000595": {
       "displayName": "Gary C. Peters",
@@ -2318,7 +2318,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000597": {
       "displayName": "Chellie Pingree",
@@ -2341,7 +2341,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "Q000023": {
       "displayName": "Mike Quigley",
@@ -2364,7 +2364,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000395": {
       "displayName": "Harold Rogers",
@@ -2387,7 +2387,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000575": {
       "displayName": "Mike Rogers",
@@ -2410,7 +2410,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001176": {
       "displayName": "Steve Scalise",
@@ -2433,7 +2433,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001145": {
       "displayName": "Janice D. Schakowsky",
@@ -2456,7 +2456,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001150": {
       "displayName": "Adam B. Schiff",
@@ -2480,7 +2480,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000148": {
       "displayName": "Charles E. Schumer",
@@ -2504,7 +2504,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001183": {
       "displayName": "David Schweikert",
@@ -2527,7 +2527,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001189": {
       "displayName": "Austin Scott",
@@ -2550,7 +2550,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000185": {
       "displayName": "Robert C. \"Bobby\" Scott",
@@ -2573,7 +2573,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001184": {
       "displayName": "Tim Scott",
@@ -2597,7 +2597,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001185": {
       "displayName": "Terri A. Sewell",
@@ -2620,7 +2620,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000344": {
       "displayName": "Brad Sherman",
@@ -2643,7 +2643,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001148": {
       "displayName": "Michael K. Simpson",
@@ -2666,7 +2666,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000510": {
       "displayName": "Adam Smith",
@@ -2689,7 +2689,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001172": {
       "displayName": "Adrian Smith",
@@ -2712,7 +2712,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000522": {
       "displayName": "Christopher H. Smith",
@@ -2735,7 +2735,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001156": {
       "displayName": "Linda T. Sánchez",
@@ -2758,7 +2758,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000193": {
       "displayName": "Bennie G. Thompson",
@@ -2781,7 +2781,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000460": {
       "displayName": "Mike Thompson",
@@ -2804,7 +2804,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000467": {
       "displayName": "Glenn Thompson",
@@ -2827,7 +2827,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000250": {
       "displayName": "John Thune",
@@ -2851,7 +2851,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000469": {
       "displayName": "Paul Tonko",
@@ -2874,7 +2874,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000463": {
       "displayName": "Michael R. Turner",
@@ -2897,7 +2897,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000128": {
       "displayName": "Chris Van Hollen",
@@ -2921,7 +2921,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000081": {
       "displayName": "Nydia M. Velázquez",
@@ -2944,7 +2944,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000798": {
       "displayName": "Tim Walberg",
@@ -2967,7 +2967,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000797": {
       "displayName": "Debbie Wasserman Schultz",
@@ -2990,7 +2990,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000187": {
       "displayName": "Maxine Waters",
@@ -3013,7 +3013,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000806": {
       "displayName": "Daniel Webster",
@@ -3036,7 +3036,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000800": {
       "displayName": "Peter Welch",
@@ -3060,7 +3060,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000795": {
       "displayName": "Joe Wilson",
@@ -3083,7 +3083,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000808": {
       "displayName": "Frederica S. Wilson",
@@ -3106,7 +3106,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000804": {
       "displayName": "Robert J. Wittman",
@@ -3129,7 +3129,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000809": {
       "displayName": "Steve Womack",
@@ -3152,7 +3152,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000779": {
       "displayName": "Ron Wyden",
@@ -3176,7 +3176,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "Y000064": {
       "displayName": "Todd Young",
@@ -3200,7 +3200,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000369": {
       "displayName": "Mark E. Amodei",
@@ -3223,7 +3223,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001278": {
       "displayName": "Suzanne Bonamici",
@@ -3246,7 +3246,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000617": {
       "displayName": "Suzan K. DelBene",
@@ -3269,7 +3269,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001184": {
       "displayName": "Thomas Massie",
@@ -3292,7 +3292,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001194": {
       "displayName": "Brian Schatz",
@@ -3316,7 +3316,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000454": {
       "displayName": "Bill Foster",
@@ -3339,7 +3339,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000468": {
       "displayName": "Dina Titus",
@@ -3362,7 +3362,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001095": {
       "displayName": "Tom Cotton",
@@ -3386,7 +3386,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001068": {
       "displayName": "Jared Huffman",
@@ -3409,7 +3409,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001287": {
       "displayName": "Ami Bera",
@@ -3432,7 +3432,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001285": {
       "displayName": "Julia Brownley",
@@ -3455,7 +3455,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000599": {
       "displayName": "Raul Ruiz",
@@ -3478,7 +3478,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000472": {
       "displayName": "Mark Takano",
@@ -3501,7 +3501,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000130": {
       "displayName": "Juan Vargas",
@@ -3524,7 +3524,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000608": {
       "displayName": "Scott H. Peters",
@@ -3547,7 +3547,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000462": {
       "displayName": "Lois Frankel",
@@ -3570,7 +3570,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000622": {
       "displayName": "Tammy Duckworth",
@@ -3594,7 +3594,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001282": {
       "displayName": "Andy Barr",
@@ -3617,7 +3617,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000817": {
       "displayName": "Elizabeth Warren",
@@ -3641,7 +3641,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000383": {
       "displayName": "Angus S. King, Jr.",
@@ -3665,7 +3665,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000812": {
       "displayName": "Ann Wagner",
@@ -3688,7 +3688,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000618": {
       "displayName": "Steve Daines",
@@ -3712,7 +3712,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001067": {
       "displayName": "Richard Hudson",
@@ -3735,7 +3735,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001096": {
       "displayName": "Kevin Cramer",
@@ -3759,7 +3759,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000463": {
       "displayName": "Deb Fischer",
@@ -3783,7 +3783,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001188": {
       "displayName": "Grace Meng",
@@ -3806,7 +3806,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000294": {
       "displayName": "Hakeem S. Jeffries",
@@ -3829,7 +3829,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001281": {
       "displayName": "Joyce Beatty",
@@ -3852,7 +3852,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000295": {
       "displayName": "David P. Joyce",
@@ -3875,7 +3875,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000605": {
       "displayName": "Scott Perry",
@@ -3898,7 +3898,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001098": {
       "displayName": "Ted Cruz",
@@ -3922,7 +3922,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000814": {
       "displayName": "Randy K. Weber, Sr.",
@@ -3945,7 +3945,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001091": {
       "displayName": "Joaquin Castro",
@@ -3968,7 +3968,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000816": {
       "displayName": "Roger Williams",
@@ -3991,7 +3991,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000131": {
       "displayName": "Marc A. Veasey",
@@ -4014,7 +4014,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000384": {
       "displayName": "Tim Kaine",
@@ -4038,7 +4038,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000607": {
       "displayName": "Mark Pocan",
@@ -4061,7 +4061,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000385": {
       "displayName": "Robin L. Kelly",
@@ -4084,7 +4084,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001195": {
       "displayName": "Jason Smith",
@@ -4107,7 +4107,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001288": {
       "displayName": "Cory A. Booker",
@@ -4131,7 +4131,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001101": {
       "displayName": "Katherine M. Clark",
@@ -4154,7 +4154,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000188": {
       "displayName": "Donald Norcross",
@@ -4177,7 +4177,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000370": {
       "displayName": "Alma S. Adams",
@@ -4200,7 +4200,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000609": {
       "displayName": "Gary J. Palmer",
@@ -4223,7 +4223,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001072": {
       "displayName": "J. French Hill",
@@ -4246,7 +4246,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000821": {
       "displayName": "Bruce Westerman",
@@ -4269,7 +4269,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000574": {
       "displayName": "Ruben Gallego",
@@ -4293,7 +4293,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000623": {
       "displayName": "Mark DeSaulnier",
@@ -4316,7 +4316,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000371": {
       "displayName": "Pete Aguilar",
@@ -4339,7 +4339,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000582": {
       "displayName": "Ted Lieu",
@@ -4362,7 +4362,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000474": {
       "displayName": "Norma J. Torres",
@@ -4385,7 +4385,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001103": {
       "displayName": "Earl L. \"Buddy\" Carter",
@@ -4408,7 +4408,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000583": {
       "displayName": "Barry Loudermilk",
@@ -4431,7 +4431,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000372": {
       "displayName": "Rick W. Allen",
@@ -4454,7 +4454,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001295": {
       "displayName": "Mike Bost",
@@ -4477,7 +4477,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001196": {
       "displayName": "Seth Moulton",
@@ -4500,7 +4500,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001194": {
       "displayName": "John R. Moolenaar",
@@ -4523,7 +4523,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000624": {
       "displayName": "Debbie Dingell",
@@ -4546,7 +4546,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000294": {
       "displayName": "Tom Emmer",
@@ -4569,7 +4569,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000603": {
       "displayName": "David Rouzer",
@@ -4592,7 +4592,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000822": {
       "displayName": "Bonnie Watson Coleman",
@@ -4615,7 +4615,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001196": {
       "displayName": "Elise M. Stefanik",
@@ -4638,7 +4638,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001296": {
       "displayName": "Brendan F. Boyle",
@@ -4661,7 +4661,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001291": {
       "displayName": "Brian Babin",
@@ -4684,7 +4684,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001292": {
       "displayName": "Donald S. Beyer, Jr.",
@@ -4707,7 +4707,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000610": {
       "displayName": "Stacey E. Plaskett",
@@ -4730,7 +4730,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000189": {
       "displayName": "Dan Newhouse",
@@ -4753,7 +4753,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000576": {
       "displayName": "Glenn Grothman",
@@ -4776,7 +4776,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000600": {
       "displayName": "Aumua Amata Coleman Radewagen",
@@ -4799,7 +4799,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001198": {
       "displayName": "Dan Sullivan",
@@ -4823,7 +4823,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000295": {
       "displayName": "Joni Ernst",
@@ -4847,7 +4847,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000476": {
       "displayName": "Thom Tillis",
@@ -4871,7 +4871,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000605": {
       "displayName": "Mike Rounds",
@@ -4895,7 +4895,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000388": {
       "displayName": "Trent Kelly",
@@ -4918,7 +4918,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000585": {
       "displayName": "Darin LaHood",
@@ -4941,7 +4941,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000626": {
       "displayName": "Warren Davidson",
@@ -4964,7 +4964,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001108": {
       "displayName": "James Comer",
@@ -4987,7 +4987,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000296": {
       "displayName": "Dwight Evans",
@@ -5010,7 +5010,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000393": {
       "displayName": "John Kennedy",
@@ -5034,7 +5034,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001076": {
       "displayName": "Margaret Wood Hassan",
@@ -5058,7 +5058,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001113": {
       "displayName": "Catherine Cortez Masto",
@@ -5082,7 +5082,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001190": {
       "displayName": "Bradley Scott Schneider",
@@ -5105,7 +5105,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001302": {
       "displayName": "Andy Biggs",
@@ -5128,7 +5128,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000389": {
       "displayName": "Ro Khanna",
@@ -5151,7 +5151,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000613": {
       "displayName": "Jimmy Panetta",
@@ -5174,7 +5174,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001112": {
       "displayName": "Salud O. Carbajal",
@@ -5197,7 +5197,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001300": {
       "displayName": "Nanette Diaz Barragán",
@@ -5220,7 +5220,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001110": {
       "displayName": "J. Luis Correa",
@@ -5243,7 +5243,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001303": {
       "displayName": "Lisa Blunt Rochester",
@@ -5267,7 +5267,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000628": {
       "displayName": "Neal P. Dunn",
@@ -5290,7 +5290,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000609": {
       "displayName": "John H. Rutherford",
@@ -5313,7 +5313,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001200": {
       "displayName": "Darren Soto",
@@ -5336,7 +5336,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001199": {
       "displayName": "Brian J. Mast",
@@ -5359,7 +5359,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000391": {
       "displayName": "Raja Krishnamoorthi",
@@ -5382,7 +5382,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001299": {
       "displayName": "Jim Banks",
@@ -5406,7 +5406,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001198": {
       "displayName": "Roger Marshall",
@@ -5430,7 +5430,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001077": {
       "displayName": "Clay Higgins",
@@ -5453,7 +5453,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000299": {
       "displayName": "Mike Johnson",
@@ -5476,7 +5476,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000606": {
       "displayName": "Jamie Raskin",
@@ -5499,7 +5499,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001301": {
       "displayName": "Jack Bergman",
@@ -5522,7 +5522,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001305": {
       "displayName": "Ted Budd",
@@ -5546,7 +5546,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001298": {
       "displayName": "Don Bacon",
@@ -5569,7 +5569,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000583": {
       "displayName": "Josh Gottheimer",
@@ -5592,7 +5592,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000608": {
       "displayName": "Jacky Rosen",
@@ -5616,7 +5616,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000297": {
       "displayName": "Adriano Espaillat",
@@ -5639,7 +5639,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000466": {
       "displayName": "Brian K. Fitzpatrick",
@@ -5662,7 +5662,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001199": {
       "displayName": "Lloyd Smucker",
@@ -5685,7 +5685,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000392": {
       "displayName": "David Kustoff",
@@ -5708,7 +5708,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000581": {
       "displayName": "Vicente Gonzalez",
@@ -5731,7 +5731,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000375": {
       "displayName": "Jodey C. Arrington",
@@ -5754,7 +5754,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000298": {
       "displayName": "Pramila Jayapal",
@@ -5777,7 +5777,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000298": {
       "displayName": "Ron Estes",
@@ -5800,7 +5800,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000190": {
       "displayName": "Ralph Norman",
@@ -5823,7 +5823,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000585": {
       "displayName": "Jimmy Gomez",
@@ -5846,7 +5846,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001114": {
       "displayName": "John R. Curtis",
@@ -5870,7 +5870,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001203": {
       "displayName": "Tina Smith",
@@ -5894,7 +5894,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001079": {
       "displayName": "Cindy Hyde-Smith",
@@ -5918,7 +5918,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001115": {
       "displayName": "Michael Cloud",
@@ -5941,7 +5941,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001306": {
       "displayName": "Troy Balderson",
@@ -5964,7 +5964,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001082": {
       "displayName": "Kevin Hern",
@@ -5988,7 +5988,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001206": {
       "displayName": "Joseph D. Morelle",
@@ -6011,7 +6011,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001205": {
       "displayName": "Mary Gay Scanlon",
@@ -6034,7 +6034,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001055": {
       "displayName": "Ed Case",
@@ -6057,7 +6057,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001066": {
       "displayName": "Steven Horsford",
@@ -6080,7 +6080,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001211": {
       "displayName": "Greg Stanton",
@@ -6103,7 +6103,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001090": {
       "displayName": "Josh Harder",
@@ -6126,7 +6126,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000593": {
       "displayName": "Mike Levin",
@@ -6149,7 +6149,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000191": {
       "displayName": "Joe Neguse",
@@ -6172,7 +6172,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001121": {
       "displayName": "Jason Crow",
@@ -6195,7 +6195,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001081": {
       "displayName": "Jahana Hayes",
@@ -6218,7 +6218,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001214": {
       "displayName": "W. Gregory Steube",
@@ -6241,7 +6241,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001208": {
       "displayName": "Lucy McBath",
@@ -6264,7 +6264,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000469": {
       "displayName": "Russ Fulcher",
@@ -6287,7 +6287,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000586": {
       "displayName": "Jesús G. \"Chuy\" García",
@@ -6310,7 +6310,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001117": {
       "displayName": "Sean Casten",
@@ -6333,7 +6333,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "U000040": {
       "displayName": "Lauren Underwood",
@@ -6356,7 +6356,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001307": {
       "displayName": "James R. Baird",
@@ -6379,7 +6379,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000629": {
       "displayName": "Sharice Davids",
@@ -6402,7 +6402,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000482": {
       "displayName": "Lori Trahan",
@@ -6425,7 +6425,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000617": {
       "displayName": "Ayanna Pressley",
@@ -6448,7 +6448,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001208": {
       "displayName": "Elissa Slotkin",
@@ -6472,7 +6472,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001215": {
       "displayName": "Haley M. Stevens",
@@ -6495,7 +6495,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000481": {
       "displayName": "Rashida Tlaib",
@@ -6518,7 +6518,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001119": {
       "displayName": "Angie Craig",
@@ -6541,7 +6541,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000173": {
       "displayName": "Ilhan Omar",
@@ -6564,7 +6564,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001212": {
       "displayName": "Pete Stauber",
@@ -6587,7 +6587,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000591": {
       "displayName": "Michael Guest",
@@ -6610,7 +6610,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000614": {
       "displayName": "Chris Pappas",
@@ -6633,7 +6633,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000133": {
       "displayName": "Jefferson Van Drew",
@@ -6656,7 +6656,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000394": {
       "displayName": "Andy Kim",
@@ -6680,7 +6680,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000590": {
       "displayName": "Susie Lee",
@@ -6703,7 +6703,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000172": {
       "displayName": "Alexandria Ocasio-Cortez",
@@ -6726,7 +6726,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000631": {
       "displayName": "Madeleine Dean",
@@ -6749,7 +6749,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001085": {
       "displayName": "Chrissy Houlahan",
@@ -6772,7 +6772,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001204": {
       "displayName": "Daniel Meuser",
@@ -6795,7 +6795,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000302": {
       "displayName": "John Joyce",
@@ -6818,7 +6818,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000610": {
       "displayName": "Guy Reschenthaler",
@@ -6841,7 +6841,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000480": {
       "displayName": "William R. Timmons IV",
@@ -6864,7 +6864,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000301": {
       "displayName": "Dusty Johnson",
@@ -6887,7 +6887,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001309": {
       "displayName": "Tim Burchett",
@@ -6910,7 +6910,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000612": {
       "displayName": "John W. Rose",
@@ -6933,7 +6933,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001120": {
       "displayName": "Dan Crenshaw",
@@ -6956,7 +6956,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000589": {
       "displayName": "Lance Gooden",
@@ -6979,7 +6979,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000468": {
       "displayName": "Lizzie Fletcher",
@@ -7002,7 +7002,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000299": {
       "displayName": "Veronica Escobar",
@@ -7025,7 +7025,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000614": {
       "displayName": "Chip Roy",
@@ -7048,7 +7048,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000587": {
       "displayName": "Sylvia R. Garcia",
@@ -7071,7 +7071,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001118": {
       "displayName": "Ben Cline",
@@ -7094,7 +7094,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001216": {
       "displayName": "Kim Schrier",
@@ -7117,7 +7117,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001213": {
       "displayName": "Bryan Steil",
@@ -7140,7 +7140,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001205": {
       "displayName": "Carol D. Miller",
@@ -7163,7 +7163,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001217": {
       "displayName": "Rick Scott",
@@ -7187,7 +7187,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001089": {
       "displayName": "Josh Hawley",
@@ -7211,7 +7211,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000592": {
       "displayName": "Jared F. Golden",
@@ -7234,7 +7234,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001210": {
       "displayName": "Gregory F. Murphy",
@@ -7257,7 +7257,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000687": {
       "displayName": "Kweisi Mfume",
@@ -7280,7 +7280,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000165": {
       "displayName": "Thomas P. Tiffany",
@@ -7303,7 +7303,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000377": {
       "displayName": "Mark Kelly",
@@ -7327,7 +7327,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000571": {
       "displayName": "Cynthia M. Lummis",
@@ -7351,7 +7351,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "I000056": {
       "displayName": "Darrell Issa",
@@ -7374,7 +7374,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000250": {
       "displayName": "Pete Sessions",
@@ -7397,7 +7397,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000129": {
       "displayName": "David G. Valadao",
@@ -7420,7 +7420,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000278": {
       "displayName": "Tommy Tuberville",
@@ -7444,7 +7444,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H000273": {
       "displayName": "John W. Hickenlooper",
@@ -7468,7 +7468,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H000601": {
       "displayName": "Bill Hagerty",
@@ -7492,7 +7492,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001212": {
       "displayName": "Barry Moore",
@@ -7515,7 +7515,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000019": {
       "displayName": "Jay Obernolte",
@@ -7538,7 +7538,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000397": {
       "displayName": "Young Kim",
@@ -7561,7 +7561,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000305": {
       "displayName": "Sara Jacobs",
@@ -7584,7 +7584,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B000825": {
       "displayName": "Lauren Boebert",
@@ -7607,7 +7607,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001039": {
       "displayName": "Kat Cammack",
@@ -7630,7 +7630,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000472": {
       "displayName": "Scott Franklin",
@@ -7653,7 +7653,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000032": {
       "displayName": "Byron Donalds",
@@ -7676,7 +7676,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000593": {
       "displayName": "Carlos A. Gimenez",
@@ -7699,7 +7699,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000168": {
       "displayName": "Maria Elvira Salazar",
@@ -7722,7 +7722,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000788": {
       "displayName": "Nikema Williams",
@@ -7745,7 +7745,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001116": {
       "displayName": "Andrew S. Clyde",
@@ -7768,7 +7768,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001091": {
       "displayName": "Ashley Hinson",
@@ -7791,7 +7791,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001215": {
       "displayName": "Mariannette Miller-Meeks",
@@ -7814,7 +7814,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000446": {
       "displayName": "Randy Feenstra",
@@ -7837,7 +7837,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001211": {
       "displayName": "Mary E. Miller",
@@ -7860,7 +7860,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001214": {
       "displayName": "Frank J. Mrvan",
@@ -7883,7 +7883,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S000929": {
       "displayName": "Victoria Spartz",
@@ -7906,7 +7906,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000871": {
       "displayName": "Tracey Mann",
@@ -7929,7 +7929,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000148": {
       "displayName": "Jake Auchincloss",
@@ -7952,7 +7952,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001136": {
       "displayName": "Lisa C. McClain",
@@ -7975,7 +7975,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000470": {
       "displayName": "Michelle Fischbach",
@@ -7998,7 +7998,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000305": {
       "displayName": "Deborah K. Ross",
@@ -8021,7 +8021,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000273": {
       "displayName": "Teresa Leger Fernandez",
@@ -8044,7 +8044,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000597": {
       "displayName": "Andrew R. Garbarino",
@@ -8067,7 +8067,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000317": {
       "displayName": "Nicole Malliotakis",
@@ -8090,7 +8090,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000486": {
       "displayName": "Ritchie Torres",
@@ -8113,7 +8113,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B000740": {
       "displayName": "Stephanie I. Bice",
@@ -8136,7 +8136,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B000668": {
       "displayName": "Cliff Bentz",
@@ -8159,7 +8159,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M000194": {
       "displayName": "Nancy Mace",
@@ -8182,7 +8182,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001086": {
       "displayName": "Diana Harshbarger",
@@ -8205,7 +8205,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000246": {
       "displayName": "Pat Fallon",
@@ -8228,7 +8228,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000048": {
       "displayName": "August Pfluger",
@@ -8251,7 +8251,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000304": {
       "displayName": "Ronny Jackson",
@@ -8274,7 +8274,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000026": {
       "displayName": "Troy E. Nehls",
@@ -8297,7 +8297,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000134": {
       "displayName": "Beth Van Duyne",
@@ -8320,7 +8320,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001213": {
       "displayName": "Blake D. Moore",
@@ -8343,7 +8343,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000086": {
       "displayName": "Burgess Owens",
@@ -8366,7 +8366,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001159": {
       "displayName": "Marilyn Strickland",
@@ -8389,7 +8389,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000471": {
       "displayName": "Scott Fitzgerald",
@@ -8412,7 +8412,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000145": {
       "displayName": "Alex Padilla",
@@ -8436,7 +8436,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000174": {
       "displayName": "Jon Ossoff",
@@ -8460,7 +8460,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000790": {
       "displayName": "Raphael G. Warnock",
@@ -8484,7 +8484,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000478": {
       "displayName": "Claudia Tenney",
@@ -8507,7 +8507,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000595": {
       "displayName": "Julia Letlow",
@@ -8530,7 +8530,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001125": {
       "displayName": "Troy A. Carter",
@@ -8553,7 +8553,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001218": {
       "displayName": "Melanie A. Stansbury",
@@ -8576,7 +8576,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000071": {
       "displayName": "Jake Ellzey",
@@ -8599,7 +8599,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001313": {
       "displayName": "Shontel M. Brown",
@@ -8622,7 +8622,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001126": {
       "displayName": "Mike Carey",
@@ -8645,7 +8645,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000474": {
       "displayName": "Mike Flood",
@@ -8668,7 +8668,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000475": {
       "displayName": "Brad Finstad",
@@ -8691,7 +8691,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000579": {
       "displayName": "Patrick Ryan",
@@ -8714,7 +8714,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "Y000067": {
       "displayName": "Rudy Yakym III",
@@ -8737,7 +8737,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "Z000018": {
       "displayName": "Ryan K. Zinke",
@@ -8760,7 +8760,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001319": {
       "displayName": "Katie Boyd Britt",
@@ -8784,7 +8784,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001227": {
       "displayName": "Eric Schmitt",
@@ -8808,7 +8808,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000479": {
       "displayName": "John Fetterman",
@@ -8832,7 +8832,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001220": {
       "displayName": "Dale W. Strong",
@@ -8855,7 +8855,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001132": {
       "displayName": "Elijah Crane",
@@ -8878,7 +8878,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001133": {
       "displayName": "Juan Ciscomani",
@@ -8901,7 +8901,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000401": {
       "displayName": "Kevin Kiley",
@@ -8924,7 +8924,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001225": {
       "displayName": "Kevin Mullin",
@@ -8947,7 +8947,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000400": {
       "displayName": "Sydney Kamlager-Dove",
@@ -8970,7 +8970,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000598": {
       "displayName": "Robert Garcia",
@@ -8993,7 +8993,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000620": {
       "displayName": "Brittany Pettersen",
@@ -9016,7 +9016,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001314": {
       "displayName": "Aaron Bean",
@@ -9039,7 +9039,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001216": {
       "displayName": "Cory Mills",
@@ -9062,7 +9062,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000476": {
       "displayName": "Maxwell Frost",
@@ -9085,7 +9085,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000596": {
       "displayName": "Anna Paulina Luna",
@@ -9108,7 +9108,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000597": {
       "displayName": "Laurel M. Lee",
@@ -9131,7 +9131,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001217": {
       "displayName": "Jared Moskowitz",
@@ -9154,7 +9154,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001218": {
       "displayName": "Richard McCormick",
@@ -9177,7 +9177,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001129": {
       "displayName": "Mike Collins",
@@ -9200,7 +9200,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001219": {
       "displayName": "James C. Moylan",
@@ -9223,7 +9223,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000487": {
       "displayName": "Jill N. Tokuda",
@@ -9246,7 +9246,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "N000193": {
       "displayName": "Zachary Nunn",
@@ -9269,7 +9269,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000309": {
       "displayName": "Jonathan L. Jackson",
@@ -9292,7 +9292,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000617": {
       "displayName": "Delia C. Ramirez",
@@ -9315,7 +9315,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001315": {
       "displayName": "Nikki Budzinski",
@@ -9338,7 +9338,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001225": {
       "displayName": "Eric Sorensen",
@@ -9361,7 +9361,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001093": {
       "displayName": "Erin Houchin",
@@ -9384,7 +9384,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001220": {
       "displayName": "Morgan McGarvey",
@@ -9407,7 +9407,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "I000058": {
       "displayName": "Glenn Ivey",
@@ -9430,7 +9430,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001221": {
       "displayName": "Hillary J. Scholten",
@@ -9453,7 +9453,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000307": {
       "displayName": "John James",
@@ -9476,7 +9476,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000488": {
       "displayName": "Shri Thanedar",
@@ -9499,7 +9499,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000379": {
       "displayName": "Mark Alford",
@@ -9522,7 +9522,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001316": {
       "displayName": "Eric Burlison",
@@ -9545,7 +9545,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000235": {
       "displayName": "Mike Ezell",
@@ -9568,7 +9568,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000230": {
       "displayName": "Donald G. Davis",
@@ -9591,7 +9591,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000477": {
       "displayName": "Valerie P. Foushee",
@@ -9614,7 +9614,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000246": {
       "displayName": "Chuck Edwards",
@@ -9637,7 +9637,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000398": {
       "displayName": "Thomas H. Kean, Jr.",
@@ -9660,7 +9660,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001226": {
       "displayName": "Robert Menendez",
@@ -9683,7 +9683,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000136": {
       "displayName": "Gabe Vasquez",
@@ -9706,7 +9706,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000598": {
       "displayName": "Nick LaLota",
@@ -9729,7 +9729,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000599": {
       "displayName": "Daniel S. Goldman",
@@ -9752,7 +9752,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000599": {
       "displayName": "Michael Lawler",
@@ -9775,7 +9775,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000600": {
       "displayName": "Nicholas A. Langworthy",
@@ -9798,7 +9798,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000601": {
       "displayName": "Greg Landsman",
@@ -9821,7 +9821,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001222": {
       "displayName": "Max L. Miller",
@@ -9844,7 +9844,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001223": {
       "displayName": "Emilia Strong Sykes",
@@ -9867,7 +9867,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001317": {
       "displayName": "Josh Brecheen",
@@ -9890,7 +9890,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001094": {
       "displayName": "Val T. Hoyle",
@@ -9913,7 +9913,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001226": {
       "displayName": "Andrea Salinas",
@@ -9936,7 +9936,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000602": {
       "displayName": "Summer L. Lee",
@@ -9959,7 +9959,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000530": {
       "displayName": "Christopher R. Deluzio",
@@ -9982,7 +9982,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001223": {
       "displayName": "Seth Magaziner",
@@ -10005,7 +10005,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000478": {
       "displayName": "Russell Fry",
@@ -10028,7 +10028,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000175": {
       "displayName": "Andrew Ogles",
@@ -10051,7 +10051,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001224": {
       "displayName": "Nathaniel Moran",
@@ -10074,7 +10074,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001224": {
       "displayName": "Keith Self",
@@ -10097,7 +10097,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000603": {
       "displayName": "Morgan Luttrell",
@@ -10120,7 +10120,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000594": {
       "displayName": "Monica De La Cruz",
@@ -10143,7 +10143,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001130": {
       "displayName": "Jasmine Crockett",
@@ -10166,7 +10166,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001131": {
       "displayName": "Greg Casar",
@@ -10189,7 +10189,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001095": {
       "displayName": "Wesley Hunt",
@@ -10212,7 +10212,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000399": {
       "displayName": "Jennifer A. Kiggans",
@@ -10235,7 +10235,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001318": {
       "displayName": "Becca Balint",
@@ -10258,7 +10258,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000600": {
       "displayName": "Marie Gluesenkamp Perez",
@@ -10281,7 +10281,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000135": {
       "displayName": "Derrick Van Orden",
@@ -10304,7 +10304,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001096": {
       "displayName": "Harriet M. Hageman",
@@ -10327,7 +10327,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000618": {
       "displayName": "Pete Ricketts",
@@ -10351,7 +10351,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001227": {
       "displayName": "Jennifer L. McClellan",
@@ -10374,7 +10374,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000380": {
       "displayName": "Gabe Amo",
@@ -10397,7 +10397,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001228": {
       "displayName": "Celeste Maloy",
@@ -10420,7 +10420,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001201": {
       "displayName": "Thomas R. Suozzi",
@@ -10443,7 +10443,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000402": {
       "displayName": "Timothy M. Kennedy",
@@ -10466,7 +10466,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000480": {
       "displayName": "Vince Fong",
@@ -10489,7 +10489,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000619": {
       "displayName": "Michael A. Rulli",
@@ -10512,7 +10512,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001229": {
       "displayName": "LaMonica McIver",
@@ -10535,7 +10535,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000829": {
       "displayName": "Tony Wied",
@@ -10558,7 +10558,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000110": {
       "displayName": "Cleo Fields",
@@ -10581,7 +10581,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001188": {
       "displayName": "Marlin A. Stutzman",
@@ -10604,7 +10604,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001123": {
       "displayName": "Gilbert Ray Cisneros, Jr.",
@@ -10627,7 +10627,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000382": {
       "displayName": "Angela D. Alsobrooks",
@@ -10651,7 +10651,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001232": {
       "displayName": "Tim Sheehy",
@@ -10675,7 +10675,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001242": {
       "displayName": "Bernie Moreno",
@@ -10699,7 +10699,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001243": {
       "displayName": "David McCormick",
@@ -10723,7 +10723,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001323": {
       "displayName": "Nicholas J. Begich III",
@@ -10746,7 +10746,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000481": {
       "displayName": "Shomari Figures",
@@ -10769,7 +10769,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "A000381": {
       "displayName": "Yassamin Ansari",
@@ -10792,7 +10792,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001098": {
       "displayName": "Abraham J. Hamadeh",
@@ -10815,7 +10815,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001231": {
       "displayName": "Lateefah Simon",
@@ -10838,7 +10838,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000605": {
       "displayName": "Adam Gray",
@@ -10861,7 +10861,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000607": {
       "displayName": "Sam T. Liccardo",
@@ -10884,7 +10884,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000830": {
       "displayName": "George Whitesides",
@@ -10907,7 +10907,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000620": {
       "displayName": "Luz M. Rivas",
@@ -10930,7 +10930,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000483": {
       "displayName": "Laura Friedman",
@@ -10953,7 +10953,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000491": {
       "displayName": "Derek Tran",
@@ -10976,7 +10976,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001241": {
       "displayName": "Dave Min",
@@ -10999,7 +10999,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001100": {
       "displayName": "Jeff Hurd",
@@ -11022,7 +11022,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001137": {
       "displayName": "Jeff Crank",
@@ -11045,7 +11045,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000300": {
       "displayName": "Gabe Evans",
@@ -11068,7 +11068,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001238": {
       "displayName": "Sarah McBride",
@@ -11091,7 +11091,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001099": {
       "displayName": "Mike Haridopolos",
@@ -11114,7 +11114,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000311": {
       "displayName": "Brian Jack",
@@ -11137,7 +11137,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001229": {
       "displayName": "Jefferson Shreve",
@@ -11160,7 +11160,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001233": {
       "displayName": "Mark B. Messmer",
@@ -11183,7 +11183,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001228": {
       "displayName": "Derek Schmidt",
@@ -11206,7 +11206,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000176": {
       "displayName": "Johnny Olszewski, Jr.",
@@ -11229,7 +11229,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "E000301": {
       "displayName": "Sarah Elfreth",
@@ -11252,7 +11252,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001232": {
       "displayName": "April McClain Delaney",
@@ -11275,7 +11275,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001321": {
       "displayName": "Tom Barrett",
@@ -11298,7 +11298,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001237": {
       "displayName": "Kristen McDonald Rivet",
@@ -11321,7 +11321,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001234": {
       "displayName": "Kelly Morrison",
@@ -11344,7 +11344,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001324": {
       "displayName": "Wesley Bell",
@@ -11367,7 +11367,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "O000177": {
       "displayName": "Robert F. Onder, Jr.",
@@ -11390,7 +11390,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000404": {
       "displayName": "Kimberlyn King-Hinds",
@@ -11412,7 +11412,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000634": {
       "displayName": "Troy Downing",
@@ -11435,7 +11435,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001240": {
       "displayName": "Addison P. McDowell",
@@ -11458,7 +11458,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001102": {
       "displayName": "Mark Harris",
@@ -11481,7 +11481,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001101": {
       "displayName": "Pat Harrigan",
@@ -11504,7 +11504,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000405": {
       "displayName": "Brad Knott",
@@ -11527,7 +11527,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001236": {
       "displayName": "Tim Moore",
@@ -11550,7 +11550,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000482": {
       "displayName": "Julie Fedorchak",
@@ -11573,7 +11573,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000604": {
       "displayName": "Maggie Goodlander",
@@ -11596,7 +11596,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "C001136": {
       "displayName": "Herbert C. Conaway, Jr.",
@@ -11619,7 +11619,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000621": {
       "displayName": "Nellie Pou",
@@ -11642,7 +11642,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000602": {
       "displayName": "Laura Gillen",
@@ -11665,7 +11665,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "L000606": {
       "displayName": "George Latimer",
@@ -11688,7 +11688,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000622": {
       "displayName": "Josh Riley",
@@ -11711,7 +11711,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001231": {
       "displayName": "John W. Mannion",
@@ -11734,7 +11734,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000490": {
       "displayName": "David J. Taylor",
@@ -11757,7 +11757,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "D000635": {
       "displayName": "Maxine Dexter",
@@ -11780,7 +11780,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001326": {
       "displayName": "Janelle S. Bynum",
@@ -11803,7 +11803,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001230": {
       "displayName": "Ryan Mackenzie",
@@ -11826,7 +11826,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001327": {
       "displayName": "Robert P. Bresnahan, Jr.",
@@ -11849,7 +11849,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001103": {
       "displayName": "Pablo José Hernández",
@@ -11872,7 +11872,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001325": {
       "displayName": "Sheri Biggs",
@@ -11895,7 +11895,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000601": {
       "displayName": "Craig A. Goldman",
@@ -11918,7 +11918,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000603": {
       "displayName": "Brandon Gill",
@@ -11941,7 +11941,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000310": {
       "displayName": "Julie Johnson",
@@ -11964,7 +11964,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "K000403": {
       "displayName": "Mike Kennedy",
@@ -11987,7 +11987,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001239": {
       "displayName": "John J. McGuire III",
@@ -12010,7 +12010,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000138": {
       "displayName": "Eugene Simon Vindman",
@@ -12033,7 +12033,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "S001230": {
       "displayName": "Suhas Subramanyam",
@@ -12056,7 +12056,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001322": {
       "displayName": "Michael Baumgartner",
@@ -12079,7 +12079,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "R000621": {
       "displayName": "Emily Randall",
@@ -12102,7 +12102,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001235": {
       "displayName": "Riley M. Moore",
@@ -12125,7 +12125,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "J000312": {
       "displayName": "James C. Justice",
@@ -12149,7 +12149,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "H001104": {
       "displayName": "Jon Husted",
@@ -12172,7 +12172,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001244": {
       "displayName": "Ashley Moody",
@@ -12195,7 +12195,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "P000622": {
       "displayName": "Jimmy Patronis",
@@ -12217,7 +12217,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000484": {
       "displayName": "Randy Fine",
@@ -12239,7 +12239,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000831": {
       "displayName": "James R. Walkinshaw",
@@ -12261,7 +12261,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000606": {
       "displayName": "Adelita S. Grijalva",
@@ -12283,7 +12283,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "V000139": {
       "displayName": "Matt Van Epps",
@@ -12305,7 +12305,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001245": {
       "displayName": "Christian D. Menefee",
@@ -12327,7 +12327,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "F000485": {
       "displayName": "Clay Fuller",
@@ -12349,7 +12349,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "M001246": {
       "displayName": "Analilia Mejia",
@@ -12371,7 +12371,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000607": {
       "displayName": "James Gallagher",
@@ -12392,7 +12392,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "G000608": {
       "displayName": "Darline Graham",
@@ -12415,7 +12415,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "B001328": {
       "displayName": "Everton Blair Jr.",
@@ -12437,7 +12437,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "W000832": {
       "displayName": "Aisha Wahab",
@@ -12459,7 +12459,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     },
     "T000493": {
       "displayName": "Mark Tedford",
@@ -12481,7 +12481,7 @@
         "kind": "unitedstates/congress-legislators",
         "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json"
       },
-      "updatedAt": "2026-12-14T05:19:12Z"
+      "updatedAt": "2026-12-14T05:20:20Z"
     }
   },
   "meta": {
@@ -12492,6 +12492,6 @@
       "legislators": 539,
       "skipped": 0
     },
-    "lastSuccessAt": "2026-12-14T05:19:12Z"
+    "lastSuccessAt": "2026-12-14T05:20:20Z"
   }
 }
