@@ -1,0 +1,896 @@
+{
+  "version": 1,
+  "batchSize": 2,
+  "order": [
+    "us-congress",
+    "us-al",
+    "us-ak",
+    "us-az",
+    "us-ar",
+    "us-ca",
+    "us-co",
+    "us-ct",
+    "us-de",
+    "us-fl",
+    "us-ga",
+    "us-hi",
+    "us-id",
+    "us-il",
+    "us-in",
+    "us-ia",
+    "us-ks",
+    "us-ky",
+    "us-la",
+    "us-me",
+    "us-md",
+    "us-ma",
+    "us-mi",
+    "us-mn",
+    "us-ms",
+    "us-mo",
+    "us-mt",
+    "us-ne",
+    "us-nv",
+    "us-nh",
+    "us-nj",
+    "us-nm",
+    "us-ny",
+    "us-nc",
+    "us-nd",
+    "us-oh",
+    "us-ok",
+    "us-or",
+    "us-pa",
+    "us-ri",
+    "us-sc",
+    "us-sd",
+    "us-tn",
+    "us-tx",
+    "us-ut",
+    "us-vt",
+    "us-va",
+    "us-wa",
+    "us-wv",
+    "us-wi",
+    "us-wy",
+    "us-dc"
+  ],
+  "cursor": 0,
+  "cycle": 0,
+  "updatedAt": "2026-12-14T05:19:17Z",
+  "jurisdictions": {
+    "us-congress": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": "119",
+      "federalBillOffset": {
+        "hr": 115,
+        "s": 115
+      },
+      "lastPeopleAt": "2026-12-14T05:19:12Z",
+      "lastBillsAt": "2026-12-14T05:19:17Z",
+      "packSHA": {
+        "legislators": "774f3884841e34a0f039efca3b908249005709009143cc11881a9e8d62c28b8a"
+      },
+      "errors": []
+    },
+    "us-al": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "9eb990baa16d267b976ee81459ac7def882deae62434f5e51737a455c6b1d561"
+      },
+      "errors": []
+    },
+    "us-ak": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "754bc98a3a88245496492a61c39f6c047e3e56baa3d5a4c26196bb9049992eff"
+      },
+      "errors": []
+    },
+    "us-az": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "77ae28fb02ef4054e30c0b7db9ec192a8d0187089425e19dde5ba4bd53015a38"
+      },
+      "errors": []
+    },
+    "us-ar": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "ebf28d49eeb15e03b8046bc6ff86cfc0a0b100ff63443802c4ac3a48c81039fa"
+      },
+      "errors": []
+    },
+    "us-ca": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "37eb81d61bb32b1e1a433ac3414d9d8c166fc432b43ca21841cd092e7a38e904"
+      },
+      "errors": []
+    },
+    "us-co": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "e3f0f9c3c0fda2dcea0230c3f848a3fdd2407fd6fce7f8e726e306391c4dc2d7"
+      },
+      "errors": []
+    },
+    "us-ct": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "9987fa6a65b7a5ca373dfec00454cf8b9995d90d4352a8549da41e4b36dd24b0"
+      },
+      "errors": []
+    },
+    "us-de": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "1d2f4f35576d3036edea82462898f8f0ebebee29e96de8e2d7596b193e87af76"
+      },
+      "errors": []
+    },
+    "us-fl": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "9a254fbfcc2358fd42b1c888e735a1789c8cd956d4824416238204419e7f354e"
+      },
+      "errors": []
+    },
+    "us-ga": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "f61df7ad7b57158d08fe3db73665cb8fe5202abb26f2092be7e7e0fdf79e28d8"
+      },
+      "errors": []
+    },
+    "us-hi": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": "2026",
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": "2026-11-30T02:55:00Z",
+      "packSHA": {
+        "legislators": "356310b23a5032736ab99bfb772ac11fb6a59db325a7c66a41dfb339c8841432"
+      },
+      "errors": []
+    },
+    "us-id": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "9e5d67f4599a8c6a410d60b3a0177eb36ff98888ffb0bd95b72d39ab5accb5e3"
+      },
+      "errors": []
+    },
+    "us-il": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "d9c38026eada31f686b5c0a6a974705be7a6fb6010770777dde0604874875ffb"
+      },
+      "errors": []
+    },
+    "us-in": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "8f92dcb97de43046f93c0b09c03cda52cc3e45cd9d0f546671251b148c3e516c"
+      },
+      "errors": []
+    },
+    "us-ia": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "fba0703b86cf140d28baf8b7a7a8acd89de34e54af9f89fe25f13f0e413a52f2"
+      },
+      "errors": []
+    },
+    "us-ks": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "d398eb76b0f603ab18c272ee86c8180f91eda61f55be22a3c45a45856c313c11"
+      },
+      "errors": []
+    },
+    "us-ky": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "497b00f13177217e57ae96cfe23386e97434e39958f4815c0a7e5c73ee33a792"
+      },
+      "errors": []
+    },
+    "us-la": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "9d6c5c7d51099858f8dbacb6b14311c3242a01eca6e4bfc8bea20f070955bdf3"
+      },
+      "errors": []
+    },
+    "us-me": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "36406be03259df0f3a958a74adc04c09430aa401741357559dafa7fa7d251502"
+      },
+      "errors": []
+    },
+    "us-md": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "f048faf6cd46677af7a7ea08bbf6dc466b4e041fbc0e5f84694de1250981764f"
+      },
+      "errors": []
+    },
+    "us-ma": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "20547e5c7f458c95bcc81961fd8ee2078293eb4e6e4f60ec50aba386a5a4d0dc"
+      },
+      "errors": []
+    },
+    "us-mi": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "b18901b56373ad7a80581e16fff7718a48e29009986dddc54965aea6620566b6"
+      },
+      "errors": []
+    },
+    "us-mn": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "45b51fdfd586633066c55401c6c3dfcb16b08d46e469c3e4d52a993f6086de18"
+      },
+      "errors": []
+    },
+    "us-ms": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "bd658a74334de658be83ac3c424522c5e4113580973a5e5575dbb72930c77399"
+      },
+      "errors": []
+    },
+    "us-mo": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "a31eb5d0e9ff1d90ea229fe695025673f8c296f4d68c5e5d3ed2baf140b74231"
+      },
+      "errors": []
+    },
+    "us-mt": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "74bf56777e17b00fbc3d939affb78d58ebfb4e2dd961028972647933f2ce6c01"
+      },
+      "errors": []
+    },
+    "us-ne": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "1563d26343bcff1c05a091130377d5d27dab6c6b26c3870b58ba3e9c78d5cf32"
+      },
+      "errors": []
+    },
+    "us-nv": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "48ebf3d3d91f3200f34a3aa8ecabd48659c9b2ca67b4b6070b7b5d6e63c8028b"
+      },
+      "errors": []
+    },
+    "us-nh": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "93d1cda2ee3bffcc12cacf2d028037f47b387311027ed0b3a64bfcd388ca6fc8"
+      },
+      "errors": []
+    },
+    "us-nj": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "277ef252a97224c7315fe69450f3082525514c6bc3a9aaa74e1f14dcfd6e2af1"
+      },
+      "errors": []
+    },
+    "us-nm": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "c0c056b2fd40943cde5626972d5e8bc2789db2fae8f69085871ac847c4ed1fca"
+      },
+      "errors": []
+    },
+    "us-ny": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "97304ca775848e1362b565c29b616b4a2f6d12ee1b1f82afef876177eb2a0283"
+      },
+      "errors": []
+    },
+    "us-nc": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "730bcfe55665b75632e5bf296030a62e12f34981d2918c781fc29f52b2af7fed"
+      },
+      "errors": []
+    },
+    "us-nd": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "d25604bc100873066578222d760d7a069f76c5e0c042d9e48ae0a12b181a8f78"
+      },
+      "errors": []
+    },
+    "us-oh": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "fe772e2db2e8e9ef576de31425e977fc03ec60cf5b9d351fa828f10c5aca3287"
+      },
+      "errors": []
+    },
+    "us-ok": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "97aefc4b3019957ae5ade0a216376b63fe1ee90daebcbf82226faccab01e050e"
+      },
+      "errors": []
+    },
+    "us-or": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "1e556cfd7cc5c116a8f0660dcdcad6e9da799220d211ea3d0125f93ca49e7c60"
+      },
+      "errors": []
+    },
+    "us-pa": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "c722b4bf431e672a9490f60c445852767ea8507cde2ff02221796a074f8ac825"
+      },
+      "errors": []
+    },
+    "us-ri": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "5be5a50ec98b056b84d90b4d67f5b3461dcca06eac46673770be981d778cb0b6"
+      },
+      "errors": []
+    },
+    "us-sc": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "efd12bedd03f279ae7192fcfe3d68058ec671b01546a825348e4d6980a94783f"
+      },
+      "errors": []
+    },
+    "us-sd": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "fe02b8d391e884eb07cf3e953204df6992f4e30f45e993583f337ebf52596742"
+      },
+      "errors": []
+    },
+    "us-tn": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "09d5dc10c9377718cda59a74e4636b6638febc44b362a929ba43afd981b6bbbb"
+      },
+      "errors": []
+    },
+    "us-tx": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "cc94f899654f13ccf2c367071b5275c28f438de1637b1d9d053479d02f00a53f"
+      },
+      "errors": []
+    },
+    "us-ut": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "a8efefc227b86ac04bfd226865581d0fef7cac7a67aca8de9a9824baedb00356"
+      },
+      "errors": []
+    },
+    "us-vt": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:09Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "85b9900ad4dbf1bfeb9dc92363fb16093e5d8f0ebe3207ffda905cba9abf5791"
+      },
+      "errors": []
+    },
+    "us-va": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "b73f661e07dfbcf652748fe50f8f9eb90ed4dbd15c930e6731493a8ff575e25c"
+      },
+      "errors": []
+    },
+    "us-wa": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:09Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "018bf37dec7df3bc624324e982afe1a01edb60bcb6fd7430e1ceb066156fc171"
+      },
+      "errors": []
+    },
+    "us-wv": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:09Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "a08201c4e5505e7da09f79a4030a9dbb86531917bfea2829df02500e4166e38e"
+      },
+      "errors": []
+    },
+    "us-wi": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:09Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "aec754b862fd04e761a57a8d40d9696afbc3c46575d83f21b1589a63d6a289c2"
+      },
+      "errors": []
+    },
+    "us-wy": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:09Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "b556e157cd73c126c63c8d83def96a3811eded5092ea54bf992205fa89911261"
+      },
+      "errors": []
+    },
+    "us-dc": {
+      "peopleComplete": true,
+      "billsComplete": false,
+      "billsPage": 1,
+      "billsSession": null,
+      "federalBillOffset": {
+        "hr": 0,
+        "s": 0
+      },
+      "lastPeopleAt": "2026-12-14T05:19:08Z",
+      "lastBillsAt": null,
+      "packSHA": {
+        "legislators": "bb2185b084ad8dcd240fc0c8ace5cd0082e31de4d28200859654d067723bab61"
+      },
+      "errors": []
+    }
+  },
+  "lastBatch": null
+}
