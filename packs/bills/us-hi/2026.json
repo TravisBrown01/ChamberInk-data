@@ -1,8 +1,8 @@
 {
   "jurisdictionId": "us-hi",
   "session": "2026",
-  "generatedAt": "2026-11-30T02:55:00Z",
-  "count": 100,
+  "generatedAt": "2026-12-14T05:26:38Z",
+  "count": 120,
   "bills": {
     "ocd-bill_7b71e388-fa4c-42ed-8df2-93e1a42bdd05": {
       "jurisdictionId": "us-hi",
@@ -3128,8 +3128,8 @@
           ]
         }
       ],
-      "textPackRelPath": null,
-      "hasFullText": false,
+      "textPackRelPath": "packs/bills/us-hi/2026/text/ocd-bill_b12d647e-7d78-4b33-a51f-0706660c8728.json",
+      "hasFullText": true,
       "voteIds": [],
       "source": {
         "kind": "openstates/bills",
@@ -3137,7 +3137,8 @@
         "officialURL": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=851&year=2026"
       },
       "updatedAt": "2026-11-26T06:59:37.696485+00:00",
-      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=851&year=2026"
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=851&year=2026",
+      "textPreview": "SB851\n\n   SMA\n   SB\n   Ainoa Naniole\n   2\n   118\n   2006-05-09T21:15:00Z\n   2025-01-18T01:18:00Z\n   2025-01-18T01:18:00Z\n   8\n   867\n   5400\n   HB template, revision no. 00004\n   32220\n   153\n   38\n   6276\n   16.00\n\n   00004\n\n   Print\n   1\n\n   6 pt\n   0\n   0\n\n   false\n   false\n   false\n\n   EN-US\n   X-NONE\n   X-NONE\n\n /* Style Definitions */\n table.MsoNormalTable\n\t{mso-style-name:\"Table Normal\";\n\tmso-tstyle-rowband-size:0;\n\tmso-tstyle-colband-size:0;\n\tmso-style-noshow:yes;\n\tmso-style-priority:99;\n\tmso-style-parent:\"\";\n\tmso-padding-alt:0in 5.4pt 0in 5.4pt;\n\tmso-para-margin:0in;\n\tmso-pagination:widow-orphan;\n\tfont-size:10.0pt;\n\tfont-family:\"Times New Roman\",serif;}\n\n   THE SENATE\n\n   S.B. NO.\n\n   851\n\n   THIRTY-THIRD LEGISLATURE, 2025\n\n     \n\n   STATE OF HAWAII\n\n     \n\n      \n\n     \n\n      \n\n      \n      \n\n A BILL FOR AN ACT\n\n    \n\n    \n\n  relating\nto EMERGENCY response .\n\n   \n\n   \n\n BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF HAWAII:\n\n   \n\n   ����  SECTION 1. �  The\nlegislature finds that the opioid crisis in the State continues to take lives,\ndevastate families, and strain the State's health care system. �  I   n 2022, Hawaii recorded over two\nhundred eighty overdose deaths, reflecting an age-adjusted rate of 18.6 deaths\nper one hundred thousand people, a rate that continues to rise. �  Emergency departments across the State have reported\nincreasing opioid-related visits, with opioids surpassing stimulants and heroin\nas the leading cause of overdose-related emergency department visits in 2022.\n\n    ����  The\nlegislature further finds that emergency medical technicians (EMTs), including\nEMT-paramedics, are often the first responders during overdose emergencies.  � The State's current emergency response\nprotocols allows first responders to administer an opioid antagonist that\nreverses opioid overdoses. �  However,\nadministration of an opioid antagonist has unintended side effects that can\ncause acute withdrawal symptoms in individuals and lead to severe distress, refusal\nof further treatment, or increased risk of repeat overdoses.\n\n    ����  The\nlegislature additionally finds that the medication buprenorphine is proven to prevent\nwithdrawal symptoms that may discourage engagement with recovery services. �  The administration of buprenorphine after an\nopioid antagonist may reduce the risk of repeat overdoses and provide a bridge\nto treatment, significantly increasing the likelihood of long-term recovery. �\n\n    ����  The\nlegislature also finds that many other states have recognized the public health\nbenefits of using buprenorphine in their emergency medical services\nprotocols. �  In California, the EMS buprenorphine\nuse pilot program implemented in Contra Costa County allows paramedics to\nadminister buprenorphine to patients in the prehospital setting, with results\nshowing the administration of buprenorphine can effectively initiate opioid use\ndisorder treatment in the field. �  New\nMexico's EMS bridge program, which allows EMTs to administer buprenorphine in\nthe field, shows evidence that patients receiving buprenorphine were eighty per\ncent more likely to connect with addiction treatment services. �  Finally, Massachusetts and Rhode Island have\nenacted similar measures that allow certain first responders to administer\nbuprenorphine to individuals experiencing an opioid overdose, with each state\nreporting measurable declines in opioid overdose deaths and improved continuity\nof care.\n\n    ����  The\nlegislature believes that incorporating the administration of buprenorphine\ninto the State's emergency medical services protocols can:\n\n   ����  (1) �  Equip\nfirst responders with the tools to provide comprehensive, life-saving care;\n\n   ����  (2) �  Modernize\nthe State's emergency medical services protocols to algin with proven national\nmodels;\n\n   ����  (3) �  Treat\nopioid overdoses with the urgency and care they require; and\n\n   ����  (4) �  Reduce\nthe number of unnecessary visits to the emergency department and hospital\nreadmis"
     },
     "ocd-bill_cd09092d-1a79-4c6e-8c9f-928ee26ddf18": {
       "jurisdictionId": "us-hi",
@@ -3285,8 +3286,8 @@
           ]
         }
       ],
-      "textPackRelPath": null,
-      "hasFullText": false,
+      "textPackRelPath": "packs/bills/us-hi/2026/text/ocd-bill_cd09092d-1a79-4c6e-8c9f-928ee26ddf18.json",
+      "hasFullText": true,
       "voteIds": [],
       "source": {
         "kind": "openstates/bills",
@@ -3294,7 +3295,8 @@
         "officialURL": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=156&year=2026"
       },
       "updatedAt": "2026-11-26T06:59:37.090400+00:00",
-      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=156&year=2026"
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=156&year=2026",
+      "textPreview": "HB156\n\n   Jasmine Pontillas Dav�\n   SB.dotm\n   clerk3\n   2\n   0\n   2024-12-24T22:04:00Z\n   2025-01-15T01:30:00Z\n   2025-01-15T01:30:00Z\n   9\n   1225\n   7015\n   HB template, revision no. 00004\n   32552\n   179\n   35\n   8254\n   16.00\n\n   00004\n\n   Print\n   1\n\n   6 pt\n   0\n   0\n\n   false\n   false\n   false\n\n   EN-US\n   X-NONE\n   X-NONE\n\n /* Style Definitions */\n table.MsoNormalTable\n\t{mso-style-name:\"Table Normal\";\n\tmso-tstyle-rowband-size:0;\n\tmso-tstyle-colband-size:0;\n\tmso-style-noshow:yes;\n\tmso-style-priority:99;\n\tmso-style-parent:\"\";\n\tmso-padding-alt:0in 5.4pt 0in 5.4pt;\n\tmso-para-margin:0in;\n\tmso-pagination:widow-orphan;\n\tfont-size:10.0pt;\n\tfont-family:\"Times New Roman\",serif;}\n\n   HOUSE OF REPRESENTATIVES\n\n   H.B. NO.\n\n   156\n\n   THIRTY-THIRD LEGISLATURE, 2025\n\n     \n\n   STATE OF HAWAII\n\n     \n\n      \n\n     \n\n      \n\n      \n      \n\n A BILL FOR AN ACT\n\n    \n\n    \n\n  RELATING\nTO TOBACCO PRODUCTS .\n\n   \n\n   \n\n BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF HAWAII:\n\n   \n\n   ����  SECTION 1. �  The\nlegislature finds that tobacco use remains the leading cause of preventable\ndeath in the United States, including Hawaii. �\n The legislature further finds that there has been a precipitous increase\nin recent consumer sales of electronic smoking devices, sometimes called\n\"vapes\", which contain significantly higher levels of nicotine per\ninhalation compared to conventional cigarettes. �\n Electronic smoking devices have played a major role in the increase in\nyouth nicotine addiction rates, which had previously been on the decline.\n\n   ����  The legislature also finds that counties\nare uniquely positioned to quickly address the health needs of their\ncommunities and have been utilizing that ability to great success. �  Historically, Hawaii has passed forward-thinking\nlegislation to address the high usage of tobacco products. �  These policies were first adopted at the\ncounty level to quickly address the counties' need to protect their communities\nfrom the relentless promotional targeting by tobacco companies.\n\n  Regulations\nto raise the minimum age for the purchase of tobacco products to twenty-one\nyears of age was first passed in the county of Hawaii, followed by other\ncounties, and finally by the State to create uniformity. �  Likewise, laws that prohibit smoking in\ncertain locations, as well as in motor vehicles when a keiki is present, were\nalso initially adopted at the county level before the State took action.\n\n   ����  The legislature finds that the rate of\ntobacco use among the youth has increased to epidemic levels. �  According to the 2019 Hawaii State and\nCounties Youth Risk Behavior Surveys, 30.6 per cent of public middle school\nstudents and 48.3 per cent of public high school students have tried using\nelectronic smoking devices. �  The survey\nalso revealed that 17.7 per cent of middle school students and 30.6 per cent of\nhigh school students currently vape.\n\n   ����  The legislature also finds that the tobacco\ncompanies have spent millions of dollars to ensure that they are developing and\nmarketing products to young people to increase their sales and boost their\nyearly profits into the tens of billions of dollars. �  These companies have boundless resources to\npour into targeting a new generation of addicts. �  Furthermore, the United States Food and Drug\nAdministration, which is responsible for regulating tobacco products containing\nnicotine, has a lengthy authorization process with loopholes, long waiting\nperiods, and little ability to regulate the ever-changing strategies of\nprofit-focused tobacco companies.\n\n   ����  The legislature acknowledges that section\n328J-11.5(a), Hawaii Revised Statutes, provides that \"sales of cigarettes,\ntobacco products, and electronic smoking devices are a matter of statewide\nconcern\" and that it is \"the intent of the legislature to regulate\nthe sale of cigarettes, tobacco products, and electronic smoking devices in a\nuniform and  exclusive  manner\". �\n (Emphasis added.) �  Section\n328J-11.5(b"
     },
     "ocd-bill_0b183c56-676f-42e1-bebc-e4e8d24e018c": {
       "jurisdictionId": "us-hi",
@@ -14976,6 +14978,2748 @@
       },
       "updatedAt": "2026-11-26T06:58:27.756136+00:00",
       "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2230&year=2026"
+    },
+    "ocd-bill_8437f8ef-6244-4576-83f7-9c78380e27be": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 1012",
+      "title": "RELATING TO THE LAND STUDY BUREAU SOIL RATING SYSTEM.",
+      "summary": "Requires the Office of Planning and Sustainable Development, in coordination with other agencies, to update the soil data used in the land study bureau soil rating system and create a mechanism for regular soil data updates.  Appropriates funds.",
+      "status": "Pending introduction.",
+      "latestActionAt": "2025-01-21",
+      "latestActionText": "Pending introduction.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Referred to WAL, FIN, referral sheet 3",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Pending introduction.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4",
+          "personKey": "ocd-person_aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4",
+          "name": "NAKAMURA",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Appropriation ($)",
+        "Land Study Bureau Soil Rating System",
+        "OPSD",
+        "Soils"
+      ],
+      "openstatesId": "ocd-bill/8437f8ef-6244-4576-83f7-9c78380e27be",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1012&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1012_.HTM",
+      "textFormats": [
+        {
+          "note": "HB1012",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1012_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1012_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB1012/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1012&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:39.050858+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1012&year=2026"
+    },
+    "ocd-bill_770e80e8-5e6e-42d5-a004-7caf35e79f19": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 581",
+      "title": "RELATING TO ECONOMIC DEVELOPMENT.",
+      "summary": "Establishes the Aerospace and Aeronautics Development Program within the Department of Business, Economic Development, and Tourism.  Appropriates funds.  Effective 7/1/2050.  (SD1)",
+      "status": "Introduced.",
+      "latestActionAt": "2025-01-17",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-02-10",
+          "text": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to WAM.",
+          "organization": "Senate",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-02-10",
+          "text": "Reported from EDT (Stand. Com. Rep. No. 122) with recommendation of passage on Second Reading, as amended (SD 1) and referral to WAM.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-01-30",
+          "text": "The committee(s) on  EDT recommend(s) that the measure be PASSED, WITH AMENDMENTS.  The votes in EDT were as follows: 3 Aye(s): Senator(s) DeCoite, Wakai, Kim; Aye(s) with reservations: none ; 0 No(es): none; and 2 Excused: Senator(s) Fukunaga, Awa.",
+          "organization": "Senate",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2025-01-27",
+          "text": "The committee(s) on EDT has scheduled a public hearing on 01-30-25 1:00PM; Conference Room 229 & Videoconference.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Referred to EDT, WAM.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "personKey": "ocd-person_5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "name": "WAKAI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+          "personKey": "ocd-person_3b99a717-698f-4bcf-a630-183bb63e623e",
+          "name": "HASHIMOTO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "personKey": "ocd-person_d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "name": "MCKELVEY",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c",
+          "personKey": "ocd-person_7e04af29-c684-402f-a7b0-bdde0591197c",
+          "name": "MORIWAKI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728",
+          "personKey": "ocd-person_ff0ea974-b3aa-4261-aa1b-fa9cf74b3728",
+          "name": "RICHARDS",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
+          "personKey": "ocd-person_cac74229-bacc-4358-8208-23cdac57d57c",
+          "name": "San Buenaventura",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Aerospace and Aeronautics Development Program",
+        "Appropriations ($)",
+        "DBEDT"
+      ],
+      "openstatesId": "ocd-bill/770e80e8-5e6e-42d5-a004-7caf35e79f19",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=581&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB581_SD1_.HTM",
+      "textFormats": [
+        {
+          "note": "SB581_SD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB581_SD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB581_SD1_.PDF"
+          ]
+        },
+        {
+          "note": "SB581",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB581_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB581_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/29b1b399-2fb1-43a8-86d4-b66b812ae85b"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB581/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=581&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:38.534637+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=581&year=2026"
+    },
+    "ocd-bill_8b5c8d9a-2fbd-44e7-8cf3-dae0f1044f26": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 592",
+      "title": "RELATING TO CAPITAL IMPROVEMENT PROJECTS FOR THE BENEFIT OF THE THIRTY-FIRST REPRESENTATIVE DISTRICT.",
+      "summary": "Appropriates funds for capital improvement projects in the thirty-first representative district.",
+      "status": "Pending introduction.",
+      "latestActionAt": "2025-01-17",
+      "latestActionText": "Pending introduction.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Referred to FIN, referral sheet 2",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Pending introduction.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/546ef7bf-9015-4a09-b8d3-f37fd87ed97f",
+          "personKey": "ocd-person_546ef7bf-9015-4a09-b8d3-f37fd87ed97f",
+          "name": "ICHIYAMA",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Appropriation ($)",
+        "CIP",
+        "Thirty-first Representative District"
+      ],
+      "openstatesId": "ocd-bill/8b5c8d9a-2fbd-44e7-8cf3-dae0f1044f26",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=592&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB592_.HTM",
+      "textFormats": [
+        {
+          "note": "HB592",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB592_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB592_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB592/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=592&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:38.015380+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=592&year=2026"
+    },
+    "ocd-bill_9ff9ee57-c4b9-42e4-8496-104fa5da2eed": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 603",
+      "title": "RELATING TO VETERANS.",
+      "summary": "Establishes provisions governing any person who receives compensation for advising, assisting, or consulting another person with veterans benefits.  Effective 7/1/2077.  (SD1)",
+      "status": "Introduced.",
+      "latestActionAt": "2025-01-17",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-02-07",
+          "text": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to CPN/JDC.",
+          "organization": "Senate",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-02-07",
+          "text": "Reported from PSM (Stand. Com. Rep. No. 82) with recommendation of passage on Second Reading, as amended (SD 1) and referral to CPN/JDC.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-01-29",
+          "text": "The committee(s) on  PSM recommend(s) that the measure be PASSED, WITH AMENDMENTS.  The votes in PSM were as follows: 5 Aye(s): Senator(s) Elefante, Wakai, Fukunaga, Rhoads, DeCorte; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+          "organization": "Senate",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2025-01-24",
+          "text": "The committee(s) on PSM has scheduled a public hearing on 01-29-25 3:00PM; Conference Room 225 & Videoconference.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Referred to PSM, CPN/JDC.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "personKey": "ocd-person_5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "name": "WAKAI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/b30c0862-ac39-4bcc-83d6-c637ce938a23",
+          "personKey": "ocd-person_b30c0862-ac39-4bcc-83d6-c637ce938a23",
+          "name": "AQUINO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/511d674b-1e98-4a1f-8af2-24f986a165d9",
+          "personKey": "ocd-person_511d674b-1e98-4a1f-8af2-24f986a165d9",
+          "name": "KIDANI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c",
+          "personKey": "ocd-person_7e04af29-c684-402f-a7b0-bdde0591197c",
+          "name": "MORIWAKI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/9f87e7d6-a307-45ab-b384-96a8599dab56",
+          "personKey": "ocd-person_9f87e7d6-a307-45ab-b384-96a8599dab56",
+          "name": "Gabbard",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Advisors",
+        "Compensation",
+        "Disclosures",
+        "Penalties",
+        "Veterans Rights and Benefits"
+      ],
+      "openstatesId": "ocd-bill/9ff9ee57-c4b9-42e4-8496-104fa5da2eed",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=603&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB603_SD1_.HTM",
+      "textFormats": [
+        {
+          "note": "SB603_SD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB603_SD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB603_SD1_.PDF"
+          ]
+        },
+        {
+          "note": "SB603",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB603_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB603_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/873c21f2-2a4a-46c2-8491-d1b49e82e022"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB603/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=603&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:37.495502+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=603&year=2026"
+    },
+    "ocd-bill_f16906a0-0d40-4c95-b645-3a0c88ead68d": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 2785",
+      "title": "RELATING TO ECONOMIC DEVELOPMENT.",
+      "summary": "Appropriates funds for Department of Hawaiian Home Lands projects eligible for general fund revenues that are generated by increases in transient accommodations tax collections and intended to be expended equally across projects related to natural resources, climate resilience, and destination management.",
+      "status": "Introduced.",
+      "latestActionAt": "2026-01-23",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2026-02-17",
+          "text": "Report adopted; Passed Second Reading and referred to WAM.",
+          "organization": "Senate",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-02-17",
+          "text": "Reported from HWN (Stand. Com. Rep. No. 2272) with recommendation of passage on Second Reading and referral to WAM.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2026-02-03",
+          "text": "The committee(s) on HWN recommend(s) that the measure be PASSED, UNAMENDED.  The votes in HWN were as follows: 5 Aye(s): Senator(s) Richards, Lamosao, Ihara, Keohokalole, DeCorte; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+          "organization": "Senate",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2026-01-30",
+          "text": "The committee(s) on HWN has scheduled a public hearing on 02-03-26 1:10PM; Conference Room 224 & Videoconference.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2026-01-30",
+          "text": "Referred to HWN, WAM.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-23",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
+          "personKey": "ocd-person_07ed1559-820e-4ea1-803e-024ce5359a87",
+          "name": "KEOHOKALOLE",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "personKey": "ocd-person_d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "name": "MCKELVEY",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/ff0ea974-b3aa-4261-aa1b-fa9cf74b3728",
+          "personKey": "ocd-person_ff0ea974-b3aa-4261-aa1b-fa9cf74b3728",
+          "name": "RICHARDS",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Appropriation ($)",
+        "DHHL"
+      ],
+      "openstatesId": "ocd-bill/f16906a0-0d40-4c95-b645-3a0c88ead68d",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2785&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2785_.HTM",
+      "textFormats": [
+        {
+          "note": "SB2785",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2785_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2785_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/7d4ffa0a-e100-44f9-806c-5eff78fe3ee6"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB2785/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2785&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:36.753483+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2785&year=2026"
+    },
+    "ocd-bill_aaed1862-a12b-4ab5-9451-e32c8897ca24": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 154",
+      "title": "RELATING TO EVICTION RECORDS.",
+      "summary": "Requires that all court records of any eviction proceeding be sealed within specified timeframes upon resolution of the proceeding.  Authorizes the court to seal certain eviction records prior to the expiration of these timeframes upon motion by a tenant who is able to demonstrate that certain conditions apply.  Requires the clerk of the court to provide access to sealed eviction records to the tenant.  Makes it a discriminatory practice to require a person to disclose a sealed eviction record as a condition of certain real property transactions.  Prohibits discrimination in real property transactions against a person with a sealed eviction record.",
+      "status": "Pending Introduction.",
+      "latestActionAt": "2025-01-13",
+      "latestActionText": "Pending Introduction.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Referred to CPN, JDC.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-15",
+          "text": "Introduced and passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-13",
+          "text": "Pending Introduction.",
+          "organization": "Senate",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Discriminatory Practices",
+        "Eviction Records",
+        "Landlord and Tenant",
+        "Real Estate Transactions",
+        "Sealed Court Records",
+        "Summary Possession"
+      ],
+      "openstatesId": "ocd-bill/aaed1862-a12b-4ab5-9451-e32c8897ca24",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=154&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB154_.HTM",
+      "textFormats": [
+        {
+          "note": "SB154",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB154_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB154_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB154/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=154&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:36.006146+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=154&year=2026"
+    },
+    "ocd-bill_6d6afc32-a6b3-438b-97db-1fd76a0ec4ac": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 2468",
+      "title": "RELATING TO INTERNSHIP PROGRAMS.",
+      "summary": "Amends the private sector On-the-Job Training Work Experience Program to allow the Department of Labor and Industrial Relations to contract with employers and trade organizations or apprenticeship program sponsors without regard to chapters 103D and 103F, HRS; establish that an intern may become an apprentice in a registered apprenticeship program under certain conditions; require employers to pay $20 per hour for a maximum of 40 hours per week for all interns; provide, subject to certain limits, for the reimbursement of 100% of an intern's wages for employers, trade organizations, and sponsors having fewer than 50 employees, and 50% of an intern's wages for employers, trade organizations, and sponsors having 50 or more employees; and requires sponsors to pay, supervise, and train interns.  Amends the State Internship and Workforce Development Program to require experience gained by interns to be applied towards the experience needed to meet minimum qualifications for civil service positions; require the Department of Labor and Industrial Relations and Department of Human Resources Development to develop guidelines for participation in the program; transfer certain program responsibilities from the Department of Labor and Industrial Relations to the Department of Human Resources Development.  Appropriates funds.  Effective 1/1/2077.  (SD2)",
+      "status": "Pending introduction.",
+      "latestActionAt": "2026-01-27",
+      "latestActionText": "Pending introduction.",
+      "actionTrail": [
+        {
+          "date": "2026-03-18",
+          "text": "The committee(s) on  LBT recommend(s) that the measure be PASSED, WITH AMENDMENTS.  The votes in LBT were as follows: 5 Aye(s): Senator(s) Elefante, Lamosao, Ihara, Moriwaki, Fevella; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+          "organization": "Senate",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "text": "The committee(s) on LBT has scheduled a public hearing on 03-18-26 3:00PM; Conference Room 225 & Videoconference.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2026-03-12",
+          "text": "Referred to LBT, WAM.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "text": "Received from House (Hse. Com. No. 427).",
+          "organization": "Senate",
+          "classification": [
+            "introduction",
+            "receipt"
+          ]
+        },
+        {
+          "date": "2026-03-10",
+          "text": "Passed Third Reading with Representative(s) Iwamoto voting aye with reservations; none voting no (0) and none excused (0).  Transmitted to Senate.",
+          "organization": "House",
+          "classification": [
+            "passage"
+          ]
+        },
+        {
+          "date": "2026-03-06",
+          "text": "Reported from FIN (Stand. Com. Rep. No. 1162-26), recommending passage on Third Reading.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-03-05",
+          "text": "The committee on FIN recommend that the measure be PASSED, UNAMENDED. The votes were as follows: 15 Ayes: Representative(s) Todd, Takenouchi, Hussey, Keohokapu-Lee Loy, Kitagawa, Kusch, Lee, M., Miyake, Morikawa, Templo, Yamashita, Alcos, Gedeon, Reyes Oda; Ayes with reservations: Representative(s) Hartsfield;  Noes: none; and 1 Excused: Representative(s) Perruso.",
+          "organization": "House",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2026-03-03",
+          "text": "Bill scheduled to be heard by FIN on Thursday, 03-05-26 2:00PM in House conference room 308 VIA VIDEOCONFERENCE.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-02-19",
+          "text": "Passed Second Reading as amended in HD 1 and referred to the committee(s) on FIN with none voting aye with reservations; none voting no (0) and none excused (0).",
+          "organization": "House",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "text": "Reported from LAB (Stand. Com. Rep. No. 482-26) as amended in HD 1, recommending passage on Second Reading and referral to FIN.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-02-12",
+          "text": "The committee on LAB recommend that the measure be PASSED, WITH AMENDMENTS. The votes were as follows: 6 Ayes: Representative(s) Sayama, Lee, M., Garrett, Kapela, Kong, Reyes Oda; Ayes with reservations: none; 0 Noes: none; and 0 Excused: none.",
+          "organization": "House",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2026-02-10",
+          "text": "Bill scheduled to be heard by LAB on Thursday, 02-12-26 9:30AM in House conference room 309 VIA VIDEOCONFERENCE.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-02-02",
+          "text": "Referred to LAB, FIN, referral sheet 6",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-28",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-27",
+          "text": "Pending introduction.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4",
+          "personKey": "ocd-person_aa2e4b09-2c1e-4fa2-b135-7d2427dca5b4",
+          "name": "NAKAMURA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/442e3aac-61ca-4efe-bbb8-716654554597",
+          "personKey": "ocd-person_442e3aac-61ca-4efe-bbb8-716654554597",
+          "name": "GARRETT",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+          "personKey": "ocd-person_451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+          "name": "SAYAMA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/0ce91900-de38-4ab2-a6fe-089b04b20b74",
+          "personKey": "ocd-person_0ce91900-de38-4ab2-a6fe-089b04b20b74",
+          "name": "TAM",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/58181d36-e194-462d-a3cb-b3ab7615fbf9",
+          "personKey": "ocd-person_58181d36-e194-462d-a3cb-b3ab7615fbf9",
+          "name": "TEMPLO",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Appropriation ($)",
+        "Civil Service",
+        "DHRD",
+        "DLIR",
+        "Internship Programs",
+        "Minimum Qualifications",
+        "On-the-Job Training Work Experience Program",
+        "State Internship and Workforce Development Program",
+        "Workforce Development"
+      ],
+      "openstatesId": "ocd-bill/6d6afc32-a6b3-438b-97db-1fd76a0ec4ac",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2468&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_SD2_.HTM",
+      "textFormats": [
+        {
+          "note": "HB2468_SD2",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_SD2_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_SD2_.PDF"
+          ]
+        },
+        {
+          "note": "HB2468_SD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_SD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_SD1_.PDF"
+          ]
+        },
+        {
+          "note": "HB2468_HD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_HD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_HD1_.PDF"
+          ]
+        },
+        {
+          "note": "HB2468",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2468_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/a185fe45-2b37-4ec4-b22d-2eafa456a8fe",
+        "ocd-vote/f42a4af5-f70c-470c-8716-9cccb91b94e6",
+        "ocd-vote/ee7e90ba-eff4-4d2f-bc48-68c00c1a040c",
+        "ocd-vote/8f286388-5441-4a99-bde7-97c95db397e7",
+        "ocd-vote/b9ce39f7-a5ad-4c16-8cd0-039d7843fb27",
+        "ocd-vote/cc6f0e33-92e0-49e9-ae83-c2e1dd77b6b1",
+        "ocd-vote/0ae03bac-c04b-4e1c-96ae-d7e7c239aeb2"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB2468/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2468&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:35.300336+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2468&year=2026"
+    },
+    "ocd-bill_36e9ca61-1e36-4c59-86a5-e278bf62c473": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 2847",
+      "title": "RELATING TO THE RIGHT TO REPAIR.",
+      "summary": "Establishes a right to repair for wheelchairs.",
+      "status": "Introduced.",
+      "latestActionAt": "2026-01-23",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2026-01-30",
+          "text": "Referred to CPN/HHS, JDC.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-23",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
+          "personKey": "ocd-person_cac74229-bacc-4358-8208-23cdac57d57c",
+          "name": "SAN BUENAVENTURA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+          "personKey": "ocd-person_3b99a717-698f-4bcf-a630-183bb63e623e",
+          "name": "HASHIMOTO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/099756de-3b84-4531-b5da-6d1c5d4c89ee",
+          "personKey": "ocd-person_099756de-3b84-4531-b5da-6d1c5d4c89ee",
+          "name": "RHOADS",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Consumer Protection",
+        "Right To Repair",
+        "Wheelchair"
+      ],
+      "openstatesId": "ocd-bill/36e9ca61-1e36-4c59-86a5-e278bf62c473",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2847&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2847_.HTM",
+      "textFormats": [
+        {
+          "note": "SB2847",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2847_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2847_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB2847/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2847&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:34.775821+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2847&year=2026"
+    },
+    "ocd-bill_3cc30f61-e5f2-41b2-af00-7b3df1c11c0c": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 1442",
+      "title": "RELATING TO OFFICE OF ENTREPRENEURSHIP.",
+      "summary": "Establishes the Office of Entrepreneurship.  Authorizes the use of the Hawaii Film and Creative Industries Development Special Fund to fund a program in partnership with the Office that creates opportunities in film, media, electronic sports, and creative industries for new businesses.  Appropriates funds.  Effective 7/1/3000.  (HD1)",
+      "status": "Introduced and Pass First Reading.",
+      "latestActionAt": "2025-01-23",
+      "latestActionText": "Introduced and Pass First Reading.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-02-11",
+          "text": "Passed Second Reading as amended in HD 1 and referred to the committee(s) on FIN with none voting aye with reservations; none voting no (0) and Representative(s) Cochran, Ward excused (2).",
+          "organization": "House",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-02-11",
+          "text": "Reported from ECD (Stand. Com. Rep. No. 335) as amended in HD 1, recommending passage on Second Reading and referral to FIN.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2025-02-05",
+          "text": "The committee on ECD recommend that the measure be PASSED, WITH AMENDMENTS. The votes were as follows: 7 Ayes: Representative(s) Ilagan, Hussey, Holt, Tam, Templo, Todd, Matsumoto; Ayes with reservations: none; 0 Noes: none; and 0 Excused: none.",
+          "organization": "House",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2025-01-29",
+          "text": "Bill scheduled to be heard by ECD on Wednesday, 02-05-25 10:00AM in House conference room 423 VIA VIDEOCONFERENCE.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2025-01-27",
+          "text": "Referred to ECD, FIN, referral sheet 4",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/8562d0d7-9915-4559-98bc-ac9c456efd02",
+          "personKey": "ocd-person_8562d0d7-9915-4559-98bc-ac9c456efd02",
+          "name": "MATSUMOTO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/f7bd1cdd-c131-47eb-ab96-1a7c0599bfa7",
+          "personKey": "ocd-person_f7bd1cdd-c131-47eb-ab96-1a7c0599bfa7",
+          "name": "COCHRAN",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/810a94e5-8524-4de9-bdf2-2e0d6c64b7f2",
+          "personKey": "ocd-person_810a94e5-8524-4de9-bdf2-2e0d6c64b7f2",
+          "name": "GARCIA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/b6d9dda7-d2e1-443e-a19b-ee44ed891cad",
+          "personKey": "ocd-person_b6d9dda7-d2e1-443e-a19b-ee44ed891cad",
+          "name": "KAHALOA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/cbf4fe33-42cf-41c2-b689-5e4c0ff150f6",
+          "personKey": "ocd-person_cbf4fe33-42cf-41c2-b689-5e4c0ff150f6",
+          "name": "KONG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/1a5995d1-114e-4e7e-a53f-d91017df2bc3",
+          "personKey": "ocd-person_1a5995d1-114e-4e7e-a53f-d91017df2bc3",
+          "name": "MURAOKA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/313f96df-c94e-45d7-8cc6-19465ad40612",
+          "personKey": "ocd-person_313f96df-c94e-45d7-8cc6-19465ad40612",
+          "name": "PIERICK",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/58181d36-e194-462d-a3cb-b3ab7615fbf9",
+          "personKey": "ocd-person_58181d36-e194-462d-a3cb-b3ab7615fbf9",
+          "name": "TEMPLO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": null,
+          "personKey": null,
+          "name": "WARD",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0",
+          "personKey": "ocd-person_5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0",
+          "name": "WOODSON",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Appropriation ($)",
+        "Businesses",
+        "Hawaii Film and Creative Industries Development Special Fund",
+        "Office of Entrepreneurship"
+      ],
+      "openstatesId": "ocd-bill/3cc30f61-e5f2-41b2-af00-7b3df1c11c0c",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1442&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1442_HD1_.HTM",
+      "textFormats": [
+        {
+          "note": "HB1442_HD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1442_HD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1442_HD1_.PDF"
+          ]
+        },
+        {
+          "note": "HB1442",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1442_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1442_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/36c86d59-3f51-4af8-8fac-1ce4b80f77df",
+        "ocd-vote/5fce99a5-6f5f-4111-9d35-342ed30bed1d"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB1442/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1442&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:34.070084+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1442&year=2026"
+    },
+    "ocd-bill_7d9ff3dd-fb50-4e1a-b4f2-425f05a1bcac": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 2393",
+      "title": "RELATING TO WORKERS' COMPENSATION.",
+      "summary": "Requires an employer to file a response, either accepting or objecting to a treatment plan, within seven days of receipt.  Imposes a monetary penalty if an employer does not file a response within the seven-day period.  Clarifies that a treatment plan is deemed accepted if an employer fails to file certain documents within the seven-day period.",
+      "status": "Pending Introduction.",
+      "latestActionAt": "2026-01-16",
+      "latestActionText": "Pending Introduction.",
+      "actionTrail": [
+        {
+          "date": "2026-01-28",
+          "text": "Referred to LBT, JDC/WAM.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-21",
+          "text": "Introduced and passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-16",
+          "text": "Pending Introduction.",
+          "organization": "Senate",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/22139704-8a26-4f4a-8a03-989990c21f37",
+          "personKey": "ocd-person_22139704-8a26-4f4a-8a03-989990c21f37",
+          "name": "ELEFANTE",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+          "personKey": "ocd-person_3b99a717-698f-4bcf-a630-183bb63e623e",
+          "name": "HASHIMOTO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
+          "personKey": "ocd-person_cac74229-bacc-4358-8208-23cdac57d57c",
+          "name": "SAN BUENAVENTURA",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Penalty",
+        "Response",
+        "Treatment Plan",
+        "Workers' Compensation"
+      ],
+      "openstatesId": "ocd-bill/7d9ff3dd-fb50-4e1a-b4f2-425f05a1bcac",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2393&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2393_.HTM",
+      "textFormats": [
+        {
+          "note": "SB2393",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2393_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2393_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB2393/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2393&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:32.624023+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2393&year=2026"
+    },
+    "ocd-bill_8d7b99fb-7674-40f9-973f-60bd81019e3f": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 1204",
+      "title": "RELATING TO MEDICAL CANNABIS.",
+      "summary": "Allows primary caregivers to be responsible for the care of more than one qualifying patient for medical cannabis at any given time.  Repeals 6/30/2030.",
+      "status": "Pending introduction.",
+      "latestActionAt": "2025-01-22",
+      "latestActionText": "Pending introduction.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-01-27",
+          "text": "Referred to HLT, CPC, JHA, referral sheet 4",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-22",
+          "text": "Pending introduction.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/078931f6-9caa-4ba0-9f53-2b27e13ed400",
+          "personKey": "ocd-person_078931f6-9caa-4ba0-9f53-2b27e13ed400",
+          "name": "QUINLAN",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Medical Cannabis",
+        "Primary Caregivers"
+      ],
+      "openstatesId": "ocd-bill/8d7b99fb-7674-40f9-973f-60bd81019e3f",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1204&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1204_.HTM",
+      "textFormats": [
+        {
+          "note": "HB1204",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1204_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB1204_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB1204/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1204&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:31.922037+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1204&year=2026"
+    },
+    "ocd-bill_8bb5dbca-3bcf-49cf-b402-c3ab34d6af0b": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 2945",
+      "title": "RELATING TO CONDOMINIUMS.",
+      "summary": "Authorizes condominium associations to inspect high-risk components in a unit upon the replacement or repair of the component by the owner.",
+      "status": "Introduced.",
+      "latestActionAt": "2026-01-23",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2026-01-30",
+          "text": "Referred to CPN.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-23",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "personKey": "ocd-person_d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "name": "MCKELVEY",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/ca85a087-4a1f-450b-9386-11c13eb8c280",
+          "personKey": "ocd-person_ca85a087-4a1f-450b-9386-11c13eb8c280",
+          "name": "FUKUNAGA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/7e04af29-c684-402f-a7b0-bdde0591197c",
+          "personKey": "ocd-person_7e04af29-c684-402f-a7b0-bdde0591197c",
+          "name": "MORIWAKI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/099756de-3b84-4531-b5da-6d1c5d4c89ee",
+          "personKey": "ocd-person_099756de-3b84-4531-b5da-6d1c5d4c89ee",
+          "name": "RHOADS",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+          "personKey": "ocd-person_3b99a717-698f-4bcf-a630-183bb63e623e",
+          "name": "Hashimoto",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Appliances",
+        "Associations",
+        "Condominiums",
+        "High-Risk Components",
+        "Inspection",
+        "Repair",
+        "Unit Owners"
+      ],
+      "openstatesId": "ocd-bill/8bb5dbca-3bcf-49cf-b402-c3ab34d6af0b",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2945&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2945_.HTM",
+      "textFormats": [
+        {
+          "note": "SB2945",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2945_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2945_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB2945/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2945&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:31.217673+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2945&year=2026"
+    },
+    "ocd-bill_b73c7f89-42cc-4b36-9d70-7c8afc397c19": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 3283",
+      "title": "RELATING TO TAXATION.",
+      "summary": "Amends the research activity tax credit so that references to the base amount in section 41 of the Internal Revenue Code shall not apply and credit for all qualified research expenses may be taken without regard to the amount of expenses for previous years.  Increases the annual aggregate cap for the research activity tax credit.",
+      "status": "Introduced.",
+      "latestActionAt": "2026-01-30",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2026-02-02",
+          "text": "Referred to EDT, WAM.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-30",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-30",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "personKey": "ocd-person_5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "name": "WAKAI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/cac74229-bacc-4358-8208-23cdac57d57c",
+          "personKey": "ocd-person_cac74229-bacc-4358-8208-23cdac57d57c",
+          "name": "San Buenaventura",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Increase",
+        "Research Activities",
+        "Tax Credit"
+      ],
+      "openstatesId": "ocd-bill/b73c7f89-42cc-4b36-9d70-7c8afc397c19",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=3283&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB3283_.HTM",
+      "textFormats": [
+        {
+          "note": "SB3283",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB3283_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB3283_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB3283/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=3283&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:29.991996+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3283&year=2026"
+    },
+    "ocd-bill_7743385a-a93d-49e9-a3ff-d201d60b559e": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 2173",
+      "title": "RELATING TO AMBULANCES.",
+      "summary": "Appropriates funds to the Department of Health to purchase one advanced life support ambulance and related equipment to be based in central Maui, fund pay-related personnel costs for state-certified emergency medical services personnel, and increase the predictability and stability of available air ambulance services for all islands in the State.  Effective 1/31/2050.  (SD1)",
+      "status": "Pending introduction.",
+      "latestActionAt": "2026-01-26",
+      "latestActionText": "Pending introduction.",
+      "actionTrail": [
+        {
+          "date": "2026-03-23",
+          "text": "The committee(s) on  HHS recommend(s) that the measure be PASSED, WITH AMENDMENTS.  The votes in HHS were as follows: 5 Aye(s): Senator(s) San Buenaventura, McKelvey, Kanuha, Keohokalole, Fevella; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+          "organization": "Senate",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2026-03-20",
+          "text": "The committee(s) on HHS has scheduled a public hearing on 03-23-26 1:40PM; Conference Room 225 & Videoconference.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2026-03-10",
+          "text": "Referred to HHS, WAM.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-03-10",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-03-10",
+          "text": "Received from House (Hse. Com. No. 192).",
+          "organization": "Senate",
+          "classification": [
+            "introduction",
+            "receipt"
+          ]
+        },
+        {
+          "date": "2026-03-06",
+          "text": "Passed Third Reading with none voting aye with reservations; none voting no (0) and Representative(s) Perruso, Quinlan, Sayama excused (3).  Transmitted to Senate.",
+          "organization": "House",
+          "classification": [
+            "passage"
+          ]
+        },
+        {
+          "date": "2026-03-06",
+          "text": "Reported from FIN (Stand. Com. Rep. No. 976-26), recommending passage on Third Reading.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-03-03",
+          "text": "The committee on FIN recommend that the measure be PASSED, UNAMENDED. The votes were as follows: 16 Ayes: Representative(s) Todd, Takenouchi, Hartsfield, Hussey, Keohokapu-Lee Loy, Kitagawa, Kusch, Lee, M., Miyake, Morikawa, Perruso, Templo, Yamashita, Alcos, Gedeon, Reyes Oda; Ayes with reservations: none; 0 Noes: none; and 0 Excused: none.",
+          "organization": "House",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2026-02-27",
+          "text": "Bill scheduled to be heard by FIN on Tuesday, 03-03-26 2:00PM in House conference room 308 VIA VIDEOCONFERENCE.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-02-18",
+          "text": "Passed Second Reading as amended in HD 1 and referred to the committee(s) on FIN with none voting aye with reservations; none voting no (0) and none excused (0).",
+          "organization": "House",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-02-18",
+          "text": "Reported from HLT (Stand. Com. Rep. No. 351-26) as amended in HD 1, recommending passage on Second Reading and referral to FIN.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-02-13",
+          "text": "The committee on HLT recommend that the measure be PASSED, WITH AMENDMENTS. The votes were as follows: 9 Ayes: Representative(s) Takayama, Keohokapu-Lee Loy, Amato, Hartsfield, Marten, Olds, Takenouchi, Alcos, Garcia; Ayes with reservations: none;  Noes: none; and  Excused: none.",
+          "organization": "House",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2026-02-10",
+          "text": "Bill scheduled to be heard by HLT on Friday, 02-13-26 9:00AM in House conference room 329 VIA VIDEOCONFERENCE.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2026-01-30",
+          "text": "Referred to HLT, FIN, referral sheet 5",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-28",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Pending introduction.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0",
+          "personKey": "ocd-person_5d9e6c9d-a94b-4ff6-9828-ed2ce8ceeab0",
+          "name": "WOODSON",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/3c16b940-790f-43f2-946d-998b6177dc5a",
+          "personKey": "ocd-person_3c16b940-790f-43f2-946d-998b6177dc5a",
+          "name": "AMATO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/810a94e5-8524-4de9-bdf2-2e0d6c64b7f2",
+          "personKey": "ocd-person_810a94e5-8524-4de9-bdf2-2e0d6c64b7f2",
+          "name": "GARCIA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/2f96974d-decf-46e2-8aed-adf60e072e1e",
+          "personKey": "ocd-person_2f96974d-decf-46e2-8aed-adf60e072e1e",
+          "name": "HUSSEY",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d56e9f60-c26e-4437-90d7-4414957e737d",
+          "personKey": "ocd-person_d56e9f60-c26e-4437-90d7-4414957e737d",
+          "name": "ILAGAN",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/b6d9dda7-d2e1-443e-a19b-ee44ed891cad",
+          "personKey": "ocd-person_b6d9dda7-d2e1-443e-a19b-ee44ed891cad",
+          "name": "KAHALOA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/6311f34d-9611-42be-be12-017fcc0f7aa6",
+          "personKey": "ocd-person_6311f34d-9611-42be-be12-017fcc0f7aa6",
+          "name": "KEOHOKAPU-LEE LOY",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/76c9a0ff-a9f0-47ac-bf3d-9f8ee134c411",
+          "personKey": "ocd-person_76c9a0ff-a9f0-47ac-bf3d-9f8ee134c411",
+          "name": "KILA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/fb23dd18-ee42-45da-9fc5-8379ced56c88",
+          "personKey": "ocd-person_fb23dd18-ee42-45da-9fc5-8379ced56c88",
+          "name": "KUSCH",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": null,
+          "personKey": null,
+          "name": "LEE",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": null,
+          "personKey": null,
+          "name": "M.",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/c4ea2b48-612d-42f4-b396-6f13c86bfe5b",
+          "personKey": "ocd-person_c4ea2b48-612d-42f4-b396-6f13c86bfe5b",
+          "name": "MARTEN",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/8562d0d7-9915-4559-98bc-ac9c456efd02",
+          "personKey": "ocd-person_8562d0d7-9915-4559-98bc-ac9c456efd02",
+          "name": "MATSUMOTO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/587a16dd-bb53-4164-829b-5e1703e06201",
+          "personKey": "ocd-person_587a16dd-bb53-4164-829b-5e1703e06201",
+          "name": "MORIKAWA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/1a5995d1-114e-4e7e-a53f-d91017df2bc3",
+          "personKey": "ocd-person_1a5995d1-114e-4e7e-a53f-d91017df2bc3",
+          "name": "MURAOKA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/c5582fc0-ff8a-4c69-85f9-efd464e1a482",
+          "personKey": "ocd-person_c5582fc0-ff8a-4c69-85f9-efd464e1a482",
+          "name": "OLDS",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+          "personKey": "ocd-person_cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+          "name": "PERRUSO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/c6f087db-713b-43c2-b557-7306f62ee15c",
+          "personKey": "ocd-person_c6f087db-713b-43c2-b557-7306f62ee15c",
+          "name": "POEPOE",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/7d6cf0c1-16d4-4c56-bba5-a50c3c5c18ce",
+          "personKey": "ocd-person_7d6cf0c1-16d4-4c56-bba5-a50c3c5c18ce",
+          "name": "REYES ODA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/207b309f-9e03-4834-85cb-083725f7a7ab",
+          "personKey": "ocd-person_207b309f-9e03-4834-85cb-083725f7a7ab",
+          "name": "SOUZA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/928645f2-46ed-4153-ab60-5b7a8250dab3",
+          "personKey": "ocd-person_928645f2-46ed-4153-ab60-5b7a8250dab3",
+          "name": "TAKENOUCHI",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Advanced Life Support Ambulance",
+        "Appropriation ($)",
+        "Central Maui",
+        "Department of Health",
+        "Emergency Medical Services",
+        "Statewide Air Ambulance Network System"
+      ],
+      "openstatesId": "ocd-bill/7743385a-a93d-49e9-a3ff-d201d60b559e",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2173&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2173_SD1_.HTM",
+      "textFormats": [
+        {
+          "note": "HB2173_SD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2173_SD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2173_SD1_.PDF"
+          ]
+        },
+        {
+          "note": "HB2173_HD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2173_HD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2173_HD1_.PDF"
+          ]
+        },
+        {
+          "note": "HB2173",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2173_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB2173_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/7f2363f8-cefb-459c-9aeb-2ea841fe1a05",
+        "ocd-vote/6418d259-8636-4d5d-b636-eff30126efb1",
+        "ocd-vote/8d086267-f475-421a-8506-dc46b161377d",
+        "ocd-vote/c41ca66e-43c0-4c6c-beaa-858ba441853a",
+        "ocd-vote/17278fc1-000d-466d-b0cd-8cf83bfd4400"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB2173/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2173&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:28.891801+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2173&year=2026"
+    },
+    "ocd-bill_860ccab4-c6b4-4eb7-97db-cbaecb1a8cb4": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 611",
+      "title": "RELATING TO ASSISTED REPRODUCTION.",
+      "summary": "Establishes a streamlined procedure for determining parentage in cases of assisted reproduction.",
+      "status": "Pending introduction.",
+      "latestActionAt": "2025-01-17",
+      "latestActionText": "Pending introduction.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Referred to HLT, CPC, JHA, referral sheet 2",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Pending introduction.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/0ce91900-de38-4ab2-a6fe-089b04b20b74",
+          "personKey": "ocd-person_0ce91900-de38-4ab2-a6fe-089b04b20b74",
+          "name": "TAM",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/9957f6f1-9231-45b3-940f-2122c1caf3f7",
+          "personKey": "ocd-person_9957f6f1-9231-45b3-940f-2122c1caf3f7",
+          "name": "LA CHICA",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/c4ea2b48-612d-42f4-b396-6f13c86bfe5b",
+          "personKey": "ocd-person_c4ea2b48-612d-42f4-b396-6f13c86bfe5b",
+          "name": "MARTEN",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/33584899-9773-4fa2-96aa-869a6da7cf19",
+          "personKey": "ocd-person_33584899-9773-4fa2-96aa-869a6da7cf19",
+          "name": "TAKAYAMA",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Assisted Reproduction Agreements",
+        "Determinations of Parentage",
+        "Equality Caucus",
+        "Procedure"
+      ],
+      "openstatesId": "ocd-bill/860ccab4-c6b4-4eb7-97db-cbaecb1a8cb4",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=611&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB611_.HTM",
+      "textFormats": [
+        {
+          "note": "HB611",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB611_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB611_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB611/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=611&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:27.631344+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=611&year=2026"
+    },
+    "ocd-bill_4b087407-9c15-4741-8dc6-c7232d1c685e": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 2786",
+      "title": "RELATING TO HISTORIC PRESERVATION REVIEWS.",
+      "summary": "Permits the Department of Hawaiian Home Lands to conduct a review of the effect of a proposed project on lands under its jurisdiction on historical properties and burial sites, subject to certain requirements.  Appropriates funds.",
+      "status": "Introduced.",
+      "latestActionAt": "2026-01-23",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2026-01-30",
+          "text": "Referred to HWN/WLA, WAM/JDC.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2026-01-23",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
+          "personKey": "ocd-person_07ed1559-820e-4ea1-803e-024ce5359a87",
+          "name": "KEOHOKALOLE",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "personKey": "ocd-person_d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "name": "MCKELVEY",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Appropriation ($)",
+        "Department of Hawaiian Home Lands",
+        "Historic Preservation Review"
+      ],
+      "openstatesId": "ocd-bill/4b087407-9c15-4741-8dc6-c7232d1c685e",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2786&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2786_.HTM",
+      "textFormats": [
+        {
+          "note": "SB2786",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2786_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2786_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB2786/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2786&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:26.920137+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2786&year=2026"
+    },
+    "ocd-bill_a8318779-7454-4ac5-817b-850b79251592": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 355",
+      "title": "RELATING TO AN INCOME TAX CREDIT.",
+      "summary": "Establishes a nonrefundable individual income tax credit for expenses paid to retrofit a residence with wind resistive devices.",
+      "status": "Pending introduction.",
+      "latestActionAt": "2025-01-16",
+      "latestActionText": "Pending introduction.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Referred to PBS/ECD, CPC, FIN, referral sheet 1",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-16",
+          "text": "Pending introduction.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/b3a0c91b-d6fd-4a54-9a34-2ba48cc53984",
+          "personKey": "ocd-person_b3a0c91b-d6fd-4a54-9a34-2ba48cc53984",
+          "name": "BELATTI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/bce62096-6c4d-4923-8826-7f67a6aaf35d",
+          "personKey": "ocd-person_bce62096-6c4d-4923-8826-7f67a6aaf35d",
+          "name": "GRANDINETTI",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/8562d0d7-9915-4559-98bc-ac9c456efd02",
+          "personKey": "ocd-person_8562d0d7-9915-4559-98bc-ac9c456efd02",
+          "name": "MATSUMOTO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+          "personKey": "ocd-person_cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+          "name": "PERRUSO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/313f96df-c94e-45d7-8cc6-19465ad40612",
+          "personKey": "ocd-person_313f96df-c94e-45d7-8cc6-19465ad40612",
+          "name": "PIERICK",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/0ce91900-de38-4ab2-a6fe-089b04b20b74",
+          "personKey": "ocd-person_0ce91900-de38-4ab2-a6fe-089b04b20b74",
+          "name": "TAM",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/6f62978c-5c1e-4a93-b182-caa7b97d45e0",
+          "personKey": "ocd-person_6f62978c-5c1e-4a93-b182-caa7b97d45e0",
+          "name": "TODD",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": null,
+          "personKey": null,
+          "name": "WARD",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "DCCA",
+        "DOTAX",
+        "Hurricane Preparedness",
+        "Income Tax Credit",
+        "Insurance",
+        "Wind Resistance Retrofit"
+      ],
+      "openstatesId": "ocd-bill/a8318779-7454-4ac5-817b-850b79251592",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=355&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB355_.HTM",
+      "textFormats": [
+        {
+          "note": "HB355",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB355_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB355_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB355/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=355&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:26.209295+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=355&year=2026"
+    },
+    "ocd-bill_07ebbe47-5382-451b-90a8-216e2685be9e": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 1028",
+      "title": "RELATING TO YOUTH FEES AND FINES.",
+      "summary": "Prohibits the assessment of any fees, fines, or court costs against a person who was adjudicated for an offense committed during the person's minority, or against the person's parent or guardian, and discharges all related debt obligations assessed before the effective date of the Act.  Limits court-ordered community service for a minor to no more than seventy-two hours.  Repeals certain penalties imposed on parents, guardians, or other persons associated with unaccompanied children in streets and unmarried minors in dance halls.  Effective 7/1/3000.  (HD2)",
+      "status": "Introduced.",
+      "latestActionAt": "2025-01-17",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2025-03-14",
+          "text": "Reported from HSH (Stand. Com. Rep. No. 1277) as amended in HD 1, recommending passage on Second Reading and referral to JHA.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2025-03-11",
+          "text": "The committee on HSH recommend that the measure be PASSED, WITH AMENDMENTS. The votes were as follows: 7 Ayes: Representative(s) Marten, Olds, Amato, Chun, Keohokapu-Lee Loy, Takayama, Takenouchi; Ayes with reservations: none; 2 Noes: Representative(s) Alcos, Garcia; and  Excused: none.",
+          "organization": "House",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2025-03-07",
+          "text": "Bill scheduled to be heard by HSH on Tuesday, 03-11-25 10:00AM in House conference room 329 VIA VIDEOCONFERENCE.",
+          "organization": "House",
+          "classification": []
+        },
+        {
+          "date": "2025-03-06",
+          "text": "Referred to HSH, JHA, referral sheet 19",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-03-06",
+          "text": "Pass First Reading",
+          "organization": "House",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-03-04",
+          "text": "Received from Senate (Sen. Com. No. 239) in amended form (SD 1).",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "receipt"
+          ]
+        },
+        {
+          "date": "2025-03-04",
+          "text": "Passed Third Reading, as amended (SD 1). Ayes, 25; Aye(s) with reservations: none .  Noes, 0 (none). Excused, 0 (none).  Transmitted to House.",
+          "organization": "Senate",
+          "classification": [
+            "passage"
+          ]
+        },
+        {
+          "date": "2025-02-28",
+          "text": "48 Hrs. Notice 03-04-25.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-02-28",
+          "text": "Report adopted; Passed Second Reading, as amended (SD 1).",
+          "organization": "Senate",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-02-28",
+          "text": "Reported from JDC (Stand. Com. Rep. No. 817) with recommendation of passage on Second Reading, as amended (SD 1) and placement on the calendar for Third Reading.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-02-07",
+          "text": "The committee(s) on  JDC recommend(s) that the measure be PASSED, WITH AMENDMENTS.  The votes in JDC were as follows: 5 Aye(s): Senator(s) Rhoads, Gabbard, Chang, San Buenaventura, Awa; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+          "organization": "Senate",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2025-01-31",
+          "text": "The committee(s) on JDC has scheduled a public hearing on 02-07-25 9:25AM; Conference Room 016 & Videoconference.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-01-31",
+          "text": "Re-Referred to JDC.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Referred to HHS, JDC.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": null,
+          "personKey": null,
+          "name": "LEE",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": null,
+          "personKey": null,
+          "name": "C.",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "personKey": "ocd-person_d6359473-e0b5-4040-8d7f-9d95a0518650",
+          "name": "CHANG",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/3b99a717-698f-4bcf-a630-183bb63e623e",
+          "personKey": "ocd-person_3b99a717-698f-4bcf-a630-183bb63e623e",
+          "name": "HASHIMOTO",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "personKey": "ocd-person_d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "name": "MCKELVEY",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "personKey": "ocd-person_5ef4a0ba-e9b0-4a62-9ac7-42d88308f3df",
+          "name": "Wakai",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Community Service",
+        "Court Costs",
+        "Fees",
+        "Fines",
+        "Juvenile Justice",
+        "Minors",
+        "Penalties",
+        "Prohibited"
+      ],
+      "openstatesId": "ocd-bill/07ebbe47-5382-451b-90a8-216e2685be9e",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1028&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_HD2_.HTM",
+      "textFormats": [
+        {
+          "note": "SB1028_HD2",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_HD2_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_HD2_.PDF"
+          ]
+        },
+        {
+          "note": "SB1028_HD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_HD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_HD1_.PDF"
+          ]
+        },
+        {
+          "note": "SB1028_SD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_SD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_SD1_.PDF"
+          ]
+        },
+        {
+          "note": "SB1028",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1028_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/7beb2d91-3525-47f0-8367-3d3a3647e681",
+        "ocd-vote/15fd6475-e5e2-4880-9b30-b6c06ce3c58c",
+        "ocd-vote/8f8ef221-8c83-4f83-9ea1-a2b8cbbf0714",
+        "ocd-vote/c54cf3c2-1383-4899-9a46-2e567155d7f2",
+        "ocd-vote/a179fd99-971d-45c6-8b85-117e76bf988a",
+        "ocd-vote/1e3a8e80-0296-4185-9d13-060747506365"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB1028/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1028&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:25.500124+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1028&year=2026"
+    },
+    "ocd-bill_00c549d2-d502-42e0-9690-173c2f402097": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "upper",
+      "identifier": "SB 1128",
+      "title": "RELATING TO INSURANCE.",
+      "summary": "Establishes requirements for insurers relating to claims for additional living expenses under homeowners insurance policies, including situations where losses are incurred during a state of emergency.  Effective 7/1/2050.  (SD1)",
+      "status": "Introduced.",
+      "latestActionAt": "2025-01-17",
+      "latestActionText": "Introduced.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-02-10",
+          "text": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to WAM.",
+          "organization": "Senate",
+          "classification": [
+            "reading-2",
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-02-10",
+          "text": "Reported from CPN (Stand. Com. Rep. No. 172) with recommendation of passage on Second Reading, as amended (SD 1) and referral to WAM.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-01-31",
+          "text": "The committee(s) on  CPN recommend(s) that the measure be PASSED, WITH AMENDMENTS.  The votes in CPN were as follows: 3 Aye(s): Senator(s) Keohokalole, Fukunaga, McKelvey; Aye(s) with reservations: none ; 0 No(es): none; and 2 Excused: Senator(s) Richards, Awa.",
+          "organization": "Senate",
+          "classification": [
+            "committee-passage-favorable"
+          ]
+        },
+        {
+          "date": "2025-01-24",
+          "text": "The committee(s) on CPN has scheduled a public hearing on 01-31-25 9:30AM; Conference Room 229 & Videoconference.",
+          "organization": "Senate",
+          "classification": []
+        },
+        {
+          "date": "2025-01-23",
+          "text": "Referred to CPN, WAM.",
+          "organization": "Senate",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Passed First Reading.",
+          "organization": "Senate",
+          "classification": [
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-17",
+          "text": "Introduced.",
+          "organization": "Senate",
+          "classification": [
+            "introduction"
+          ]
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "personKey": "ocd-person_d31a4d99-d6f1-42f8-b902-b6bff3c667e8",
+          "name": "MCKELVEY",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Claims for Additional Living Expenses",
+        "Homeowners Insurance Policies",
+        "Property Insurance",
+        "States of Emergency"
+      ],
+      "openstatesId": "ocd-bill/00c549d2-d502-42e0-9690-173c2f402097",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1128&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1128_SD1_.HTM",
+      "textFormats": [
+        {
+          "note": "SB1128_SD1",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1128_SD1_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1128_SD1_.PDF"
+          ]
+        },
+        {
+          "note": "SB1128",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1128_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB1128_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [
+        "ocd-vote/66531773-405e-445d-9587-751c2d42f6b6"
+      ],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/SB1128/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1128&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:24.035316+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1128&year=2026"
+    },
+    "ocd-bill_7372d3e5-2ab7-4c5e-8a93-354049e4a28d": {
+      "jurisdictionId": "us-hi",
+      "session": "2026",
+      "sessions": [
+        "2026"
+      ],
+      "chamberOrigin": "lower",
+      "identifier": "HB 91",
+      "title": "RELATING TO HIGHER EDUCATION.",
+      "summary": "Establishes a homeless student stability program and homeless student housing resource program within the University of Hawaii.  Establishes a minimum of one benefits navigator position at each University of Hawaii System campus and a position within the University of Hawaii System to coordinate campus positions and initiatives.  Appropriates funds.",
+      "status": "Prefiled.",
+      "latestActionAt": "2025-01-13",
+      "latestActionText": "Prefiled.",
+      "actionTrail": [
+        {
+          "date": "2025-12-08",
+          "text": "Carried over to 2026 Regular Session.",
+          "organization": "Hawaii State Legislature",
+          "classification": [
+            "carried-over"
+          ]
+        },
+        {
+          "date": "2025-01-21",
+          "text": "Referred to HED, HSH, FIN, referral sheet 1",
+          "organization": "House",
+          "classification": [
+            "referral-committee"
+          ]
+        },
+        {
+          "date": "2025-01-16",
+          "text": "Introduced and Pass First Reading.",
+          "organization": "House",
+          "classification": [
+            "introduction",
+            "reading-1"
+          ]
+        },
+        {
+          "date": "2025-01-13",
+          "text": "Prefiled.",
+          "organization": "House",
+          "classification": []
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "ocd-person/442e3aac-61ca-4efe-bbb8-716654554597",
+          "personKey": "ocd-person_442e3aac-61ca-4efe-bbb8-716654554597",
+          "name": "GARRETT",
+          "primary": true,
+          "classification": "primary"
+        },
+        {
+          "personId": "ocd-person/cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+          "personKey": "ocd-person_cb860f85-2006-4d5b-b1a8-1c56c1def2d7",
+          "name": "PERRUSO",
+          "primary": true,
+          "classification": "primary"
+        }
+      ],
+      "subjects": [
+        "Appropriation ($)",
+        "Basic Needs",
+        "Homeless Students",
+        "Post-secondary Students",
+        "University of Hawaii"
+      ],
+      "openstatesId": "ocd-bill/7372d3e5-2ab7-4c5e-8a93-354049e4a28d",
+      "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=91&year=2026",
+      "textURL": "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB91_.HTM",
+      "textFormats": [
+        {
+          "note": "HB91",
+          "date": "",
+          "urls": [
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB91_.HTM",
+            "https://data.capitol.hawaii.gov/sessions/session2026/bills/HB91_.PDF"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "openstates/bills",
+        "url": "https://openstates.org/hi/bills/2026/HB91/",
+        "officialURL": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=91&year=2026"
+      },
+      "updatedAt": "2026-12-05T06:59:23.522311+00:00",
+      "capitolUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=91&year=2026"
     }
   },
   "meta": {
@@ -14984,17 +17728,17 @@
     "pageStart": 1,
     "pagination": {
       "per_page": 20,
-      "page": 5,
+      "page": 1,
       "max_page": 266,
       "total_items": 5309,
       "exhausted": false,
-      "nextPage": 6,
-      "pagesFetched": 5,
+      "nextPage": 2,
+      "pagesFetched": 1,
       "startPage": 1,
-      "endPage": 5
+      "endPage": 1
     },
-    "textArtifacts": 20,
-    "accumulated": 100,
-    "callsUsed": 8
+    "textArtifacts": 2,
+    "accumulated": 120,
+    "callsUsed": 1
   }
 }

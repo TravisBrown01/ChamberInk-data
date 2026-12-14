@@ -1,8 +1,8 @@
 {
   "jurisdictionId": "us-congress",
   "session": "119",
-  "generatedAt": "2026-12-14T05:20:26Z",
-  "count": 371,
+  "generatedAt": "2026-12-14T05:26:01Z",
+  "count": 387,
   "bills": {
     "119-hr-9608": {
       "jurisdictionId": "us-congress",
@@ -6180,7 +6180,7 @@
       "billType": "s",
       "number": 4600,
       "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/4600",
-      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s4600rs/xml/BILLS-119s4600rs.xml",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s4600rs/html/BILLS-119s4600rs.htm",
       "textFormats": [
         {
           "type": "Reported to Senate",
@@ -6197,15 +6197,16 @@
           ]
         }
       ],
-      "textPackRelPath": null,
-      "hasFullText": false,
+      "textPackRelPath": "packs/bills/us-congress/119/text/119-s-4600.json",
+      "hasFullText": true,
       "voteIds": [],
       "source": {
         "kind": "govinfo/BILLSTATUS",
         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4600.xml",
         "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/4600"
       },
-      "updatedAt": "2026-09-25T18:59:56Z"
+      "updatedAt": "2026-09-25T18:59:56Z",
+      "textPreview": "[Congressional Bills 119th Congress]\n[From the U.S. Government Publishing Office]\n[S. 4600 Reported in Senate (RS)]\n\n<DOC>\n\n                                                       Calendar No. 512\n119th CONGRESS\n  2d Session\n                                S. 4600\n\n To require a South China Sea diplomatic engagement strategy, and for\n                            other purposes.\n\n_______________________________________________________________________\n\n                   IN THE SENATE OF THE UNITED STATES\n\n                              May 20, 2026\n\n  Ms. Duckworth (for herself and Mr. Curtis) introduced the following\n  bill; which was read twice and referred to the Committee on Foreign\n                               Relations\n\n                             July 27, 2026\n\n                Reported by Mr. Risch, with an amendment\n [Strike out all after the enacting clause and insert the part printed\n                               in italic]\n\n_______________________________________________________________________\n\n                                 A BILL\n\n To require a South China Sea diplomatic engagement strategy, and for\n                            other purposes.\n\n    Be it enacted by the Senate and House of Representatives of the\nUnited States of America in Congress assembled,\n\n<DELETED>SECTION 1. SHORT TITLE.</DELETED>\n\n<DELETED>    This Act may be cited as the ``South China Sea Strategy\nAct of 2026''.</DELETED>\n\n<DELETED>SEC. 2. UNITED STATES POLICY.</DELETED>\n\n<DELETED>    It is the policy of the United States--</DELETED>\n        <DELETED>    (1) to support the importance of the freedom of\n        navigation, overflight, and unfettered commerce in the South\n        China Sea, in a manner consistent with international law to\n        preserve United States economic interests in the\n        region;</DELETED>\n        <DELETED>    (2) to commit to a rules-based approach to\n        resolving maritime disputes;</DELETED>\n        <DELETED>    (3) to counter efforts by the People's Republic of\n        China (PRC) to unilaterally change the status quo and treat the\n        South China Sea as its unilateral dominion, undermining\n        regional stability and contravening the PRC's prior commitments\n        to resolve disputes peacefully and through appropriate legal\n        venues; and</DELETED>\n        <DELETED>    (4) to engage with allies and partners in a\n        concerted, coordinated manner to support a strategic,\n        consistent approach to diplomatic engagement on issues and\n        crises that arise that affect United States interests in the\n        South China Sea, including to ensure the safety of United\n        States citizens in the region.</DELETED>\n\n<DELETED>SEC. 3. SOUTH CHINA SEA DIPLOMATIC ENGAGEMENT\n              STRATEGY.</DELETED>\n\n<DELETED>    (a) In General.--Not later than 180 days after the date of\nthe enactment of this Act, the Secretary of State shall, in\nconsultation with the Secretary of Defense, submit to the appropriate\ncongressional committees a Strategy for Diplomatic Engagement on the\nSouth China Sea to ensure that the United States Government is\noperating in a smart, strategic direction in line with United States\ninterests to maximize our efficient engagement on South China Sea\nmatters.</DELETED>\n<DELETED>    (b) Elements.--The Strategy listed in subsection (a)\nshall--</DELETED>\n        <DELETED>    (1) describe the overarching goals of United\n        States engagement with littoral states, allies, and partners on\n        security, diplomatic, legal, and economic matters in the South\n        China Sea;</DELETED>\n        <DELETED>    (2) designate an office tasked with lead\n        responsibility for coordinating execution of each goal\n        described in paragraph (1);</DELETED>\n        <DELETED>    (3) analyze the successes of the Department of\n        State's existing mechanisms, programs, and forums for advancing\n        United States goals in the South China Sea through bilateral,\n        multil"
     },
     "119-s-4608": {
       "jurisdictionId": "us-congress",
@@ -6349,7 +6350,7 @@
       "billType": "s",
       "number": 4608,
       "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/4608",
-      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s4608is/xml/BILLS-119s4608is.xml",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s4608is/html/BILLS-119s4608is.htm",
       "textFormats": [
         {
           "type": "Introduced in Senate",
@@ -6359,15 +6360,16 @@
           ]
         }
       ],
-      "textPackRelPath": null,
-      "hasFullText": false,
+      "textPackRelPath": "packs/bills/us-congress/119/text/119-s-4608.json",
+      "hasFullText": true,
       "voteIds": [],
       "source": {
         "kind": "govinfo/BILLSTATUS",
         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4608.xml",
         "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/4608"
       },
-      "updatedAt": "2026-08-10T11:51:27Z"
+      "updatedAt": "2026-08-10T11:51:27Z",
+      "textPreview": "[Congressional Bills 119th Congress]\n[From the U.S. Government Publishing Office]\n[S. 4608 Introduced in Senate (IS)]\n\n<DOC>\n\n119th CONGRESS\n  2d Session\n                                S. 4608\n\n To prohibit the imposition of the death penalty for any violation of\n                  Federal law, and for other purposes.\n\n_______________________________________________________________________\n\n                   IN THE SENATE OF THE UNITED STATES\n\n                              May 20, 2026\n\n   Mr. Durbin (for himself, Mr. Padilla, Ms. Hirono, Mr. Booker, Mr.\n Kaine, Mr. Warnock, Ms. Klobuchar, Mr. Ossoff, Mr. Schatz, Mr. Welch,\n Mr. Schiff, Ms. Baldwin, Mr. Markey, Mr. Sanders, Mr. Coons, Mr. Van\n  Hollen, Mr. Merkley, and Ms. Warren) introduced the following bill;\n  which was read twice and referred to the Committee on the Judiciary\n\n_______________________________________________________________________\n\n                                 A BILL\n\n To prohibit the imposition of the death penalty for any violation of\n                  Federal law, and for other purposes.\n\n    Be it enacted by the Senate and House of Representatives of the\nUnited States of America in Congress assembled,\n\nSECTION 1. SHORT TITLE.\n\n    This Act may be cited as the ``Federal Death Penalty Prohibition\nAct''.\n\nSEC. 2. PROHIBITION ON IMPOSITION OF DEATH SENTENCE.\n\n    (a) In General.--Notwithstanding any other provision of law, no\nperson may be sentenced to death or put to death on or after the date\nof enactment of this Act for any violation of Federal law.\n    (b) Persons Sentenced Before Date of Enactment.--Notwithstanding\nany other provision of law, any person sentenced to death before the\ndate of enactment of this Act for any violation of Federal law shall be\nresentenced.\n                                 <all>"
     },
     "119-s-494": {
       "jurisdictionId": "us-congress",
@@ -47766,6 +47768,1491 @@
         "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/546"
       },
       "updatedAt": "2026-12-10T11:58:31Z"
+    },
+    "119-hr-11364": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11364",
+      "title": "To direct the Director of National Intelligence to submit to Congress a report assessing the risks to national security posed by foreign persons accessing network-connected surveillance camera systems and automated license plate reader systems.",
+      "summary": null,
+      "status": "Referred to the House Permanent Select Committee on Intelligence.",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the House Permanent Select Committee on Intelligence.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "S001229",
+          "name": "Rep. Shreve, Jefferson [R-IN-6]",
+          "primary": true,
+          "classification": "sponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11364,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11364",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11364.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11364"
+      },
+      "updatedAt": "2026-12-11T09:06:42Z"
+    },
+    "119-hr-11347": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11347",
+      "title": "To amend the National and Community Service Act of 1990 to permit the reduction of service requirements with corresponding reductions in award amounts.",
+      "summary": null,
+      "status": "Referred to the House Committee on Education and Workforce.",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "H001085",
+          "name": "Rep. Houlahan, Chrissy [D-PA-6]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "B001298",
+          "name": "Rep. Bacon, Don [R-NE-2]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11347,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11347",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11347.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11347"
+      },
+      "updatedAt": "2026-12-11T09:06:42Z"
+    },
+    "119-hr-11365": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11365",
+      "title": "To designate Somalia under section 244 of the Immigration and Nationality Act to permit nationals of Somalia to be eligible for temporary protected status under such section, and for other purposes.",
+      "summary": null,
+      "status": "Referred to the House Committee on the Judiciary.",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "S000510",
+          "name": "Rep. Smith, Adam [D-WA-9]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "O000173",
+          "name": "Rep. Omar, Ilhan [D-MN-5]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "V000130",
+          "name": "Rep. Vargas, Juan [D-CA-52]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "N000147",
+          "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11365,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11365",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11365.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11365"
+      },
+      "updatedAt": "2026-12-11T09:06:44Z"
+    },
+    "119-hr-11325": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11325",
+      "title": "To amend the Federal Reserve Act to require Federal Reserve banks to interview at least one individual reflective of gender diversity and one individual reflective of racial or ethnic diversity when appointing Federal Reserve bank presidents, and for other purposes.",
+      "summary": null,
+      "status": "Referred to the House Committee on Financial Services.",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the House Committee on Financial Services.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "B001281",
+          "name": "Rep. Beatty, Joyce [D-OH-3]",
+          "primary": true,
+          "classification": "sponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11325,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11325",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11325.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11325"
+      },
+      "updatedAt": "2026-12-11T09:07:00Z"
+    },
+    "119-hr-11354": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11354",
+      "title": "To require insured depository institutions to provide redemption services for securities issued by the Department of the Treasury, and for other purposes.",
+      "summary": null,
+      "status": "Referred to the House Committee on Financial Services.",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the House Committee on Financial Services.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "L000599",
+          "name": "Rep. Lawler, Michael [R-NY-17]",
+          "primary": true,
+          "classification": "sponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11354,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11354",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11354.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11354"
+      },
+      "updatedAt": "2026-12-11T09:06:54Z"
+    },
+    "119-hr-11329": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11329",
+      "title": "To amend the Federal Food, Drug, and Cosmetic Act to reauthorize the Critical Path Public-Private Partnerships.",
+      "summary": null,
+      "status": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "B001257",
+          "name": "Rep. Bilirakis, Gus M. [R-FL-12]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "A000148",
+          "name": "Rep. Auchincloss, Jake [D-MA-4]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11329,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11329",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11329.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11329"
+      },
+      "updatedAt": "2026-12-11T09:07:02Z"
+    },
+    "119-hr-11336": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11336",
+      "title": "To prohibit vulture firms from acquiring veterinary entities, and for other purposes.",
+      "summary": null,
+      "status": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall with",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "D000530",
+          "name": "Rep. Deluzio, Christopher R. [D-PA-17]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "J000298",
+          "name": "Rep. Jayapal, Pramila [D-WA-7]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "R000579",
+          "name": "Rep. Ryan, Patrick [D-NY-18]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "C001119",
+          "name": "Rep. Craig, Angie [D-MN-2]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11336,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11336",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11336.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11336"
+      },
+      "updatedAt": "2026-12-11T09:07:03Z"
+    },
+    "119-hr-11335": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "house",
+      "identifier": "HR 11335",
+      "title": "To require the Comptroller General of the United States to review certain changes to efforts to counter wildlife trafficking.",
+      "summary": null,
+      "status": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdictio",
+      "latestActionAt": "2026-12-10",
+      "latestActionText": "Introduced in House",
+      "actionTrail": [
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Introduced in House",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "C001121",
+          "name": "Rep. Crow, Jason [D-CO-6]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "S000168",
+          "name": "Rep. Salazar, Maria Elvira [R-FL-27]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "hr",
+      "number": 11335,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11335",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11335.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/house-bill/11335"
+      },
+      "updatedAt": "2026-12-11T09:07:11Z"
+    },
+    "119-s-5600": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 5600",
+      "title": "Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026",
+      "summary": null,
+      "status": "Held at the desk.",
+      "latestActionAt": "2026-09-29",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2026-10-05",
+          "text": "Held at the desk.",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-10-05",
+          "text": "Received in the House.",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-10-05",
+          "text": "Message on Senate action sent to the House.",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Voice Vote. (consideration: CR S5185-5186; text: CR S5185-5186)",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Voice Vote. (consideration: CR S5185-5186; text: CR S5185-5186)",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "A000383",
+          "name": "Sen. Armstrong, Alan [R-OK]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "K000394",
+          "name": "Sen. Kim, Andy [D-NJ]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "C001056",
+          "name": "Sen. Cornyn, John [R-TX]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "C001113",
+          "name": "Sen. Cortez Masto, Catherine [D-NV]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "P000145",
+          "name": "Sen. Padilla, Alex [D-CA]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Health",
+        "Congressional oversight",
+        "Government information and archives",
+        "Government studies and investigations",
+        "Health information and medical records",
+        "Health programs administration and funding",
+        "Health promotion and preventive care",
+        "Internet, web applications, social media",
+        "Neurological disorders",
+        "State and local government operations"
+      ],
+      "congress": 119,
+      "billType": "s",
+      "number": 5600,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5600",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s5600es/xml/BILLS-119s5600es.xml",
+      "textFormats": [
+        {
+          "type": "Engrossed in Senate",
+          "date": "2026-09-29T04:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5600es/xml/BILLS-119s5600es.xml"
+          ]
+        },
+        {
+          "type": "Considered and Passed Senate",
+          "date": "2026-09-29T04:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5600cps/xml/BILLS-119s5600cps.xml"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5600.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5600"
+      },
+      "updatedAt": "2026-12-10T16:41:12Z"
+    },
+    "119-s-1286": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 1286",
+      "title": "Tax Fairness for Workers Act",
+      "summary": "<p><strong>Tax Fairness for Workers Act </strong></p><p>This bill establishes an above-the-line federal tax deduction for union dues and expenses. (An above-the-line tax deduction is subtracted from gross income to calculate adjusted gross income.)</p><p>The bill also reinstates the federal miscellaneous itemized&nbsp;tax deduction for unreimbursed employee expenses. (The Tax Cuts and Jobs Act suspended the miscellaneous itemized tax deductions from 2018 through 2025. Under current law, after 2025, individuals may claim a miscellaneous itemized tax deduction for certain expenses to the extent that these expenses in the aggregate exceed 2% of such individual's adjusted gross income.)</p>",
+      "status": "Read twice and referred to the Committee on Finance.",
+      "latestActionAt": "2025-04-03",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2025-04-03",
+          "text": "Read twice and referred to the Committee on Finance.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2025-04-03",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "S001203",
+          "name": "Sen. Smith, Tina [D-MN]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "L000570",
+          "name": "Sen. Luján, Ben Ray [D-NM]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "M001176",
+          "name": "Sen. Merkley, Jeff [D-OR]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "M001169",
+          "name": "Sen. Murphy, Christopher [D-CT]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "V000128",
+          "name": "Sen. Van Hollen, Chris [D-MD]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "W000790",
+          "name": "Sen. Warnock, Raphael G. [D-GA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "H001042",
+          "name": "Sen. Hirono, Mazie K. [D-HI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "D000563",
+          "name": "Sen. Durbin, Richard J. [D-IL]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001277",
+          "name": "Sen. Blumenthal, Richard [D-CT]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "K000367",
+          "name": "Sen. Klobuchar, Amy [D-MN]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S001181",
+          "name": "Sen. Shaheen, Jeanne [D-NH]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "F000479",
+          "name": "Sen. Fetterman, John [D-PA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "W000779",
+          "name": "Sen. Wyden, Ron [D-OR]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "R000122",
+          "name": "Sen. Reed, Jack [D-RI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "R000608",
+          "name": "Sen. Rosen, Jacky [D-NV]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001230",
+          "name": "Sen. Baldwin, Tammy [D-WI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001267",
+          "name": "Sen. Bennet, Michael F. [D-CO]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "D000622",
+          "name": "Sen. Duckworth, Tammy [D-IL]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "G000574",
+          "name": "Sen. Gallego, Ruben [D-AZ]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "G000555",
+          "name": "Sen. Gillibrand, Kirsten E. [D-NY]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S001194",
+          "name": "Sen. Schatz, Brian [D-HI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "W000800",
+          "name": "Sen. Welch, Peter [D-VT]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S001208",
+          "name": "Sen. Slotkin, Elissa [D-MI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "W000817",
+          "name": "Sen. Warren, Elizabeth [D-MA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S000033",
+          "name": "Sen. Sanders, Bernard [I-VT]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "K000383",
+          "name": "Sen. King, Angus S., Jr. [I-ME]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "K000377",
+          "name": "Sen. Kelly, Mark [D-AZ]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "M000133",
+          "name": "Sen. Markey, Edward J. [D-MA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "W000802",
+          "name": "Sen. Whitehouse, Sheldon [D-RI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "H001046",
+          "name": "Sen. Heinrich, Martin [D-NM]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "C000127",
+          "name": "Sen. Cantwell, Maria [D-WA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "P000145",
+          "name": "Sen. Padilla, Alex [D-CA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "M001111",
+          "name": "Sen. Murray, Patty [D-WA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001288",
+          "name": "Sen. Booker, Cory A. [D-NJ]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "P000595",
+          "name": "Sen. Peters, Gary C. [D-MI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "C001113",
+          "name": "Sen. Cortez Masto, Catherine [D-NV]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Taxation"
+      ],
+      "congress": 119,
+      "billType": "s",
+      "number": 1286,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/1286",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s1286is/xml/BILLS-119s1286is.xml",
+      "textFormats": [
+        {
+          "type": "Introduced in Senate",
+          "date": "2025-04-03T04:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1286is/xml/BILLS-119s1286is.xml"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1286.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/1286"
+      },
+      "updatedAt": "2026-12-10T16:36:49Z"
+    },
+    "119-s-2398": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 2398",
+      "title": "Kay Hagan Tick Reauthorization Act",
+      "summary": "<p><strong>Kay Hagan Tick Reauthorization Act</strong></p><p>This act reauthorizes through FY2030 activities of the Centers for Disease Control and Prevention to address vector-borne diseases (e.g., diseases spread by bites from ticks or mosquitoes). These activities include (1) a national strategy, (2) grants for regional centers of excellence, and (3) cooperative agreements with state, local, and tribal health departments to increase capacity for preventing and responding to vector-borne diseases.</p>",
+      "status": "Became Public Law No: 119-118.",
+      "latestActionAt": "2025-07-23",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2026-09-15",
+          "text": "Mr. Guthrie moved to suspend the rules and pass the bill.",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-08-10",
+          "text": "Held at the desk.",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-08-10",
+          "text": "Received in the House.",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-08-10",
+          "text": "Message on Senate action sent to the House.",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-08-06",
+          "text": "Passed Senate with an amendment by Voice Vote. (consideration: CR S4494-4495; text: CR S4494-4495)",
+          "type": "Floor"
+        },
+        {
+          "date": "2026-08-06",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote. (consideration: CR S4494-4495; text: CR S4494-4495)",
+          "type": "Floor"
+        },
+        {
+          "date": "2025-09-08",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 154.",
+          "type": "Calendars"
+        },
+        {
+          "date": "2025-09-08",
+          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+          "type": "Committee"
+        },
+        {
+          "date": "2025-09-08",
+          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+          "type": "Committee"
+        },
+        {
+          "date": "2025-07-30",
+          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "type": "Committee"
+        },
+        {
+          "date": "2025-07-23",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2025-07-23",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "C001035",
+          "name": "Sen. Collins, Susan M. [R-ME]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "S001203",
+          "name": "Sen. Smith, Tina [D-MN]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "K000383",
+          "name": "Sen. King, Angus S., Jr. [I-ME]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "G000555",
+          "name": "Sen. Gillibrand, Kirsten E. [D-NY]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "K000367",
+          "name": "Sen. Klobuchar, Amy [D-MN]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "H001089",
+          "name": "Sen. Hawley, Josh [R-MO]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S000148",
+          "name": "Sen. Schumer, Charles E. [D-NY]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S001181",
+          "name": "Sen. Shaheen, Jeanne [D-NH]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "M001198",
+          "name": "Sen. Marshall, Roger [R-KS]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "H001076",
+          "name": "Sen. Hassan, Margaret Wood [D-NH]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "M001243",
+          "name": "Sen. McCormick, David [R-PA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "C001047",
+          "name": "Sen. Capito, Shelley Moore [R-WV]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001299",
+          "name": "Sen. Banks, Jim [R-IN]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "W000800",
+          "name": "Sen. Welch, Peter [D-VT]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001277",
+          "name": "Sen. Blumenthal, Richard [D-CT]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "H000273",
+          "name": "Sen. Hickenlooper, John W. [D-CO]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "F000479",
+          "name": "Sen. Fetterman, John [D-PA]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001236",
+          "name": "Sen. Boozman, John [R-AR]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "M001176",
+          "name": "Sen. Merkley, Jeff [D-OR]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S001217",
+          "name": "Sen. Scott, Rick [R-FL]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "K000394",
+          "name": "Sen. Kim, Andy [D-NJ]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "R000122",
+          "name": "Sen. Reed, Jack [D-RI]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001288",
+          "name": "Sen. Booker, Cory A. [D-NJ]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "S001150",
+          "name": "Sen. Schiff, Adam B. [D-CA]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [
+        "Health",
+        "Health programs administration and funding",
+        "Infectious and parasitic diseases",
+        "Insects"
+      ],
+      "congress": 119,
+      "billType": "s",
+      "number": 2398,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/2398",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s2398enr/uslm/BILLS-119s2398enr.xml",
+      "textFormats": [
+        {
+          "type": "Enrolled Bill",
+          "date": null,
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2398enr/uslm/BILLS-119s2398enr.xml",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2398enr/xml/BILLS-119s2398enr.xml"
+          ]
+        },
+        {
+          "type": "Engrossed in Senate",
+          "date": "2026-08-06T04:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2398es/xml/BILLS-119s2398es.xml"
+          ]
+        },
+        {
+          "type": "Reported to Senate",
+          "date": "2025-09-08T04:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2398rs/xml/BILLS-119s2398rs.xml"
+          ]
+        },
+        {
+          "type": "Introduced in Senate",
+          "date": "2025-07-23T04:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2398is/xml/BILLS-119s2398is.xml"
+          ]
+        },
+        {
+          "type": "Public Law",
+          "date": "2026-10-01T03:59:59Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/PLAW-119publ118/uslm/PLAW-119publ118.xml"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2398.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/2398"
+      },
+      "updatedAt": "2026-12-09T18:09:37Z"
+    },
+    "119-s-19": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 19",
+      "title": "Anaktuvuk Pass Food Security Access Act",
+      "summary": null,
+      "status": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionAt": "2026-12-08",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2026-12-08",
+          "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "S001198",
+          "name": "Sen. Sullivan, Dan [R-AK]",
+          "primary": true,
+          "classification": "sponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "s",
+      "number": 19,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/19",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s19is/xml/BILLS-119s19is.xml",
+      "textFormats": [
+        {
+          "type": "Introduced in Senate",
+          "date": "2026-12-08T05:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s19is/xml/BILLS-119s19is.xml"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s19.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/19"
+      },
+      "updatedAt": "2026-12-10T06:08:24Z"
+    },
+    "119-s-5872": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 5872",
+      "title": "HELP Act of 2026",
+      "summary": null,
+      "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionAt": "2026-12-08",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2026-12-08",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "B001288",
+          "name": "Sen. Booker, Cory A. [D-NJ]",
+          "primary": true,
+          "classification": "sponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "s",
+      "number": 5872,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5872",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s5872is/xml/BILLS-119s5872is.xml",
+      "textFormats": [
+        {
+          "type": "Introduced in Senate",
+          "date": "2026-12-08T05:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5872is/xml/BILLS-119s5872is.xml"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5872.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5872"
+      },
+      "updatedAt": "2026-12-10T06:38:28Z"
+    },
+    "119-s-5873": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 5873",
+      "title": "Protecting Future Farmland Act of 2026",
+      "summary": null,
+      "status": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "latestActionAt": "2026-12-08",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2026-12-08",
+          "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "B001230",
+          "name": "Sen. Baldwin, Tammy [D-WI]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "G000386",
+          "name": "Sen. Grassley, Chuck [R-IA]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "s",
+      "number": 5873,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5873",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s5873is/xml/BILLS-119s5873is.xml",
+      "textFormats": [
+        {
+          "type": "Introduced in Senate",
+          "date": "2026-12-08T05:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5873is/xml/BILLS-119s5873is.xml"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5873.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5873"
+      },
+      "updatedAt": "2026-12-10T06:08:24Z"
+    },
+    "119-s-16": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 16",
+      "title": "Infant Formula Made in America Act of 2026",
+      "summary": null,
+      "status": "Read twice and referred to the Committee on Finance.",
+      "latestActionAt": "2026-12-08",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2026-12-08",
+          "text": "Read twice and referred to the Committee on Finance.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "H001046",
+          "name": "Sen. Heinrich, Martin [D-NM]",
+          "primary": true,
+          "classification": "sponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "s",
+      "number": 16,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/16",
+      "textURL": "https://www.govinfo.gov/content/pkg/BILLS-119s16is/xml/BILLS-119s16is.xml",
+      "textFormats": [
+        {
+          "type": "Introduced in Senate",
+          "date": "2026-12-08T05:00:00Z",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/BILLS-119s16is/xml/BILLS-119s16is.xml"
+          ]
+        }
+      ],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s16.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/16"
+      },
+      "updatedAt": "2026-12-10T06:08:24Z"
+    },
+    "119-s-5875": {
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "sessions": [
+        "119"
+      ],
+      "chamberOrigin": "senate",
+      "identifier": "S 5875",
+      "title": "A bill to amend title 18, United States Code, to provide for defenses to politically or personally motivated prosecutions, and for other purposes.",
+      "summary": null,
+      "status": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionAt": "2026-12-08",
+      "latestActionText": "Introduced in Senate",
+      "actionTrail": [
+        {
+          "date": "2026-12-08",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "type": "IntroReferral"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral"
+        }
+      ],
+      "sponsors": [
+        {
+          "personId": "S001150",
+          "name": "Sen. Schiff, Adam B. [D-CA]",
+          "primary": true,
+          "classification": "sponsor"
+        },
+        {
+          "personId": "D000563",
+          "name": "Sen. Durbin, Richard J. [D-IL]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "B001277",
+          "name": "Sen. Blumenthal, Richard [D-CT]",
+          "primary": false,
+          "classification": "cosponsor"
+        },
+        {
+          "personId": "P000145",
+          "name": "Sen. Padilla, Alex [D-CA]",
+          "primary": false,
+          "classification": "cosponsor"
+        }
+      ],
+      "subjects": [],
+      "congress": 119,
+      "billType": "s",
+      "number": 5875,
+      "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5875",
+      "textURL": null,
+      "textFormats": [],
+      "textPackRelPath": null,
+      "hasFullText": false,
+      "voteIds": [],
+      "source": {
+        "kind": "govinfo/BILLSTATUS",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5875.xml",
+        "officialURL": "https://www.congress.gov/bill/119th-congress/senate-bill/5875"
+      },
+      "updatedAt": "2026-12-09T11:56:28Z"
     }
   },
   "meta": {
@@ -47773,22 +49260,22 @@
     "source": "govinfo/BILLSTATUS",
     "congress": 119,
     "counts": {
-      "bills": 150,
-      "fetched": 150,
+      "bills": 16,
+      "fetched": 16,
       "errors": 0
     },
     "errors": [],
     "offsets": {
-      "hr": 115,
-      "s": 115
-    },
-    "nextOffsets": {
       "hr": 190,
       "s": 190
     },
-    "lastSuccessAt": "2026-12-14T05:20:25Z",
+    "nextOffsets": {
+      "hr": 198,
+      "s": 198
+    },
+    "lastSuccessAt": "2026-12-14T05:26:01Z",
     "note": "Resumable GovInfo BILLSTATUS slices (sitemap lastmod order). National packs accumulate across daily batches.",
-    "textArtifacts": 15,
-    "accumulated": 371
+    "textArtifacts": 2,
+    "accumulated": 387
   }
 }

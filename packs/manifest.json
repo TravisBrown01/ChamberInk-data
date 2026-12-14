@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:28:00Z",
+  "generatedAt": "2026-12-14T05:28:09Z",
   "cdnBase": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main",
   "cloudflareHint": "Optional: point Cloudflare Pages at ChamberInk-data `/packs` (or proxy raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main).",
   "iosFetchNotes": [
@@ -90,10 +90,10 @@
       "session": null,
       "relPath": "packs/legislators/us-congress.json",
       "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/legislators/us-congress.json",
-      "sha256": "48b1d853ab6d07e2c80f67a30d231ab73c9acfa7df0e91a2e5b5e3cf820c12f9",
-      "bytes": 419934,
+      "sha256": "6cc427a50526ce3b937cf92c4a8212383a3f923ace2dbbaf557ab153202f7ca4",
+      "bytes": 611146,
       "count": 539,
-      "updatedAt": "2026-12-14T05:20:20Z"
+      "updatedAt": "2026-12-14T05:25:58Z"
     },
     {
       "kind": "legislators",
@@ -596,10 +596,10 @@
       "session": "119",
       "relPath": "packs/bills/us-congress/119.json",
       "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-congress/119.json",
-      "sha256": "e904700b9d5842aebbb281dad65adf18a2bac87cc98edf011d725d45c61ce2ba",
-      "bytes": 1962855,
-      "count": 371,
-      "updatedAt": "2026-12-14T05:20:26Z"
+      "sha256": "ad6b6a7bffd33eeb93321c2a05d491b636d491c78d8bf1ced5fdd941af38359a",
+      "bytes": 2018793,
+      "count": 387,
+      "updatedAt": "2026-12-14T05:26:01Z"
     },
     {
       "kind": "bills",
@@ -607,10 +607,10 @@
       "session": "2026",
       "relPath": "packs/bills/us-hi/2026.json",
       "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-hi/2026.json",
-      "sha256": "92b5e064be2b28bf92e78e5e8bf7e65a13223662488a58777935d74679e32262",
-      "bytes": 658277,
-      "count": 100,
-      "updatedAt": "2026-11-30T02:55:00Z"
+      "sha256": "75dbb83d799318309afd001d959828d5c81841102258d7e52c4b2d6f43e1df99",
+      "bytes": 771019,
+      "count": 120,
+      "updatedAt": "2026-12-14T05:26:38Z"
     },
     {
       "kind": "bill-text",
@@ -1089,6 +1089,28 @@
       "kind": "bill-text",
       "jurisdictionId": "us-congress",
       "session": "119",
+      "relPath": "packs/bills/us-congress/119/text/119-s-4600.json",
+      "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-congress/119/text/119-s-4600.json",
+      "sha256": "b966cdc03b087f22eedb8993ec4c17593984b589a9d3ba8729303e4fd85236cf",
+      "bytes": 15839,
+      "count": 1,
+      "updatedAt": "2026-12-14T05:26:01Z"
+    },
+    {
+      "kind": "bill-text",
+      "jurisdictionId": "us-congress",
+      "session": "119",
+      "relPath": "packs/bills/us-congress/119/text/119-s-4608.json",
+      "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-congress/119/text/119-s-4608.json",
+      "sha256": "bf260ebafa85744798d372b6f78531c6425c56937b62db0d1c1242ffcb50b2e9",
+      "bytes": 2372,
+      "count": 1,
+      "updatedAt": "2026-12-14T05:26:01Z"
+    },
+    {
+      "kind": "bill-text",
+      "jurisdictionId": "us-congress",
+      "session": "119",
       "relPath": "packs/bills/us-congress/119/text/119-s-4631.json",
       "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-congress/119/text/119-s-4631.json",
       "sha256": "7b2370f1732d43c2820059b2eb09d71e76fa489dc9f6db815ca58ee9de3d63b2",
@@ -1331,6 +1353,17 @@
       "kind": "bill-text",
       "jurisdictionId": "us-hi",
       "session": "2026",
+      "relPath": "packs/bills/us-hi/2026/text/ocd-bill_b12d647e-7d78-4b33-a51f-0706660c8728.json",
+      "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-hi/2026/text/ocd-bill_b12d647e-7d78-4b33-a51f-0706660c8728.json",
+      "sha256": "a76c3e2fc718fab5289b29d06275c4319ea578392537732498b0b52d3466895a",
+      "bytes": 8668,
+      "count": 1,
+      "updatedAt": "2026-12-14T05:26:38Z"
+    },
+    {
+      "kind": "bill-text",
+      "jurisdictionId": "us-hi",
+      "session": "2026",
       "relPath": "packs/bills/us-hi/2026/text/ocd-bill_bae24fc1-7f30-4d9b-81b0-4a7f5b247387.json",
       "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-hi/2026/text/ocd-bill_bae24fc1-7f30-4d9b-81b0-4a7f5b247387.json",
       "sha256": "36347c2c6e8f9fdacf4527fc65f2608220ac40cfc4e23e38fbfb8d080c83ed26",
@@ -1386,6 +1419,17 @@
       "kind": "bill-text",
       "jurisdictionId": "us-hi",
       "session": "2026",
+      "relPath": "packs/bills/us-hi/2026/text/ocd-bill_cd09092d-1a79-4c6e-8c9f-928ee26ddf18.json",
+      "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-hi/2026/text/ocd-bill_cd09092d-1a79-4c6e-8c9f-928ee26ddf18.json",
+      "sha256": "e52d269af53dc6933e4fb4c619e4a2f48283be761d033cad0aafd24e81a74e8d",
+      "bytes": 10567,
+      "count": 1,
+      "updatedAt": "2026-12-14T05:26:38Z"
+    },
+    {
+      "kind": "bill-text",
+      "jurisdictionId": "us-hi",
+      "session": "2026",
       "relPath": "packs/bills/us-hi/2026/text/ocd-bill_eb589988-e9aa-4d25-b9d4-175ab7b7612b.json",
       "url": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main/packs/bills/us-hi/2026/text/ocd-bill_eb589988-e9aa-4d25-b9d4-175ab7b7612b.json",
       "sha256": "d3e3bd2b89a4cb92935aec3ba6628a3cf48a7f00e4cd79985fab5733651f18d3",
@@ -1417,10 +1461,10 @@
     }
   ],
   "counts": {
-    "packs": 127,
+    "packs": 131,
     "legislatorPacks": 52,
     "billPacks": 2,
-    "billTextArtifacts": 73
+    "billTextArtifacts": 77
   },
   "notes": {
     "stateBills": "State bill packs require OPENSTATES_API_KEY on ChamberInk Actions. Capitol scrapers enrich URLs only.",
