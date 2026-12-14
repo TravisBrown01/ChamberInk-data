@@ -57,7 +57,7 @@
   ],
   "cursor": 0,
   "cycle": 0,
-  "updatedAt": "2026-12-14T05:20:26Z",
+  "updatedAt": "2026-12-14T05:26:38Z",
   "jurisdictions": {
     "us-congress": {
       "peopleComplete": true,
@@ -65,11 +65,11 @@
       "billsPage": 1,
       "billsSession": "119",
       "federalBillOffset": {
-        "hr": 190,
-        "s": 190
+        "hr": 198,
+        "s": 198
       },
-      "lastPeopleAt": "2026-12-14T05:20:20Z",
-      "lastBillsAt": "2026-12-14T05:20:26Z",
+      "lastPeopleAt": "2026-12-14T05:25:58Z",
+      "lastBillsAt": "2026-12-14T05:26:01Z",
       "packSHA": {
         "legislators": "774f3884841e34a0f039efca3b908249005709009143cc11881a9e8d62c28b8a"
       },
@@ -238,14 +238,14 @@
     "us-hi": {
       "peopleComplete": true,
       "billsComplete": false,
-      "billsPage": 1,
+      "billsPage": 2,
       "billsSession": "2026",
       "federalBillOffset": {
         "hr": 0,
         "s": 0
       },
       "lastPeopleAt": "2026-12-14T05:19:08Z",
-      "lastBillsAt": "2026-11-30T02:55:00Z",
+      "lastBillsAt": "2026-12-14T05:26:38Z",
       "packSHA": {
         "legislators": "356310b23a5032736ab99bfb772ac11fb6a59db325a7c66a41dfb339c8841432"
       },

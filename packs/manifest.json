@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:20:38Z",
+  "generatedAt": "2026-12-14T05:28:00Z",
   "cdnBase": "https://raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main",
   "cloudflareHint": "Optional: point Cloudflare Pages at ChamberInk-data `/packs` (or proxy raw.githubusercontent.com/TravisBrown01/ChamberInk-data/main).",
   "iosFetchNotes": [
@@ -1423,7 +1423,8 @@
     "billTextArtifacts": 73
   },
   "notes": {
-    "stateBills": "State bill packs require OpenStates API (Actions secret OPENSTATES_API_KEY). Capitol scrapers only stamp/enrich URLs on existing bills — they do not invent catalogs.",
-    "congressBills": "Congress bills via GovInfo BILLSTATUS (no API key); resumable daily batches via queue federalBillOffset."
+    "stateBills": "State bill packs require OPENSTATES_API_KEY on ChamberInk Actions. Capitol scrapers enrich URLs only.",
+    "congressBills": "Congress bills via GovInfo BILLSTATUS; resume via queue federalBillOffset.",
+    "publish": "Cross-repo publish needs CHAMBERINK_DATA_TOKEN (contents:write on TravisBrown01/ChamberInk-data). Without it, packs stay in Actions artifacts."
   }
 }
